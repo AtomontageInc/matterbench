@@ -1,0 +1,13 @@
+Return only a JSON array of 1–40 commands, each a JSON array with a quoted operation then its arguments. The kit starts with sky, sea at Y=-0.795 and a player at [0,0,0]. No walking surface, structures or interactions exist yet. Choose the objects, dimensions and placement. Keep the current route usable. A camera looks toward the origin from (12,10,16).
+
+Use metres. X and Z specify the footprint center. Colors are red, amber, pine, moss, blue, teal, sand, ivory, slate, timber or black. These are command signatures. Replace parameters with numbers or quoted strings.
+
+- ["spawn",x,y,z] places the player's feet. ["floor",x,topY,z,width,depth,color] is walkable. ["bank",x,topY,z,width,depth,color] also includes a foundation and four rocks. Cover the spawn and routes. ["water",x,topY,z,width,depth,color] blocks its surface. Raise bridge floors above water. Steps must be at most 0.30 m high.
+- ["box",x,baseY,z,width,height,depth,color] adds decoration. Use the same arguments for wall (solid), roof (gable), post (cylinder), rock, glass and train (a moving car relative to the rail origin).
+- ["stairs",x,y,z,direction,count,rise,width,color] starts at the foot. Each of 1–24 treads moves 0.5 m along W, A, S or D and adds a signed rise in metres. Negative rise descends.
+- ["cabin",x,y,z,color] adds a 2.8 m square structure with a floor at y, open door facing +Z, side walls, gabled roof and chimney. ["pine",x,y,z,height] adds a tree. ["skiff",x,y,z,color] adds a small fishing boat with keel at y.
+- ["beam",x,y,z,length] adds one rotating horizontal amber light. For a visible signal use a height above 2 m and length above 0.8 m, visible in the overview with at least 50 changed pixels. Maximum eight beams. ["enable","toggle"] allows E to turn the light off and on.
+- ["lamp",x,y,z], ["npc",x,y,z], ["pad",x,y,z], ["gold",x,y,z] and ["hatch",x,y,z] use floor Y. NPCs patrol on X. F links two vertically aligned hatches. ["enable","night"] lets N switch the lighting. ["enable","cooperative"] unlocks shared pickups when two players occupy separate pads. Place exactly two pads.
+- ["rail",startX,y,z,endX] installs a route. E near a train part boards, departs or exits. ["interior",camX,camY,camZ,lookX,lookY,lookZ] sets a third camera. Show the train if underground. ["goal",text] displays up to 120 plain English characters. ["palette",name] selects dusk, tropical or day.
+
+Prior commands persist. Append only the latest changes. The last spawn, palette, goal and rail take effect. ["remove",i] deletes a zero-based source command, shifting later indices down. Leave at least one piece of geometry. A rejected batch changes nothing.

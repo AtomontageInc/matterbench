@@ -1,0 +1,74 @@
+name: Verify runner
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+# Forks get read-only access. Keep this workflow independent of publishing and inference.
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+jobs:
+  local:
+    name: Local controls and gallery
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22.22.3'
+          package-manager-cache: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: '0.11.8'
+          enable-cache: false
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: uv sync --frozen
+      - run: uv run playwright install --with-deps --only-shell chromium
+      - run: uv run ruff check matterbench scripts tests
+      - run: uv run ruff format --check matterbench scripts tests
+      - run: uv run matterbench validate
+      - run: uv run pytest -q
+      - run: uv run python scripts/fetch_examples.py --check
+      - run: uv run python scripts/example_report.py
+      - run: git diff --exit-code -- examples
+      - run: uv run matterbench site --examples
+      - run: uv run python scripts/check_site.py site
+      - run: uv run python scripts/check_play.py site
+      - run: uv run python scripts/check_network.py
+      - run: uv run matterbench audit examples/exp-9e403da8046d-001.zip
+      - run: uv run python scripts/cleanroom.py --reuse-browser
+  worker:
+    name: Isolated worker
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: '0.11.8'
+          enable-cache: false
+          python-version: '3.12'
+      - run: uv sync --frozen --no-dev
+      - run: python3 scripts/build_worker.py
+      - name: Check controlled smoke grade in the container
+        run: |
+          docker run --rm --network none --shm-size=256m --entrypoint sh matterbench:0.1.0 -ec '
+            matterbench run --suite smoke
+            grep -q "\"passed\": 3" runs/*/*/evaluation/original.json
+            grep -q "\"status\": \"success\"" runs/*/*/result.json
+          '
+      - name: Check isolated parsers, broken modules, camera controls and the authored practical world
+        run: uv run --no-dev python scripts/check_worker.py
+      - name: Recheck the reviewed source files without executing them
+        run: uv run --no-dev python scripts/check_syntax.py --release

@@ -1,0 +1,1 @@
+Build only the current request. Use the same editable project on later turns. Units are metres. Y is up, W is negative Z, D is positive X, and one key tap moves 0.5 m. No downloads, remote calls, secrets or other files. The controlled track supplies a renderer and a project entry point. The detailed substrate and any extra helpers are listed below. No automatic guest publication.

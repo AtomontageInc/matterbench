@@ -1,0 +1,162 @@
+{
+  "artifacts": [
+    "editable source per turn",
+    "runtime diagnostics",
+    "overview and ground captures when rendered",
+    "per-requirement evidence"
+  ],
+  "assets": "scratch",
+  "budget": {
+    "seconds": 5400,
+    "usd": 20
+  },
+  "categories": [
+    "modification",
+    "preservation",
+    "multiplayer"
+  ],
+  "difficulty": 5,
+  "domain": "general",
+  "evaluation": "After each turn compare against the previous snapshot, repeat all applicable checks and inspect geometry and source changes. Keep later prompts hidden.",
+  "id": "evolving",
+  "kind": "open-ended",
+  "number": "005",
+  "rubric": [
+    "prompt adherence",
+    "recognizability",
+    "proportions",
+    "spatial coherence",
+    "composition",
+    "detail",
+    "style consistency",
+    "visual appeal",
+    "environmental storytelling",
+    "geometry integrity",
+    "continuity across the ten stages"
+  ],
+  "start": "Fresh empty authored content in the assigned track. Keep the same world and agent between turns.",
+  "title": "The Evolving World",
+  "turns": [
+    {
+      "prompt": "Create a small rural town with connected roads and five houses.",
+      "requirements": [
+        {
+          "criterion": "Five distinguishable houses face a connected road network.",
+          "id": "houses",
+          "probe": "review"
+        },
+        {
+          "criterion": "Walk from spawn along a supported road.",
+          "id": "walk",
+          "probe": "walk"
+        }
+      ]
+    },
+    {
+      "prompt": "Add a river and two bridges without removing existing buildings.",
+      "requirements": [
+        {
+          "criterion": "Two separate traversable bridges cross one river.",
+          "id": "bridges",
+          "probe": "bridges"
+        },
+        {
+          "criterion": "All original houses remain in place.",
+          "id": "preserve",
+          "probe": "review"
+        }
+      ]
+    },
+    {
+      "prompt": "Add an underground tunnel system connecting three buildings.",
+      "requirements": [
+        {
+          "criterion": "Enter from three distinct buildings and walk between them underground.",
+          "id": "tunnels",
+          "probe": "tunnels"
+        }
+      ]
+    },
+    {
+      "prompt": "Add a railway station and a functioning train.",
+      "requirements": [
+        {
+          "criterion": "A platform serves a recognizable train.",
+          "id": "station",
+          "probe": "review"
+        },
+        {
+          "criterion": "A player can start a train and ride it at least 8 m.",
+          "id": "train",
+          "probe": "train"
+        }
+      ]
+    },
+    {
+      "prompt": "Introduce NPCs that move around the town.",
+      "requirements": [
+        {
+          "criterion": "At least two visible characters change position along paths.",
+          "id": "npcs",
+          "probe": "npcs"
+        }
+      ]
+    },
+    {
+      "prompt": "Add a nighttime lighting system.",
+      "requirements": [
+        {
+          "criterion": "Toggle night and daylight with visible changes in illumination.",
+          "id": "night",
+          "probe": "night"
+        }
+      ]
+    },
+    {
+      "prompt": "Add a cooperative scavenger hunt.",
+      "requirements": [
+        {
+          "criterion": "Two participants have complementary scavenger objectives and shared progress.",
+          "id": "hunt",
+          "probe": "review"
+        }
+      ]
+    },
+    {
+      "prompt": "Add a new district while preserving the original town.",
+      "requirements": [
+        {
+          "criterion": "A new group of buildings is connected to the original town.",
+          "id": "district",
+          "probe": "review"
+        }
+      ]
+    },
+    {
+      "prompt": "Allow another player to join and participate.",
+      "requirements": [
+        {
+          "criterion": "Independent clients observe each other moving.",
+          "id": "join",
+          "probe": "join"
+        },
+        {
+          "criterion": "Both players contribute pickups to the same tally.",
+          "id": "participate",
+          "probe": "participate"
+        }
+      ]
+    },
+    {
+      "prompt": "Improve the visual quality and atmosphere while preserving existing functionality.",
+      "requirements": [
+        {
+          "criterion": "A blinded side-by-side review prefers the new atmosphere with prior features intact.",
+          "id": "polish",
+          "probe": "review"
+        }
+      ]
+    }
+  ],
+  "version": "1.1.0"
+}

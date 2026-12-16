@@ -1,0 +1,98 @@
+# Evaluation protocol
+
+**Primary question.** Given a fixed creative brief, how do tools, representation and infrastructure affect an agent's ability to produce a working, attractive and shareable experience? A product-level difference does not isolate a geometric representation. Atomontage Inc. sponsors the work and develops one of the systems under study. Publish unsuccessful and inconclusive allocations with the same detail as successful ones.
+
+## Units of analysis
+
+- A task has a version, SHA-256, brief, starting state, budget, criteria, rubric and optional references. A suite pins task IDs and versions. Asset-assisted, from-scratch, specified, open-ended, general and voxel-specific tasks must remain distinguishable.
+- An experiment fixes a schedule before execution. A trial is one fresh session for one factor combination and repetition. A revision is another generation within the same budget. A modification is a new request within the same session. A replay consumes an existing artifact.
+- Direct, repair and structured workflows use matched sampling seeds for the offline model. Within a workflow the repetition index changes the seed. Each call starts a new process. Prompt history and current code persist within a trial. A seeded schedule randomizes allocation order. Treat paired seeds, turns, revisions and reversed votes as dependent observations.
+- A fixture is authored engineering work. Its model field selects a control for the CLI. Never use fixture rates as model performance or add fixture observations to confidence intervals. The missing-beam control should fail despite rendering. The scripted repair deliberately fixes it.
+
+## Two separate tracks
+
+| Aspect | Practical | Controlled |
+|---|---|---|
+| Question | What can the available product stack deliver? | Which behaviors work under disclosed technical constraints? |
+| Three.js | Blank offline browser document with pinned rendering library. A model writes the module, controls and interaction. | Bounded scene data, supplied rendering and movement, configurable mechanisms and local tab synchronization. |
+| Virtual Matter | Hosted default world, mirrored SDK and Lua behavior. Requires authorized isolated tenant. | Same private editor and behavior entry point plus shared metric convention, control contract and task routes. No matching geometry kit. |
+| Deployment | No public writes, provider hosting or guest publication automated. | Local gallery and independent browser evidence when supported. |
+
+**No fair head-to-head claim yet.** The current Three.js kit supplies substantial logic. The Virtual Matter adapter has neither the same kit nor parity of automated probes. A dashboard zero from a blocked service is an allocation outcome, not a capability estimate. Do not rank the systems until matching controls, access conditions and evidence coverage have been independently audited. HTTP distribution, client authentication, terrain, starter assets, known examples, model pretraining, version drift and documentation quality can all explain differences.
+
+The CLI supports comparisons of environments, models and workflows by varying only the intended flag. Use distinct versioned checkouts and `--variant` for longitudinal experiments. A variant labels an actual change made by the operator. It does not install a different SDK. Match source and dependency hashes before pooling. Crossed designs are available, but a combination that changes both tools and models cannot identify either effect by itself.
+
+### Scope of the source tests
+
+The explicit `--vm-source-only` setting measures preparation of text for the practical track. It cannot measure product completion. Both target languages have a parser. Only JavaScript has additional browser observations here. Source-only cells report parser acceptance and leave completion rates, Wilson intervals and per-minute functional scores unset. Matched seeds, CPU settings and one identical user request do not remove differences in instructions, language, runtime access or existing libraries. The [source experiments](docs/SOURCE_RESULTS.md) and [post hoc adapter replay](docs/CONTROLS_REPLAY.md) treat these as separate questions.
+
+## Evidence layers
+
+1. **Execution.** Inspect source creation, validation or module initialization, browser or editor connection, runtime errors and nonuniform rendering. The controlled renderer requires triangles and a maximum channel standard deviation above 5 on a 96 × 60 sample. A sky or template alone can satisfy liveness. Guest publication remains unknown until independently verified.
+2. **Function.** Playwright issues real key events, reads trusted player and mesh state, samples animation at fixed times, captures images and checks replicated item visibility. The runner joins probe results to criteria in Python. No generated score, success callback, test override or task-specific assertion runs inside the world. The practical raw JS channel has no trusted state API. The VM adapter records observations and requires human task review. See [specific probes](TASKS.md).
+3. **Visual quality.** Compare like-for-like views at 960 × 600 and device scale 1 where possible. Captures without HUD include overview and ground plus authored interior, detail and interaction views where available. Poses are visible in source. Camera selection, lighting and subject scale can bias results. For human review, use 1 for absent, malformed or incoherent, 3 for recognizable but incomplete, and 5 for convincingly resolved. Intermediate values represent intermediate judgments. Never infer a functional pass from a preference.
+4. **Experience.** Recruit independent players. Record understanding, interaction, enjoyment, continuation, sharing and preference on separate 1–5 scales. Keep their ratings independent of screenshots. Report recruitment, exposure, device, consent, attrition and conflicts before interpreting them.
+
+The current controlled observer adds a visibility check to motion tests. At one simulation time and camera pose, it renders the scene, hides only the candidate mesh or train group and renders again. It counts pixels changing by at least 24 in any RGB channel. The beam must contribute 50 pixels, the carriage 64 in a recorded camera and at least two moving NPCs 12 each in the overview. At most twelve moving NPCs are checked individually. Inconclusive samples beyond that limit require review. The daylight change additionally requires at least 5,000 changed pixels. These thresholds are tied to the 960 × 600 capture size. They are proxies for visibility, not aesthetic quality. The new observer postdates the original example captures. Compare archived and regraded results separately.
+
+The current beacon rule requires a displayed amber beam with center above 2 m and length strictly greater than 0.8 m. Both samples must show it. Red must be above 205, green between 90 and 240 exclusively, and blue below 120 on an eight-bit scale. The sweep must reach 0.262 radians in one second. At least 50 pixels must change between the two frames and the isolated mesh must contribute at least 50 pixels. The switch test looks for a qualifying beam hidden on the first press and restored on the second, with at least 50 changed pixels in the off image. This is a conservative proxy. Shorter beams may also work. The initial guides did not tell the model about the length floor. An exploratory replay reports what would change without that single constraint in `beacon.without_length_floor`. This supplementary calculation does not change any original score. It uses no new generations.
+
+A reviewer should replay alternate legitimate solutions and note false negatives. Fixed routes deliberately limit exploration. A design may work outside the route. Two Playwright pages have separate JS and WebGL state but share one browser storage partition. The transport is BroadcastChannel. An additional black-box check uses two separate Chromium processes, a loopback WebSocket and a third fresh process after disconnect. It replays authored controls without changing the historical trials. It verifies HUD consistency after a single disconnect while another client survives. It cannot establish wide-area behavior, authority, consistency during concurrent conflicts, persistence after every client leaves or cross-device play.
+
+### Corrections after sampling
+
+The [railway review](docs/RAILWAY_REVIEW.md) documents a false positive in the original grader. A low final height could result from a low starting position. A revised probe checked floor support, starting height, actual steps and net drop on all fifteen original paths. Three original passes became failures. The new results describe this rerun. Original grades, source hashes and trial identities remain available for comparison. No inference was repeated.
+
+The [two-client review](docs/PEER_REVIEW.md) asks whether both players actually moved. The original check required matching peer coordinates and distinct final positions. One participant could remain stationary. The revised check resets both players after the other measurements. It observes one sender at a time and requires an actual change on the receiving page. It tries other directions when the initial input is blocked. A passing result requires both directions of communication. The old positions and new motion observations remain available for comparison.
+
+### How much did the starter kit supply?
+
+The [starting floor replay](docs/STARTING_FLOOR.md) asks what happens to fixed Signal Rock outputs when the evaluator supplies a walkable surface under an unsupported player. The intervention performs part of the task and can also obscure other geometry. Compare original and modified verdicts within the same seed. A newly passing replay remains outside the model grades. This diagnostic reuses existing outputs and should never increase the model trial count.
+
+## Did the latest edit create the behavior?
+
+A passing check at turn n may have worked earlier, even if the request first appeared at turn n. The optional transition audit replays the *same* incoming automated checks on snapshots n−1 and n. A confirmed failure followed by a confirmed pass is a new pass. Two passes mean the behavior was observable beforehand. Two failures mean it remains absent. A pass followed by a failure is a loss. If either scene failed to execute, the comparison is inconclusive. Human-only requirements remain manual. The audit never shows later instructions to the model. It runs after generation and leaves the original grades intact.
+
+Incoming checks and retention answer different questions. Retention retests checks that were already issued and verified. Exact overlap of geometry describes part persistence only. An edit that appends the same shape repeatedly can preserve every part without fulfilling a single request. A feature present in both versions can come from the starter or an unrelated earlier choice. These comparisons describe observable behavior under a fixed test. They cannot establish intent, creative quality or causality in a broader population.
+
+For incremental runs, the report builder also checks the system instructions and command history, re-applies bounded edits and compares the resulting bytes and before/after hashes. The count of distinct parts compares full primitive arrays, including pose and color. One accepted command can change settings without adding geometry. A rejected transaction leaves the last accepted state in place for subsequent requests. It yields no positive evidence on its own turn.
+
+## Outcome and cost accounting
+
+A trial succeeds on **the declared objective criteria** when execution and all corresponding checks pass within its allowance. Visual quality, subjective fit, enjoyment and publication do not follow from that status. Any failed probe means functional failure. An outstanding criterion produces needs review when all tested checks pass. A missing source, malformed build, runtime exception, render failure, connection failure, access block, unsupported combination, provider error, budget stop, timeout, unresolved usage or interruption is separately observable. Preserve original evidence even if an independent reviewer later disagrees.
+
+For a sequence, report every snapshot, its latest-request verdict, editability proxy (retained nonempty source), prior check retention, unchanged primitive count, elapsed time, cost and errors. The last completed snapshot determines the normal final status. A terminal interruption takes precedence. A later recovery leaves earlier failures in the sequence. Exact primitive overlap uses a multiset intersection and is sensitive to small equivalent edits. It cannot certify semantic preservation.
+
+| Quantity | Definition |
+|---|---|
+| Success and first-attempt success | Successful recorded trials divided by all recorded trials in the cell. The first-attempt version also requires initial attempts to succeed without relying on correction. |
+| Functional coverage | Verified passes divided by defined checks. Pending checks stay in the denominator. This is a conservative lower bound. |
+| Inference cost per success | Total known inference spend for the cell, including all failed generations, divided by successes. Undefined on zero successes or incomplete cost data. |
+| Median successful time | Median duration of successful trials only. Also inspect the full distribution and timeout frequency. |
+| Requirements per dollar or minute | Total verified passes over all attempts' combined trial spend or wall minutes. No dollar ratio for zero or unknown cost. |
+| Successful modification cost | Spend on all post-initial turns divided by successful post-initial turns when costs and successes are observable. |
+| Regression and retention | Rechecked prior passes that now fail divided by prior passes with known outcomes. Retention uses reconfirmed passes over **all** prior passes. Unknowns lower retention without becoming confirmed regressions. Cumulative values pool transitions. |
+| Pareto | Within matched experiment, task, track, asset regime, harness and budgets, show whether any other eligible cell has at least as much success at no greater inference cost per success and improves one. Exclude controls and missing prices. |
+| Timing / throughput | Wall seconds include generation and grading. First-visible and playable times are upper bounds recorded after the relevant assessment returns. Load includes worker setup. Frame submission and requestAnimationFrame samples describe a short fixed-camera probe. Routed bytes describe served assets. Heap values can be rounded. Replica observations include input and polling. None is a portable game FPS or WAN benchmark. |
+
+Unknown is JSON null. Local inference has no API charge and unpriced compute. No subscription is assigned zero-dollar inference. This release has no subscription or invoice importer. Cloud estimates use observed token counts multiplied by reviewed per-million rates, charging cached tokens separately. Configure the largest supported input envelope and maximum applicable output rates. Before dispatch, reserve that ceiling under both trial and experiment caps. The task USD cap also applies. No implicit retries. An ambiguous request freezes subsequent API requests in that experiment. These are estimates, not provider-enforced billing caps. Hosting and execution remain unknown without external metering. Use provider-side quotas.
+
+## Statistical interpretation and judgment
+
+Report cell sizes, raw attempts and 95% Wilson score intervals for binary outcomes where sampling is meaningful. The interval uses z = 1.959964. It does not correct for task selection, paired sampling, common outages or temporal dependence. Three seeds on one task are an engineering pilot. Avoid significance claims. Pre-register exclusions, order, hypotheses, contrasts, sample size and a plan for blocked infrastructure. For larger studies, estimate paired differences and uncertainty by resampling task and trial blocks. Report blocked and executable-only sensitivities together.
+
+The blind form supports separate trials or two completed turns in one project. It includes only shared viewpoints and the brief up to the later selected turn. Equal view names can still reflect different framing. The form shuffles which candidate appears first, presents both orders, and stores the key separately. Record the judge identity, version, prompt, screenshots and unaggregated answers. Exclude order-inconsistent comparisons from the illustrative Elo update and disclose their count. Each agreeing reversed pair contributes one decision. Begin at 1500, K = 24, expected score 1 / (1 + 10^((opponent − self)/400)), tie = 0.5. This order-dependent, exploratory scale applies only within a ballot pool. Calibration averages exact human–AI agreement over matched pairs and all eligible rater combinations within each pair. A missing human or AI side leaves it undefined. Never treat a synthetic test ballot as a real preference.
+
+The approach draws on the [SWE-bench execution harness](https://www.swebench.com/SWE-bench/guides/evaluation/), [WebArena](https://arxiv.org/abs/2307.13854), [OSWorld](https://osworld-v1.xlang.ai/) and [Anthropic's evaluation guidance](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents). [Discovery notes](FINDINGS.md) explain what was adapted.
+
+## Public comparisons and private review
+
+The [on-site comparison](https://bench.virtualmatter.ai/#look) is a teaching exercise. It shows the two common views before revealing the identities and measured behavior of both builds. A visitor can state which looks better and predict which passed more checks. The page processes those choices locally, clears them between pairs and submits nothing. A user can inspect the public files and recover identities, so these choices are unsuitable for formal judging.
+
+The [pair selector](matterbench/visual_pairs.py) groups model-built controlled worlds by experiment, task and seed. Only the model configuration or the guide may change. The final request must have rendered with every automatic check observed. Each candidate must have both overview and ground captures. Identical file pairs are omitted. The exercise shuffles the list for each task and randomizes the sides. Eligibility depends on observability. No performance threshold or preferred winner is used. Pair availability does not measure overall success. Every attempt remains in the main inventory.
+
+For measured visual evidence, prepare the separate [private ballots](REPRODUCIBILITY.md#blinded-evaluation-and-playtests) with randomized presentation and reversed positions. Reviewers receive only the anonymous folder. Report the number of independent reviewers, incomplete ballots, position effects, conflicts and calibration before interpreting preference. No public page choice contributes a ballot.
+
+## Study designs
+
+The [field protocol](docs/FIELD_PROTOCOL.md) fixes a comparison of kits, models and evolving scenes. [Litterbox Two](docs/FARM_PROTOCOL.md) has a common playtest procedure and a separate source diagnostic. Early results informed an [exploratory test of coordinate guidance](docs/AXES_PROTOCOL.md) using fresh seeds. A second [exploratory study](docs/FAMILY_PROTOCOL.md) repeats the toolkit comparison with Qwen2.5-Coder and SmolLM2 in a common 8,192-token context. Their training, model sizes and tokenizers differ. Interpret each study separately. The [release metadata](https://bench.virtualmatter.ai/release.json) identifies what was actually released. The sponsor prepared the studies and the checksums. These are local design records without third-party registration.

@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  font: 14px/1.45 system-ui;
+  color: #fff;
+  background: #12343a;
+}
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100dvh;
+  touch-action: none;
+  cursor: grab;
+}
+canvas:active {
+  cursor: grabbing;
+}
+#hud > div {
+  position: absolute;
+  z-index: 2;
+}
+button,
+.help,
+.goals {
+  background: #0b2637dc;
+  color: #fff;
+  border: 1px solid #fff4;
+  padding: 9px 13px;
+  border-radius: 10px;
+  font: inherit;
+  backdrop-filter: blur(8px);
+}
+.goals {
+  max-width: min(420px, 55%);
+  left: 14px;
+  top: 14px;
+}
+.row {
+  right: 12px;
+  top: 12px;
+  max-width: 39%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+}
+strong {
+  color: #ffdc88;
+  display: block;
+}
+.keys {
+  left: 10px;
+  bottom: 10px;
+  text-align: left;
+}
+.keys button {
+  margin: 2px;
+  min-width: 42px;
+  padding: 11px 9px;
+}
+.keys button:first-child {
+  margin-left: 53px;
+}
+.help {
+  right: 14px;
+  bottom: 13px;
+  font-size: 12px;
+}
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+  font-weight: 650;
+}
+button:hover,
+button:focus {
+  background: #25475c;
+}
+button:active {
+  background: #008776;
+}
+@media (max-width: 720px), (max-height: 430px) {
+  body {
+    font-size: 12px;
+  }
+  .help {
+    display: none;
+  }
+  .goals {
+    left: 8px;
+    top: 8px;
+  }
+  .keys {
+    bottom: 4px;
+    left: 5px;
+  }
+  .keys button {
+    min-width: 36px;
+    padding: 8px;
+  }
+  .row {
+    right: 6px;
+    top: 6px;
+  }
+  .row button {
+    padding: 7px;
+  }
+  .keys button:first-child {
+    margin-left: 47px;
+  }
+}

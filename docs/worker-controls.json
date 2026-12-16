@@ -1,0 +1,199 @@
+{
+  "browser": [
+    {
+      "access": "offline-container",
+      "build": false,
+      "compiler": "v22.22.3",
+      "control": "invalid",
+      "errors": [
+        "SyntaxError: Unexpected end of input"
+      ],
+      "syntax": false
+    },
+    {
+      "access": "offline-container",
+      "build": true,
+      "compiler": "v22.22.3",
+      "connection": true,
+      "control": "throw",
+      "errors": [
+        "runtime marker"
+      ],
+      "probes": {},
+      "render": false,
+      "runtime": false,
+      "syntax": true,
+      "telemetry": {
+        "browser": "147.0.7727.0"
+      },
+      "trace": [
+        {
+          "action": "w e"
+        }
+      ]
+    },
+    {
+      "access": "offline-container",
+      "build": true,
+      "compiler": "v22.22.3",
+      "connection": true,
+      "control": "missing add-on",
+      "errors": [
+        "T.OrbitControls is not a constructor"
+      ],
+      "probes": {},
+      "render": false,
+      "runtime": false,
+      "syntax": true,
+      "telemetry": {
+        "browser": "147.0.7727.0"
+      },
+      "trace": [
+        {
+          "action": "w e"
+        }
+      ]
+    },
+    {
+      "access": "offline-container",
+      "build": true,
+      "compiler": "v22.22.3",
+      "connection": true,
+      "control": "signal control",
+      "errors": [],
+      "probes": {},
+      "render": true,
+      "runtime": true,
+      "syntax": true,
+      "telemetry": {
+        "browser": "147.0.7727.0"
+      },
+      "trace": [
+        {
+          "action": "w e"
+        }
+      ]
+    },
+    {
+      "access": "offline-container",
+      "build": true,
+      "compiler": "v22.22.3",
+      "connection": true,
+      "control": "import",
+      "errors": [],
+      "layout": "mapped",
+      "probes": {},
+      "render": true,
+      "runtime": true,
+      "syntax": true,
+      "telemetry": {
+        "browser": "147.0.7727.0"
+      },
+      "trace": [
+        {
+          "action": "w e"
+        }
+      ]
+    },
+    {
+      "access": "offline-container",
+      "build": true,
+      "compiler": "v22.22.3",
+      "connection": true,
+      "control": "namespace",
+      "errors": [
+        "OrbitControls is not a constructor"
+      ],
+      "layout": "mapped",
+      "probes": {},
+      "render": true,
+      "runtime": false,
+      "syntax": true,
+      "telemetry": {
+        "browser": "147.0.7727.0"
+      },
+      "trace": [
+        {
+          "action": "w e"
+        }
+      ]
+    },
+    {
+      "access": "offline-container",
+      "build": true,
+      "compiler": "v22.22.3",
+      "connection": true,
+      "control": "import",
+      "errors": [],
+      "layout": "namespace",
+      "probes": {},
+      "render": true,
+      "runtime": true,
+      "syntax": true,
+      "telemetry": {
+        "browser": "147.0.7727.0"
+      },
+      "trace": [
+        {
+          "action": "w e"
+        }
+      ]
+    },
+    {
+      "access": "offline-container",
+      "build": true,
+      "compiler": "v22.22.3",
+      "connection": true,
+      "control": "namespace",
+      "errors": [],
+      "layout": "namespace",
+      "probes": {},
+      "render": true,
+      "runtime": true,
+      "syntax": true,
+      "telemetry": {
+        "browser": "147.0.7727.0"
+      },
+      "trace": [
+        {
+          "action": "w e"
+        }
+      ]
+    }
+  ],
+  "image_id": "sha256:995ffbc26a99ac883aa7d65fdd92f43bfc1fe3fdb429bc8d203b1ae14aaf7bca",
+  "parsers": [
+    {
+      "compiler": "Lua 5.4.4",
+      "errors": [],
+      "language": "lua",
+      "source": "error(\"must never execute\")",
+      "syntax": true
+    },
+    {
+      "compiler": "Lua 5.4.4",
+      "errors": [
+        "luac5.4: stdin:1: unexpected symbol near <eof>"
+      ],
+      "language": "lua",
+      "source": "local x =",
+      "syntax": false
+    },
+    {
+      "compiler": "v22.22.3",
+      "errors": [],
+      "language": "javascript",
+      "source": "throw new Error(\"must never execute\")",
+      "syntax": true
+    },
+    {
+      "compiler": "v22.22.3",
+      "errors": [
+        "SyntaxError: Unexpected end of input"
+      ],
+      "language": "javascript",
+      "source": "function broken(",
+      "syntax": false
+    }
+  ]
+}

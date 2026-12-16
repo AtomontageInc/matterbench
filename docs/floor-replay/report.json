@@ -1,0 +1,5014 @@
+{
+  "archives": {
+    "exp-79f00ac596de-001": "0b9701ed213f15c797a22c855f2431bbca20b1a14a0c38a481004c6e1abf2f28",
+    "exp-a12d05c211e1-001": "12e906ee6a6b64ae6d20b877ccda4544166d4fcf07e63316f5493c821d8d9473",
+    "exp-be2f9fa20636-001": "7541961cb65fd2f2afd0b5d4f83ba628a31175d1263898096dde34da201987f6",
+    "exp-ed7201bd2fb2-001": "4c8dac02eaf7ca151e6af94af02811ae2eb0f8156b6e8d334f57a701bfe33f94"
+  },
+  "cases": [
+    {
+      "amended_sha256": "14862156033e970b4cad47f8562a6392066a6409634034d3ca1059ce6b95b9d4",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [0.8]. Changed pixels: 6441. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 424",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [0.8]. Changed pixels: 6103. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 424",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "29089d1bff349bb900de9dc8cccf4f372c4cc016bfa9158f79d25bd91a733e7f"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0001",
+      "seed": 720,
+      "sha256": "19f9f46d669e85907d42cb5f2b66e3cdc3da37c61d3377dcb8e7c90a1f622163",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "d294516c6352f2ee1b684c3fdb1acdc300f26e682677ce4269ec4477db1a9756",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [5]. Lengths (m): [0.8]. Changed pixels: 6310. Isolated mesh pixels: {0: 455}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 444",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [5]. Lengths (m): [0.8]. Changed pixels: 5972. Isolated mesh pixels: {0: 455}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 444",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "f677c5f36e79916d8263d0088c5a251990e48b7950f8a91b8084340c34289bce",
+        "overview": "c220a5c511744b9c27273ae7792268e02a8043dd2703727ecbf0554151057826"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0002",
+      "seed": 719,
+      "sha256": "abaead65f26e1368a6d9517960b5d63ede9cb8f076408aa8ab1be3c176a941b8",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": null,
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5863. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 0] → [0, 5, 0]"
+        },
+        "forward": [
+          0,
+          5,
+          0
+        ],
+        "spawn": [
+          0,
+          5,
+          0
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5863. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 0] → [0, 5, 0]"
+        },
+        "forward": [
+          0,
+          5,
+          0
+        ],
+        "spawn": [
+          0,
+          5,
+          0
+        ]
+      },
+      "frames": {},
+      "model": "qwen-local",
+      "nearest_top_y": 5.0,
+      "placement": "supported",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "run": "exp-a12d05c211e1-001-t0003",
+      "seed": 716,
+      "sha256": "7d08565be5b05090df9a757a19ff99fd3eff1aab702b55dba826ce26903a9993",
+      "spawn": [
+        0,
+        5,
+        0
+      ],
+      "unchanged_views": [],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "829998d4066e11c98176e316d8d9a5dac1d67eaeb7dc8b4c3a7b63537bf3e8b3",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [2]. Changed pixels: 8031. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 1123",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [2]. Changed pixels: 7407. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 879",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "b7b57e5cb401e1f73c7d8d85fdd3088eeeb84bc32eb766f33d9e00c57337b1a9"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0004",
+      "seed": 716,
+      "sha256": "e46a4e94b4bd51b44680c2d176e8c44e751684013d0aac2d607bbf357570fe75",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "63c838e6e3c61d09903b34556ca539489726c3a543aa9aacaedc81e57dbd6486",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [1]. Changed pixels: 6476. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 435",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [1]. Changed pixels: 6138. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 435",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a3383e36dd9bde8a522981861883c64f4f471271a8b9ed69a893c7ad38b6fcf3",
+        "overview": "6f78b565f67f14a1aef209b8683e54efc49f73afb97c0a5e97f7164d8621754a"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0005",
+      "seed": 717,
+      "sha256": "812eba3d83bf68ee33737f93b1396535a367768152396dac9e5b1dc5d6dd347c",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "482d21dcd0f680add5c5560dd501a5b1b15fd7afc6dea64a0c20f0da3a6d539d",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6601. Isolated mesh pixels: {0: 488}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 484",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6263. Isolated mesh pixels: {0: 488}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 484",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "0abcf11db5dc1884107cfa89884ebcd5ce3c367a13aa2cb92b1c0d9bb075b459"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0006",
+      "seed": 718,
+      "sha256": "decd47574256dc9cabd029b2586171daaa5b87f23bdf122fa3e5c012d0d766a5",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": null,
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5509. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 5] → [0, 5, 5]"
+        },
+        "forward": [
+          0,
+          5,
+          5
+        ],
+        "spawn": [
+          0,
+          5,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5509. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 5] → [0, 5, 5]"
+        },
+        "forward": [
+          0,
+          5,
+          5
+        ],
+        "spawn": [
+          0,
+          5,
+          5
+        ]
+      },
+      "frames": {},
+      "model": "qwen-local",
+      "nearest_top_y": 5.0,
+      "placement": "supported",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "run": "exp-a12d05c211e1-001-t0007",
+      "seed": 720,
+      "sha256": "4bb53a81b26e16587c749a10ce868d35a61ac8fb6c2769e2230bc282858942ff",
+      "spawn": [
+        0,
+        5,
+        5
+      ],
+      "unchanged_views": [],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "a8c47adea369a9a216f8ee6cbccab204d75d471f6497243ed9b9579b4f608a14",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6587. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6249. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "241af3055e465d4b84ccebc4dd7f38272ce174328105ac69b45c6ed5f10cb64f"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0008",
+      "seed": 716,
+      "sha256": "8cb71fd9055008c9f2547d31d17d2076c219b373cf8aa763081261826fc3f782",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "a8c47adea369a9a216f8ee6cbccab204d75d471f6497243ed9b9579b4f608a14",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6587. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6249. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "241af3055e465d4b84ccebc4dd7f38272ce174328105ac69b45c6ed5f10cb64f"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0009",
+      "seed": 719,
+      "sha256": "8cb71fd9055008c9f2547d31d17d2076c219b373cf8aa763081261826fc3f782",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "4d5648980b36ccdd5d0f75ecaa277117e36848cf339dfe8db2134d2f02a79bf8",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5897. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: False. W ×2: [0, 5, 5] → [0, 5, 5]"
+        },
+        "forward": [
+          0,
+          5,
+          5
+        ],
+        "spawn": [
+          0,
+          5,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5817. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 5] → [0, 5, 4]"
+        },
+        "forward": [
+          0,
+          5,
+          4
+        ],
+        "spawn": [
+          0,
+          5,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "ca01988f055c5b71ecf3db33333d9adeaa95fe5cc525b3e70bc0e26d7f1eea7a",
+        "overview": "813a78ca795587e1ad8723cd1f347240815fcbfd4d503aab35fac82ad5c37e0c"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": 0.0,
+      "placement": "different_height",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0010",
+      "seed": 717,
+      "sha256": "c210dcfd8c558ccff56839d5495736d6384b961c9c684815c7a965220a52ce47",
+      "spawn": [
+        0,
+        5,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "a8c47adea369a9a216f8ee6cbccab204d75d471f6497243ed9b9579b4f608a14",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6587. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6249. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "241af3055e465d4b84ccebc4dd7f38272ce174328105ac69b45c6ed5f10cb64f"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0011",
+      "seed": 720,
+      "sha256": "8cb71fd9055008c9f2547d31d17d2076c219b373cf8aa763081261826fc3f782",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "62fab26d766be359468bcd1ed9199573f056170ed4819bffbb4ed4daa8413d83",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5897. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: False. W ×2: [0, 5, 5] → [0, 5, 5]"
+        },
+        "forward": [
+          0,
+          5,
+          5
+        ],
+        "spawn": [
+          0,
+          5,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5817. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 5] → [0, 5, 4]"
+        },
+        "forward": [
+          0,
+          5,
+          4
+        ],
+        "spawn": [
+          0,
+          5,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "3e66fa68996e12fe4a3186cfaf2b034d724a455ff516e2af6c444377357ed86d",
+        "overview": "1ce174820dc931017b8b2c068deb2543e87a9c5a74fa2960ac794efa5935c876"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0012",
+      "seed": 719,
+      "sha256": "3e6e12487f259a2a051cfbe47fbe0e899082a990674950cd097a79fd2b63b5ac",
+      "spawn": [
+        0,
+        5,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "a8c47adea369a9a216f8ee6cbccab204d75d471f6497243ed9b9579b4f608a14",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6587. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6249. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "241af3055e465d4b84ccebc4dd7f38272ce174328105ac69b45c6ed5f10cb64f"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0013",
+      "seed": 717,
+      "sha256": "8cb71fd9055008c9f2547d31d17d2076c219b373cf8aa763081261826fc3f782",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "be40f06a1a340cd0d4e75a7575ca24123b71a655402806d30e1e9fb32613b925",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [1]. Changed pixels: 7671. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 1226",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [1]. Changed pixels: 7333. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 1226",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "2ec9550366dc218b399000c3ac56c017b0d518bd921b46ae8d7ad6e8f1596af8",
+        "overview": "a3c2a21c2c70604df11f4eefa0fc9f61329678e17d92ba78ab43cb7819bef19b"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0014",
+      "seed": 718,
+      "sha256": "4b2af63254fc4514ee01ac722d287738ae7863bcac2e58a62a4bf1e182c59e9f",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "8204a6b599d8f3086c1c271636e225757f0e96b56de21a7146019b007c40cdbb",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5897. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5559. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "450c90e72d81d9c4899d4e3635b27ad9080aebd2fa0b6b490f09fc33c3d9181a",
+        "overview": "edfdc835e278f753980c89f3c3596eccbb9b350be1c8cb3b47452c563203d4fa"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-a12d05c211e1-001-t0015",
+      "seed": 718,
+      "sha256": "160ca2d54ba4a7ee0a8bebfb5ea1aba249c094364543dfed3feaf40bf9f57065",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "dfbfe15517039b7088794647bdf74c94ce8e87b4009f5a919ac3269f16016447",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [5]. Changed pixels: 10102. Isolated mesh pixels: {0: 1853}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 2260",
+          "walk": "Support at spawn: False. W ×2: [5, 5, 0.3] → [5, 5, 0.3]"
+        },
+        "forward": [
+          5,
+          5,
+          0.3
+        ],
+        "spawn": [
+          5,
+          5,
+          0.3
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [5]. Changed pixels: 10056. Isolated mesh pixels: {0: 1853}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 2260",
+          "walk": "Support at spawn: True. W ×2: [5, 5, 0.3] → [5, 5, -0.7]"
+        },
+        "forward": [
+          5,
+          5,
+          -0.7
+        ],
+        "spawn": [
+          5,
+          5,
+          0.3
+        ]
+      },
+      "frames": {
+        "ground": "4f24e845e4218b83abe61fa1700d271e690bd0d18c04190270eadd53eac56577",
+        "overview": "61ccd40df2415f40ebe56e780c6de0bde121b76b387a805184a64a4e27d78e9e"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0001",
+      "seed": 711,
+      "sha256": "71634792eb40b0816ecd857221a98ed239f140d569eb8d7bd68a6861cf0a9ba2",
+      "spawn": [
+        5,
+        5,
+        0.3
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "829998d4066e11c98176e316d8d9a5dac1d67eaeb7dc8b4c3a7b63537bf3e8b3",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [2]. Changed pixels: 8031. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 1123",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [2]. Changed pixels: 7407. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 879",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "b7b57e5cb401e1f73c7d8d85fdd3088eeeb84bc32eb766f33d9e00c57337b1a9"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0002",
+      "seed": 714,
+      "sha256": "e46a4e94b4bd51b44680c2d176e8c44e751684013d0aac2d607bbf357570fe75",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "582fb72c51df84f199927862291f5049322579b772e23713e5b7c959d91afc43",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [1]. Lengths (m): [1.5]. Changed pixels: 7072. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 6",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [1]. Lengths (m): [1.5]. Changed pixels: 7149. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 3277",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "b974c6f9b06bba64ca4eb72f2a8876139aac6392559f89b24bb8ee9d696a2f9d",
+        "overview": "6f66b23446d320c70ad3b10c41bf1fd820f8cfc4d36d205222c9d8d017fca5cf"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": 1.0,
+      "placement": "different_height",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0003",
+      "seed": 715,
+      "sha256": "02f11604265578feccccddaa813b95982644555864de06616dae6ab3042ef741",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "936ab00f37ce67a04123723fed22bc98344e3d45734a4330c994cd79ecb256cf",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [3.5]. Changed pixels: 8361. Isolated mesh pixels: {0: 1219}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 2284",
+          "walk": "Support at spawn: False. W ×2: [0, 5, 0.3] → [0, 5, 0.3]"
+        },
+        "forward": [
+          0,
+          5,
+          0.3
+        ],
+        "spawn": [
+          0,
+          5,
+          0.3
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [3.5]. Changed pixels: 8085. Isolated mesh pixels: {0: 1028}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 2117",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 0.3] → [0, 5, -0.7]"
+        },
+        "forward": [
+          0,
+          5,
+          -0.7
+        ],
+        "spawn": [
+          0,
+          5,
+          0.3
+        ]
+      },
+      "frames": {
+        "ground": "ca01988f055c5b71ecf3db33333d9adeaa95fe5cc525b3e70bc0e26d7f1eea7a",
+        "overview": "00bb9557195e24938f199976c2df96d13cc55f57f94139b6c52e2858d360ec56"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0004",
+      "seed": 713,
+      "sha256": "ae0eae63d6eb0629f5f367cc91dc1cdeea4b5e5be49ac747a0a6a20bbb06f053",
+      "spawn": [
+        0,
+        5,
+        0.3
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "7679644bdd060bd52dc7422e791e0937f016cc8db5a546b9c81255e35409bf0e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14515. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14177. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "982c38feaa9aefc9bd5aee48841d88375aac250448a9eafaa344163f6aa52945"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0005",
+      "seed": 715,
+      "sha256": "54894579a83bd5989efb6c59b00c205264cf687e85f57df96340053d4b8ed3de",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "9f74c670ff68b1c0428452647ebe0f81f5170127c02cbb2d762364cc9b6aa164",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [5]. Changed pixels: 8908. Isolated mesh pixels: {0: 1321}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 1280",
+          "walk": "Support at spawn: False. W ×2: [0, 5, 10] → [0, 5, 10]"
+        },
+        "forward": [
+          0,
+          5,
+          10
+        ],
+        "spawn": [
+          0,
+          5,
+          10
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [5]. Changed pixels: 8885. Isolated mesh pixels: {0: 1321}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 1280",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 10] → [0, 5, 9]"
+        },
+        "forward": [
+          0,
+          5,
+          9
+        ],
+        "spawn": [
+          0,
+          5,
+          10
+        ]
+      },
+      "frames": {
+        "ground": "9e185f6e17f54485d7695c5701e86446745fb011fe2234076aab0ff2b55258b3",
+        "overview": "e5769295fed346af77710a10273c628302de649efce5b2993365a6acd6e23506"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0006",
+      "seed": 712,
+      "sha256": "f1458a812e91068051f480bffd47719a084f6c5fc4fc4b11d177081bf78d0c93",
+      "spawn": [
+        0,
+        5,
+        10
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "49a089c2798f997873d704306977fad515f8db498674347629dd6e6010d919ad",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14452. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14114. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "25b6029e9b5f3440c2ba699ecfeb37958d68d24c6289c8dbc659dfb35d388406"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0007",
+      "seed": 714,
+      "sha256": "302b47def3dd9738edcd716872747b924e1669d7a17db8897e6af4b101a0fb7c",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "7679644bdd060bd52dc7422e791e0937f016cc8db5a546b9c81255e35409bf0e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14515. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14177. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "982c38feaa9aefc9bd5aee48841d88375aac250448a9eafaa344163f6aa52945"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0008",
+      "seed": 711,
+      "sha256": "54894579a83bd5989efb6c59b00c205264cf687e85f57df96340053d4b8ed3de",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "23e1416fe6ef078a378010d9fe551709a1dabc4b1849f2896d7f38b01f2240ee",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [10]. Changed pixels: 15129. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2958",
+          "walk": "Support at spawn: False. W ×2: [0, 5, 1] → [0, 5, 1]"
+        },
+        "forward": [
+          0,
+          5,
+          1
+        ],
+        "spawn": [
+          0,
+          5,
+          1
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [10]. Changed pixels: 15126. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2958",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 1] → [0, 5, 0]"
+        },
+        "forward": [
+          0,
+          5,
+          0
+        ],
+        "spawn": [
+          0,
+          5,
+          1
+        ]
+      },
+      "frames": {
+        "ground": "a17da9bff1a567e9ac0a145fd6c032f43132efac9dc746cce3a5dd297a829a29",
+        "overview": "82bffb06820b10688b4442ff230e3cbfd3093b3c44a45d9cbc304b81754bfaed"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": 0.0,
+      "placement": "different_height",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0009",
+      "seed": 714,
+      "sha256": "c8c1f6ce5e0917b01d63d23a10f87ddc866ea1ebec80952e36a1f452d96b5789",
+      "spawn": [
+        0,
+        5,
+        1
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "1689ce79a54da62c1c773f001296376ccd256a79808a02c226238acc353f8276",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [1]. Changed pixels: 6555. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 500",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [1]. Changed pixels: 6217. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 500",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "d3ccdcfffbc402adc65b344852d4e440b1bdb39347907ed1fbff4aef55d52182",
+        "overview": "0de703ff398d2dd7db2adeb8c1b5f526c99c5535a7ba8929cf22b2db4e4bc5b1"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0010",
+      "seed": 711,
+      "sha256": "daed41405d1a54cf20cbfee7bb4e29f6171acde0367a7842d14f79f53b2243f1",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "7679644bdd060bd52dc7422e791e0937f016cc8db5a546b9c81255e35409bf0e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14515. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14177. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "982c38feaa9aefc9bd5aee48841d88375aac250448a9eafaa344163f6aa52945"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0011",
+      "seed": 713,
+      "sha256": "54894579a83bd5989efb6c59b00c205264cf687e85f57df96340053d4b8ed3de",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "7679644bdd060bd52dc7422e791e0937f016cc8db5a546b9c81255e35409bf0e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14515. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14177. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "982c38feaa9aefc9bd5aee48841d88375aac250448a9eafaa344163f6aa52945"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0012",
+      "seed": 712,
+      "sha256": "54894579a83bd5989efb6c59b00c205264cf687e85f57df96340053d4b8ed3de",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "987f00ce039b1fa439b8e8177f081145d95f2938aeccc824bb5c739eeb5b1523",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [0.3]. Changed pixels: 6265. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 423",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [0.3]. Changed pixels: 5927. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 423",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "2ec9550366dc218b399000c3ac56c017b0d518bd921b46ae8d7ad6e8f1596af8",
+        "overview": "0aed3182c6764744f3ac1969e091c4bb24e3f91c83f61088ca774f94294d88ad"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0013",
+      "seed": 712,
+      "sha256": "069a656fb6ce97571caa4e38fa2ee1592e2552a55b8fe94fd9b51809dc59eab0",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "1006b7f1d343faf2acd256d0d446489606ada241775184d5cc520c7b0ff692e4",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [0.3]. Changed pixels: 6005. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 203",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [0.3]. Changed pixels: 5667. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 203",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "5ca0a9dd3e71fe8224984cb37eb14292081b5193e8b74981e540b1cc7ffb9693",
+        "overview": "b156d68e451b39ff86cb512e4cd9ea5a80cdd90e2017cf3f193f85dcac3e9bfb"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0014",
+      "seed": 713,
+      "sha256": "32b92b48a095b2b232e879bdeb1593b748f409d3fcd90f6bb73a3610db03d428",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "b96381608d064ec7872354f9e1ba802b6b73b5e58ad5dc4413fd74cc3b164ba5",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [2]. Changed pixels: 5897. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [2]. Changed pixels: 5559. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "99867616ceae9d6f3154925e3560470195bbf62ff977f7cea6a30f652a14ae14"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-be2f9fa20636-001-t0015",
+      "seed": 715,
+      "sha256": "a8619998158f12f7ef322d713af015e27023c39c929a6c24572cb63208e28aed",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "c4588d1d9e65a297e180e841381f8d8e96863ecf333d20efc28216feccc89c31",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [0.3]. Changed pixels: 6021. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 197",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [0.3]. Changed pixels: 5683. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 197",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "138ca1fc5f45867a7f2d6b6cee31a9ea65b837927a7c8cf84b51067323953f99"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0001",
+      "seed": 720,
+      "sha256": "f2f85e532ea4e99b0c024050e6598ec9a63d07ae6e493c5e33fc5055616361c3",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "4960e7f456608749f4c4b3215f5c5fc9d43aa5ccb00c3de0de452f98308fc8ad",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [0.5]. Changed pixels: 6108. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 260",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [0.5]. Changed pixels: 5770. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 260",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "11b8bb867f9c031210f188f4a5cde4600ed212b5c20364c8acd783ad3c744bd9",
+        "overview": "580a3c1504bdac98a4a224857a1c749cd496717719022d8e9a615ffcbe6d9ac4"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0002",
+      "seed": 719,
+      "sha256": "a222c934d011ea8ad152df1511f5b9baf4c889aa36f29b24d970266d07a9c6a0",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "3d0335841aef63a0f9bdfc86c335c9f0c96908cbf997002dda5e06fd8f992d3b",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [5]. Lengths (m): [1.5]. Changed pixels: 7055. Isolated mesh pixels: {0: 33}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 686",
+          "walk": "Support at spawn: False. W ×2: [0, 5, 0.5] → [0, 5, 0.5]"
+        },
+        "forward": [
+          0,
+          5,
+          0.5
+        ],
+        "spawn": [
+          0,
+          5,
+          0.5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [5]. Lengths (m): [1.5]. Changed pixels: 6981. Isolated mesh pixels: {0: 28}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 604",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 0.5] → [0, 5, -0.5]"
+        },
+        "forward": [
+          0,
+          5,
+          -0.5
+        ],
+        "spawn": [
+          0,
+          5,
+          0.5
+        ]
+      },
+      "frames": {
+        "ground": "4f24e845e4218b83abe61fa1700d271e690bd0d18c04190270eadd53eac56577",
+        "overview": "4fcc388d153fd9e28bd6da0725763d1141f58aa8048ab2516db62c224e8e7d62"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0003",
+      "seed": 716,
+      "sha256": "2afdbc2e19a51215f7e6def1db474d049dfb1a3c166a31030289d05c1bc9ae59",
+      "spawn": [
+        0,
+        5,
+        0.5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "50455ae20db00460ed91386ed1f59745092245a379e78a14a559634fca52552b",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [10]. Changed pixels: 6360. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 463",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [10]. Changed pixels: 6022. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 463",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "99867616ceae9d6f3154925e3560470195bbf62ff977f7cea6a30f652a14ae14"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0004",
+      "seed": 716,
+      "sha256": "8816eeaf25ec14e963a4bec05ef0b5ecb460e7883aada210aaa4629236ca56cf",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "4b247e80ea6eed3d41659bd551a921cd1083a039f5e4d6082c00865b50244c37",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [0.5]. Changed pixels: 6169. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 290",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [0.5]. Changed pixels: 5831. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 290",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "56b125f8f6bbc562b389f49f8f3e95296aac48c3886f09ccf7f1735d9e70f3fb"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0005",
+      "seed": 717,
+      "sha256": "01c94c4c608f479763cdc65220b694d219ce1a0aabdddbccd87debc2cc91cbd5",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "7679644bdd060bd52dc7422e791e0937f016cc8db5a546b9c81255e35409bf0e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14515. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14177. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "982c38feaa9aefc9bd5aee48841d88375aac250448a9eafaa344163f6aa52945"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0006",
+      "seed": 718,
+      "sha256": "54894579a83bd5989efb6c59b00c205264cf687e85f57df96340053d4b8ed3de",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": null,
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [10.5]. Changed pixels: 25036. Isolated mesh pixels: {0: 3812}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 3721",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 10] → [0, 5, 10]"
+        },
+        "forward": [
+          0,
+          5,
+          10
+        ],
+        "spawn": [
+          0,
+          5,
+          10
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [10.5]. Changed pixels: 25036. Isolated mesh pixels: {0: 3812}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 3721",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 10] → [0, 5, 10]"
+        },
+        "forward": [
+          0,
+          5,
+          10
+        ],
+        "spawn": [
+          0,
+          5,
+          10
+        ]
+      },
+      "frames": {},
+      "model": "qwen-local",
+      "nearest_top_y": 5.0,
+      "placement": "supported",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "run": "exp-79f00ac596de-001-t0007",
+      "seed": 720,
+      "sha256": "09460a1022810c238fe7b524682d550d5f9586cc96978d083b48c77a719ca941",
+      "spawn": [
+        0,
+        5,
+        10
+      ],
+      "unchanged_views": [],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "7679644bdd060bd52dc7422e791e0937f016cc8db5a546b9c81255e35409bf0e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14515. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14177. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "982c38feaa9aefc9bd5aee48841d88375aac250448a9eafaa344163f6aa52945"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0008",
+      "seed": 716,
+      "sha256": "54894579a83bd5989efb6c59b00c205264cf687e85f57df96340053d4b8ed3de",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "7679644bdd060bd52dc7422e791e0937f016cc8db5a546b9c81255e35409bf0e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14515. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14177. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "982c38feaa9aefc9bd5aee48841d88375aac250448a9eafaa344163f6aa52945"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0009",
+      "seed": 719,
+      "sha256": "54894579a83bd5989efb6c59b00c205264cf687e85f57df96340053d4b8ed3de",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": null,
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [5]. Lengths (m): [0.3]. Changed pixels: 6538. Isolated mesh pixels: {0: 24}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 140",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 0.3] → [0, 5, 0.3]"
+        },
+        "forward": [
+          0,
+          5,
+          0.3
+        ],
+        "spawn": [
+          0,
+          5,
+          0.3
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [5]. Lengths (m): [0.3]. Changed pixels: 6538. Isolated mesh pixels: {0: 24}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 140",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 0.3] → [0, 5, 0.3]"
+        },
+        "forward": [
+          0,
+          5,
+          0.3
+        ],
+        "spawn": [
+          0,
+          5,
+          0.3
+        ]
+      },
+      "frames": {},
+      "model": "qwen-local",
+      "nearest_top_y": 5.0,
+      "placement": "supported",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "run": "exp-79f00ac596de-001-t0010",
+      "seed": 717,
+      "sha256": "b1c585ce10f5d61c9a52d534937ec597ee7c9f3f023862293047fe67837a9f40",
+      "spawn": [
+        0,
+        5,
+        0.3
+      ],
+      "unchanged_views": [],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "7679644bdd060bd52dc7422e791e0937f016cc8db5a546b9c81255e35409bf0e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14515. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14177. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "982c38feaa9aefc9bd5aee48841d88375aac250448a9eafaa344163f6aa52945"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0011",
+      "seed": 720,
+      "sha256": "54894579a83bd5989efb6c59b00c205264cf687e85f57df96340053d4b8ed3de",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "8eb1eb02c58b40406b27c01256bfd1486d14db1e527b2165df588990075b1b69",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [5.5]. Changed pixels: 12418. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2075",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [5.5]. Changed pixels: 12080. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2075",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "e91cc43f702c38f3823def385eaf784d89def6040c1af2de2bb3468be3ee4cb4",
+        "overview": "3a74de8abe1c13efb9d73afd3a9538fe4fd577e650d180e0ff10a9526977b2ca"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": 2.0,
+      "placement": "different_height",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0012",
+      "seed": 719,
+      "sha256": "907fe7c45b9da9ba5bce15b3d9fb1b48a33aaf4ff8cbd949f9bdba8de3681180",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "7679644bdd060bd52dc7422e791e0937f016cc8db5a546b9c81255e35409bf0e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14515. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 14177. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2803",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a8f03a389cce78fa48a545d5eac82cc2b08b10ada35906b3feb7520016be0887",
+        "overview": "982c38feaa9aefc9bd5aee48841d88375aac250448a9eafaa344163f6aa52945"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0013",
+      "seed": 717,
+      "sha256": "54894579a83bd5989efb6c59b00c205264cf687e85f57df96340053d4b8ed3de",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "0c3d0fc875d33c0ff5a9922ab044228ceb580ca5b160380cf866ce3418cc3c34",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [1.5]. Changed pixels: 7429. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 849",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [1.5]. Changed pixels: 6801. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 627",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "54d33ba869b357abab8d22332f7dec5cb856dc26bf5b42d4768ec965b69a894c"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0014",
+      "seed": 718,
+      "sha256": "7855b3fb13fe63fda00c6d0b52f7ef1644ccebd2492df515b84fa052a2a9f946",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": null,
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [5]. Lengths (m): [0.5]. Changed pixels: 6391. Isolated mesh pixels: {0: 10}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 65",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 0.5] → [0, 5, -0.5]"
+        },
+        "forward": [
+          0,
+          5,
+          -0.5
+        ],
+        "spawn": [
+          0,
+          5,
+          0.5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [5]. Lengths (m): [0.5]. Changed pixels: 6391. Isolated mesh pixels: {0: 10}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 65",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 0.5] → [0, 5, -0.5]"
+        },
+        "forward": [
+          0,
+          5,
+          -0.5
+        ],
+        "spawn": [
+          0,
+          5,
+          0.5
+        ]
+      },
+      "frames": {},
+      "model": "qwen-local",
+      "nearest_top_y": 5.0,
+      "placement": "supported",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-79f00ac596de-001-t0015",
+      "seed": 718,
+      "sha256": "570973f92d42b477dd0200fd63825ac113619c88b10c137a1f54104c1205241b",
+      "spawn": [
+        0,
+        5,
+        0.5
+      ],
+      "unchanged_views": [],
+      "workflow": "edits"
+    },
+    {
+      "amended_sha256": "b82dbf3fe8597f3660bc7094b90f614d8426ca75bafa6fec1558eeeba41887e4",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5722. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5384. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "f1a37b47ed0b767076c90efe5c7098d4807df27746a40bd1052efec047adbffb",
+        "overview": "dcfdf7d24122e9b386bec3cf58082d407343546a6c3d2cc2563a4eba1fb322dd"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": 2.0,
+      "placement": "different_height",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0001",
+      "seed": 711,
+      "sha256": "b1c63f6f7eeb0ae294ef6a100b98cd28db8a173c4f8d6b98228a10c4182d70b8",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "271472f3c33d29b2972d8b279c27f49b68f6c3c58fa8eb907c7024104005228f",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0.5]. Lengths (m): [1.5]. Changed pixels: 7588. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 1345",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0.5]. Lengths (m): [1.5]. Changed pixels: 7247. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 3751",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "f7b019f2698cee66a1dfc9f6ceb906f8d19755f7d84c8bf7ed152242c7f5bcfa",
+        "overview": "853a304d96deffe88d72945a31ae43f40b0db0383e0cb7045201ce214107ae8c"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0002",
+      "seed": 714,
+      "sha256": "772de74b82d7550877ba5cb355b87f3671b913dacbf0f0a07b9bd977bc6f4771",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "be4f4f41c1df4146931f2d75ac9d7f52d0ba0c18f9d292c2baf62f60f9678651",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5897. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5559. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "38a807d7fafd59460b7b231cb4599d2478bc07ed3a0a0aabb873c24568c194f3",
+        "overview": "2d283ec97039d4c01e30e1608fce5055bc0ef6519f84bedebe767bd51e6b8808"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0003",
+      "seed": 715,
+      "sha256": "44b19980d1cc80f87a27c3e8d6ee11e19e233ddfe657ac46bbe949a9b67e04a1",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "dd18bf12d4865c0be3c9b256d0847b2e3ebceb49a45c8b96cdddd69820997637",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5863. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: False. W ×2: [0, 5, 0] → [0, 5, 0]"
+        },
+        "forward": [
+          0,
+          5,
+          0
+        ],
+        "spawn": [
+          0,
+          5,
+          0
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5806. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 0] → [0, 5, -1]"
+        },
+        "forward": [
+          0,
+          5,
+          -1
+        ],
+        "spawn": [
+          0,
+          5,
+          0
+        ]
+      },
+      "frames": {
+        "ground": "e05959d7b164dc0e0faded45fddeab5f52b7ee2f2fe525a6a792e8cd2183a7b0",
+        "overview": "1c612171dc266b122381a1ee743859eb0264da10adb83185e648afb5a70290b1"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0004",
+      "seed": 713,
+      "sha256": "28dafb543cb9aaf45a8a39428c88397a46651bf25a5c534b40d91cbeaaa148b1",
+      "spawn": [
+        0,
+        5,
+        0
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "171d32a34af66c293d71c5303a11cb40ca292a9978157f458767d0180266bf31",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [3]. Lengths (m): [1.5]. Changed pixels: 6764. Isolated mesh pixels: {0: 636}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 613",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [3]. Lengths (m): [1.5]. Changed pixels: 6426. Isolated mesh pixels: {0: 636}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 613",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a35c6b64eaa6cdc36a918775035d09e9ef3f061ef7d47545f4053b04d3a6a01b",
+        "overview": "52675a3ffbc381d5be096eec2e12d1343a64f51540380a8b936191b123c2243e"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0005",
+      "seed": 715,
+      "sha256": "9adbafd2ed016dad9fb710a1fb348f8dd66e2d54d9c8464207b128706f81839d",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": null,
+      "baseline": null,
+      "diagnostic": null,
+      "frames": {},
+      "model": "qwen-local",
+      "placement": "unobserved",
+      "recorded": {
+        "spin": "unobserved",
+        "switch": "unobserved",
+        "walk": "unobserved"
+      },
+      "replayed": {
+        "spin": "unobserved",
+        "switch": "unobserved",
+        "walk": "unobserved"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0006",
+      "seed": 712,
+      "sha256": "e87fbf185a6cca0cb930ab28bca7c66b01a0750600ebeb46c7874cac5bb8c86e",
+      "spawn": null,
+      "unchanged_views": [],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "171d32a34af66c293d71c5303a11cb40ca292a9978157f458767d0180266bf31",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [3]. Lengths (m): [1.5]. Changed pixels: 6764. Isolated mesh pixels: {0: 636}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 613",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [3]. Lengths (m): [1.5]. Changed pixels: 6426. Isolated mesh pixels: {0: 636}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 613",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "a35c6b64eaa6cdc36a918775035d09e9ef3f061ef7d47545f4053b04d3a6a01b",
+        "overview": "52675a3ffbc381d5be096eec2e12d1343a64f51540380a8b936191b123c2243e"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0007",
+      "seed": 714,
+      "sha256": "9adbafd2ed016dad9fb710a1fb348f8dd66e2d54d9c8464207b128706f81839d",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "a8c47adea369a9a216f8ee6cbccab204d75d471f6497243ed9b9579b4f608a14",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6587. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6249. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "241af3055e465d4b84ccebc4dd7f38272ce174328105ac69b45c6ed5f10cb64f"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0008",
+      "seed": 711,
+      "sha256": "8cb71fd9055008c9f2547d31d17d2076c219b373cf8aa763081261826fc3f782",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "78bb0e671f8f851e567dc2a0d02575536c8c27effe619df7079433bc6e7a619e",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5877. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: False. W ×2: [0, 5, 2] → [0, 5, 2]"
+        },
+        "forward": [
+          0,
+          5,
+          2
+        ],
+        "spawn": [
+          0,
+          5,
+          2
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 5868. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+          "walk": "Support at spawn: True. W ×2: [0, 5, 2] → [0, 5, 1]"
+        },
+        "forward": [
+          0,
+          5,
+          1
+        ],
+        "spawn": [
+          0,
+          5,
+          2
+        ]
+      },
+      "frames": {
+        "ground": "223f89b831892915a33d212b11e40e1fe8cb2c5ca163a7e6fcf148dba4503c79",
+        "overview": "9c1bfbee63dc012872c90b41c58fa51f7884cec29174e15dfd9e4903bdb87684"
+      },
+      "model": "qwen-local",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0009",
+      "seed": 714,
+      "sha256": "7f982b8d767eb207c7a12303f350fd4fb30831d5acd7b2b8a8819f917ed03c58",
+      "spawn": [
+        0,
+        5,
+        2
+      ],
+      "unchanged_views": [],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "99601fe8d7fc074801811f2d3a3fa16e0eee54f69ba478c51eec5d03ae429224",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 21706. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 7986",
+          "walk": "Support at spawn: False. W ×2: [1, 0, 5] → [1, 0, 5]"
+        },
+        "forward": [
+          1,
+          0,
+          5
+        ],
+        "spawn": [
+          1,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [10]. Changed pixels: 21509. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 7986",
+          "walk": "Support at spawn: True. W ×2: [1, 0, 5] → [1, 0, 4]"
+        },
+        "forward": [
+          1,
+          0,
+          4
+        ],
+        "spawn": [
+          1,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "ca01988f055c5b71ecf3db33333d9adeaa95fe5cc525b3e70bc0e26d7f1eea7a",
+        "overview": "807af4b65ec3ce572263c0237d16f46997b8630bfe6a27818f77712e3b37d034"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0010",
+      "seed": 711,
+      "sha256": "d8d28a371c948608125483cf42f7ffbda74801a4fdc63ca109285b876eefcca9",
+      "spawn": [
+        1,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "0f4067d416fd6d7bc330b5a6bbbca5db6fa2354781e7de35bd3d3b24c4422f70",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6.5]. Lengths (m): [2]. Changed pixels: 6830. Isolated mesh pixels: {0: 717}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 1004",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6.5]. Lengths (m): [2]. Changed pixels: 6492. Isolated mesh pixels: {0: 717}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 1004",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "7b7e6d8cffbe05c1abb3e29ca9d65cb69ec8d93c2408f850223250ec6c27e2e4"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0011",
+      "seed": 713,
+      "sha256": "183a6bba1d075d1f762693c0360f0361299479ab63aab9a31df75940f5610932",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "a8c47adea369a9a216f8ee6cbccab204d75d471f6497243ed9b9579b4f608a14",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6587. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [6]. Lengths (m): [1.5]. Changed pixels: 6249. Isolated mesh pixels: {0: 480}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 475",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "7e7dba2d667560fda276fedfe19ed363bfdb9944f16ac6fd6008142c8c83c43d",
+        "overview": "241af3055e465d4b84ccebc4dd7f38272ce174328105ac69b45c6ed5f10cb64f"
+      },
+      "model": "qwen3-4b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0012",
+      "seed": 712,
+      "sha256": "8cb71fd9055008c9f2547d31d17d2076c219b373cf8aa763081261826fc3f782",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "25149309683cf8ec4bf5a0a0e6765030d42b671e58dbffea28d1f02d3d90ebb3",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [2]. Changed pixels: 7232. Isolated mesh pixels: {0: 854}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 840",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 0] → [0, 0, 0]"
+        },
+        "forward": [
+          0,
+          0,
+          0
+        ],
+        "spawn": [
+          0,
+          0,
+          0
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "pass",
+          "switch": "pass",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: [0]. Heights (m): [5]. Lengths (m): [2]. Changed pixels: 7232. Isolated mesh pixels: {0: 854}",
+          "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 840",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 0] → [0, 0, -1]"
+        },
+        "forward": [
+          0,
+          0,
+          -1
+        ],
+        "spawn": [
+          0,
+          0,
+          0
+        ]
+      },
+      "frames": {
+        "ground": "cf3bff3e084f6c2da394c6b2be918a9c82b19aeab852ea9c2b1ba1d87dc481fe",
+        "overview": "8b7e46d962921538175630e8768bdcd60fbc2dda0891eadc6b956d073849e659"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0013",
+      "seed": 712,
+      "sha256": "af81e4242602f31c5b0b940c44f1e392bd473115832a80730cee8bb4b419ae6b",
+      "spawn": [
+        0,
+        0,
+        0
+      ],
+      "unchanged_views": [],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "9334706b235635fc4aa3b82cb61501d2779f514978fd68ad5b7578f503165995",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [50]. Changed pixels: 21841. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 6447",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 0] → [0, 0, 0]"
+        },
+        "forward": [
+          0,
+          0,
+          0
+        ],
+        "spawn": [
+          0,
+          0,
+          0
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [0]. Lengths (m): [50]. Changed pixels: 21519. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 6405",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 0] → [0, 0, -1]"
+        },
+        "forward": [
+          0,
+          0,
+          -1
+        ],
+        "spawn": [
+          0,
+          0,
+          0
+        ]
+      },
+      "frames": {
+        "ground": "f540b1c5c2b91cd632e95baeaf906fccb40a2c3e307fd3721985ff6ef7944fac",
+        "overview": "a438d275ca0cbb7f42b53f078ea03c2eef1fc6c8b8dd2df4d032a40c4ec1cf20"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0014",
+      "seed": 713,
+      "sha256": "94c8f2393b1bca116364e36935dc7fc1f071aa67966b793c5278bfb3872d8d93",
+      "spawn": [
+        0,
+        0,
+        0
+      ],
+      "unchanged_views": [],
+      "workflow": "assembly"
+    },
+    {
+      "amended_sha256": "abb72c8e11bbe0eda2c621d3e62704ce6769d22d5763f2bd9a7b62b0949739e3",
+      "baseline": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "fail"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [0.8]. Changed pixels: 7253. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 1003",
+          "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+        },
+        "forward": [
+          0,
+          0,
+          5
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "diagnostic": {
+        "browser": "147.0.7727.15",
+        "checks": {
+          "spin": "fail",
+          "switch": "fail",
+          "walk": "pass"
+        },
+        "evidence": {
+          "spin": "Qualifying beam indices: []. Heights (m): [2]. Lengths (m): [0.8]. Changed pixels: 6915. Isolated mesh pixels: {}",
+          "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 1003",
+          "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+        },
+        "forward": [
+          0,
+          0,
+          4
+        ],
+        "spawn": [
+          0,
+          0,
+          5
+        ]
+      },
+      "frames": {
+        "ground": "2ec9550366dc218b399000c3ac56c017b0d518bd921b46ae8d7ad6e8f1596af8",
+        "overview": "be3dc93d49bb926356ee6168bbc3926ae37d69dfeb8ddc11be7a978bfcd5b629"
+      },
+      "model": "qwen-1.5b",
+      "nearest_top_y": null,
+      "placement": "no_floor",
+      "recorded": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "fail"
+      },
+      "replayed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "run": "exp-ed7201bd2fb2-001-t0015",
+      "seed": 715,
+      "sha256": "361110f775ea4da32346afdbc90158fee9af48173b0646feda038f77e1f192eb",
+      "spawn": [
+        0,
+        0,
+        5
+      ],
+      "unchanged_views": [
+        "ground"
+      ],
+      "workflow": "assembly"
+    }
+  ],
+  "groups": [
+    {
+      "changes": {
+        "both": 0,
+        "lost": 0,
+        "neither": 7,
+        "new": 3,
+        "unobserved": 0
+      },
+      "distinct_new": 3,
+      "distinct_sources": 10,
+      "model": "qwen-local",
+      "n": 10,
+      "placement": {
+        "different_height": 3,
+        "no_floor": 4,
+        "supported": 3,
+        "unobserved": 0
+      },
+      "recorded": {
+        "all": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 6,
+          "pass": 4,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 6,
+          "pass": 4,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 9,
+          "pass": 1,
+          "unobserved": 0
+        }
+      },
+      "replayed": {
+        "all": {
+          "fail": 7,
+          "pass": 3,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 6,
+          "pass": 4,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 6,
+          "pass": 4,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 2,
+          "pass": 8,
+          "unobserved": 0
+        }
+      },
+      "workflow": "edits"
+    },
+    {
+      "changes": {
+        "both": 0,
+        "lost": 0,
+        "neither": 9,
+        "new": 0,
+        "unobserved": 1
+      },
+      "distinct_new": 0,
+      "distinct_sources": 10,
+      "model": "qwen-local",
+      "n": 10,
+      "placement": {
+        "different_height": 2,
+        "no_floor": 5,
+        "supported": 2,
+        "unobserved": 1
+      },
+      "recorded": {
+        "all": {
+          "fail": 9,
+          "pass": 0,
+          "unobserved": 1
+        },
+        "spin": {
+          "fail": 9,
+          "pass": 0,
+          "unobserved": 1
+        },
+        "switch": {
+          "fail": 9,
+          "pass": 0,
+          "unobserved": 1
+        },
+        "walk": {
+          "fail": 9,
+          "pass": 0,
+          "unobserved": 1
+        }
+      },
+      "replayed": {
+        "all": {
+          "fail": 9,
+          "pass": 0,
+          "unobserved": 1
+        },
+        "spin": {
+          "fail": 9,
+          "pass": 0,
+          "unobserved": 1
+        },
+        "switch": {
+          "fail": 9,
+          "pass": 0,
+          "unobserved": 1
+        },
+        "walk": {
+          "fail": 2,
+          "pass": 7,
+          "unobserved": 1
+        }
+      },
+      "workflow": "assembly"
+    },
+    {
+      "changes": {
+        "both": 0,
+        "lost": 0,
+        "neither": 10,
+        "new": 0,
+        "unobserved": 0
+      },
+      "distinct_new": 0,
+      "distinct_sources": 10,
+      "model": "qwen-1.5b",
+      "n": 10,
+      "placement": {
+        "different_height": 0,
+        "no_floor": 10,
+        "supported": 0,
+        "unobserved": 0
+      },
+      "recorded": {
+        "all": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        }
+      },
+      "replayed": {
+        "all": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 0,
+          "pass": 10,
+          "unobserved": 0
+        }
+      },
+      "workflow": "edits"
+    },
+    {
+      "changes": {
+        "both": 0,
+        "lost": 0,
+        "neither": 9,
+        "new": 1,
+        "unobserved": 0
+      },
+      "distinct_new": 1,
+      "distinct_sources": 10,
+      "model": "qwen-1.5b",
+      "n": 10,
+      "placement": {
+        "different_height": 0,
+        "no_floor": 10,
+        "supported": 0,
+        "unobserved": 0
+      },
+      "recorded": {
+        "all": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 9,
+          "pass": 1,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 9,
+          "pass": 1,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        }
+      },
+      "replayed": {
+        "all": {
+          "fail": 9,
+          "pass": 1,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 9,
+          "pass": 1,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 9,
+          "pass": 1,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 0,
+          "pass": 10,
+          "unobserved": 0
+        }
+      },
+      "workflow": "assembly"
+    },
+    {
+      "changes": {
+        "both": 0,
+        "lost": 0,
+        "neither": 10,
+        "new": 0,
+        "unobserved": 0
+      },
+      "distinct_new": 0,
+      "distinct_sources": 2,
+      "model": "qwen3-4b",
+      "n": 10,
+      "placement": {
+        "different_height": 0,
+        "no_floor": 10,
+        "supported": 0,
+        "unobserved": 0
+      },
+      "recorded": {
+        "all": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        }
+      },
+      "replayed": {
+        "all": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 0,
+          "pass": 10,
+          "unobserved": 0
+        }
+      },
+      "workflow": "edits"
+    },
+    {
+      "changes": {
+        "both": 0,
+        "lost": 0,
+        "neither": 0,
+        "new": 10,
+        "unobserved": 0
+      },
+      "distinct_new": 4,
+      "distinct_sources": 4,
+      "model": "qwen3-4b",
+      "n": 10,
+      "placement": {
+        "different_height": 0,
+        "no_floor": 10,
+        "supported": 0,
+        "unobserved": 0
+      },
+      "recorded": {
+        "all": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 0,
+          "pass": 10,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 0,
+          "pass": 10,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 10,
+          "pass": 0,
+          "unobserved": 0
+        }
+      },
+      "replayed": {
+        "all": {
+          "fail": 0,
+          "pass": 10,
+          "unobserved": 0
+        },
+        "spin": {
+          "fail": 0,
+          "pass": 10,
+          "unobserved": 0
+        },
+        "switch": {
+          "fail": 0,
+          "pass": 10,
+          "unobserved": 0
+        },
+        "walk": {
+          "fail": 0,
+          "pass": 10,
+          "unobserved": 0
+        }
+      },
+      "workflow": "assembly"
+    }
+  ],
+  "inputs": {
+    "assets": {
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "index.html": "efcb064e254b087eb632b380d14bf4ab1e821487a2480ad0e45e23f557613378",
+      "link.js": "7d53d10cc84ce49ac2b5aa9aea120dcc2efa29b1b63b5c1a4216a73177df4e1c",
+      "player.js": "ff6acd6b1080c774a84d9e6bdf868961a346a14bf981277ba3c44b2a20ce46bc",
+      "scene.js": "999b27923fb50dcf540e828c3b3b78706a9f9c3326695b069665badb34f1fe23",
+      "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "viewer.css": "bdd9791aedd9a975903f35cfa6989db00c7fe684befa3c78b61698fa76267cca"
+    },
+    "files": {
+      "docs/STARTING_FLOOR.md": "b63a19d72dfea9fe46e341c02361677a1664c00318d07bfbf88e30932b9ff459",
+      "matterbench/axes.py": "35a7774fe89c0703456ad252be2e996e7fe97b89c3f5bf3cf6a25b3abb4072d4",
+      "matterbench/browser.py": "f657d96395a79cbd6d1a374b780935efc7f25323e76180131da5d89066a3a018",
+      "matterbench/floor_replay.py": "81ceea10ab3b65a42c1863113f3b8b83fc8217024f6781012dd2a09f403b45f9",
+      "matterbench/grading.py": "75cde9cd63e2cbfb120fd1dbf04facc33c56d8ed4f8b0156fc6dac7ebbddcfec",
+      "matterbench/world.py": "4c326367570d0d220e647adf843c05bf11d007c4537a541a314355b0172fe620",
+      "scripts/inspect_floor.py": "d891e9533f7406d2cacd420d824311da408338ae615dcd2eb51348d36dde308f",
+      "tasks/signal.json": "cb548d74da66784728c2e9afe636776036cc50cd58dc82416db0b7e27f0ee68c"
+    }
+  },
+  "scope": "Post hoc diagnostic. A 3 m square starting floor supplied by the evaluator is excluded from all model grades."
+}

@@ -1,0 +1,460 @@
+{
+  "changes": [
+    {
+      "action": null,
+      "camera": "farm",
+      "distance": 2.9533201655086434,
+      "eye": [
+        5.68,
+        5.350000000000001,
+        15.400000000000002
+      ],
+      "feed": 0,
+      "frame": 0,
+      "meals": "0 meals",
+      "nod": 0.062,
+      "state": "The cow is hungry",
+      "t": 0.0
+    },
+    {
+      "action": "sound on",
+      "camera": "farm",
+      "distance": 2.9533201655086434,
+      "eye": [
+        5.68,
+        5.350000000000001,
+        15.400000000000002
+      ],
+      "feed": 0,
+      "frame": 20,
+      "meals": "0 meals",
+      "nod": -0.04967090416391002,
+      "state": "The cow is hungry",
+      "t": 1.0
+    },
+    {
+      "action": "v",
+      "camera": "walk",
+      "distance": 3.1287495347094283,
+      "eye": [
+        -0.84,
+        1.46,
+        5.63
+      ],
+      "feed": 0,
+      "frame": 140,
+      "meals": "0 meals",
+      "nod": 0.07332208040492667,
+      "state": "The cow is hungry",
+      "t": 7.0
+    },
+    {
+      "action": "hold w",
+      "camera": "walk",
+      "distance": 3.362215784017205,
+      "eye": [
+        -0.84,
+        1.46,
+        5.476499999999999
+      ],
+      "feed": 0,
+      "frame": 150,
+      "meals": "0 meals",
+      "nod": 0.0034082956008124454,
+      "state": "The cow is hungry",
+      "t": 7.5
+    },
+    {
+      "action": "release w",
+      "camera": "walk",
+      "distance": 4.036248257974229,
+      "eye": [
+        -0.84,
+        1.46,
+        -5.422000000000012
+      ],
+      "feed": 0,
+      "frame": 222,
+      "meals": "0 meals",
+      "nod": 0.585549717694377,
+      "state": "The cow is hungry",
+      "t": 11.1
+    },
+    {
+      "action": "hold s",
+      "camera": "walk",
+      "distance": 2.56093253745947,
+      "eye": [
+        -0.84,
+        1.46,
+        -5.268500000000011
+      ],
+      "feed": 0,
+      "frame": 290,
+      "meals": "0 meals",
+      "nod": 0.007868905738242438,
+      "state": "The cow is hungry",
+      "t": 14.5
+    },
+    {
+      "action": "release s",
+      "camera": "walk",
+      "distance": 2.56093253745947,
+      "eye": [
+        -0.84,
+        1.46,
+        0.257499999999993
+      ],
+      "feed": 0,
+      "frame": 327,
+      "meals": "0 meals",
+      "nod": 0.6477874988937501,
+      "state": "The cow is hungry",
+      "t": 16.35
+    },
+    {
+      "action": "1",
+      "camera": "farm",
+      "distance": 2.562573657993598,
+      "eye": [
+        5.68,
+        5.350000000000001,
+        15.400000000000002
+      ],
+      "feed": 0,
+      "frame": 360,
+      "meals": "0 meals",
+      "nod": 0.661035117149922,
+      "state": "The cow is hungry",
+      "t": 18.0
+    },
+    {
+      "action": "2",
+      "camera": "herd",
+      "distance": 4.027285994286104,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 0,
+      "frame": 580,
+      "meals": "0 meals",
+      "nod": 0.5570135433193218,
+      "state": "The cow is hungry",
+      "t": 29.0
+    },
+    {
+      "action": "click refill",
+      "camera": "herd",
+      "distance": 3.981248257974229,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 1,
+      "frame": 960,
+      "meals": "0 meals",
+      "nod": 0.5112739817951338,
+      "state": "Coming to eat",
+      "t": 48.0
+    },
+    {
+      "action": null,
+      "camera": "herd",
+      "distance": 0.0029149246408862618,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 1,
+      "frame": 1038,
+      "meals": "0 meals",
+      "nod": -0.0363514615118636,
+      "state": "Eating hay",
+      "t": 51.9
+    },
+    {
+      "action": null,
+      "camera": "herd",
+      "distance": 0.0029149246408862618,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 0,
+      "frame": 1116,
+      "meals": "0 meals",
+      "nod": 0.5743333063922108,
+      "state": "Heading to pasture",
+      "t": 55.8
+    },
+    {
+      "action": null,
+      "camera": "herd",
+      "distance": 2.950387902790397,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 0,
+      "frame": 1198,
+      "meals": "1 meal",
+      "nod": 0.031145029761190837,
+      "state": "The cow is full",
+      "t": 59.9
+    },
+    {
+      "action": null,
+      "camera": "herd",
+      "distance": 2.950387902790397,
+      "eye": [
+        1.788753303676885,
+        3.2616828521768175,
+        10.330060756003057
+      ],
+      "feed": 0,
+      "frame": 1257,
+      "meals": "1 meal",
+      "nod": 0.06193620693580384,
+      "state": "The cow is hungry",
+      "t": 62.85
+    },
+    {
+      "action": "e",
+      "camera": "herd",
+      "distance": 2.9283901347358268,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 1,
+      "frame": 1350,
+      "meals": "1 meal",
+      "nod": 0.5914197642297457,
+      "state": "Coming to eat",
+      "t": 67.5
+    },
+    {
+      "action": null,
+      "camera": "herd",
+      "distance": 0.010951642145860689,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 1,
+      "frame": 1412,
+      "meals": "1 meal",
+      "nod": 0.05675253610310306,
+      "state": "Eating hay",
+      "t": 70.6
+    },
+    {
+      "action": null,
+      "camera": "herd",
+      "distance": 0.010951642145860689,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 0,
+      "frame": 1490,
+      "meals": "1 meal",
+      "nod": 0.414934115333819,
+      "state": "Heading to pasture",
+      "t": 74.5
+    },
+    {
+      "action": null,
+      "camera": "herd",
+      "distance": 2.943477077976031,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 0,
+      "frame": 1571,
+      "meals": "2 meals",
+      "nod": -0.0016614634380878054,
+      "state": "The cow is full",
+      "t": 78.55
+    },
+    {
+      "action": null,
+      "camera": "herd",
+      "distance": 2.943477077976031,
+      "eye": [
+        3.1899999999999995,
+        2.74,
+        9.94
+      ],
+      "feed": 0,
+      "frame": 1630,
+      "meals": "2 meals",
+      "nod": -0.055732380341923064,
+      "state": "The cow is hungry",
+      "t": 81.5
+    }
+  ],
+  "chromium": "147.0.7727.15",
+  "drag_intervals": [
+    [
+      11.25,
+      14.25,
+      102,
+      10
+    ],
+    [
+      19,
+      26,
+      94,
+      31
+    ],
+    [
+      37,
+      43,
+      -45,
+      4
+    ],
+    [
+      61,
+      65,
+      26,
+      14
+    ]
+  ],
+  "driver_sha256": "7db979ab57a9e0014baa021aeeb12dd623076236db6dfe596401ad6276f5fe29",
+  "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "files": {
+    "walkthrough.mp4": "240af98e67102cbedce7ce021a9638dd949623bd7fc5f85ba29318fccb66fad0",
+    "walkthrough.vtt": "99e6ae036ec45898407ef1f2ee969e84772bb70f7b6cc785eb73a92e440d93dd"
+  },
+  "fps": 20,
+  "frames": 1640,
+  "frames_sha256": "2ca2f27d49d2b9881bf0171646a965d6965fd5148964529221d9dece72a6e771",
+  "height": 640,
+  "inputs": {
+    "animals.js": "0cd7628c3389dd0f9248baea1c0d7796d1af33c4eb651f70806ea61c484296b7",
+    "audio.js": "28a3eee474ae53e705bfd7126a2cf6ca1ba4e633e050067aa80a39d075e9e56d",
+    "farm.css": "10e7da61a3158517ee3cf2e685966a45189378ac7db590d48ffe34cd274d3acb",
+    "index.html": "d178287ed118d57950fd19c769da9bf2ac13d5ae69e8b60eecb1c040c0a01303",
+    "land.js": "92e2e4793fd0d23fb19c0b18f81a12cb6811f4133be12506afe2f98332881e16",
+    "main.js": "104492bdb5f090dbee5849a2c45b92bd28dc34aef8b5426f451c0f035aca7724",
+    "shapes.js": "b0742af62a3133770118133a25c1a64eedacf5a47c05a168bec9deb393f47e43"
+  },
+  "observations_sha256": "8ea8e0c5d58ed8dd021648a740f5c19ed2edd3778a8d7966fe68f423ce1761c6",
+  "pcm_peak": 0.16392575204372406,
+  "pcm_sha256": "c9d6a09b58195ae2a86ccef81634f371da4928546722de90b9b12e68d0935496",
+  "sample_rate": 48000,
+  "seconds": 82,
+  "sounds": [
+    {
+      "sound": "Cow lowing",
+      "start": 1.015
+    },
+    {
+      "sound": "Pig grunting",
+      "start": 3.765
+    },
+    {
+      "sound": "Hen clucking",
+      "start": 8.065
+    },
+    {
+      "sound": "Cow lowing",
+      "start": 12.315
+    },
+    {
+      "sound": "Pig grunting",
+      "start": 16.615
+    },
+    {
+      "sound": "Hen clucking",
+      "start": 20.915
+    },
+    {
+      "sound": "Cow lowing",
+      "start": 25.265
+    },
+    {
+      "sound": "Pig grunting",
+      "start": 29.565
+    },
+    {
+      "sound": "Hen clucking",
+      "start": 33.865
+    },
+    {
+      "sound": "Cow lowing",
+      "start": 38.165
+    },
+    {
+      "sound": "Pig grunting",
+      "start": 42.465
+    },
+    {
+      "sound": "Hen clucking",
+      "start": 46.765
+    },
+    {
+      "sound": "Trough refill chime",
+      "start": 48.015
+    },
+    {
+      "sound": "Cow lowing",
+      "start": 51.065
+    },
+    {
+      "sound": "Cow lowing",
+      "start": 51.915
+    },
+    {
+      "sound": "Pig grunting",
+      "start": 55.365
+    },
+    {
+      "sound": "Hen clucking",
+      "start": 59.665
+    },
+    {
+      "sound": "Cow lowing",
+      "start": 63.965
+    },
+    {
+      "sound": "Trough refill chime",
+      "start": 67.515
+    },
+    {
+      "sound": "Pig grunting",
+      "start": 68.265
+    },
+    {
+      "sound": "Cow lowing",
+      "start": 70.615
+    },
+    {
+      "sound": "Hen clucking",
+      "start": 72.565
+    },
+    {
+      "sound": "Cow lowing",
+      "start": 76.865
+    },
+    {
+      "sound": "Pig grunting",
+      "start": 81.165
+    }
+  ],
+  "source": "Authored reference. One continuous capture-clock run. No model evaluation.",
+  "task_sha256": "932d7546d112d12a5c14a0cd9d4c413de018b2bfd438b7e828b15b0b372f98f6",
+  "width": 1024
+}

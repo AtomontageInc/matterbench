@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <title>Blind visual review</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0 auto;padding:24px;width:min(1240px,100%);background:#101416;color:#f0f3f4;font:16px/1.5 system-ui,sans-serif}
+    header,.row,#angles,.title,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{border-bottom:1px solid #30393e;padding:0 0 16px}
+    .kicker,#round{font:650 12px/1.5 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#74ddc1}
+    h1{font-size:clamp(28px,4vw,47px);font-weight:620;letter-spacing:-.035em;line-height:1.04;margin:20px 0}
+    h2{font-size:22px;letter-spacing:-.03em}
+    small,#help,footer{color:#aab8bf}
+    details{background:#191f22;border:1px solid #30393e;border-radius:12px;padding:12px 16px}
+    summary{font-weight:650;cursor:pointer}
+    #brief{white-space:pre-line;font-size:15px}
+    #angles{justify-content:flex-start;gap:5px;margin:18px 0 10px}
+    #angles button{text-transform:capitalize}
+    #angles [aria-pressed=true],#next{background:#74ddc1;border-color:#74ddc1;color:#10271e}
+    #pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    #pair button{position:relative;padding:0;border-radius:12px;overflow:hidden;cursor:zoom-in}
+    #pair span{position:absolute;left:10px;top:10px;color:white;background:#101416eb;border-radius:6px;padding:4px 12px;font:700 15px/1.5 system-ui}
+    img{display:block;width:100%;height:auto}
+    #ratings{max-width:780px;margin:30px auto 0}
+    table{width:100%;border-spacing:0;border:1px solid #30393e;background:#191f22;border-radius:12px;overflow:hidden}
+    th,td{padding:9px 16px;text-align:left;border-bottom:1px solid #30393e}
+    th{background:#222b30;font-weight:650}
+    td:not(:first-child),th:not(:first-child){text-align:center}
+    tr:last-child td{border-bottom:none}
+    td:first-letter{ text-transform:uppercase }
+    input,button,select,textarea{font:inherit;color:inherit;padding:9px 12px;background:#222b30;border-radius:8px;max-width:100%;border:1px solid #435157}
+    label{display:block}input{margin-left:8px;max-width:min(100%,210px)}
+    button,select{cursor:pointer;font-weight:600}
+    textarea{width:100%;display:block;min-height:84px;resize:vertical;margin:9px 0 16px}
+    select{min-width:70px}
+    .row{margin:20px 0;font-weight:650}
+    :focus-visible{outline:3px solid #ffc477;outline-offset:3px}
+    button:hover{border-color:#74ddc1}
+    footer{margin:32px 0 12px;border-top:1px solid #30393e;padding-top:16px;font-size:14px}
+    dialog{border:0;padding:16px;border-radius:12px;max-width:95vw;background:#191f22;color:#f0f3f4}dialog::backdrop{background:#0a0d0fdf}
+    dialog img{width:auto;max-height:76vh;max-width:100%}dialog .title{margin-bottom:10px}
+    @media(max-width:680px){
+      body{padding:16px;font-size:15px}#pair{grid-template-columns:minmax(0,1fr);gap:8px}
+      #pair img{width:100%;object-fit:contain;max-height:36vh}
+      td,th{padding:8px}input{margin-left:0;display:block;margin-top:3px}
+      select{min-width:58px;padding:8px}.kicker,#round{font-size:11px}
+    }
+  </style>
+</head>
+<body>
+  <header><span class="kicker">Visual assessment</span><span id="round"></span></header>
+  <h1>Blind visual review</h1>
+  <form>
+    <details open><summary>Creative brief</summary><div id="brief"></div></details>
+    <p id="help"></p>
+    <div id="angles" role="group" aria-label="Viewpoint for both candidates"></div>
+    <div id="pair"></div>
+    <div id="ratings">
+      <div class="title"><h2>Visible quality</h2><small>1 Poor &nbsp; · &nbsp; 3 Adequate &nbsp; · &nbsp; 5 Excellent</small></div>
+      <table><thead><tr><th>Dimension</th><th>A</th><th>B</th></tr></thead><tbody></tbody></table>
+      <label class="row">Overall visual preference <select required id="winner"><option value="">Select</option><option>A</option><option>B</option><option value="tie">Tie</option></select></label>
+      <label>Which visible details decided the comparison?<textarea id="reason" required></textarea></label>
+      <div class="title"><label>Reviewer ID <input required id="who" maxlength="64" pattern="[a-z0-9][a-z0-9._\-]*" placeholder="reviewer-03"></label>
+      <button id="next">Next comparison →</button></div>
+    </div>
+  </form>
+  <dialog><div class="title"><strong id="zoom-label"></strong><button type="button" id="close">Close ×</button></div><img id="zoom" alt=""></dialog>
+  <footer>Use a reviewer ID without personal details. Responses stay in this browser until you download the file.</footer>
+<script>
+const form=__FORM__;
+const votes=[],select=s=>document.querySelector(s), dialog=select("dialog");
+let viewed;
+select("#brief").textContent=form.brief;
+select("#help").textContent=form.instructions;
+select("#close").onclick=()=>dialog.close();
+if(form.brief.includes("\n")){
+  const outline=select("summary");
+  outline.textContent="Full brief · "+form.brief.split("\n").at(-1);
+  select("details").open=false;
+}
+function changeView(view){
+  viewed.add(view);
+  for(const button of select("#angles").children) button.setAttribute("aria-pressed",button.textContent===view);
+  select("#pair").replaceChildren();
+  for(const label of ["A","B"]){
+    const button=document.createElement("button"), name=document.createElement("span"), img=new Image();
+    button.type="button";
+    name.textContent=label;
+    img.src=votes.length+"-"+label+"-"+view+".png";
+    img.alt="Candidate "+label+" · "+view;
+    button.append(img,name);
+    button.onclick=()=>{
+      select("#zoom-label").textContent=img.alt;
+      select("#zoom").src=img.src;
+      select("#zoom").alt=img.alt;
+      dialog.showModal();
+    };
+    select("#pair").append(button);
+  }
+}
+function next(){
+  viewed=new Set();
+  select("#round").textContent="Comparison "+(votes.length+1)+" of "+form.rounds;
+  select("#winner").value="";select("#reason").value="";
+  select("#angles").replaceChildren();
+  for(const v of form.views){
+    const b=document.createElement("button");b.type="button";b.textContent=v;
+    b.onclick=()=>changeView(v);select("#angles").append(b);
+  }
+  changeView(form.views[0]);
+  const body=select("tbody");body.replaceChildren();
+  for(const key of form.rubric){
+    const row=body.insertRow();row.insertCell().textContent=key;
+    for(const label of ["A","B"]){
+      const score=document.createElement("select");
+      score.required=true;score.dataset.side=label;score.dataset.dim=key;
+      score.setAttribute("aria-label",label+" · "+key);
+      score.add(new Option("—",""));for(let i=1;i<=5;i++)score.add(new Option(i,i));
+      row.insertCell().append(score);
+    }
+  }
+  if(votes.length+1===form.rounds)select("#next").textContent="Download responses";
+  window.scrollTo(0,0);
+}
+select("form").onsubmit=e=>{
+  e.preventDefault();
+  const vote={winner:select("#winner").value,reason:select("#reason").value,viewpoints:[...viewed],A:{},B:{}};
+  document.querySelectorAll("[data-side]").forEach(s=>vote[s.dataset.side][s.dataset.dim]=Number(s.value));
+  votes.push(vote);select("#who").readOnly=true;
+  if(votes.length<form.rounds){next();return;}
+  const result={id:form.id,grader:select("#who").value,version:"human-visual-2",votes};
+  const link=document.createElement("a");link.download="votes-"+form.id+".json";
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(result)],{type:"application/json"}));
+  link.textContent="Download responses again";select("form").replaceChildren(link);link.click();
+};
+next();
+</script></body></html>

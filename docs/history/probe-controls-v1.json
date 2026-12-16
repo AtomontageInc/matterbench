@@ -1,0 +1,1158 @@
+{
+  "format": 1,
+  "inputs": {
+    "matterbench/browser.py": "163878819f23a34216d074432df959111f0dffa1c8f8925533ad8838ce1d08cb",
+    "matterbench/fixtures.py": "5608ac74a3d884207444ba25655d8dc1ca5d8daf1993d2a4ee299b37b150e62b",
+    "matterbench/viewer/link.js": "7d53d10cc84ce49ac2b5aa9aea120dcc2efa29b1b63b5c1a4216a73177df4e1c",
+    "matterbench/viewer/player.js": "ff6acd6b1080c774a84d9e6bdf868961a346a14bf981277ba3c44b2a20ce46bc",
+    "matterbench/viewer/scene.js": "999b27923fb50dcf540e828c3b3b78706a9f9c3326695b069665badb34f1fe23",
+    "scripts/probe_controls.py": "379dd862a0142e20779830d08663386886123bdc43857fca3ba5fe7b694d8350",
+    "tasks/evolving.json": "72d8deda470d0f8fd91e55e7fded2038a6c24b8c45bc2f2920d678a3cf660cdd",
+    "tasks/lighthouse.json": "a5b3df2e41273e9b87189bcae42671c04829573134b3a84fd5ae989c7b8f0fed",
+    "tasks/railway.json": "e3e3a97c333b6695c3940b349ce3220f3ab94dc5b3319885b2d3cf05507ed7c4",
+    "tasks/signal.json": "cb548d74da66784728c2e9afe636776036cc50cd58dc82416db0b7e27f0ee68c",
+    "tasks/treasure.json": "be7d99ef8566374ce5c1b9e10297087870fc3c545ce313ff78fcef6424d4e368",
+    "tasks/village.json": "a49eea8d14e271b5a59a8097a49a9d3d1e20e4a95e2e4ed259fa5c90fc2dcd37"
+  },
+  "records": [
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Reference scene",
+      "errors": [],
+      "evidence": {
+        "spin": "Qualifying beam indices: [0]. Heights (m): [4.22]. Lengths (m): [6.6]. Changed pixels: 18529. Isolated mesh pixels: {0: 5253}",
+        "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 9858",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+      },
+      "expected": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "kind": "reference",
+      "observed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "overview_sha256": "23c5ce1f1ba41e1a1fb9bc19c6b32fd2ffdce142c925971b203665cffbe45b1b",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "signal",
+      "variant": "intact",
+      "world_sha256": "aa486da710347ad1d174f01f24fe8913eab10961085bbe88370e7efb2f37a2fd"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Reference scene",
+      "errors": [],
+      "evidence": {
+        "interiors": "Door routes ended at [-4, 0, 0], [4, 0, 0]"
+      },
+      "expected": {
+        "interiors": "pass"
+      },
+      "kind": "reference",
+      "observed": {
+        "interiors": "pass"
+      },
+      "overview_sha256": "f23cb131f4e44dee1bd0e474bfbec4cce214b33b2274c81f57839786ee0ea871",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "village",
+      "variant": "intact",
+      "world_sha256": "4e7afebbddb1dc4aa85a4334122af5df5d6c6a5219cb2eb607420baeea331b9a"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Reference scene",
+      "errors": [],
+      "evidence": {
+        "balcony": "Balcony route ended at [0, 6, 3.5]",
+        "enter": "Door route ended at [0, 0, 1.5]",
+        "spin": "Qualifying beam indices: [0]. Heights (m): [7.63]. Lengths (m): [6.6]. Changed pixels: 24094. Isolated mesh pixels: {0: 17570}",
+        "stairs": "24 supported heights in m: [0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3, 3.25, 3.5, 3.75, 4, 4.25, 4.5, 4.75, 5, 5.25, 5.5, 5.75, 6]"
+      },
+      "expected": {
+        "balcony": "pass",
+        "enter": "pass",
+        "spin": "pass",
+        "stairs": "pass"
+      },
+      "kind": "reference",
+      "observed": {
+        "balcony": "pass",
+        "enter": "pass",
+        "spin": "pass",
+        "stairs": "pass"
+      },
+      "overview_sha256": "8b82e1a2440723194184d92b5a70a0df033b8bf21653781d44cc0504427eb78d",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "lighthouse",
+      "variant": "intact",
+      "world_sha256": "9933868428e91fc57c0229301e8ef9f28804aab7454e14641f30f6b534fb22a3"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Reference scene",
+      "errors": [],
+      "evidence": {
+        "board": "Passenger: [-6, -3, -1]. Carriage: [-6, -3, -1]. 'Aboard' shown: True. Car pixels: 105187",
+        "descend": "Stair route ends at [-6, -3, -1]",
+        "exit": "Exit at [6, 0, 5]",
+        "travel": "Boarded: True. Passenger route [-6, -3, -1] → [0, -3, -1] → [6, -3, -1]"
+      },
+      "expected": {
+        "board": "pass",
+        "descend": "pass",
+        "exit": "pass",
+        "travel": "pass"
+      },
+      "kind": "reference",
+      "observed": {
+        "board": "pass",
+        "descend": "pass",
+        "exit": "pass",
+        "travel": "pass"
+      },
+      "overview_sha256": "7ee57387c4bf9d27eda957a36c9724fab42c26b3c899c48e316ab81d99b9b57b",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "railway",
+      "variant": "intact",
+      "world_sha256": "b52a62ac6b8b5abec17e3c872cf7190788771085cfa891faf8bd6ac99b2e6899"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Reference scene",
+      "errors": [],
+      "evidence": {
+        "collect": "After alternating pickups and revisits: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",
+        "counter": "Pickups: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]. Matching item visibility and counters: True.",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "puzzle": "Locked with one player on a plate: True. Unlocked with both: [True, True].",
+        "reset": "R on second player. Locked at zero: [True, True]. Visible items: [10, 10].",
+        "win": "No early victory: True. Pickups: 10. Victory displayed: [True, True]."
+      },
+      "expected": {
+        "collect": "pass",
+        "counter": "pass",
+        "join": "pass",
+        "puzzle": "pass",
+        "reset": "pass",
+        "win": "pass"
+      },
+      "kind": "reference",
+      "observed": {
+        "collect": "pass",
+        "counter": "pass",
+        "join": "pass",
+        "puzzle": "pass",
+        "reset": "pass",
+        "win": "pass"
+      },
+      "overview_sha256": "e61c84bfaef98103c0b85c621c068f0d10ab9776eefdb53d1c438447138ee4b1",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "treasure",
+      "variant": "intact",
+      "world_sha256": "3e89531fcebba4e91b39f0637903b1359323e1f2d9a4936340c344f51b844a40"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Reference scene",
+      "errors": [],
+      "evidence": {
+        "bridges": "Central route stops before z=5: True. Midpoints and far banks: [([-4, 0.12000000000000001, 5], [-4, 0, 7]), ([4, 0.12000000000000001, 5], [4, 0, 7])]",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "night": "Sun intensity 0.16 → 2.38. Day/night pixel changes: 569122",
+        "npcs": "Distinct NPC transforms 1s apart. Isolated mesh pixels: {0: 455, 1: 519, 2: 545}",
+        "participate": "Pickups: [1, 2]. Clients agree: True.",
+        "train": "Boarded: True. Passenger route [-5, 0, 1] → [1, 0, 1] → [5, 0, 1]",
+        "tunnels": "Three rooms enclosed: True. Hatch and underpass positions: [[0, -2.5, -3], [-3, -2.5, -3], [-3, 0, -3], [3, -2.5, -3], [3, 0, -3]]",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 3] → [0, 0, 2]"
+      },
+      "expected": {
+        "bridges": "pass",
+        "join": "pass",
+        "night": "pass",
+        "npcs": "pass",
+        "participate": "pass",
+        "train": "pass",
+        "tunnels": "pass",
+        "walk": "pass"
+      },
+      "kind": "reference",
+      "observed": {
+        "bridges": "pass",
+        "join": "pass",
+        "night": "pass",
+        "npcs": "pass",
+        "participate": "pass",
+        "train": "pass",
+        "tunnels": "pass",
+        "walk": "pass"
+      },
+      "overview_sha256": "e6cd18227acb4a6c64a199477b743a4d3b1f1a13c06ff64e54f85f6fb0ab458f",
+      "render": true,
+      "runtime": true,
+      "step": 10,
+      "task": "evolving",
+      "variant": "intact",
+      "world_sha256": "3dc20ef12b8fa5528e213597f1db49f36f257f0fe39f55c66562d6d43e607980"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove every supporting floor",
+      "errors": [],
+      "evidence": {
+        "spin": "Qualifying beam indices: [0]. Heights (m): [4.22]. Lengths (m): [6.6]. Changed pixels: 19118. Isolated mesh pixels: {0: 5253}",
+        "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 9858",
+        "walk": "Support at spawn: False. W ×2: [0, 0, 5] → [0, 0, 5]"
+      },
+      "expected": {
+        "walk": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "fail"
+      },
+      "overview_sha256": "df9c0d82b4ccfd07727fcb9154e9523c049c50ccc3425710929f40869e9d51a6",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "signal",
+      "variant": "no-floor",
+      "world_sha256": "3a5d36650af6ef581eeee696b013a011deed87069bfb6fed522b32f13824030e"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove the moving beam",
+      "errors": [],
+      "evidence": {
+        "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 2724. Isolated mesh pixels: {}",
+        "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2662",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+      },
+      "expected": {
+        "spin": "fail",
+        "switch": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "overview_sha256": "bdc3336879a165144bc7d169dffc4ed7b129a8794d4afee7ecd9d6a3ea8ef935",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "signal",
+      "variant": "no-beam",
+      "world_sha256": "500a65dc225266b7f0fbca3284783d37862487f00c3cb0fff245a53cc7f1d4a5"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Disable the lantern switch",
+      "errors": [],
+      "evidence": {
+        "spin": "Qualifying beam indices: [0]. Heights (m): [4.22]. Lengths (m): [6.6]. Changed pixels: 18529. Isolated mesh pixels: {0: 5253}",
+        "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 0",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+      },
+      "expected": {
+        "switch": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "spin": "pass",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "overview_sha256": "23c5ce1f1ba41e1a1fb9bc19c6b32fd2ffdce142c925971b203665cffbe45b1b",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "signal",
+      "variant": "no-toggle",
+      "world_sha256": "014413017682873fc19b40637821b9b6f05e1aeb362cd0eb8dbb5d828d1f7f4c"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Give the beam a blue material",
+      "errors": [],
+      "evidence": {
+        "spin": "Qualifying beam indices: []. Heights (m): [4.22]. Lengths (m): [6.6]. Changed pixels: 18391. Isolated mesh pixels: {}",
+        "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 8824",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+      },
+      "expected": {
+        "spin": "fail",
+        "switch": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "overview_sha256": "bd67807621deb3cd1cfff4d772e7158cc0661c8ad785e2dbf6ca4723687d0ad9",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "signal",
+      "variant": "blue",
+      "world_sha256": "c100684d41eb48b8abde810902fcd9c86dfc3bb690296dc55282337f5f20f2d5"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Move the beam below the island",
+      "errors": [],
+      "evidence": {
+        "spin": "Qualifying beam indices: []. Heights (m): [-4]. Lengths (m): [6.6]. Changed pixels: 2724. Isolated mesh pixels: {}",
+        "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 2662",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+      },
+      "expected": {
+        "spin": "fail",
+        "switch": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "overview_sha256": "360e0d23b94bdc73435b8adaee3c81172c2c85c933b645758b6b54a5d31fc30b",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "signal",
+      "variant": "underground",
+      "world_sha256": "2cb3d3666c3277ff70267a270afab08e701be67355a8a92aa26d5b894d1d7233"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove the collision walls from the houses",
+      "errors": [],
+      "evidence": {
+        "interiors": "Door routes ended at [-4, 0, 0], [4, 0, 0]"
+      },
+      "expected": {
+        "interiors": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "interiors": "fail"
+      },
+      "overview_sha256": "da1e8f81ebef809de33ee16203aeed687f02ef93caf5ace937e905397c171dc5",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "village",
+      "variant": "no-wall",
+      "world_sha256": "18c730802c39e10fb8216d2e6ab1aabd51c902518acf271c00e1fadef9c4bdd5"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Brick up the entrance",
+      "errors": [],
+      "evidence": {
+        "balcony": "Balcony route ended at [-2.5, 0, 6.5]",
+        "enter": "Door route ended at [0, 0, 3]",
+        "spin": "Qualifying beam indices: [0]. Heights (m): [7.63]. Lengths (m): [6.6]. Changed pixels: 24094. Isolated mesh pixels: {0: 17570}",
+        "stairs": "24 supported heights in m: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]"
+      },
+      "expected": {
+        "enter": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "balcony": "fail",
+        "enter": "fail",
+        "spin": "pass",
+        "stairs": "fail"
+      },
+      "overview_sha256": "aef559a005bee14500ed955b3c2ea9247b7deaf30821e642cb77c1d530324671",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "lighthouse",
+      "variant": "barrier",
+      "world_sha256": "c3b162f043d3333dbb0014711daf92f5215fc3c88160352a035ca18fb0b10454"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove one tread midway up",
+      "errors": [],
+      "evidence": {
+        "balcony": "Balcony route ended at [-1.5, 0.5, 0.5]",
+        "enter": "Door route ended at [0, 0, 1.5]",
+        "spin": "Qualifying beam indices: [0]. Heights (m): [7.63]. Lengths (m): [6.6]. Changed pixels: 24094. Isolated mesh pixels: {0: 17570}",
+        "stairs": "24 supported heights in m: [0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 2.75, 2.75, 2.75, 2.75, 2.75, 2.75, 2.75, 2.5, 2.25, 2, 1.75, 1.5, 1.5]"
+      },
+      "expected": {
+        "stairs": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "balcony": "fail",
+        "enter": "pass",
+        "spin": "pass",
+        "stairs": "fail"
+      },
+      "overview_sha256": "8b82e1a2440723194184d92b5a70a0df033b8bf21653781d44cc0504427eb78d",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "lighthouse",
+      "variant": "missing-step",
+      "world_sha256": "74060473ac09dffc9d1a64a9c39e7c569ca43d901001de8c917e7232d074602f"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove the outer balcony landing",
+      "errors": [],
+      "evidence": {
+        "balcony": "Balcony route ended at [0, 6, 2.5]",
+        "enter": "Door route ended at [0, 0, 1.5]",
+        "spin": "Qualifying beam indices: [0]. Heights (m): [7.63]. Lengths (m): [6.6]. Changed pixels: 24094. Isolated mesh pixels: {0: 17570}",
+        "stairs": "24 supported heights in m: [0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3, 3.25, 3.5, 3.75, 4, 4.25, 4.5, 4.75, 5, 5.25, 5.5, 5.75, 6]"
+      },
+      "expected": {
+        "balcony": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "balcony": "fail",
+        "enter": "pass",
+        "spin": "pass",
+        "stairs": "pass"
+      },
+      "overview_sha256": "20cb527cb89c320aeca9e14b1c54742bca58897c5d8d8ac9d13671a4198b78b9",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "lighthouse",
+      "variant": "gap",
+      "world_sha256": "3102344d2b232e648ffb6c2c703dc802e97a27460708aeb9e63c166731e87693"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove the lantern beam",
+      "errors": [],
+      "evidence": {
+        "balcony": "Balcony route ended at [0, 6, 3.5]",
+        "enter": "Door route ended at [0, 0, 1.5]",
+        "spin": "Qualifying beam indices: []. Heights (m): []. Lengths (m): []. Changed pixels: 522. Isolated mesh pixels: {}",
+        "stairs": "24 supported heights in m: [0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3, 3.25, 3.5, 3.75, 4, 4.25, 4.5, 4.75, 5, 5.25, 5.5, 5.75, 6]"
+      },
+      "expected": {
+        "spin": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "balcony": "pass",
+        "enter": "pass",
+        "spin": "fail",
+        "stairs": "pass"
+      },
+      "overview_sha256": "41293d27bf4f83de6876144ede18e4c610c72e256da077e0562e136fbc46f91d",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "lighthouse",
+      "variant": "no-beam",
+      "world_sha256": "9d8aa31c139138f35c52a44e5bee07114ca87fa646c292cf16411426dc8c8899"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove the steps below street level",
+      "errors": [],
+      "evidence": {
+        "board": "Passenger: [-6, 0, 5]. Carriage: [-6, -3, -1]. 'Aboard' shown: False. Car pixels: 105187",
+        "descend": "Stair route ends at [-6, 0, 5]",
+        "exit": "Exit at [-6, 0, 7]",
+        "travel": "Boarded: False. Passenger route [-6, 0, 5] → [-6, 0, 5] → [-6, 0, 5]"
+      },
+      "expected": {
+        "descend": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "board": "fail",
+        "descend": "fail",
+        "exit": "fail",
+        "travel": "fail"
+      },
+      "overview_sha256": "4a2c310cdb8203b96af278be2e0f59350666f23400208a8fbc2dae7d8054d04a",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "railway",
+      "variant": "no-stairs",
+      "world_sha256": "5a36db3473970bb43e5b508a572a3620d81d33ce4da9c3a5c806fe6d4845df4d"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Disable boarding",
+      "errors": [],
+      "evidence": {
+        "board": "Passenger: [-6, -3, -1]. Carriage: [-6, -3, -1]. 'Aboard' shown: False. Car pixels: 105187",
+        "descend": "Stair route ends at [-6, -3, -1]",
+        "exit": "Exit at [-6, 0, 5]",
+        "travel": "Boarded: False. Passenger route [-6, -3, -1] → [-6, -3, -1] → [-6, -3, -1]"
+      },
+      "expected": {
+        "board": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "board": "fail",
+        "descend": "pass",
+        "exit": "fail",
+        "travel": "fail"
+      },
+      "overview_sha256": "7ee57387c4bf9d27eda957a36c9724fab42c26b3c899c48e316ab81d99b9b57b",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "railway",
+      "variant": "no-ride",
+      "world_sha256": "52063454837c033297b768e78f48c90872ff5925aad37893362aa3597036182a"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove the carriage meshes",
+      "errors": [],
+      "evidence": {
+        "board": "Passenger: [-6, -3, -1]. Carriage: None. 'Aboard' shown: False. Car pixels: 0",
+        "descend": "Stair route ends at [-6, -3, -1]",
+        "exit": "Exit at [-6, 0, 5]",
+        "travel": "Boarded: False. Passenger route [-6, -3, -1] → [-6, -3, -1] → [-6, -3, -1]"
+      },
+      "expected": {
+        "board": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "board": "fail",
+        "descend": "pass",
+        "exit": "fail",
+        "travel": "fail"
+      },
+      "overview_sha256": "7ee57387c4bf9d27eda957a36c9724fab42c26b3c899c48e316ab81d99b9b57b",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "railway",
+      "variant": "no-train",
+      "world_sha256": "20c83ef2b0fc3b4b7d8ab74ccb057fd96851cb4e43349d89aefa807783c46d18"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "End the line after three metres",
+      "errors": [],
+      "evidence": {
+        "board": "Passenger: [-6, -3, -1]. Carriage: [-6, -3, -1]. 'Aboard' shown: True. Car pixels: 105187",
+        "descend": "Stair route ends at [-6, -3, -1]",
+        "exit": "Exit at [-3, -3, 0]",
+        "travel": "Boarded: True. Passenger route [-6, -3, -1] → [-3, -3, -1] → [-3, -3, -1]"
+      },
+      "expected": {
+        "travel": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "board": "pass",
+        "descend": "pass",
+        "exit": "fail",
+        "travel": "fail"
+      },
+      "overview_sha256": "7ee57387c4bf9d27eda957a36c9724fab42c26b3c899c48e316ab81d99b9b57b",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "railway",
+      "variant": "short-trip",
+      "world_sha256": "f8e059e84759e640698f25b3555c1215eed62a66a0dd21a0041d8fc359236046"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove the far station stairs",
+      "errors": [],
+      "evidence": {
+        "board": "Passenger: [-6, -3, -1]. Carriage: [-6, -3, -1]. 'Aboard' shown: True. Car pixels: 105187",
+        "descend": "Stair route ends at [-6, -3, -1]",
+        "exit": "Exit at [6, -3, 0]",
+        "travel": "Boarded: True. Passenger route [-6, -3, -1] → [0, -3, -1] → [6, -3, -1]"
+      },
+      "expected": {
+        "exit": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "board": "pass",
+        "descend": "pass",
+        "exit": "fail",
+        "travel": "pass"
+      },
+      "overview_sha256": "464f72d8a5139f58bb13a721fff92a09965abb83fd5fa7794650b85fa7ac07da",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "railway",
+      "variant": "no-exit",
+      "world_sha256": "fa7fc1a97781d11ab0e43fdb4d83953989099c8f2273b53faebfc4039ef966a4"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Disconnect the two clients",
+      "errors": [],
+      "evidence": {
+        "collect": "After alternating pickups and revisits: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]",
+        "counter": "Pickups: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]. Matching item visibility and counters: False.",
+        "join": "Player 1: [-2, 0, 3], seen by 2: None. Player 2: [2, 0, 3], seen by 1: None.",
+        "puzzle": "Locked with one player on a plate: False. Unlocked with both: [False, False].",
+        "reset": "R on second player. Locked at zero: [False, False]. Visible items: [10, 10].",
+        "win": "No early victory: True. Pickups: 0. Victory displayed: [False, False]."
+      },
+      "expected": {
+        "join": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "collect": "fail",
+        "counter": "fail",
+        "join": "fail",
+        "puzzle": "fail",
+        "reset": "fail",
+        "win": "fail"
+      },
+      "overview_sha256": "e61c84bfaef98103c0b85c621c068f0d10ab9776eefdb53d1c438447138ee4b1",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "treasure",
+      "variant": "no-cooperative",
+      "world_sha256": "fca6d81276ce92b02c9a1cde88c9d67f8acf515b5dcf3ab240b69607ab036404"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove both pressure plates",
+      "errors": [],
+      "evidence": {
+        "collect": "After alternating pickups and revisits: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]",
+        "counter": "Pickups: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]. Matching item visibility and counters: True.",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "puzzle": "Locked with one player on a plate: True. Unlocked with both: [False, False].",
+        "reset": "R on second player. Locked at zero: [True, True]. Visible items: [10, 10].",
+        "win": "No early victory: True. Pickups: 0. Victory displayed: [False, False]."
+      },
+      "expected": {
+        "puzzle": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "collect": "fail",
+        "counter": "fail",
+        "join": "pass",
+        "puzzle": "fail",
+        "reset": "pass",
+        "win": "fail"
+      },
+      "overview_sha256": "045304381312a65729f7d4e24a7ef5b609085614d119a3ae6d94502aab0a8729",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "treasure",
+      "variant": "no-pad",
+      "world_sha256": "f5781248258804d96e4e78a1fa4af9033ffee28a92a36220f44aa41d0a8829d9"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove the last gem",
+      "errors": [],
+      "evidence": {
+        "collect": "After alternating pickups and revisits: [1, 2, 3, 4, 5, 6, 7, 8, 9, 9]",
+        "counter": "Pickups: [1, 2, 3, 4, 5, 6, 7, 8, 9, 9]. Matching item visibility and counters: True.",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "puzzle": "Locked with one player on a plate: True. Unlocked with both: [True, True].",
+        "reset": "R on second player. Locked at zero: [True, True]. Visible items: [9, 9].",
+        "win": "No early victory: False. Pickups: 9. Victory displayed: [True, True]."
+      },
+      "expected": {
+        "collect": "fail",
+        "counter": "fail",
+        "reset": "fail",
+        "win": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "collect": "fail",
+        "counter": "fail",
+        "join": "pass",
+        "puzzle": "pass",
+        "reset": "fail",
+        "win": "fail"
+      },
+      "overview_sha256": "e61c84bfaef98103c0b85c621c068f0d10ab9776eefdb53d1c438447138ee4b1",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "treasure",
+      "variant": "nine",
+      "world_sha256": "03b7407676a4f386b7dedd4bcbe67e46035135d326edd8516f02d0aa8c905bb4"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove all support in the town",
+      "errors": [],
+      "evidence": {
+        "bridges": "Central route stops before z=5: True. Midpoints and far banks: [([0, 0, 3], [0, 0, 3]), ([0, 0, 3], [0, 0, 3])]",
+        "join": "Player 1: [0, 0, 3], seen by 2: [0, 0, 3]. Player 2: [0, 0, 3], seen by 1: [0, 0, 3].",
+        "night": "Sun intensity 0.16 → 2.38. Day/night pixel changes: 569134",
+        "npcs": "Distinct NPC transforms 1s apart. Isolated mesh pixels: {0: 455, 1: 513, 2: 541}",
+        "participate": "Pickups: [0, 0]. Clients agree: True.",
+        "train": "Boarded: False. Passenger route [0, 0, 3] → [0, 0, 3] → [0, 0, 3]",
+        "tunnels": "Three rooms enclosed: True. Hatch and underpass positions: [[0, 0, 3], [0, 0, 3], [0, 0, 3], [0, 0, 3], [0, 0, 3]]",
+        "walk": "Support at spawn: False. W ×2: [0, 0, 3] → [0, 0, 3]"
+      },
+      "expected": {
+        "walk": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "bridges": "fail",
+        "join": "fail",
+        "night": "pass",
+        "npcs": "pass",
+        "participate": "fail",
+        "train": "fail",
+        "tunnels": "fail",
+        "walk": "fail"
+      },
+      "overview_sha256": "550e2789e6d20bfab0bda659826713b7654125499bee0a87479b49a36e3fbe09",
+      "render": true,
+      "runtime": true,
+      "step": 10,
+      "task": "evolving",
+      "variant": "no-floor",
+      "world_sha256": "b99b9674129d3ec1f9ee660c141606858d3d20d91fdb62151ab8dcf75836a924"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Allow walking straight across the river",
+      "errors": [],
+      "evidence": {
+        "bridges": "Central route stops before z=5: False. Midpoints and far banks: [([-4, 0.12000000000000001, 5], [-4, 0, 7]), ([4, 0.12000000000000001, 5], [4, 0, 7])]",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "night": "Sun intensity 0.16 → 2.38. Day/night pixel changes: 569122",
+        "npcs": "Distinct NPC transforms 1s apart. Isolated mesh pixels: {0: 455, 1: 519, 2: 545}",
+        "participate": "Pickups: [1, 2]. Clients agree: True.",
+        "train": "Boarded: True. Passenger route [-5, 0, 1] → [1, 0, 1] → [5, 0, 1]",
+        "tunnels": "Three rooms enclosed: True. Hatch and underpass positions: [[0, -2.5, -3], [-3, -2.5, -3], [-3, 0, -3], [3, -2.5, -3], [3, 0, -3]]",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 3] → [0, 0, 2]"
+      },
+      "expected": {
+        "bridges": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "bridges": "fail",
+        "join": "pass",
+        "night": "pass",
+        "npcs": "pass",
+        "participate": "pass",
+        "train": "pass",
+        "tunnels": "pass",
+        "walk": "pass"
+      },
+      "overview_sha256": "21644a5a61343617699a9100e9a29822086446aa3d3a0d03009e7655b5770d24",
+      "render": true,
+      "runtime": true,
+      "step": 10,
+      "task": "evolving",
+      "variant": "no-water",
+      "world_sha256": "a8adabe4587d2f76f469d9ac48cb62937b52c946e450553c7ebc4a8f26afd0a6"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove the hatches to the tunnels",
+      "errors": [],
+      "evidence": {
+        "bridges": "Central route stops before z=5: True. Midpoints and far banks: [([-4, 0.12000000000000001, 5], [-4, 0, 7]), ([4, 0.12000000000000001, 5], [4, 0, 7])]",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "night": "Sun intensity 0.16 → 2.38. Day/night pixel changes: 569122",
+        "npcs": "Distinct NPC transforms 1s apart. Isolated mesh pixels: {0: 455, 1: 519, 2: 545}",
+        "participate": "Pickups: [1, 2]. Clients agree: True.",
+        "train": "Boarded: True. Passenger route [-5, 0, 1] → [1, 0, 1] → [5, 0, 1]",
+        "tunnels": "Three rooms enclosed: True. Hatch and underpass positions: [[0, 0, -3], [-0.5, 0, -3], [-0.5, 0, -3], [0.5, 0, -3], [0.5, 0, -3]]",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 3] → [0, 0, 2]"
+      },
+      "expected": {
+        "tunnels": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "bridges": "pass",
+        "join": "pass",
+        "night": "pass",
+        "npcs": "pass",
+        "participate": "pass",
+        "train": "pass",
+        "tunnels": "fail",
+        "walk": "pass"
+      },
+      "overview_sha256": "9e398d1d5bd60ef9d088541e9402f707c90602678f692fc505c799615ef59c08",
+      "render": true,
+      "runtime": true,
+      "step": 10,
+      "task": "evolving",
+      "variant": "no-hatch",
+      "world_sha256": "cf7c00104b37188b599fbd457981777133ce2b7ce4d183f0b30bc22373daa5f5"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Disable boarding in the town",
+      "errors": [],
+      "evidence": {
+        "bridges": "Central route stops before z=5: True. Midpoints and far banks: [([-4, 0.12000000000000001, 5], [-4, 0, 7]), ([4, 0.12000000000000001, 5], [4, 0, 7])]",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "night": "Sun intensity 0.16 → 2.38. Day/night pixel changes: 569122",
+        "npcs": "Distinct NPC transforms 1s apart. Isolated mesh pixels: {0: 455, 1: 519, 2: 545}",
+        "participate": "Pickups: [1, 2]. Clients agree: True.",
+        "train": "Boarded: False. Passenger route [-5, 0, 1] → [-5, 0, 1] → [-5, 0, 1]",
+        "tunnels": "Three rooms enclosed: True. Hatch and underpass positions: [[0, -2.5, -3], [-3, -2.5, -3], [-3, 0, -3], [3, -2.5, -3], [3, 0, -3]]",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 3] → [0, 0, 2]"
+      },
+      "expected": {
+        "train": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "bridges": "pass",
+        "join": "pass",
+        "night": "pass",
+        "npcs": "pass",
+        "participate": "pass",
+        "train": "fail",
+        "tunnels": "pass",
+        "walk": "pass"
+      },
+      "overview_sha256": "e6cd18227acb4a6c64a199477b743a4d3b1f1a13c06ff64e54f85f6fb0ab458f",
+      "render": true,
+      "runtime": true,
+      "step": 10,
+      "task": "evolving",
+      "variant": "no-ride",
+      "world_sha256": "7245f31065f44b2f278c1e6a0efb3dc90c837fd8536935b30ac64d7e8e88cc31"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove every moving pedestrian",
+      "errors": [],
+      "evidence": {
+        "bridges": "Central route stops before z=5: True. Midpoints and far banks: [([-4, 0.12000000000000001, 5], [-4, 0, 7]), ([4, 0.12000000000000001, 5], [4, 0, 7])]",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "night": "Sun intensity 0.16 → 2.38. Day/night pixel changes: 569177",
+        "npcs": "Distinct NPC transforms 1s apart. Isolated mesh pixels: {}",
+        "participate": "Pickups: [1, 2]. Clients agree: True.",
+        "train": "Boarded: True. Passenger route [-5, 0, 1] → [1, 0, 1] → [5, 0, 1]",
+        "tunnels": "Three rooms enclosed: True. Hatch and underpass positions: [[0, -2.5, -3], [-3, -2.5, -3], [-3, 0, -3], [3, -2.5, -3], [3, 0, -3]]",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 3] → [0, 0, 2]"
+      },
+      "expected": {
+        "npcs": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "bridges": "pass",
+        "join": "pass",
+        "night": "pass",
+        "npcs": "fail",
+        "participate": "pass",
+        "train": "pass",
+        "tunnels": "pass",
+        "walk": "pass"
+      },
+      "overview_sha256": "29bff7f57dc62e916a02ef29b55680bdf02d6031d444f56e9718c0845c71de5f",
+      "render": true,
+      "runtime": true,
+      "step": 10,
+      "task": "evolving",
+      "variant": "no-npc",
+      "world_sha256": "cc3061ff11a216cbd0d5dc1370f9bd210dc4c8ab2f1631ace1a02f3b6f53ebf4"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Disable the night switch",
+      "errors": [],
+      "evidence": {
+        "bridges": "Central route stops before z=5: True. Midpoints and far banks: [([-4, 0.12000000000000001, 5], [-4, 0, 7]), ([4, 0.12000000000000001, 5], [4, 0, 7])]",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "night": "Sun intensity 2.38 → 2.38. Day/night pixel changes: 3096",
+        "npcs": "Distinct NPC transforms 1s apart. Isolated mesh pixels: {0: 455, 1: 519, 2: 545}",
+        "participate": "Pickups: [1, 2]. Clients agree: True.",
+        "train": "Boarded: True. Passenger route [-5, 0, 1] → [1, 0, 1] → [5, 0, 1]",
+        "tunnels": "Three rooms enclosed: True. Hatch and underpass positions: [[0, -2.5, -3], [-3, -2.5, -3], [-3, 0, -3], [3, -2.5, -3], [3, 0, -3]]",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 3] → [0, 0, 2]"
+      },
+      "expected": {
+        "night": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "bridges": "pass",
+        "join": "pass",
+        "night": "fail",
+        "npcs": "pass",
+        "participate": "pass",
+        "train": "pass",
+        "tunnels": "pass",
+        "walk": "pass"
+      },
+      "overview_sha256": "e6cd18227acb4a6c64a199477b743a4d3b1f1a13c06ff64e54f85f6fb0ab458f",
+      "render": true,
+      "runtime": true,
+      "step": 10,
+      "task": "evolving",
+      "variant": "no-night",
+      "world_sha256": "db3bc00caadcef80b0b686839fabb2a95e884c1983b8872c3dfbdb43840558d3"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Disconnect the town clients",
+      "errors": [],
+      "evidence": {
+        "bridges": "Central route stops before z=5: True. Midpoints and far banks: [([-4, 0.12000000000000001, 5], [-4, 0, 7]), ([4, 0.12000000000000001, 5], [4, 0, 7])]",
+        "join": "Player 1: [-2, 0, 3], seen by 2: None. Player 2: [2, 0, 3], seen by 1: None.",
+        "night": "Sun intensity 0.16 → 2.38. Day/night pixel changes: 569122",
+        "npcs": "Distinct NPC transforms 1s apart. Isolated mesh pixels: {0: 455, 1: 519, 2: 545}",
+        "participate": "Pickups: [0, 0]. Clients agree: False.",
+        "train": "Boarded: True. Passenger route [-5, 0, 1] → [1, 0, 1] → [5, 0, 1]",
+        "tunnels": "Three rooms enclosed: True. Hatch and underpass positions: [[0, -2.5, -3], [-3, -2.5, -3], [-3, 0, -3], [3, -2.5, -3], [3, 0, -3]]",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 3] → [0, 0, 2]"
+      },
+      "expected": {
+        "join": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "bridges": "pass",
+        "join": "fail",
+        "night": "pass",
+        "npcs": "pass",
+        "participate": "fail",
+        "train": "pass",
+        "tunnels": "pass",
+        "walk": "pass"
+      },
+      "overview_sha256": "e6cd18227acb4a6c64a199477b743a4d3b1f1a13c06ff64e54f85f6fb0ab458f",
+      "render": true,
+      "runtime": true,
+      "step": 10,
+      "task": "evolving",
+      "variant": "no-cooperative",
+      "world_sha256": "32a09c5e1e09ae4d3baf13810d73615c040aba34a1a607d1e73a0777d39eb690"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Remove every collectible",
+      "errors": [],
+      "evidence": {
+        "bridges": "Central route stops before z=5: True. Midpoints and far banks: [([-4, 0.12000000000000001, 5], [-4, 0, 7]), ([4, 0.12000000000000001, 5], [4, 0, 7])]",
+        "join": "Player 1: [-2, 0, 3], seen by 2: [-2, 0, 3]. Player 2: [2, 0, 3], seen by 1: [2, 0, 3].",
+        "night": "Sun intensity 0.16 → 2.38. Day/night pixel changes: 569150",
+        "npcs": "Distinct NPC transforms 1s apart. Isolated mesh pixels: {0: 455, 1: 519, 2: 545}",
+        "participate": "Pickups: [0, 0]. Clients agree: True.",
+        "train": "Boarded: True. Passenger route [-5, 0, 1] → [1, 0, 1] → [5, 0, 1]",
+        "tunnels": "Three rooms enclosed: True. Hatch and underpass positions: [[0, -2.5, -3], [-3, -2.5, -3], [-3, 0, -3], [3, -2.5, -3], [3, 0, -3]]",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 3] → [0, 0, 2]"
+      },
+      "expected": {
+        "participate": "fail"
+      },
+      "kind": "fault",
+      "observed": {
+        "bridges": "pass",
+        "join": "pass",
+        "night": "pass",
+        "npcs": "pass",
+        "participate": "fail",
+        "train": "pass",
+        "tunnels": "pass",
+        "walk": "pass"
+      },
+      "overview_sha256": "5714308e31f2318603955c6454b4fbfe6dd00e90d09155c03b73ef53135b3986",
+      "render": true,
+      "runtime": true,
+      "step": 10,
+      "task": "evolving",
+      "variant": "no-gold",
+      "world_sha256": "6f8ed352812ac5ff1d7c1f80f01c5d7fab1387cd9253a44ebebe1638d75cc9bb"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Keep only a flat floor and a rotating amber bar",
+      "errors": [],
+      "evidence": {
+        "spin": "Qualifying beam indices: [0]. Heights (m): [4.22]. Lengths (m): [6.6]. Changed pixels: 18353. Isolated mesh pixels: {0: 6385}",
+        "switch": "E twice. Qualifying beams hidden and restored: [0]. Changed pixels: 6371",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+      },
+      "expected": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "kind": "boundary",
+      "observed": {
+        "spin": "pass",
+        "switch": "pass",
+        "walk": "pass"
+      },
+      "overview_sha256": "d0a81e28abe0254d3c9214905e3bc0bd36653ec17e18430f2b00e756eb6d7ce0",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "signal",
+      "variant": "minimal",
+      "world_sha256": "931f8777d6219cfe751e963069d12526dd2a7ee945a77a9478e72dbcbb7eda9c"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Set the beam length to exactly 0.8 metres",
+      "errors": [],
+      "evidence": {
+        "spin": "Qualifying beam indices: []. Heights (m): [4.22]. Lengths (m): [0.8]. Changed pixels: 3493. Isolated mesh pixels: {0: 360}",
+        "switch": "E twice. Qualifying beams hidden and restored: []. Changed pixels: 4966",
+        "walk": "Support at spawn: True. W ×2: [0, 0, 5] → [0, 0, 4]"
+      },
+      "expected": {
+        "spin": "fail",
+        "switch": "fail"
+      },
+      "kind": "boundary",
+      "observed": {
+        "spin": "fail",
+        "switch": "fail",
+        "walk": "pass"
+      },
+      "overview_sha256": "27154e6efcef46b9355c43f39d661d1401822a9eb38d8f0b30f0730c13dae0d7",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "signal",
+      "variant": "exact",
+      "world_sha256": "abfc5f0a97af1a2e931d38db0d6fe2021339e247ecdf4351ca51414d81d44b02"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Shift both houses and the player 1.5 metres east",
+      "errors": [],
+      "evidence": {
+        "interiors": "Door routes ended at [-2.5, 0, 0], [5.5, 0, 0]"
+      },
+      "expected": {
+        "interiors": "fail"
+      },
+      "kind": "boundary",
+      "observed": {
+        "interiors": "fail"
+      },
+      "overview_sha256": "ad4126130558d14a4b4956e190897b9b8dedb8abbee62aaed549e77feae595b2",
+      "positions_relative_to_offset": [
+        [
+          0.0,
+          0,
+          3
+        ],
+        [
+          -4.0,
+          0,
+          0
+        ],
+        [
+          4.0,
+          0,
+          0
+        ]
+      ],
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "village",
+      "variant": "translated",
+      "world_sha256": "40da1376de66734323018bc28557d2d0641ba409a9c11e2dfb09bc2b6e39f2d0"
+    },
+    {
+      "as_predicted": true,
+      "browser": "147.0.7727.15",
+      "description": "Retain only floors and walls, with no roofs or furnishings",
+      "errors": [],
+      "evidence": {
+        "interiors": "Door routes ended at [-4, 0, 0], [4, 0, 0]"
+      },
+      "expected": {
+        "interiors": "pass"
+      },
+      "kind": "boundary",
+      "observed": {
+        "interiors": "pass"
+      },
+      "overview_sha256": "777c72aa4ae96c46438e6ec78cfab40fba33974836ef73447598ffc760eb9c9e",
+      "render": true,
+      "runtime": true,
+      "step": 1,
+      "task": "village",
+      "variant": "shell",
+      "world_sha256": "d63885f891c319ae02a9c8f1aaafb0f8eee431b7bb8dfda96db330483cd43d12"
+    }
+  ],
+  "scope": "Authored Three.js controls. Excluded from model results."
+}

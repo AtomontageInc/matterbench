@@ -1,0 +1,15 @@
+root ::= "[" ws cmd ("," ws cmd){0,11} ws "]"
+cmd ::= "[" (positional | slab | solid | light | rail | feature | sky | remove) "]"
+positional ::= ("\"spawn\"" | "\"lamp\"" | "\"npc\"" | "\"pad\"" | "\"gold\"" | "\"hatch\"") xyz
+slab ::= ("\"floor\"" | "\"water\"") xyz "," dim "," dim "," color
+solid ::= ("\"box\"" | "\"wall\"" | "\"roof\"" | "\"post\"" | "\"rock\"" | "\"glass\"" | "\"train\"") xyz "," dim "," dim "," dim "," color
+light ::= "\"beam\"" xyz "," dim
+rail ::= "\"rail\"" xyz "," num
+feature ::= "\"enable\"," ("\"toggle\"" | "\"night\"" | "\"cooperative\"")
+sky ::= "\"palette\"," ("\"day\"" | "\"tropical\"" | "\"dusk\"")
+remove ::= "\"remove\"," ("0" | [1-9] [0-9]?)
+xyz ::= "," num "," num "," num
+color ::= "\"red\"" | "\"amber\"" | "\"pine\"" | "\"moss\"" | "\"blue\"" | "\"teal\"" | "\"sand\"" | "\"ivory\"" | "\"slate\"" | "\"timber\"" | "\"black\""
+num ::= "-"? ("0" | [1-9] [0-9]?) ("." [0-9]{1,2})?
+dim ::= [1-9] [0-9]? ("." [0-9]{1,2})? | "0." [1-9] [0-9]?
+ws ::= [ \t\n]{0,2}

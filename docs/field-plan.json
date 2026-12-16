@@ -1,0 +1,72 @@
+[
+  {
+    "plan": "exp-3e9af76174be",
+    "trials": 15,
+    "command": "matterbench compare --task village --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 731 --track controlled --variant field-v1 --max-time 600.0"
+  },
+  {
+    "plan": "exp-b2e5e2fb87bb",
+    "trials": 3,
+    "command": "matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 753 --track controlled --variant field-v1 --max-time 5400.0"
+  },
+  {
+    "plan": "exp-742acf3bbbbb",
+    "trials": 15,
+    "command": "matterbench compare --task lighthouse --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 731 --track controlled --variant field-v1 --max-time 600.0"
+  },
+  {
+    "plan": "exp-a12d05c211e1",
+    "trials": 15,
+    "command": "matterbench compare --task signal --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 716 --track controlled --variant field-v1 --max-time 600.0"
+  },
+  {
+    "plan": "exp-57ec8f723972",
+    "trials": 3,
+    "command": "matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 755 --track controlled --variant field-v1 --max-time 5400.0"
+  },
+  {
+    "plan": "exp-f70bee3b63bc",
+    "trials": 15,
+    "command": "matterbench compare --task railway --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 731 --track controlled --variant field-v1 --max-time 600.0"
+  },
+  {
+    "plan": "exp-3db8c426d2ec",
+    "trials": 3,
+    "command": "matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 754 --track controlled --variant field-v1 --max-time 5400.0"
+  },
+  {
+    "plan": "exp-be2f9fa20636",
+    "trials": 15,
+    "command": "matterbench compare --task signal --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow edits --trials 5 --seed 711 --track controlled --variant field-v1 --max-time 600.0 --documentation no-example"
+  },
+  {
+    "plan": "exp-18889d56c9e3",
+    "trials": 3,
+    "command": "matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 752 --track controlled --variant field-v1 --max-time 5400.0"
+  },
+  {
+    "plan": "exp-5c17f34668e3",
+    "trials": 15,
+    "command": "matterbench compare --task treasure --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 731 --track controlled --variant field-v1 --max-time 600.0"
+  },
+  {
+    "plan": "exp-79f00ac596de",
+    "trials": 15,
+    "command": "matterbench compare --task signal --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow edits --trials 5 --seed 716 --track controlled --variant field-v1 --max-time 600.0 --documentation no-example"
+  },
+  {
+    "plan": "exp-ed7201bd2fb2",
+    "trials": 15,
+    "command": "matterbench compare --task signal --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 711 --track controlled --variant field-v1 --max-time 600.0"
+  },
+  {
+    "plan": "exp-465d85c3fe82",
+    "trials": 3,
+    "command": "matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 751 --track controlled --variant field-v1 --max-time 5400.0"
+  },
+  {
+    "plan": "exp-e8f1aafa93a5",
+    "trials": 10,
+    "command": "matterbench compare --task signal --environment virtualmatter,threejs --model qwen3-4b --workflow direct --trials 5 --seed 771 --track practical --variant field-v1 --max-time 600.0 --vm-source-only"
+  }
+]

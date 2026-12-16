@@ -1,0 +1,37 @@
+{
+  "axes": {
+    "environment": "threejs",
+    "workflow": "assembly",
+    "track": "controlled",
+    "find": "Use metres. X and Z specify the footprint center.",
+    "replacement": "Use metres. X and Z specify the footprint center. In a position (x, y, z), the second number y is vertical height. The third number z is horizontal depth. For level walking, the player’s feet and the tops of supporting surfaces share the same y."
+  },
+  "no-example": {
+    "environment": "threejs",
+    "workflow": "edits",
+    "track": "controlled",
+    "find": ", for example [[\"wall\",7,0,4,3,2,0.2,\"ivory\"],[\"lamp\",7,2,4]].",
+    "replacement": "."
+  },
+  "limits": {
+    "environment": "threejs",
+    "workflow": "edits",
+    "track": "controlled",
+    "find": "Leave at least one geometric part.",
+    "replacement": "Leave at least one geometric part. At most eight beams are allowed in the entire scene, including parts from earlier turns. A ninth beam rejects the whole batch."
+  },
+  "lifecycle": {
+    "environment": "virtualmatter",
+    "workflow": "direct",
+    "track": "practical",
+    "find": "Return a table self with self:Start() and self:Update(dt).",
+    "replacement": "Begin with local self = {}. Define function self:Start() ... end and function self:Update(dt) ... end. Finish with return self. The engine calls both methods. Do not define a main function, run an update loop or call the methods yourself. Check the flags self.onServer and self.onClient. Do not define either as a function. Fill the callbacks with actual scene operations. Comments and print statements create no geometry."
+  },
+  "core": {
+    "environment": "threejs",
+    "workflow": "direct",
+    "track": "practical",
+    "find": "Use import * as THREE from './three.module.js' with the installed version.",
+    "replacement": "Your only import is import * as THREE from './three.module.js'. This file provides the core Three.js exports. OrbitControls, other add-ons and package imports are unavailable. Use the browser's built-in keyboard events and adjust camera transforms directly. The browser provides BroadcastChannel as a global."
+  }
+}

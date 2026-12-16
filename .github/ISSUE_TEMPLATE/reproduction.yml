@@ -1,0 +1,52 @@
+name: Reproduction report
+description: Report a matching result, discrepancy or blocked attempt.
+title: "[Reproduction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Include failures and missing observations. Use your own execution resources.
+        Share reviewed, non-sensitive text only. Keep keys, logs and raw archives private.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What did you repeat?
+      options:
+        - Re-evaluation of existing artifacts
+        - New generation with a fixed design
+        - Independent grader or human inspection
+        - Setup or smoke control
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: Study and revision
+      description: Include public trial or archive IDs, SHA-256, Git commit and the claim under test.
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: Environment and commands
+      description: Give OS, architecture, tool versions, steps, seed, limits and deviations. Remove local paths and identifying details.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed
+      description: Give totals, per-check agreement, missing data and the first disagreement, if any. Describe any manual intervention.
+    validations:
+      required: true
+  - type: textarea
+    id: sharing
+    attributes:
+      label: Evidence available for review
+      description: State the submission ZIP hash or a public evidence reference. Do not attach raw runs.
+  - type: checkboxes
+    attributes:
+      label: Publication review
+      options:
+        - label: I checked this report for private data and have permission to share it.
+          required: true

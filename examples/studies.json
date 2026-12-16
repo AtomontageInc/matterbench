@@ -1,0 +1,65 @@
+[
+  {
+    "run": "exp-08f58e769998-001-t0001",
+    "axis": "Ten-turn editing",
+    "title": "Did the requested change add a working feature?",
+    "finding": "Three model-built towns produced 30 snapshots. Of 21 newly requested automated checks after the first turn, 15 failed on both versions, four passed on both and two were inconclusive. None changed from fail to pass on the requested turn.",
+    "limit": "Those four passes were NPC motion in all three towns and lighting in one. The kit supplies both mechanics. The turns within each project are dependent.",
+    "link": "Inspect the ten versions",
+    "view": "history"
+  },
+  {
+    "run": "exp-52b1f209e5de-001-t0006",
+    "axis": "Technical documentation",
+    "title": "What happened when the example was removed?",
+    "finding": "On each of three seeds, the 0.5B model copied the guide’s wall and lamp. Without the example, none copied it. One output passed rotation and switching. None passed walking.",
+    "limit": "Removing the example shortened the prompt by 31 tokens. The baseline repeats the original three seeds.",
+    "link": "Compare the two guides",
+    "view": "task"
+  },
+  {
+    "run": "exp-0371efbf03a4-001-t0006",
+    "axis": "Two model sizes",
+    "title": "Did either model finish Signal Rock?",
+    "finding": "Neither did. The 1.5B model rendered three of three scenes. The 0.5B model rendered two. One larger-model output passed both light checks. The player still could not walk.",
+    "limit": "The original length cutoff excluded a shorter working light from the smaller model. Dropping that rule changes two checks in one trial and leaves full success unchanged. With three seeds and uneven execution order, these results cannot rank the models.",
+    "link": "Compare seed 301",
+    "view": "task"
+  },
+  {
+    "run": "exp-9e403da8046d-001-t0002",
+    "axis": "Three generation workflows",
+    "title": "Would a render-only test have been enough?",
+    "finding": "The grammar-constrained workflow rendered three worlds. They failed every functional check. Direct generation produced three build errors. One diagnostic revision led to a build error and two timeouts.",
+    "limit": "These nine trials use a single small local model. The grammar changes which worlds the agent can express.",
+    "link": "Inspect a rendered failure",
+    "view": "task"
+  },
+  {
+    "run": "exp-6fe88aefa036-001-t0001",
+    "axis": "Lua and JavaScript source",
+    "title": "What did a successful parse miss?",
+    "finding": "Two Lua files and all three JavaScript files parsed. One Lua file printed messages in place of behavior. The other invoked an endless loop. The JavaScript programs all encountered runtime errors.",
+    "limit": "Only the JavaScript files entered a runtime. The Virtual Matter source was never uploaded or executed.",
+    "link": "Compare both files at seed 402",
+    "view": "task"
+  },
+  {
+    "run": "exp-566dde7edbc3-001-t0003",
+    "axis": "Lua callback instructions",
+    "title": "Did spelling out the lifecycle help?",
+    "finding": "Two files parsed with the more explicit guide, compared with one using the original. Neither new file that parsed attempted a voxel edit. The example shown has no executable statements inside either callback.",
+    "limit": "These are three pairs of files. The revised guide ran first in all pairs. Syntax and short source text are poor proxies for working behavior.",
+    "link": "Inspect the empty callbacks",
+    "view": "task"
+  },
+  {
+    "run": "exp-2caecb3b10a1-001-t0002",
+    "axis": "Three.js import instructions",
+    "title": "Could a warning prevent the import error?",
+    "finding": "All six modules asked for OrbitControls on the core namespace. Three did so despite an explicit warning. Each browser attempt stopped at that constructor.",
+    "limit": "The subsequent library test replays these same files plus three from the first source pilot. It changes library exposure after generation.",
+    "link": "Read both modules for seed 411",
+    "view": "task"
+  }
+]

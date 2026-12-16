@@ -1,0 +1,48 @@
+{
+  "command": "matterbench compare --task farm --environment virtualmatter,threejs --model qwen3-4b-long --workflow direct --trials 5 --seed 811 --track practical --variant farm-source-v1 --max-time 2100.0 --vm-source-only",
+  "plan": "exp-fb976afc4cf7",
+  "trials": 10,
+  "task_sha256": "932d7546d112d12a5c14a0cd9d4c413de018b2bfd438b7e828b15b0b372f98f6",
+  "order": [
+    [
+      "virtualmatter",
+      814
+    ],
+    [
+      "threejs",
+      811
+    ],
+    [
+      "threejs",
+      814
+    ],
+    [
+      "virtualmatter",
+      815
+    ],
+    [
+      "threejs",
+      813
+    ],
+    [
+      "threejs",
+      815
+    ],
+    [
+      "virtualmatter",
+      811
+    ],
+    [
+      "threejs",
+      812
+    ],
+    [
+      "virtualmatter",
+      813
+    ],
+    [
+      "virtualmatter",
+      812
+    ]
+  ]
+}

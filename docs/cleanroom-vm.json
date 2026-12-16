@@ -1,0 +1,192 @@
+[
+  {
+    "version": "0.6.8",
+    "node": "v22.22.3",
+    "npm": "11.19.0",
+    "package_integrity_checked": true,
+    "fresh_home": true,
+    "help_checked": {
+      "make": [
+        "--json",
+        "--region",
+        "--track"
+      ],
+      "push": [
+        "--json"
+      ],
+      "run-lua": [
+        "--code",
+        "--target"
+      ],
+      "errors": [],
+      "atomo": [],
+      "screenshot": [
+        "--at",
+        "--rot",
+        "--out"
+      ],
+      "status": [
+        "--json"
+      ],
+      "publish": [],
+      "mcp": []
+    },
+    "mcp": {
+      "server": {
+        "name": "virtualmatter",
+        "version": "0.6.8"
+      },
+      "advertised": [
+        "upload_agent_logs",
+        "get_embed",
+        "get_build_status",
+        "list_projects",
+        "create_project",
+        "select_project",
+        "list_files",
+        "read_file",
+        "write_file",
+        "patch_file",
+        "push_local_files",
+        "fetch_files",
+        "get_engine_logs",
+        "play_server_status",
+        "publish_play_servers",
+        "run_lua",
+        "get_engine_errors",
+        "capture_screenshot",
+        "open_native_client",
+        "world_info"
+      ]
+    },
+    "authenticated": false,
+    "invoked_mcp_tools": 0,
+    "remote_editor": false,
+    "adapter_simulation": {
+      "transport": "Synthetic Fetch responses in the CLI process. Network sockets disabled.",
+      "engine": false,
+      "published": false,
+      "real_credential": false,
+      "commands": 20,
+      "make_calls": 1,
+      "uploads": 1,
+      "readbacks": 1,
+      "capture_poses": [
+        "0,12,17,0,-32,0",
+        "0,1.6,6,0,4,0",
+        "4,4,5,38,0,0"
+      ],
+      "checked": [
+        "fresh mirror",
+        "version response",
+        "exact Lua bytes",
+        "reload before attachment",
+        "unchanged push",
+        "three camera parameters",
+        "engine errors",
+        "Lua error",
+        "unknown outcome stopped"
+      ]
+    }
+  },
+  {
+    "version": "0.10.0",
+    "node": "v22.22.3",
+    "npm": "11.19.0",
+    "package_integrity_checked": true,
+    "fresh_home": true,
+    "help_checked": {
+      "make": [
+        "--json",
+        "--region",
+        "--track"
+      ],
+      "push": [
+        "--json"
+      ],
+      "run-lua": [
+        "--code",
+        "--target"
+      ],
+      "errors": [],
+      "atomo": [],
+      "screenshot": [
+        "--at",
+        "--rot",
+        "--out"
+      ],
+      "status": [
+        "--json"
+      ],
+      "publish": [],
+      "mcp": []
+    },
+    "mcp": {
+      "server": {
+        "name": "virtualmatter",
+        "version": "0.10.0"
+      },
+      "advertised": [
+        "upload_agent_logs",
+        "get_embed",
+        "get_build_status",
+        "admin_list_worlds",
+        "admin_get",
+        "list_projects",
+        "create_project",
+        "select_project",
+        "list_files",
+        "read_file",
+        "write_file",
+        "patch_file",
+        "push_local_files",
+        "fetch_files",
+        "get_engine_logs",
+        "restart_server",
+        "stop_server",
+        "start_server",
+        "server_status",
+        "play_server_status",
+        "publish_play_servers",
+        "run_lua",
+        "get_engine_errors",
+        "capture_screenshot",
+        "open_native_client",
+        "voxelize_model",
+        "get_voxelize_job",
+        "list_assets",
+        "place_asset",
+        "world_info"
+      ]
+    },
+    "authenticated": false,
+    "invoked_mcp_tools": 0,
+    "remote_editor": false,
+    "adapter_simulation": {
+      "transport": "Synthetic Fetch responses in the CLI process. Network sockets disabled.",
+      "engine": false,
+      "published": false,
+      "real_credential": false,
+      "commands": 20,
+      "make_calls": 1,
+      "uploads": 1,
+      "readbacks": 1,
+      "capture_poses": [
+        "0,12,17,0,-32,0",
+        "0,1.6,6,0,4,0",
+        "4,4,5,38,0,0"
+      ],
+      "checked": [
+        "fresh mirror",
+        "version response",
+        "exact Lua bytes",
+        "reload before attachment",
+        "unchanged push",
+        "three camera parameters",
+        "engine errors",
+        "Lua error",
+        "unknown outcome stopped"
+      ]
+    }
+  }
+]

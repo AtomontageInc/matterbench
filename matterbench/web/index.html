@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101416">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Play interactive 3D worlds made by language models. Inspect the prompts, failed attempts, source files and behavioral checks behind MatterBench by Atomontage.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>MatterBench · Interactive 3D world benchmarks</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="records.js"></script>
+  <script defer src="descent.js"></script>
+  <script defer src="study.js"></script>
+  <script defer src="axes.js"></script>
+  <script defer src="look.js"></script>
+  <script defer src="family.js"></script>
+  <script defer src="floor.js"></script>
+  <script defer src="briefs.js"></script>
+  <script defer src="walking.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a href="#content" class="skip">Skip navigation</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#home"><img src="mark.svg" width="38" height="38" alt=""><span class="brand-name">MatterBench</span></a>
+  <nav aria-label="Primary">
+    <a class="overview-link" href="#home">Overview</a><a href="#field" id="study-nav" hidden>Study</a><a href="#tasks">Tasks</a><a href="#explore">Trials</a><a href="#history">Timeline</a><a href="#method">Method</a><a href="#reproduce">Reproduce</a>
+  </nav>
+  <a class="repo btn thin" id="repo" href="repository.zip" download>Source</a>
+</div></header>
+<main id="content" class="wrap" tabindex="-1">
+<noscript><article class="paper"><h1>MatterBench</h1><p>Explore evidence from interactive 3D creation trials. Enable JavaScript for the gallery and the Three.js player.</p><a href="catalog.json">Download trial records</a></article></noscript>
+</main>
+<dialog id="play" aria-labelledby="playing"><div class="dialogbar"><strong id="playing"></strong><a id="open" target="_blank" rel="noopener">Open tab</a><button type="button" class="thin btn" id="close">Close</button></div><div id="frame"></div></dialog>
+<footer class="wrap"><div class="foot"><a class="brand" href="#home"><img src="mark.svg" width="30" height="30" alt=""><span class="brand-name"></span></a><span id="sponsor"></span><a href="catalog.json" download>Download catalog</a><a href="#method">Limitations</a></div></footer>
+</body></html>

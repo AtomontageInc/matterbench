@@ -1,0 +1,79 @@
+:root {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #f0f3f4;
+  background: #101416;
+  font: 16px/1.5 system-ui;
+}
+main {
+  max-width: 1080px;
+  padding: 5%;
+  margin: auto;
+}
+b,
+a {
+  color: #74ddc1;
+}
+h1 {
+  font-size: clamp(22px, 4vw, 36px);
+  line-height: 1.13;
+  overflow-wrap: anywhere;
+}
+h2,
+h3 {
+  line-height: 1.16;
+}
+div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(345px, 100%), 1fr));
+  gap: 18px;
+}
+.card {
+  background: #191f22;
+  border: 1px solid #30393e;
+  border-radius: 12px;
+  padding: 15px;
+  text-decoration: none;
+  color: inherit;
+}
+.card:hover {
+  border-color: #74ddc1;
+}
+img {
+  border-radius: 8px;
+  max-width: 100%;
+}
+li {
+  margin: 10px 0;
+}
+small {
+  display: block;
+  color: #aab8bf;
+  overflow-wrap: anywhere;
+}
+pre {
+  padding: 18px;
+  border-radius: 12px;
+  white-space: pre-wrap;
+  background: #102633;
+  color: #e5fff9;
+  overflow-wrap: anywhere;
+}
+h2,
+.fail {
+  color: #ffa08e;
+}
+.pass,
+.success {
+  color: #74ddc1;
+}
+.review,
+.needs_review,
+.blocked {
+  color: #ffc477;
+}

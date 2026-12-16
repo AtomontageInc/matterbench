@@ -1,0 +1,26 @@
+name: Runner or website bug
+description: Report a problem with the runner, player or public results.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For security-sensitive material use the private reporting instructions in SECURITY.md.
+        Use the reproduction form for differences between experimental results.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Smallest safe reproducer
+      description: Include a public URL or revision, environment, exact inputs and a redacted error message.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact on published evidence or accessibility

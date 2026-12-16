@@ -1,0 +1,34 @@
+[
+  {
+    "package": "virtualmatter",
+    "version": "0.6.8",
+    "node": ">=20",
+    "url": "https://registry.npmjs.org/virtualmatter/-/virtualmatter-0.6.8.tgz",
+    "sha512_base64": "PFC5BkEK0ixgJa6l3p7NgOhAx9adEaZyxzB0lKerd7Jl+PWoTcoTzW2wJ9ShMd10P2+OgEA7ErfjUaNZRs+yjA==",
+    "static_checks": {
+      "package": true,
+      "named_cli_commands": true,
+      "config_overrides": true,
+      "mirror_identity": true,
+      "error_envelope": true,
+      "after_reload": true,
+      "screenshot_flags": true
+    }
+  },
+  {
+    "package": "virtualmatter",
+    "version": "0.10.0",
+    "node": ">=20",
+    "url": "https://registry.npmjs.org/virtualmatter/-/virtualmatter-0.10.0.tgz",
+    "sha512_base64": "10JMIOetsydCeGanmJk9Dxarl6s37CyLq77e4wCSHSWD9vZmGyBpN7jaM/x/VErqK9DylJN6Zs7FOFXVsQ5jWg==",
+    "static_checks": {
+      "package": true,
+      "named_cli_commands": true,
+      "config_overrides": true,
+      "mirror_identity": true,
+      "error_envelope": true,
+      "after_reload": true,
+      "screenshot_flags": true
+    }
+  }
+]

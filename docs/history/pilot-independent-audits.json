@@ -1,0 +1,1528 @@
+[
+  {
+    "differences": 0,
+    "experiment": "exp-0371efbf03a4-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "b5b6d70e414697524ee0dbdc0e0e37c5bd1f344feb29cba3cc56cc698715ddfe",
+    "skipped": [],
+    "snapshots": [
+      {
+        "beacon": {
+          "heights_m": [
+            5
+          ],
+          "isolated_pixels": {
+            "0": 59
+          },
+          "lengths_m": [
+            0.5
+          ],
+          "qualified": [],
+          "sweep_pixels": 6026,
+          "switch_pixels": 98,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": true,
+            "switch": true
+          }
+        },
+        "changes": {},
+        "run": "exp-0371efbf03a4-001-t0001",
+        "source_sha256": "bae5871f9ac5b83ad9302807765c57a5c4334139b80bdc5b29dee3bd47b4c3b8",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-0371efbf03a4-001-t0002",
+        "source_sha256": "d97d32fd20fa00952670b7912918dae9e4043b613fa8b12418c74bbf9af7404b",
+        "status": "build_error",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            5
+          ],
+          "isolated_pixels": {
+            "0": 23
+          },
+          "lengths_m": [
+            0.55
+          ],
+          "qualified": [],
+          "sweep_pixels": 6726,
+          "switch_pixels": 78,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-0371efbf03a4-001-t0003",
+        "source_sha256": "3268214fd66c03b634feff1c7d00fc8e1abefed8eb4cbc8a7d9f40778dd3dbad",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            2
+          ],
+          "isolated_pixels": {},
+          "lengths_m": [
+            0.5
+          ],
+          "qualified": [],
+          "sweep_pixels": 6132,
+          "switch_pixels": 292,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-0371efbf03a4-001-t0004",
+        "source_sha256": "a04a052d8b53e81e91ca8027f3696b12ee807a81972359e002ff0e23bea20871",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            2
+          ],
+          "isolated_pixels": {},
+          "lengths_m": [
+            0.5
+          ],
+          "qualified": [],
+          "sweep_pixels": 6132,
+          "switch_pixels": 292,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-0371efbf03a4-001-t0005",
+        "source_sha256": "a04a052d8b53e81e91ca8027f3696b12ee807a81972359e002ff0e23bea20871",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            4
+          ],
+          "isolated_pixels": {
+            "0": 4899
+          },
+          "lengths_m": [
+            50
+          ],
+          "qualified": [
+            0
+          ],
+          "sweep_pixels": 17073,
+          "switch_pixels": 4257,
+          "toggled": [
+            0
+          ],
+          "without_length_floor": {
+            "spin": true,
+            "switch": true
+          }
+        },
+        "changes": {},
+        "run": "exp-0371efbf03a4-001-t0006",
+        "source_sha256": "7f4485231e78c5963ab58fd096c73f78ea1c6d13b93696638ff0e848685b5a0d",
+        "status": "functional_failure",
+        "turn": 1
+      }
+    ]
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-08f58e769998-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "8e903b3247f0afd318a2f56819991a5952772c3240fc4a47c5ec56a16a948d39",
+    "skipped": [],
+    "snapshots": [
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "9747ab67b3d59418f1c6e49c615ea75fcd9daa25628f9fe647937b5c82ed8d8a",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "42e5e77960c07be396dab1a3ee01f1a3b88dd42639a0a0f86878eedbc08e8a11",
+        "status": "functional_failure",
+        "turn": 2
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "f7e63ec850d10c8ff137340d5f8232ee3ed4864dd34c4818ef786f25202532e5",
+        "status": "functional_failure",
+        "turn": 3
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "18dd0ded0ec0f1f994c4b762c983dd11c3c5c04274c581c41a8c4fca0c46f192",
+        "status": "functional_failure",
+        "turn": 4
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "d8707e63e5c1bc6f603163a5d010542f6548602bd60dd0cbfee4e405ee15d286",
+        "status": "functional_failure",
+        "turn": 5
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "f5720e9d818ebd6a8b507b57a32cc00b19f5828ff941872f5697dca5b3a2cd7b",
+        "status": "functional_failure",
+        "turn": 6
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "508563dd7518ea8fd6c34314bcd56bfdc370fc75adc39a9071f937bdc5e300bb",
+        "status": "functional_failure",
+        "turn": 7
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "3e0e71fb045b0bd0a0d95ea96d00f9807df438848764db2099fac8c0c9f24a51",
+        "status": "functional_failure",
+        "turn": 8
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "6faabe4631f5f3dc8f311c113fd5caf0863880295a890fe922553baa302ec60e",
+        "status": "functional_failure",
+        "turn": 9
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0001",
+        "source_sha256": "8a07448f07b5ceb43a1250fe6496770ca1b31ad68ef9ed878d1df807d0527d4a",
+        "status": "functional_failure",
+        "turn": 10
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "cb12e14ddd9c7f1e84c0caede9e082ec9f76d7f4784bc06a11505cabc53dcc65",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "6fa3faf7a80c592103223e555054323a47bea32c31ae929a6caee5eec55bfdf3",
+        "status": "functional_failure",
+        "turn": 2
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "b9b284391a77c65c8b488d2bc0ed1359abe7acbb3a5575edaf16c2187dfb872f",
+        "status": "functional_failure",
+        "turn": 3
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "50fa380768da989ea738571521b5acab4927465cdab965d3d748db69ee3fec18",
+        "status": "functional_failure",
+        "turn": 4
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "f4b8937c27e1c176c67f7ff09122daf667aa2bf5481e8b0d0c77d5c3cf9a24a8",
+        "status": "functional_failure",
+        "turn": 5
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "49c40ace4f7ac022c49f4886416e643733e29aa209aea759106f33743cf38cf7",
+        "status": "functional_failure",
+        "turn": 6
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "c95d9e75de0469bbf8d5d85d54cc7db46859cf793c19a7d5e29b5d8b0756e6b7",
+        "status": "functional_failure",
+        "turn": 7
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "030b8146636110bfed6e80d3ff28374f39f43c31bad334b38b98450474c24a41",
+        "status": "functional_failure",
+        "turn": 8
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "033635a848fc47c32a2943f7e4087b8228cc9a8075d2a402ab18fb52a0d4690b",
+        "status": "build_error",
+        "turn": 9
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0002",
+        "source_sha256": "ffdcd077c2a367353012b951d070f193af6e7fcd0207cf90b1a3d47b4ccb3dc8",
+        "status": "build_error",
+        "turn": 10
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "cce451df8935452bd8de90cc0a10e66b227028a421e97f8ccc3b0a6fa4b72ab3",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "9d62295c5725a02890ad958aee296fedc618f2f9ff3cfbbce55fb6890651e36f",
+        "status": "functional_failure",
+        "turn": 2
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "5f801b6ea509c20f26d28eaabfccf47f11d71c7197d8b25ff5d0f9d94ec5913b",
+        "status": "functional_failure",
+        "turn": 3
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "68e11491648d2e1c65d9aa50e307db0b49bcb7a9f60f9dd56afde58cd4ed2850",
+        "status": "functional_failure",
+        "turn": 4
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "160596bac5a5d4616f4f0844612521c22daa4bdb8a1746d29951c0484687d533",
+        "status": "functional_failure",
+        "turn": 5
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "dcfb7e70c790be8f6b68f0b9919b85e2a7523b6882015eff2ab28fc8c666e6b6",
+        "status": "functional_failure",
+        "turn": 6
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "0f5468764f5da273fccfb10c60df351a5b1e69e9b6c078d45ff0111835ece266",
+        "status": "functional_failure",
+        "turn": 7
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "f3d127e691833f58803caa89654c579da32e54c1e5562aa6c00fbcba61c8cdfa",
+        "status": "functional_failure",
+        "turn": 8
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "3a8fba7e5e7b780b94cb2456fb78447b898e03ba1e758ba5efad166acba22548",
+        "status": "functional_failure",
+        "turn": 9
+      },
+      {
+        "changes": {},
+        "run": "exp-08f58e769998-001-t0003",
+        "source_sha256": "3a8fba7e5e7b780b94cb2456fb78447b898e03ba1e758ba5efad166acba22548",
+        "status": "functional_failure",
+        "turn": 10
+      }
+    ]
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-1954cd23e15e-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "59d8067e2e1b26c06a7a4ea325a3c8276d07004487f8d70e6369eb029f3e08ac",
+    "skipped": [],
+    "snapshots": [
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0001",
+        "source_sha256": "4e7afebbddb1dc4aa85a4334122af5df5d6c6a5219cb2eb607420baeea331b9a",
+        "status": "needs_review",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0002",
+        "source_sha256": "3e89531fcebba4e91b39f0637903b1359323e1f2d9a4936340c344f51b844a40",
+        "status": "needs_review",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0003",
+        "source_sha256": "b52a62ac6b8b5abec17e3c872cf7190788771085cfa891faf8bd6ac99b2e6899",
+        "status": "needs_review",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "3ca271cad38ee653eeee34eee839d9230574b1829dd777d1af96a8dc19cd6acc",
+        "status": "needs_review",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "4235fd64898cd04c912e7eb39cfdd39737bc0c93879c5b56ae311444357bc274",
+        "status": "needs_review",
+        "turn": 2
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "f73fa501fae03738c95aaaf3076acb46129ca32c460c67f92b7adad89fb8e5cc",
+        "status": "needs_review",
+        "turn": 3
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "3b748e1af91b18243eb6bc28b61dcb8dcf6299cf2ed8007ad729fdd34b00f5ca",
+        "status": "needs_review",
+        "turn": 4
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "0429ef2a91808f7a961ec5db9a5566386ade7b226dc86b5efce52ba644ec1cf1",
+        "status": "needs_review",
+        "turn": 5
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "abfc9de49e035100a4c9c0ad510644783b52189a369519e7d0f1b1bd3c10b358",
+        "status": "needs_review",
+        "turn": 6
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "70889108026d3ebf6b20568e2d73cc2adda79bb05a5193090e54616f25f3377f",
+        "status": "needs_review",
+        "turn": 7
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "b3e76ad4931c7fc2f2351ef1f0665fbc16a5a193a99e3e8b5026414165c62ccd",
+        "status": "needs_review",
+        "turn": 8
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "4bed132bce51472296f63ec49a704d3c5021515478672c642b0176782b59f07b",
+        "status": "needs_review",
+        "turn": 9
+      },
+      {
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0004",
+        "source_sha256": "9f9487b33f876ae24c71085ef87ed5347eb38a4908701d58a3bdb42039645dd5",
+        "status": "needs_review",
+        "turn": 10
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            7.63
+          ],
+          "isolated_pixels": {
+            "0": 17570
+          },
+          "lengths_m": [
+            6.6
+          ],
+          "qualified": [
+            0
+          ],
+          "sweep_pixels": 24094,
+          "without_length_floor": {
+            "spin": true
+          }
+        },
+        "changes": {},
+        "run": "exp-1954cd23e15e-001-t0005",
+        "source_sha256": "9933868428e91fc57c0229301e8ef9f28804aab7454e14641f30f6b534fb22a3",
+        "status": "needs_review",
+        "turn": 1
+      }
+    ],
+    "task_revision": "9e8b5b6c294d5f9ca3e9bcf4c03a657df74c89b1"
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-2939462d9b64-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "617fe76ef94dc44b33d8f16e72022d7e8151c7db7f49c7b672389fe429fcd34d",
+    "skipped": [],
+    "snapshots": [
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 5897,
+          "switch_pixels": 0,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-2939462d9b64-001-t0001",
+        "source_sha256": "163b8c6d5881b9ab9b41a6ab42fcf9d53b9a30cfc438384c99c6e36eefde0a86",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 5897,
+          "switch_pixels": 0,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-2939462d9b64-001-t0002",
+        "source_sha256": "163b8c6d5881b9ab9b41a6ab42fcf9d53b9a30cfc438384c99c6e36eefde0a86",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 5897,
+          "switch_pixels": 0,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-2939462d9b64-001-t0003",
+        "source_sha256": "163b8c6d5881b9ab9b41a6ab42fcf9d53b9a30cfc438384c99c6e36eefde0a86",
+        "status": "functional_failure",
+        "turn": 1
+      }
+    ]
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-2caecb3b10a1-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "c3d2105312b469cefeeb14acdccc8dc8ea4c9ba88b33b16a7621f1ed3e412115",
+    "skipped": [
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-2caecb3b10a1-001-t0001"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-2caecb3b10a1-001-t0002"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-2caecb3b10a1-001-t0003"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-2caecb3b10a1-001-t0004"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-2caecb3b10a1-001-t0005"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-2caecb3b10a1-001-t0006"
+      }
+    ],
+    "snapshots": []
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-2fcb00ffcabf-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "ba55ce1ec70fc62cd462f14c9c31ca74a723da3e8bc06a2eb387d93c93a5b94a",
+    "skipped": [
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-2fcb00ffcabf-001-t0002"
+      }
+    ],
+    "snapshots": [
+      {
+        "beacon": {
+          "heights_m": [
+            4.22
+          ],
+          "isolated_pixels": {
+            "0": 5253
+          },
+          "lengths_m": [
+            6.6
+          ],
+          "qualified": [
+            0
+          ],
+          "sweep_pixels": 18529,
+          "switch_pixels": 9858,
+          "toggled": [
+            0
+          ],
+          "without_length_floor": {
+            "spin": true,
+            "switch": true
+          }
+        },
+        "changes": {},
+        "run": "exp-2fcb00ffcabf-001-t0001",
+        "source_sha256": "aa486da710347ad1d174f01f24fe8913eab10961085bbe88370e7efb2f37a2fd",
+        "status": "success",
+        "turn": 1
+      }
+    ]
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-52b1f209e5de-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "63791a0f99cf16bb1036209e8c2602f740ef55047b4162d7d9b48bb2fbf03bf2",
+    "skipped": [],
+    "snapshots": [
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 5897,
+          "switch_pixels": 0,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-52b1f209e5de-001-t0001",
+        "source_sha256": "163b8c6d5881b9ab9b41a6ab42fcf9d53b9a30cfc438384c99c6e36eefde0a86",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 5897,
+          "switch_pixels": 0,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-52b1f209e5de-001-t0002",
+        "source_sha256": "163b8c6d5881b9ab9b41a6ab42fcf9d53b9a30cfc438384c99c6e36eefde0a86",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            5
+          ],
+          "isolated_pixels": {
+            "0": 26
+          },
+          "lengths_m": [
+            0.55
+          ],
+          "qualified": [],
+          "sweep_pixels": 6436,
+          "switch_pixels": 110,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-52b1f209e5de-001-t0003",
+        "source_sha256": "3616a20fb85b19ae74239909c2fdb6574ac8c4b4a1777c4f0d258db853048947",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 5897,
+          "switch_pixels": 0,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-52b1f209e5de-001-t0004",
+        "source_sha256": "163b8c6d5881b9ab9b41a6ab42fcf9d53b9a30cfc438384c99c6e36eefde0a86",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 9252,
+          "switch_pixels": 182,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-52b1f209e5de-001-t0005",
+        "source_sha256": "ca4cc48468e8ceeae3be9645ee69be5ffcfaa9c412c813d10be9661c242c2e31",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            5
+          ],
+          "isolated_pixels": {
+            "0": 3507
+          },
+          "lengths_m": [
+            30
+          ],
+          "qualified": [
+            0
+          ],
+          "sweep_pixels": 17317,
+          "switch_pixels": 2511,
+          "toggled": [
+            0
+          ],
+          "without_length_floor": {
+            "spin": true,
+            "switch": true
+          }
+        },
+        "changes": {},
+        "run": "exp-52b1f209e5de-001-t0006",
+        "source_sha256": "28df4ad132d4dd226454702df4a39d11eacd173f68f18a81c1af411b678812a8",
+        "status": "functional_failure",
+        "turn": 1
+      }
+    ]
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-566dde7edbc3-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "cf43db8eb1b6b245478fb8b2dcbf90b3c96d48c3248a7657c5e170feaa3edf6a",
+    "skipped": [
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-566dde7edbc3-001-t0001"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-566dde7edbc3-001-t0002"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-566dde7edbc3-001-t0003"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-566dde7edbc3-001-t0004"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-566dde7edbc3-001-t0005"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-566dde7edbc3-001-t0006"
+      }
+    ],
+    "snapshots": []
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-680a295754e2-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "0b01847b84b57793ca152c0074e9477f93301335a71c0572e685fa4beee1eb4b",
+    "skipped": [],
+    "snapshots": [
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0001",
+        "source_sha256": "4e7afebbddb1dc4aa85a4334122af5df5d6c6a5219cb2eb607420baeea331b9a",
+        "status": "needs_review",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0002",
+        "source_sha256": "3e89531fcebba4e91b39f0637903b1359323e1f2d9a4936340c344f51b844a40",
+        "status": "needs_review",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0003",
+        "source_sha256": "b52a62ac6b8b5abec17e3c872cf7190788771085cfa891faf8bd6ac99b2e6899",
+        "status": "needs_review",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "40d961e080bc31f0069059c01a35e928f0cc32ee440df5a730dd91265e202204",
+        "status": "needs_review",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "08691790a53bc9e020d197906eaf8d3aedc881ad86f647a1e37a505d3f532fac",
+        "status": "needs_review",
+        "turn": 2
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "c2a480e3824874a29bc9287cfb9e685455082155961b1111b2d7a7f994ff96b0",
+        "status": "needs_review",
+        "turn": 3
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "f129618de58f745b56bd59cb678d355704db1e5c5c4ac430d25aee13610d598b",
+        "status": "needs_review",
+        "turn": 4
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "98d01eadc7d88dcc10770c8d6e7bdb07e1f8a697128c42700f04d7a23b710ff1",
+        "status": "needs_review",
+        "turn": 5
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "1d83f7b14b6d2d0f4217e6875e582b0e075282639aeb53cf46fe26bd214941d7",
+        "status": "needs_review",
+        "turn": 6
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "fb3caf80bff9b6cce6da6fcd9696ae148c1903cf9fe587f9db74840a52e34e1c",
+        "status": "needs_review",
+        "turn": 7
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "dca6cb5ddf6475e40141908732fd09d8955b2b7d3fa1048267c12250797d594e",
+        "status": "needs_review",
+        "turn": 8
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "84bff737882ee410b2cf22f5714df445b6d7c0d6e96facf0a3cf74c74874ae8f",
+        "status": "needs_review",
+        "turn": 9
+      },
+      {
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0004",
+        "source_sha256": "3dc20ef12b8fa5528e213597f1db49f36f257f0fe39f55c66562d6d43e607980",
+        "status": "needs_review",
+        "turn": 10
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            7.63
+          ],
+          "isolated_pixels": {
+            "0": 17570
+          },
+          "lengths_m": [
+            6.6
+          ],
+          "qualified": [
+            0
+          ],
+          "sweep_pixels": 24094,
+          "without_length_floor": {
+            "spin": true
+          }
+        },
+        "changes": {},
+        "run": "exp-680a295754e2-001-t0005",
+        "source_sha256": "9933868428e91fc57c0229301e8ef9f28804aab7454e14641f30f6b534fb22a3",
+        "status": "needs_review",
+        "turn": 1
+      }
+    ]
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-6fe88aefa036-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "f1c9e5ceedb0b1fdd60b92d32f8a7d723f760f88c108e0e2738211b93b5d390a",
+    "skipped": [
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-6fe88aefa036-001-t0001"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-6fe88aefa036-001-t0002"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-6fe88aefa036-001-t0003"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-6fe88aefa036-001-t0004"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-6fe88aefa036-001-t0005"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-6fe88aefa036-001-t0006"
+      }
+    ],
+    "snapshots": []
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-7f8dcd112ba9-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "6e0fdb370e438e62d43fe23b0a8bc7f957158a9cae84b7ccf66404c6c33b9e81",
+    "skipped": [
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-7f8dcd112ba9-001-t0001"
+      }
+    ],
+    "snapshots": []
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-9e403da8046d-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "ea94d9bf17780cf8e95faa07750c1b60c3bceae43039b7d745c69719aa34eadd",
+    "skipped": [
+      {
+        "reason": "No completed snapshot",
+        "run": "exp-9e403da8046d-001-t0003"
+      },
+      {
+        "reason": "No completed snapshot",
+        "run": "exp-9e403da8046d-001-t0007"
+      }
+    ],
+    "snapshots": [
+      {
+        "changes": {},
+        "run": "exp-9e403da8046d-001-t0001",
+        "source_sha256": "205d7486beb42fb0fbe202befc726dc74327cb985a6722b7756d168cabf2fa99",
+        "status": "build_error",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            0,
+            0,
+            0
+          ],
+          "isolated_pixels": {},
+          "lengths_m": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "qualified": [],
+          "sweep_pixels": 7259,
+          "switch_pixels": 42,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-9e403da8046d-001-t0002",
+        "source_sha256": "7f2c8fa0472b5257ecf9d1c1c5c7417a4787e42c55990fc57ff6cf87bbc47fc2",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-9e403da8046d-001-t0004",
+        "source_sha256": "d269a11be92c80e606c2bc90d2362471998f9d7a092a456f3674078f5301dd7c",
+        "status": "build_error",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 5989,
+          "switch_pixels": 0,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-9e403da8046d-001-t0005",
+        "source_sha256": "b8dcf87e832e744cfeae5a7f3109313dcb49b3eba862aede01e3cea68fc67600",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 5986,
+          "switch_pixels": 0,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-9e403da8046d-001-t0006",
+        "source_sha256": "1595754214f3793c087fb446709db5156780128154f73f3bf51f067b61395eaa",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-9e403da8046d-001-t0008",
+        "source_sha256": "40c6b103619206e17a5ce3c1c2c0bc997b47b3264ae25153dd3e5fadf75ddc79",
+        "status": "build_error",
+        "turn": 1
+      },
+      {
+        "changes": {},
+        "run": "exp-9e403da8046d-001-t0009",
+        "source_sha256": "9d6d2c67e1cfb69a2746bbffbf0d8923bf86925abe961aa5f73df1794164aade",
+        "status": "build_error",
+        "turn": 1
+      }
+    ]
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-bbb8c6cda474-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "adf10db2de652d5328bec27e5bc9de14c3d215c5978e9b843f8318c7a3d70bf8",
+    "skipped": [],
+    "snapshots": [
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 8895,
+          "switch_pixels": 0,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-bbb8c6cda474-001-t0001",
+        "source_sha256": "d7bb06d647cba14bbe0fc129077c982ece6a4f913e1c7c6a6990205a825202f9",
+        "status": "functional_failure",
+        "turn": 1
+      }
+    ]
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-d368c7a6116f-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "8ec04213bb5f8fcbd58a6460c8558a451d57bdf3855452a5970086700e442347",
+    "skipped": [
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-d368c7a6116f-001-t0001"
+      },
+      {
+        "reason": "Requires unsupported external execution",
+        "run": "exp-d368c7a6116f-001-t0003"
+      }
+    ],
+    "snapshots": [
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 2656,
+          "switch_pixels": 2117,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-d368c7a6116f-001-t0002",
+        "source_sha256": "36a98f927e999c9f2f91b655e062851d8c82099032c02b76c7c81295b736e03d",
+        "status": "functional_failure",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [
+            4.22
+          ],
+          "isolated_pixels": {
+            "0": 5253
+          },
+          "lengths_m": [
+            6.6
+          ],
+          "qualified": [
+            0
+          ],
+          "sweep_pixels": 18529,
+          "switch_pixels": 9858,
+          "toggled": [
+            0
+          ],
+          "without_length_floor": {
+            "spin": true,
+            "switch": true
+          }
+        },
+        "changes": {},
+        "run": "exp-d368c7a6116f-001-t0004",
+        "source_sha256": "aa486da710347ad1d174f01f24fe8913eab10961085bbe88370e7efb2f37a2fd",
+        "status": "success",
+        "turn": 1
+      }
+    ]
+  },
+  {
+    "differences": 0,
+    "experiment": "exp-db78394e4f0f-001",
+    "host": {
+      "architecture": "arm64",
+      "benchmark": "0.1.0",
+      "cli": "0.6.8",
+      "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+      "cpu": "Apple M1",
+      "dirty": false,
+      "logical_cpus": 8,
+      "node": "v22.22.3",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "pillow": "12.2.0",
+      "playwright": "1.59.0",
+      "python": "3.12.13",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "release": "25.4.0",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "system": "Darwin",
+      "three": "0.187.0"
+    },
+    "inventory_sha256": "30637cdd6655213d05fc452e000793d937f843e0d97c54027ab4864fe4529431",
+    "skipped": [],
+    "snapshots": [
+      {
+        "beacon": {
+          "heights_m": [
+            4.22
+          ],
+          "isolated_pixels": {
+            "0": 5253
+          },
+          "lengths_m": [
+            6.6
+          ],
+          "qualified": [
+            0
+          ],
+          "sweep_pixels": 18529,
+          "switch_pixels": 9858,
+          "toggled": [
+            0
+          ],
+          "without_length_floor": {
+            "spin": true,
+            "switch": true
+          }
+        },
+        "changes": {},
+        "run": "exp-db78394e4f0f-001-t0001",
+        "source_sha256": "aa486da710347ad1d174f01f24fe8913eab10961085bbe88370e7efb2f37a2fd",
+        "status": "success",
+        "turn": 1
+      },
+      {
+        "beacon": {
+          "heights_m": [],
+          "isolated_pixels": {},
+          "lengths_m": [],
+          "qualified": [],
+          "sweep_pixels": 2656,
+          "switch_pixels": 2117,
+          "toggled": [],
+          "without_length_floor": {
+            "spin": false,
+            "switch": false
+          }
+        },
+        "changes": {},
+        "run": "exp-db78394e4f0f-001-t0002",
+        "source_sha256": "36a98f927e999c9f2f91b655e062851d8c82099032c02b76c7c81295b736e03d",
+        "status": "functional_failure",
+        "turn": 1
+      }
+    ]
+  }
+]

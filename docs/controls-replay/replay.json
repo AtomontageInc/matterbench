@@ -1,0 +1,1035 @@
+{
+  "archives": {
+    "exp-2caecb3b10a1-001": "d780a3565d4f910cdcde4b7a5df8a93daba2da391eb74e1dd049f7d3b07a1f50",
+    "exp-6fe88aefa036-001": "851602a0dbe14d84315ace86bdbceb4003f36dc325c219e44b362befa5d966fe"
+  },
+  "host": {
+    "architecture": "arm64",
+    "benchmark": "0.1.0",
+    "cli": "0.6.8",
+    "commit": "7c612b92db4fa919c5b8ed934b3bca703fbbd764",
+    "cpu": "Apple M1",
+    "dirty": false,
+    "logical_cpus": 8,
+    "node": "v22.22.3",
+    "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+    "pillow": "12.2.0",
+    "playwright": "1.59.0",
+    "python": "3.12.13",
+    "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+    "release": "25.4.0",
+    "runner_sha256": "0742dd2c57c8e5d00f5631247ab7ebab3c8494d4d4c04ce721a6bdc3841d4fc8",
+    "system": "Darwin",
+    "three": "0.187.0"
+  },
+  "order": [
+    [
+      "exp-6fe88aefa036-001-t0002",
+      "mapped"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0004",
+      "mapped"
+    ],
+    [
+      "exp-6fe88aefa036-001-t0005",
+      "core"
+    ],
+    [
+      "exp-6fe88aefa036-001-t0002",
+      "namespace"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0006",
+      "mapped"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0001",
+      "mapped"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0002",
+      "core"
+    ],
+    [
+      "exp-6fe88aefa036-001-t0005",
+      "namespace"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0001",
+      "core"
+    ],
+    [
+      "exp-6fe88aefa036-001-t0005",
+      "mapped"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0003",
+      "namespace"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0004",
+      "namespace"
+    ],
+    [
+      "exp-6fe88aefa036-001-t0002",
+      "core"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0003",
+      "mapped"
+    ],
+    [
+      "exp-6fe88aefa036-001-t0003",
+      "core"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0005",
+      "core"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0006",
+      "namespace"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0002",
+      "namespace"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0004",
+      "core"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0006",
+      "core"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0003",
+      "core"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0001",
+      "namespace"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0005",
+      "mapped"
+    ],
+    [
+      "exp-6fe88aefa036-001-t0003",
+      "namespace"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0002",
+      "mapped"
+    ],
+    [
+      "exp-2caecb3b10a1-001-t0005",
+      "namespace"
+    ],
+    [
+      "exp-6fe88aefa036-001-t0003",
+      "mapped"
+    ]
+  ],
+  "results": [
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "mapped",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-6fe88aefa036-001-t0002",
+      "sample_seed": 403,
+      "seconds": 2.8169,
+      "source_sha256": "04f209d173f319a534da36d79275eaf11022063de62d4a7efb4430d2122cc449"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "mapped",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0004",
+      "sample_seed": 413,
+      "seconds": 2.7798,
+      "source_sha256": "eacecd2b50a00cec97189da1eacb6005df848ea81ee1650051c87b7d889557b5"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "core",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "Failed to resolve module specifier \"three/examples/jsm/controls/OrbitControls.js\". Relative references must start with either \"/\", \"./\", or \"../\"."
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-6fe88aefa036-001-t0005",
+      "sample_seed": 401,
+      "seconds": 2.6744,
+      "source_sha256": "ba8f064bb43e02ee1b2b72e22387a53621a598e61988053f0edb9abbd15cf3c2"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "namespace",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [],
+        "probes": {},
+        "render": false,
+        "runtime": true,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-6fe88aefa036-001-t0002",
+      "sample_seed": 403,
+      "seconds": 3.0876,
+      "source_sha256": "04f209d173f319a534da36d79275eaf11022063de62d4a7efb4430d2122cc449"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "mapped",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0006",
+      "sample_seed": 412,
+      "seconds": 2.7653,
+      "source_sha256": "6c34a76071352c1bf2b18df85dd85544d6a8787e02ed19fdf0de34a906d06894"
+    },
+    {
+      "documentation": "core",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "mapped",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0001",
+      "sample_seed": 413,
+      "seconds": 2.7762,
+      "source_sha256": "c4fca305d6015b9cb83d8e7c967bb9ecbf4c7442f9b0592db5ebc60ee5cf3c0b"
+    },
+    {
+      "documentation": "core",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "core",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0002",
+      "sample_seed": 411,
+      "seconds": 2.8802,
+      "source_sha256": "2a6879d6efbf1d4f5c12032d236c9697382d0011c175bd7e6d9e5c31a004a574"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "namespace",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "Failed to resolve module specifier \"broadcast-channel\". Relative references must start with either \"/\", \"./\", or \"../\"."
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-6fe88aefa036-001-t0005",
+      "sample_seed": 401,
+      "seconds": 2.9562,
+      "source_sha256": "ba8f064bb43e02ee1b2b72e22387a53621a598e61988053f0edb9abbd15cf3c2"
+    },
+    {
+      "documentation": "core",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "core",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0001",
+      "sample_seed": 413,
+      "seconds": 2.9962,
+      "source_sha256": "c4fca305d6015b9cb83d8e7c967bb9ecbf4c7442f9b0592db5ebc60ee5cf3c0b"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "mapped",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "Failed to resolve module specifier \"broadcast-channel\". Relative references must start with either \"/\", \"./\", or \"../\"."
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-6fe88aefa036-001-t0005",
+      "sample_seed": 401,
+      "seconds": 2.6974,
+      "source_sha256": "ba8f064bb43e02ee1b2b72e22387a53621a598e61988053f0edb9abbd15cf3c2"
+    },
+    {
+      "documentation": "core",
+      "frames": {
+        "ground.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b",
+        "overview.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b"
+      },
+      "layout": "namespace",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [],
+        "probes": {},
+        "render": false,
+        "runtime": true,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0003",
+      "sample_seed": 412,
+      "seconds": 2.9307,
+      "source_sha256": "d238b5bf773bf33a5cc26619295c66f08d93ad4b8cdb4c915d78a82885efe56a"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b",
+        "overview.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b"
+      },
+      "layout": "namespace",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [],
+        "probes": {},
+        "render": false,
+        "runtime": true,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0004",
+      "sample_seed": 413,
+      "seconds": 3.1688,
+      "source_sha256": "eacecd2b50a00cec97189da1eacb6005df848ea81ee1650051c87b7d889557b5"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "core",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-6fe88aefa036-001-t0002",
+      "sample_seed": 403,
+      "seconds": 2.9212,
+      "source_sha256": "04f209d173f319a534da36d79275eaf11022063de62d4a7efb4430d2122cc449"
+    },
+    {
+      "documentation": "core",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "mapped",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0003",
+      "sample_seed": 412,
+      "seconds": 3.0165,
+      "source_sha256": "d238b5bf773bf33a5cc26619295c66f08d93ad4b8cdb4c915d78a82885efe56a"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "core",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-6fe88aefa036-001-t0003",
+      "sample_seed": 402,
+      "seconds": 2.9069,
+      "source_sha256": "abca21d26634a0aaec543d4495d2ac5b1fa45bb7733adf8afd21a41d97b76c59"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "core",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0005",
+      "sample_seed": 411,
+      "seconds": 3.0381,
+      "source_sha256": "080f2db1c26f2382dfe11af1124ce6a72bc48d06b1f2ca96b536d480d87d47f3"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "namespace",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [],
+        "probes": {},
+        "render": false,
+        "runtime": true,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0006",
+      "sample_seed": 412,
+      "seconds": 3.1487,
+      "source_sha256": "6c34a76071352c1bf2b18df85dd85544d6a8787e02ed19fdf0de34a906d06894"
+    },
+    {
+      "documentation": "core",
+      "frames": {
+        "ground.png": "ea9f73f1cfa2c6b03f06d9936da6eb2e2642bf3be0d45c70790022f19db60978",
+        "overview.png": "ea9f73f1cfa2c6b03f06d9936da6eb2e2642bf3be0d45c70790022f19db60978"
+      },
+      "layout": "namespace",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [],
+        "probes": {},
+        "render": true,
+        "runtime": true,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0002",
+      "sample_seed": 411,
+      "seconds": 3.5843,
+      "source_sha256": "2a6879d6efbf1d4f5c12032d236c9697382d0011c175bd7e6d9e5c31a004a574"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "core",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0004",
+      "sample_seed": 413,
+      "seconds": 3.1382,
+      "source_sha256": "eacecd2b50a00cec97189da1eacb6005df848ea81ee1650051c87b7d889557b5"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "core",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0006",
+      "sample_seed": 412,
+      "seconds": 2.9997,
+      "source_sha256": "6c34a76071352c1bf2b18df85dd85544d6a8787e02ed19fdf0de34a906d06894"
+    },
+    {
+      "documentation": "core",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "core",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0003",
+      "sample_seed": 412,
+      "seconds": 3.3484,
+      "source_sha256": "d238b5bf773bf33a5cc26619295c66f08d93ad4b8cdb4c915d78a82885efe56a"
+    },
+    {
+      "documentation": "core",
+      "frames": {
+        "ground.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b",
+        "overview.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b"
+      },
+      "layout": "namespace",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [],
+        "probes": {},
+        "render": false,
+        "runtime": true,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0001",
+      "sample_seed": 413,
+      "seconds": 3.2591,
+      "source_sha256": "c4fca305d6015b9cb83d8e7c967bb9ecbf4c7442f9b0592db5ebc60ee5cf3c0b"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "mapped",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0005",
+      "sample_seed": 411,
+      "seconds": 2.9264,
+      "source_sha256": "080f2db1c26f2382dfe11af1124ce6a72bc48d06b1f2ca96b536d480d87d47f3"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b",
+        "overview.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b"
+      },
+      "layout": "namespace",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [],
+        "probes": {},
+        "render": false,
+        "runtime": true,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-6fe88aefa036-001-t0003",
+      "sample_seed": 402,
+      "seconds": 3.2865,
+      "source_sha256": "abca21d26634a0aaec543d4495d2ac5b1fa45bb7733adf8afd21a41d97b76c59"
+    },
+    {
+      "documentation": "core",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "mapped",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0002",
+      "sample_seed": 411,
+      "seconds": 2.9196,
+      "source_sha256": "2a6879d6efbf1d4f5c12032d236c9697382d0011c175bd7e6d9e5c31a004a574"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b",
+        "overview.png": "6e3b6bfe5f00a4cf96860e1934b508c72d84e5c974a9c30760a9b0dbf1e5675b"
+      },
+      "layout": "namespace",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [],
+        "probes": {},
+        "render": false,
+        "runtime": true,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-2caecb3b10a1-001-t0005",
+      "sample_seed": 411,
+      "seconds": 3.2617,
+      "source_sha256": "080f2db1c26f2382dfe11af1124ce6a72bc48d06b1f2ca96b536d480d87d47f3"
+    },
+    {
+      "documentation": "base",
+      "frames": {
+        "ground.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e",
+        "overview.png": "e125762e94d88578410f3e8be605e88830ad3dfc6870fe6f550934cbdffbdb7e"
+      },
+      "layout": "mapped",
+      "observation": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "errors": [
+          "THREE.OrbitControls is not a constructor"
+        ],
+        "probes": {},
+        "render": false,
+        "runtime": false,
+        "syntax": true,
+        "telemetry": {
+          "browser": "147.0.7727.0"
+        },
+        "trace": [
+          {
+            "action": "w e"
+          }
+        ]
+      },
+      "run": "exp-6fe88aefa036-001-t0003",
+      "sample_seed": 402,
+      "seconds": 3.0598,
+      "source_sha256": "abca21d26634a0aaec543d4495d2ac5b1fa45bb7733adf8afd21a41d97b76c59"
+    }
+  ],
+  "scope": "Supplemental replays on the same nine submitted files. No gameplay grading or new model calls.",
+  "seed": 721,
+  "summary": {
+    "core": {
+      "attempts": 9,
+      "failures": {},
+      "render": 0,
+      "runtime": 0
+    },
+    "mapped": {
+      "attempts": 9,
+      "failures": {},
+      "render": 0,
+      "runtime": 0
+    },
+    "namespace": {
+      "attempts": 9,
+      "failures": {},
+      "render": 1,
+      "runtime": 8
+    }
+  },
+  "worker_image_id": "sha256:995ffbc26a99ac883aa7d65fdd92f43bfc1fe3fdb429bc8d203b1ae14aaf7bca"
+}

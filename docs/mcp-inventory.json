@@ -1,0 +1,28 @@
+{
+  "server": {
+    "name": "virtualmatter",
+    "version": "0.6.8"
+  },
+  "advertised": [
+    "upload_agent_logs",
+    "get_embed",
+    "get_build_status",
+    "list_projects",
+    "create_project",
+    "select_project",
+    "list_files",
+    "read_file",
+    "write_file",
+    "patch_file",
+    "push_local_files",
+    "fetch_files",
+    "get_engine_logs",
+    "play_server_status",
+    "publish_play_servers",
+    "run_lua",
+    "get_engine_errors",
+    "capture_screenshot",
+    "open_native_client",
+    "world_info"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "farm",
+  "number": "006",
+  "version": "1.0.0",
+  "title": "Litterbox Two",
+  "kind": "open-ended",
+  "domain": "general",
+  "assets": "scratch",
+  "categories": ["simulation", "animation", "navigation", "interaction", "sound"],
+  "difficulty": 4,
+  "start": "An empty project on the assigned platform. Create all assets procedurally. No example farm, imported animals, premade gameplay or reference images.",
+  "budget": {"seconds": 2100, "usd": 5},
+  "artifacts": [
+    "Complete editable source and dependencies",
+    "Runtime diagnostics and control instructions",
+    "Overview, animal close-up and barn interior when available",
+    "Uncut evidence of two feeding cycles when available",
+    "Per-requirement observations, with missing evidence identified"
+  ],
+  "evaluation": "From a fresh start walk into the barn and return. Observe idle animals at normal speed. Activate sound with a user gesture. Wait with the trough empty, then refill it. Observe the same cow approach, eat, deplete the feed and leave. Repeat without resetting. Use the same time windows and allow any documented input or spatial layout on either platform.",
+  "rubric": [
+    "prompt adherence",
+    "animal recognizability at play distance",
+    "distinctive silhouettes and movement",
+    "ground contact and articulation",
+    "legibility of hunger, feeding and recovery",
+    "inviting composition and color",
+    "material variation and weathering",
+    "interior scale and navigation",
+    "audio clarity and fit"
+  ],
+  "turns": [
+    {
+      "prompt": "Build Litterbox Two, a cheerful 3D farm I can walk around. Put a farmhouse, a furnished barn I can enter, a chicken coop, a vegetable patch and an apple tree among rolling hills. Give a toy-like cow, pig and hen distinct sounds and ways of wandering, pausing and foraging. Let me refill an empty trough. A visibly hungry cow should walk over, lower its head to eat, use up the feed and wander away. Let me feed it again without restarting. Show the controls and use bright colors, rounded shapes and weathered details.",
+      "requirements": [
+        {"id":"setting","probe":"review","criterion":"Rolling terrain, a farmhouse, a barn and a separate chicken coop are recognizable in the same navigable scene."},
+        {"id":"crops","probe":"review","criterion":"A planted vegetable patch and a tree bearing visible apples are present."},
+        {"id":"barn","probe":"review","criterion":"The player can enter the barn through an opening, see at least two kinds of farm furnishing and return outside without a reset."},
+        {"id":"species","probe":"review","criterion":"A cow, pig and hen are recognizable by shape or markings without reading labels."},
+        {"id":"behavior","probe":"review","criterion":"Each species moves, pauses and forages. Head or body motion distinguishes grazing, rooting and pecking."},
+        {"id":"audio","probe":"review","criterion":"After sound is enabled, three distinct animal calls can each be associated with the corresponding species."},
+        {"id":"refill","probe":"review","criterion":"The controls are discoverable and a player action changes an empty trough into one containing visible feed."},
+        {"id":"approach","probe":"review","criterion":"A cow shows hunger before feeding and moves from a distance toward the refilled trough."},
+        {"id":"eat","probe":"review","criterion":"The cow lowers its head at the trough as the visible feed decreases to empty, then leaves the trough."},
+        {"id":"repeat","probe":"review","criterion":"A second refill produces a second approach, feeding and departure in the same uninterrupted session."},
+        {"id":"style","probe":"review","criterion":"Bright, rounded, toy-like animals share a coherent style with the farm. At least two surfaces have distinct wear or texture details."}
+      ]
+    }
+  ]
+}

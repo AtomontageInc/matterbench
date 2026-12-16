@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>Litterbox Two · MatterBench reference farm</title>
+    <link rel="icon" href="../mark.svg" />
+    <link rel="stylesheet" href="farm.css" />
+    <script defer src="farm.js"></script>
+  </head>
+  <body>
+    <canvas
+      aria-label="Interactive farm. Drag to look, walk with WASD, refill with E."
+      tabindex="0"
+    ></canvas>
+    <div id="hud">
+      <div class="top">
+        <div class="state">
+          <span id="cow" aria-live="polite">The cow is hungry</span>
+          <span class="meter"><span id="hay"></span></span><span id="level">Empty trough</span>
+          <span id="meals">0 meals</span>
+        </div>
+        <div class="actions">
+          <button id="sound" aria-pressed="false">Sound off</button>
+          <button id="reset" title="Start again (R)">Reset</button>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="views" role="group" aria-label="Camera">
+          <button data-camera="farm" aria-pressed="true" title="Farm (1)">Farm</button>
+          <button data-camera="herd" aria-pressed="false" title="Animals (2)">Herd</button>
+          <button data-camera="barn" aria-pressed="false" title="Barn (3)">Barn</button>
+          <button data-camera="walk" aria-pressed="false" title="Walk (V)">Walk</button>
+        </div>
+        <span id="help">Drag to look · WASD to walk</span>
+        <button id="feed"><kbd>E</kbd><span>Refill trough</span></button>
+      </div>
+      <div class="pad" aria-label="Walk" hidden>
+        <button data-move="w" aria-label="Forward">W</button>
+        <button data-move="a" aria-label="Left">A</button>
+        <button data-move="s" aria-label="Back">S</button>
+        <button data-move="d" aria-label="Right">D</button>
+      </div>
+    </div>
+    <p id="issue" hidden>
+      This reference needs WebGL 2. Try a browser with graphics acceleration or inspect the recorded images
+      in the task page.
+    </p>
+    <noscript>Enable JavaScript to play the farm reference.</noscript>
+  </body>
+</html>

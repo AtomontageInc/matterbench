@@ -1,0 +1,29 @@
+{
+  "signal": [
+    "Start at (0,0,5), with 1 m of ground ahead. Use a horizontal amber beam above 2 m and E to toggle."
+  ],
+  "lighthouse": [
+    "Spawn at (0,0,5). Tower at origin. Door path W ×7, A ×3 to stair foot. Use four runs (W,D,S,A), six 0.25 m rises each. Exit S, D ×3, S ×3. Use an amber beam above 2 m."
+  ],
+  "village": [
+    "Start at (0,0,3). South-facing doors lead to rooms centered at (±4,0,0) from the central lane z=3."
+  ],
+  "railway": [
+    "Start (-6,0,5). Twelve W steps descend to (-6,-3,-1), E boards, E departs to (6,-3,-1), E exits, S ×12 climbs."
+  ],
+  "treasure": [
+    "Spawn (0,0,3). Place two pads at x=±2,z=3. Place pickups above x=±2,z=2,1,0,-1,-2. Include controls in the objective."
+  ],
+  "evolving": [
+    "Start (0,0,3) on the main road, leave a clear route W for 1 m.",
+    "River on z=5. Make it uncrossable on foot except by bridges at x=±4, z=3.5 to 6.5.",
+    "Put paired hatches in houses at x=-3,0,3 and z=-3, underground level y=-2.5. F to change floors.",
+    "Put the carriage at (-5,0,1), destination (5,0,1), accessible via A ×10 then W ×4. Use E.",
+    "Use moving NPCs.",
+    "Use N to switch.",
+    "Use two pads at x=±2,z=3 and treasures above x=±2,z=2,1.",
+    "",
+    "Share the same scavenger progress between two clients.",
+    ""
+  ]
+}

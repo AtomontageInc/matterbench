@@ -1,0 +1,110 @@
+{
+  "archive_sha256": "cb764731ef0947b79dd7b0c9099d3bdc133ec6bbc0680201a0b6d0dfc2574f3c",
+  "checked": "2026-12-16T15:09:56.603+00:00",
+  "checks": [
+    {
+      "browser": "147.0.7727.15",
+      "errors": [],
+      "observed_hud": [
+        "Locked · 0 / 10 · 1 player",
+        "Locked · 0 / 10 · 1 player",
+        "Locked · 0 / 10 · 2 players",
+        "Unlocked · 0 / 10 · 2 players",
+        "Unlocked · 1 / 10 · 2 players",
+        "Unlocked · 2 / 10 · 2 players",
+        "Unlocked · 2 / 10 · 1 player",
+        "Unlocked · 2 / 10 · 2 players",
+        "Unlocked · 2 / 10 · 2 players",
+        "Unlocked · 3 / 10 · 2 players",
+        "Unlocked · 4 / 10 · 2 players",
+        "Unlocked · 5 / 10 · 2 players",
+        "Unlocked · 6 / 10 · 2 players",
+        "Unlocked · 7 / 10 · 2 players",
+        "Unlocked · 8 / 10 · 2 players",
+        "Unlocked · 9 / 10 · 2 players",
+        "Victory · Unlocked · 10 / 10 · 2 players",
+        "Locked · 0 / 10 · 2 players"
+      ],
+      "process_launches": 3,
+      "relay": {
+        "connections": 3,
+        "departures": 3,
+        "events": 41,
+        "forwarded_bytes": 4458,
+        "resets": 1
+      },
+      "step": 1,
+      "trial": "exp-680a295754e2-001-t0002",
+      "world_digest": "3e89531fcebba4e91b39f0637903b1359323e1f2d9a4936340c344f51b844a40"
+    },
+    {
+      "browser": "147.0.7727.15",
+      "errors": [],
+      "observed_hud": [
+        "Locked · 0 / 4 · 1 player",
+        "Locked · 0 / 4 · 1 player",
+        "Locked · 0 / 4 · 2 players",
+        "Unlocked · 0 / 4 · 2 players",
+        "Unlocked · 1 / 4 · 2 players",
+        "Unlocked · 2 / 4 · 2 players",
+        "Unlocked · 2 / 4 · 1 player",
+        "Unlocked · 2 / 4 · 2 players",
+        "Unlocked · 2 / 4 · 2 players",
+        "Unlocked · 3 / 4 · 2 players",
+        "Victory · Unlocked · 4 / 4 · 2 players",
+        "Locked · 0 / 4 · 2 players"
+      ],
+      "process_launches": 3,
+      "relay": {
+        "connections": 3,
+        "departures": 3,
+        "events": 29,
+        "forwarded_bytes": 2242,
+        "resets": 1
+      },
+      "step": 9,
+      "trial": "exp-680a295754e2-001-t0004",
+      "world_digest": "84bff737882ee410b2cf22f5714df445b6d7c0d6e96facf0a3cf74c74874ae8f"
+    },
+    {
+      "browser": "147.0.7727.15",
+      "errors": [],
+      "observed_hud": [
+        "Locked · 0 / 4 · 1 player",
+        "Locked · 0 / 4 · 1 player",
+        "Locked · 0 / 4 · 2 players",
+        "Unlocked · 0 / 4 · 2 players",
+        "Unlocked · 1 / 4 · 2 players",
+        "Unlocked · 2 / 4 · 2 players",
+        "Unlocked · 2 / 4 · 1 player",
+        "Unlocked · 2 / 4 · 2 players",
+        "Unlocked · 2 / 4 · 2 players",
+        "Unlocked · 3 / 4 · 2 players",
+        "Victory · Unlocked · 4 / 4 · 2 players",
+        "Locked · 0 / 4 · 2 players"
+      ],
+      "process_launches": 3,
+      "relay": {
+        "connections": 3,
+        "departures": 3,
+        "events": 29,
+        "forwarded_bytes": 2242,
+        "resets": 1
+      },
+      "step": 10,
+      "trial": "exp-680a295754e2-001-t0004",
+      "world_digest": "3dc20ef12b8fa5528e213597f1db49f36f257f0fe39f55c66562d6d43e607980"
+    }
+  ],
+  "host": {
+    "architecture": "arm64",
+    "commit": "93256c173a66d0117adf857c2e26fa7b9e5608f9",
+    "dirty": false,
+    "playwright": "1.59.0",
+    "python": "3.12.13",
+    "runner_sha256": "97800291d836083cd1b4effcdc1ef64277d4e6e95711200af421f09d9a9b459d",
+    "system": "Darwin"
+  },
+  "schema": 1,
+  "scope": "Supplemental controlled replays. Two concurrent Chromium processes. BroadcastChannel disabled. Loopback only. No grade changes."
+}

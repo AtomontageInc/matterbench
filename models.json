@@ -1,0 +1,71 @@
+{
+  "fixture": {
+    "provider": "local",
+    "model": "authored-control-v1",
+    "usage": "no_inference"
+  },
+  "fixture-static": {
+    "provider": "local",
+    "model": "missing-beam-v1",
+    "usage": "no_inference"
+  },
+  "openai": {
+    "provider": "openai",
+    "model": null,
+    "pricing_date": null,
+    "max_input": null,
+    "max_output": 8192,
+    "usd_per_million": {
+      "input": null,
+      "output": null,
+      "cached": null
+    }
+  },
+  "anthropic": {
+    "provider": "anthropic",
+    "model": null,
+    "pricing_date": null,
+    "max_input": null,
+    "max_output": 8192,
+    "usd_per_million": {
+      "input": null,
+      "output": null,
+      "cached": null
+    }
+  },
+  "qwen-local": {
+    "provider": "llama.cpp",
+    "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+    "sha256": "1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32",
+    "max_output": 1400,
+    "temperature": 0.45
+  },
+  "qwen-1.5b": {
+    "provider": "llama.cpp",
+    "model": "Qwen2.5-Coder-1.5B-Instruct-Q4_K_M",
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "max_output": 1400,
+    "temperature": 0.45
+  },
+  "qwen3-4b": {
+    "provider": "llama.cpp",
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+    "max_output": 1400,
+    "temperature": 0.45
+  },
+  "smollm2-1.7b": {
+    "provider": "llama.cpp",
+    "model": "SmolLM2-1.7B-Instruct-Q4_K_M",
+    "sha256": "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+    "max_output": 1400,
+    "temperature": 0.45
+  },
+  "qwen3-4b-long": {
+    "provider": "llama.cpp",
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+    "max_output": 4096,
+    "temperature": 0.45
+  }
+}

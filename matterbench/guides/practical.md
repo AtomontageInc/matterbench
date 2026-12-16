@@ -1,0 +1,1 @@
+Deliver the complete source for the current request. Preserve prior work on later turns. Do not fetch resources, install dependencies, access local files, invoke external services or include secrets. Supply all procedural assets in source. No automatic hosting or publication is authorized. Deliver raw source only without Markdown.

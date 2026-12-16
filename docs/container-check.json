@@ -1,0 +1,192 @@
+{
+  "cleanup": {
+    "image_removed": true,
+    "other_workloads_restarted_by_benchmark": false,
+    "project_build_cache_ids": 22,
+    "remaining_matching_ids": 0
+  },
+  "date_utc": "2026-12-16",
+  "first_rebuild": {
+    "catalog": "PermissionError on local mode 0600 task definitions",
+    "commit": "b2f1d8306bed007733a0c280daa691e93c1cb180",
+    "export": "success",
+    "fix": "Normalize read permissions in the image and run validation as the non-root user during the build.",
+    "webgl2": true
+  },
+  "in_memory_recheck": {
+    "browser_distribution": "https://cdn.playwright.dev/dbazure/download/playwright/builds/chromium/1217/chromium-headless-shell-linux-arm64.zip",
+    "chromium": "147.0.7727.0",
+    "method": "Stream Git archive of runner and catalog plus five corrected browser files into a temporary in-memory filesystem in a single disposable non-root container. Reuse image Python, Playwright and Three.js. No network or bind mounts.",
+    "observed_archive_sha256": "6db7041d8a273093b8f2c7a7338766c6d12abb06cd0253fc91feebb71ecd4635",
+    "playwright": "1.59.0",
+    "practical_authored_module": {
+      "behavioral_probes": 0,
+      "errors": [],
+      "render": true,
+      "runtime": true
+    },
+    "python": "3.11.2",
+    "replacement_sha256": {
+      "headless_shell": "cb6d33decb7807399fdcb9ba249b92db0e9bfeade9bbe50986e75875f89fe65c",
+      "libGLESv2.so": "c25d6364db4cae84641daff65f6fa3fccfe7ee4f0d6b7a88c4492c87e974d68a",
+      "libvk_swiftshader.so": "af8e3710378562eaad58f607d834288927bb99b75097a4d7de20dc1f68fdb17a",
+      "libvulkan.so.1": "bfbbbcd79ca962d037e718c0bb385a7fd9a8d6c4613b2295ad71cb740c9fc3b7",
+      "v8_context_snapshot.bin": "73fbf06d090633bddedc1e69f9397bb48ecb3ab67d4fef561735b33d03f58977"
+    },
+    "signal_control": {
+      "errors": [],
+      "passed": 3,
+      "status": "success",
+      "total": 3
+    },
+    "source_commit": "e57900da8660c387f0d71ba41cc7a6889aafcaca"
+  },
+  "last_recheck": {
+    "commit": "008523d8434cc9b28b9478eae27cf755e474faf9",
+    "controlled_smoke": {
+      "errors": [],
+      "passed": 3,
+      "status": "success",
+      "total": 3
+    },
+    "image_id": "sha256:5fab18d6b939b7d9543bc16a744dc1ee7b35566fd9e3959d1dac8dba82f992a1",
+    "practical_reevaluation": {
+      "errors": [],
+      "execution": {
+        "access": "offline-container",
+        "build": true,
+        "compiler": "v22.22.3",
+        "connection": true,
+        "publication": null,
+        "render": true,
+        "runtime": true,
+        "syntax": true
+      },
+      "passed": 0,
+      "pending": 3,
+      "status": "needs_review",
+      "trial": "exp-7f8dcd112ba9-001-t0001"
+    },
+    "repeat": {
+      "browser_controls": 8,
+      "compare": "Same source digests, layout, order, errors, build, startup, render, input actions and capture bytes. No elapsed time comparison.",
+      "controls_sha256": "d8079ce3b45a5b6762698bb5a340d6990e2392a0569ad83cde05aba119040c4a",
+      "matched_addon_observations": 27,
+      "matched_capture_sha256": 54,
+      "matched_syntax": 18,
+      "parser_controls": 4,
+      "replays_sha256": "5bb2838d52a46ad23220f0979cbcdeb524a81661b6650f8c369c62306fc1c04b",
+      "syntax_sha256": "2a7ef7eb11fab71c8d095b62bc1dc32eadd42fbeec04754dc96626d3fec2bb02"
+    },
+    "uid": 1000,
+    "validation": "6 tasks and all suites valid",
+    "webgl2": true,
+    "worker": {
+      "architecture": "aarch64",
+      "chromium": "147.0.7727.0",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "playwright": "1.59.0",
+      "python": "3.11.2",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "runner_sha256": "cc2dacfd4d6bc29d2eef547a50d1fed22fe627ca2a550c3a5b31c807faa977ab",
+      "three": "0.187.0"
+    }
+  },
+  "open": [
+    "remote CI",
+    "other worker architectures",
+    "security review for release"
+  ],
+  "original_image_export": "failed (insufficient host storage, read-only Docker store)",
+  "previous_recheck": {
+    "commit": "cbea73a029af906889f9f1c643e33f14cd34a08c",
+    "controlled_smoke": {
+      "errors": [],
+      "passed": 3,
+      "status": "success",
+      "total": 3
+    },
+    "image_id": "sha256:4a693c85065a313026ffa44f63b40af6f3293d0296d872c8b06f36038da3b47a",
+    "practical_reevaluation": {
+      "errors": [],
+      "execution": {
+        "access": "offline-container",
+        "build": true,
+        "connection": true,
+        "publication": null,
+        "render": true,
+        "runtime": true
+      },
+      "passed": 0,
+      "pending": 3,
+      "status": "needs_review",
+      "trial": "exp-7f8dcd112ba9-001-t0001"
+    },
+    "uid": 1000,
+    "validation": "6 tasks and all suites valid",
+    "webgl2": true,
+    "worker": {
+      "architecture": "aarch64",
+      "chromium": "147.0.7727.0",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "playwright": "1.59.0",
+      "python": "3.11.2",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "runner_sha256": "1eb05b411d54abcf6abbcc63d7a67203bdea8ad8b927e9f9cd83721c29e3c3ac",
+      "three": "0.187.0"
+    }
+  },
+  "scope": "First failed build and in-memory diagnostic, followed by rebuilt worker. Only the practical trial is included in experiment counts.",
+  "source_worker": {
+    "browser_controls": 8,
+    "commit": "7c612b92db4fa919c5b8ed934b3bca703fbbd764",
+    "compiler_controls": 4,
+    "evidence": "worker-controls.json",
+    "image_id": "sha256:995ffbc26a99ac883aa7d65fdd92f43bfc1fe3fdb429bc8d203b1ae14aaf7bca",
+    "replay": "controls-replay/replay.json",
+    "runner_sha256": "0742dd2c57c8e5d00f5631247ab7ebab3c8494d4d4c04ce721a6bdc3841d4fc8",
+    "webgl2": true
+  },
+  "target": "Linux arm64 offline worker",
+  "unmodified_image_verified": true,
+  "unrepaired_browser_start": "timed out",
+  "verified_rebuild": {
+    "commit": "3316fc7abd72aea409050138bd8b9e3751bb8338",
+    "controlled_smoke": {
+      "errors": [],
+      "passed": 3,
+      "status": "success",
+      "total": 3
+    },
+    "export": "success",
+    "image_id": "sha256:d750062160b4e2a810069adf7db07963f4820551bdd2f367b9454178abfff8d5",
+    "practical": {
+      "execution": {
+        "access": "offline-container",
+        "build": true,
+        "connection": true,
+        "publication": null,
+        "render": true,
+        "runtime": true
+      },
+      "passed": 0,
+      "pending": 3,
+      "reevaluated": "needs_review",
+      "status": "needs_review",
+      "trial": "exp-7f8dcd112ba9-001-t0001"
+    },
+    "uid": 1000,
+    "validation": "6 tasks and all suites valid",
+    "webgl2": true,
+    "worker": {
+      "architecture": "aarch64",
+      "chromium": "147.0.7727.0",
+      "package_lock_sha256": "d534df1775376fb6fb3f5973fc2868681ffd524f04465111f0064d5594dd508c",
+      "playwright": "1.59.0",
+      "python": "3.11.2",
+      "python_lock_sha256": "bf04cedf5d807f2d2a365b88807976f8a0a947c0cfd63755a79799fbfadc162f",
+      "runner_sha256": "02f72e94e50c74217428cc2df9c274b9f77c592a9b11928a0d2c96f243444220",
+      "three": "0.187.0"
+    }
+  }
+}

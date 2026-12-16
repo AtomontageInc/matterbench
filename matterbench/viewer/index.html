@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>World player</title>
+<link rel="stylesheet" href="viewer.css">
+<body>
+<div id="hud">
+ <div class="goals"><strong id="state" aria-live="polite"></strong><span id="goal"></span></div>
+ <div class="row"><button id="mode">Walk</button><button id="join" hidden>Second player ↗</button><button id="full">Expand</button></div>
+ <div class="keys"><button data-key="w">W ↑</button><br><button data-key="a">A ←</button><button data-key="s">S ↓</button><button data-key="d">D →</button><button data-key="e">E</button><button data-key="f">F</button><button data-key="n">N</button><button data-key="r">R</button></div>
+ <div class="help">Drag to look · Scroll to zoom · 1–4 views · V walk</div>
+</div>
+<script type="module" src="player.js"></script>
+</body></html>

@@ -1,0 +1,32 @@
+name: Research proposal
+description: Propose a task, grader, environment, agent or fairness review.
+title: "[Proposal] "
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Research question
+      description: State one claim, what could disprove it and how it relates to an existing task or result.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Design and controls
+      description: Name the variable, paired inputs, technical guides, budgets, sample size, assets, comparison cells and independent evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: endpoint
+    attributes:
+      label: Acceptance criteria
+      description: Include a positive control, a plausible failure, an alternative valid solution, inconclusive outcomes and versioning.
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Resources and permissions
+      description: Explain what can run with public dependencies and fakes. Identify optional compute and any license constraints. Never include a key.
+    validations:
+      required: true

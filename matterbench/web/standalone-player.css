@@ -1,0 +1,64 @@
+@font-face {
+  font-family: 'Public Sans';
+  src: url(../public-sans.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+body,
+button {
+  font-family: 'Public Sans', system-ui, sans-serif;
+}
+#world-poster:not([hidden]) {
+  color-scheme: dark;
+  background: #101416;
+  color: #f0f3f4;
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  z-index: 20;
+  padding: clamp(16px, 4vw, 36px);
+}
+#world-poster:not([hidden]) ~ #hud {
+  visibility: hidden;
+}
+#world-poster section {
+  width: min(100%, 660px);
+}
+#world-poster img {
+  display: block;
+  width: 100%;
+  max-height: 48dvh;
+  object-fit: contain;
+  border-radius: 12px;
+}
+#world-poster h1 {
+  font-size: clamp(21px, 3.2vw, 32px);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  font-weight: 640;
+  margin: 0.6em 0 0;
+}
+#world-poster p {
+  color: #bbc8ce;
+  max-width: 56ch;
+  font-size: clamp(15px, 2vw, 17px);
+  margin: 0.7em 0;
+}
+#world-poster div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 18px;
+}
+#world-poster a {
+  padding: 10px 0;
+  font-size: 15px;
+  font-weight: 640;
+  color: #74ddc1;
+  text-underline-offset: 4px;
+}
+#world-poster a:focus-visible {
+  outline: 2px solid #ffc477;
+  outline-offset: 1px;
+}
