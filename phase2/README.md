@@ -37,6 +37,10 @@ Start with [registration 03](registration-voxel/PROTOCOL.md). Both creators rece
 
 We made this change after inspecting two earlier towns. Larkwater and Bellwater both created buildings with triangles in the Virtual Matter editor. Neither older condition required voxels. The [desktop trial](registration/PROTOCOL.md) stopped after four E01 requests when the touch requirement arrived. The [mobile trial](registration-mobile/PROTOCOL.md) stopped at four E02 requests when we received the voxel requirement. We preserve all sixteen submissions and their original criteria separately. Fresh towns start at E03.
 
+## Taking Virtual Matter screenshots
+
+[Allow two seconds for level of detail](CAPTURE.md) at the final camera pose. The guide covers the standalone script, live guests and creator tools for a new condition. Keep original timing records and registered trials intact.
+
 ## Check how the worlds were built
 
 Run `python3 -I phase2/check_construction.py` from the repository root. It reads the [recorded controls](construction/index.json), compares the house coordinates with their original plans and verifies the reported ray counts and volume bounds. Read the [source inspection and probe evidence](https://bench.virtualmatter.ai/phase2/voxel/#evidence) before interpreting them. Five vertical rays per house site gave 0/25 voxel hits for Larkwater and 0/25 for Bellwater in E02. Eider Light returned 17/17 editable object hits. These are three diagnostic examples, excluded from registration 03. The initial lighthouse coordinates missed a 40 m offset. Both the misplaced and corrected probes are retained.
@@ -65,6 +69,10 @@ The [ceiling and side probes](results/e03/03/vm/routes/roof.csv) should hit the 
 
 [Request nine](https://bench.virtualmatter.ai/phase2/results/e03/#stage-9) asks whether independent players can see each other move. Select **Sun**, **Moon** and **Ahead**. In each town one player walked to two stops while the other watched. Then the players swapped roles. Run `python3 -I phase2/landmarks.py e03 --turn 9` to check each visitor’s position against the coordinates received and displayed on the other screen. Both towns agreed within 1 mm at the four stops. This comparison excludes the overlap at spawn. It measures agreement after movement, so it cannot tell you the network delay. Look at the images for occlusion by other characters.
 
+[The last request](https://bench.virtualmatter.ai/phase2/results/e03/#stage-10) adds a festival to both towns. Run `python3 -I phase2/landmarks.py e03 --turn 10` to recheck the decorations and earlier features. Five rays hit Bellwater’s Daybreak balloon, reaching a world height of 21.76 m. In Val Fiora the highest hits on Marigold and Bluebell were 32.44 and 35.42 m. Look at the adjacent hits on the Moon collectible in each world. A single missed ray would give a misleading answer.
+
+Both towns kept all previously verified checks through the tenth request. Bellwater finished with 14 of 15 functional checks and Val Fiora with 15 of 15. Bellwater’s hosted app offer still obscured the walking control in an emulated phone test. These are two projects. Their ten successive states share the same creators and starting work. The [blind visual comparison](https://bench.virtualmatter.ai/phase2/review/e03/) asks a separate question about the finish.
+
 ### Replay both sides of the hunt
 
 Run `python3 -I phase2/landmarks.py e03 --turn 7` to inspect the paired readings for each world offline. Download the [Val Fiora snapshot](https://bench.virtualmatter.ai/phase2/results/e03/07/three/source.zip) and replay the recorded touches from the repository root with the [development environment](../AGENTS.md#first-ten-minutes) active.
@@ -85,7 +93,29 @@ python -I phase2/play_hunt.py --turn 9 --archive visitors.zip --check-only
 python -I phase2/play_hunt.py --turn 9 --archive visitors.zip
 ```
 
-If WebGL is unavailable, try `--software`. To control the players yourself, install the full browser with `python -m playwright install chromium` and use `--interactive` in a graphical session. Repeating the hosted run requires a separate authorized editor, the matching runtime and two guests. The public Virtual Matter link can advance beyond this checkpoint.
+Use the final archive to see whether both participants can still finish the hunt after the festival changes.
+
+```sh
+curl -fL https://bench.virtualmatter.ai/phase2/results/e03/10/three/source.zip -o festival.zip
+python -I phase2/play_hunt.py --turn 10 --archive festival.zip --check-only
+python -I phase2/play_hunt.py --turn 10 --archive festival.zip
+```
+
+The paired interaction check used Chromium with ANGLE Metal on an Apple silicon Mac. To request that backend on macOS, add `--metal`. If WebGL is unavailable, try `--software`. To control the players yourself, install the full browser with `python -m playwright install chromium` and use `--interactive` in a graphical session. Repeating the hosted run requires a separate authorized editor, the matching runtime and two guests. The public Virtual Matter link can advance beyond this checkpoint.
+
+### When did both versions become public?
+
+Run `python3 -I phase2/publication.py`. The [release records](publication.csv) pair each result checksum with the UTC second when our deployment command first returned success for the comparison and its release manifest checksum. The first town took about 38 minutes from the initial request to that shared release. Roughly eight minutes followed the end of creation. This interval includes review, packaging and publication. Edge caches can take longer. These timestamps are maintainer observations. A player link alone does not demonstrate successful execution.
+
+The independent clocks for each request can overlap the publication of an earlier request. Do not sum those elapsed times to estimate model work. The Virtual Matter guest link may already have been accessible and continues to serve the latest state. Each Three.js player uses the archived version shown. Use the original snapshots to check past observations.
+
+### Inspect a recorded walk or beam
+
+[Route measurements](routes.py) are independent of any model or engine. With a saved CSV, run `python3 -I phase2/routes.py METHOD observations.csv`. Choose `walk` for controller positions in metres (`x,y,z`), `support` for paired foot and surface heights (`x,foot_y,z,hit_y`, with a blank for a missed ray) or `spin` for measured horizontal directions (`seconds,dx,dz`). Use a continuous interval of game time for the beam and sample frequently enough to avoid a half-turn between observations. Net and total rotation are reported separately, so a light swinging back and forth can be distinguished from continuous rotation. Record any time scaling and whether the measurement came from the beam itself or a related transform.
+
+For a gallery walk, use `python3 -I phase2/routes.py circle gallery.csv --center 0 0` with the measured X and Z coordinates of the tower axis. Use only the outdoor portion of the route. A half circuit followed by the same path back covers 360° of travel, but its net angle is zero. Check the radius, height, distance from the endpoint to the start, and gaps between observations. For support, `supported_path` checks the sample frame IDs and coordinates against the recorded walk before comparing the height differences.
+
+The [tests](../tests/test_phase2_routes.py) include the original calibration traces. Both stair samples have 48 distinct positions. At every one, a ray reached a surface within 30 cm of the controller’s estimated feet. The same test recalculates both beam speeds. These numbers alone cannot show whether a character can walk up the stairs without hitting a wall. Inspect the controls, trajectory, nearby geometry and visual record.
 
 ### Inspect the earlier evidence
 

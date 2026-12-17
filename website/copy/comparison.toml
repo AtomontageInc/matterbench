@@ -39,3 +39,13 @@ blind = "Hide labels and shuffle the views"
 overview = "Two rendered views of the same assignment. Choose Arrival to compare the walking perspective, or open either frame at full size."
 
 arrival = "The chosen arrival poses. The editor camera and the browser player can differ in field of view and on-screen controls."
+
+series_title = "What did the ten requests take?"
+
+series_intro = "Each column follows one creator working on the same town for ten requests. The final feature count leaves out phone controls and construction so you can see how each affected the result. The visual preference is still open for independent review."
+
+series_retention = "Each time a feature was verified, it became eligible for another check at the next request. The same bridge can count several times. A check we could not repeat stays separate from a feature that broke."
+
+series_effort = "The clock includes time spent waiting for tools. Overlapping tool calls count once in the measured waiting time. The first visible scene and first response are the earliest documented examples. Earlier work may have gone unobserved. Token totals include the usage updates we received and may be incomplete. They cannot establish a monetary cost."
+
+series_method = "From a checkout, run python3 -I phase2/compare.py {slot} --out measurements to produce the per-request rows and project totals. Use a new directory for the output."

@@ -1,0 +1,80 @@
+{
+  "kind": "vm",
+  "task": "evolving",
+  "turn": 10,
+  "start": 1797493209.222399,
+  "ended": 1797493809.420591,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "3f8289725b524f3051f83b538a07183e6e2f4c012b4b0f586fba209327266d1d",
+  "prompt_sha256": "b0e03e32643961b3e88c392f8ef2f99d150519dea1e66cc02836c474ccb71726",
+  "duration": 600.198,
+  "timeout": true,
+  "exit": 1,
+  "usage": null,
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 4196,
+  "changed_code_bytes": 188860,
+  "docs_and_metadata_lines": 379,
+  "allocated_seconds": 600.0,
+  "actions": 69,
+  "tools": {
+    "shell": 31,
+    "run_lua": 14,
+    "capture": 14,
+    "push": 4,
+    "errors": 4,
+    "guest": 2
+  },
+  "category": {
+    "inspect": 48,
+    "docs": 4,
+    "implement": 9,
+    "deploy": 4,
+    "diagnose": 4
+  },
+  "tool_seconds": {
+    "inspect": 89.516,
+    "docs": 0.119,
+    "implement": 5.71,
+    "deploy": 11.727,
+    "diagnose": 10.582
+  },
+  "tool_failures": 1,
+  "screenshots": 14,
+  "first_screenshot_s": 35.415,
+  "changed_source_files": {
+    "assemble.sh": {
+      "bytes": 454,
+      "lines": 3,
+      "sha256": "fd3d01c812d8393e8de19f0fd5225bdc7508907357e548c62b28733efae3041e"
+    },
+    "Bellwater.lua": {
+      "bytes": 188406,
+      "lines": 4193,
+      "sha256": "d911051b3c7b4d7a2bdb2a7964816cf946b3816b332c1e48132283e7a6ae6bb6"
+    },
+    "GUIDE.md": {
+      "bytes": 34152,
+      "lines": 297,
+      "sha256": "d959b58719968b69d158e53e425680c339684ecb281996c07da7cdd6e7fcfe77"
+    },
+    "NOTES.md": {
+      "bytes": 2718,
+      "lines": 16,
+      "sha256": "b25bc3c326f2a5c84b7ff1ef058d951eecf9a8d6e62916c23873f8f65a02fc04"
+    },
+    "Bellwater/PreviousChecks.md": {
+      "bytes": 10248,
+      "lines": 66,
+      "sha256": "c70c0d83f6214a44f3c69a2f4c3f31b66b5e574705236da99594ebe58bf8e17a"
+    }
+  },
+  "changed_source_lines": 4575,
+  "changed_source_bytes": 235978,
+  "audit_events": [
+    41,
+    64
+  ]
+}

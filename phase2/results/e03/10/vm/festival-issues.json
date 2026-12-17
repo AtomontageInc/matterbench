@@ -1,0 +1,35 @@
+{
+  "scope": "Final development observations. Guest availability is checked independently in the evaluation.",
+  "events": [
+    {
+      "action": 61,
+      "tool": "guest",
+      "start_s": 409.227,
+      "end_s": 420.423,
+      "status": "failed",
+      "code": null,
+      "term": "no game surface",
+      "note": "First guest request reported no game surface."
+    },
+    {
+      "action": 63,
+      "tool": "guest",
+      "start_s": 427.008,
+      "end_s": 433.282,
+      "status": "completed",
+      "code": null,
+      "term": "Loading the hosted player",
+      "note": "The following request was still loading."
+    },
+    {
+      "action": 64,
+      "tool": "run_lua",
+      "start_s": 433.301,
+      "end_s": 436.479,
+      "status": "completed",
+      "code": "0",
+      "term": "Scenes/PlayScene.aeScene",
+      "note": "The creator queried the work queue, child count, guest presence and lights. The active scene responded."
+    }
+  ]
+}

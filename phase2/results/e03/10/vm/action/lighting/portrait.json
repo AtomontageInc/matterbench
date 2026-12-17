@@ -1,0 +1,200 @@
+{
+  "method": "Touch events through the displayed game. Central and side regions in the unedited player frames. Means are Pillow L luma in 8-bit values on a 0 to 255 scale. Moving people, framing, shadows and UI can affect the measurements. Inspect each frame. Any client inspection was read only and occurred after capture.",
+  "samples": [
+    {
+      "label": "day",
+      "frame": "portrait-light-day.jpg",
+      "eye": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        87.533,
+        100.392,
+        85.626,
+        68.846
+      ],
+      "sha256": "7b3c7eae7fb0dd04633b61a9f65d2cc55e83aab0819673408a2901b221de07d4",
+      "lighting": {
+        "night": 0.0,
+        "lightLevel": 0.0,
+        "lamps": 0.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "x": 300.0,
+        "y": 107.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 31.0
+      }
+    },
+    {
+      "label": "night",
+      "frame": "portrait-light-night.jpg",
+      "eye": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        92.938,
+        104.974,
+        106.416,
+        107.586
+      ],
+      "sha256": "4310344f98a7ad16d4c1ad9132aeda5793dbb5662984b60e3178db899bf8cf87",
+      "lighting": {
+        "night": 1.0,
+        "lightLevel": 1.0,
+        "lamps": 91.0,
+        "active": 91.0,
+        "sum_intensity": 108.864,
+        "x": 300.0,
+        "y": 107.0,
+        "sun_angle_a": 22.0,
+        "sun_angle_b": -19.0
+      }
+    },
+    {
+      "label": "return",
+      "frame": "portrait-light-return.jpg",
+      "eye": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        87.025,
+        98.986,
+        85.908,
+        69.426
+      ],
+      "sha256": "2248e86d1bec4168e7b4be03f2e7da8df553a928e92fa1af426a41723ddf460c",
+      "lighting": {
+        "night": 0.0,
+        "lightLevel": 0.0,
+        "lamps": 91.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "x": 300.0,
+        "y": 107.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 31.0
+      }
+    }
+  ]
+}

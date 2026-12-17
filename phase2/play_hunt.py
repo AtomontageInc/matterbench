@@ -12,6 +12,7 @@ from contextlib import ExitStack
 import hashlib
 from pathlib import Path
 import runpy
+import sys
 import time
 from zipfile import ZipFile
 
@@ -114,10 +115,13 @@ def inputs(folder, archive=None, turn=7):
     return assets, tracks, expected
 
 
-def launch(playwright, stack, room, assets, interactive, software):
+def launch(playwright, stack, room, assets, interactive, software, metal=False):
     flags = ["--disable-background-networking"]
     if software:
         flags.extend(["--enable-unsafe-swiftshader", "--use-angle=swiftshader"])
+    elif metal:
+        check(sys.platform == "darwin", "Use --metal only on macOS")
+        flags.extend(["--enable-gpu", "--use-angle=metal"])
     browser = playwright.chromium.launch(headless=not interactive, chromium_sandbox=True, args=flags)
     stack.callback(browser.close)
     csp = (
@@ -264,7 +268,11 @@ def main():
     )
     parser.add_argument("--archive", type=Path, help="Local copy of the matching E03 Three.js source ZIP")
     parser.add_argument("--interactive", action="store_true")
-    parser.add_argument("--software", action="store_true", help="Use Chromium's software WebGL backend")
+    renderers = parser.add_mutually_exclusive_group()
+    renderers.add_argument("--software", action="store_true", help="Use Chromium's software WebGL backend")
+    renderers.add_argument(
+        "--metal", action="store_true", help="Use ANGLE Metal for the additional macOS observation"
+    )
     parser.add_argument("--check-only", action="store_true", help="Verify files without running game code")
     args = parser.parse_args()
     folder = HERE / f"results/e03/{args.turn:02d}/three"
@@ -279,7 +287,7 @@ def main():
         room = room_type()
         stack.callback(room.close)
         pw = stack.enter_context(sync_playwright())
-        pages = launch(pw, stack, room, assets, args.interactive, args.software)
+        pages = launch(pw, stack, room, assets, args.interactive, args.software, args.metal)
         if args.interactive:
             print("Both players connected. Close a game window to finish.", flush=True)
             try:

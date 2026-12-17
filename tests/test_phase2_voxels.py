@@ -171,7 +171,7 @@ def test_witness_tracks_both_guests_after_separation(arm):
         api["moving_peers"]([r for r in readings if r["stage"] != "peer-4"], arm)
 
 
-@pytest.mark.parametrize("n", [7, 8, 9])
+@pytest.mark.parametrize("n", [7, 8, 9, 10])
 def test_replay_preserves_order_of_each_phone(n):
     player = runpy.run_path("phase2/play_hunt.py")
     folder = ROOT / f"e03/{n:02d}/three/hunt"
@@ -180,7 +180,7 @@ def test_replay_preserves_order_of_each_phone(n):
     plan = player["schedule"](tracks, records)
     assert list(plan) == [r["stage"] for r in records]
     assert [i for events in plan.values() for i, e in events if "touch" in e] == [0, 1]
-    if n == 9:
+    if n >= 9:
         assert [
             i
             for stage, events in plan.items()
@@ -190,3 +190,32 @@ def test_replay_preserves_order_of_each_phone(n):
         ] == [0, 0, 1, 1]
     with pytest.raises(ValueError, match="Mismatched checkpoints"):
         player["schedule"]([tracks[0], tracks[1][:-1]], records)
+
+
+def test_final_town_decorations_and_retention(capsys):
+    for arm in ("vm", "three"):
+        api["inspect"](ROOT / ("e03/10/" + arm), "e03", 10, arm)
+    text = capsys.readouterr().out
+    assert "daybreak    5/5 hits, 5 editable" in text
+    assert "festival-pole    6/6 hits, 6 editable" in text
+    assert "marigold    5/5 hits" in text and "bluebell    5/5 hits" in text
+    assert text.count("91 active lamps, sun elevation -19°") == 2
+    assert text.count("collect-2       counts 2 / 2") == 2
+    vm, web = stats["compare"](ROOT, ["e03"])["creations"]
+    assert (vm["retained"], vm["previous"]) == (78, 78)
+    assert (web["retained"], web["previous"]) == (87, 87)
+    for result in (vm, web):
+        assert result["pending"] == 1
+        assert result["world_verified"] == result["world_applicable"] == 13
+    assert not vm["complete"] and web["complete"]
+
+
+def test_festival_rejects_repeated_and_reversed_probes():
+    rows = api["rows"](ROOT / "e03/10/vm/native/extra-0.csv")
+    samples = [r for r in rows if r["group"] == "daybreak"]
+    samples[0]["dy"] = "17"
+    with pytest.raises(ValueError, match="direction"):
+        api["festival"](rows, "vm")
+    samples[0].update(samples[1])
+    with pytest.raises(ValueError, match="origins"):
+        api["festival"](rows, "vm")

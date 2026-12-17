@@ -265,6 +265,23 @@ def phone_asset(row, orientation):
 # Additional media is evidence selected to show the requested interaction.
 # Enable a button only when both sides have a checked, published image.
 FEATURES = {
+    ("e03", 10): {
+        "day": (
+            "action/landscape-light-day.jpg",
+            "action/landscape-light-day.jpg",
+            "The two festival bridges by day. Both are live player views in landscape phone emulation. The host gives Bellwater a smaller game area.",
+        ),
+        "night": (
+            "action/landscape-light-night.jpg",
+            "action/landscape-light-night.jpg",
+            "After a tap on Night, the bridge lamps in Bellwater and the house windows in Val Fiora light up. Both players could return to daylight.",
+        ),
+        "finish": (
+            "visitors-b/collect-2-1.jpg",
+            "hunt/player-1/collect-2.jpg",
+            "Both players found their prizes. The first screen in each world shows 2/2. The records include the other players’ views and the earlier missed approach.",
+        ),
+    },
     ("e03", 9): {
         "sun": (
             "hunt/peer-2-2.jpg",
@@ -661,6 +678,66 @@ def map_figure(data, arm):
     return f'<div><h3>{ARM[arm]}</h3><table aria-label="Functional retention in {ARM[arm]}"><thead><tr><th scope="col">Request</th>{head}</tr></thead><tbody>{"".join(hist)}</tbody></table></div>'
 
 
+def project_totals(slot, directory):
+    """Show initial progress and whole-project denominators for a completed town."""
+    compare = runpy.run_path(str(PHASE / "compare.py"))["compare"]
+    totals = compare(directory, [slot])
+    results = totals["creations"]
+    validate(
+        [r["arm"] for r in results] == list(ARM) and all(r["turn"] == 10 for r in results),
+        "Incomplete towns",
+    )
+
+    def row(label, measure):
+        return [label] + [e(str(measure(r))) for r in results]
+
+    def fraction(a, b):
+        return f"{a} / {b}" if b else "—"
+
+    def count(k):
+        return lambda r: number(r[k])
+
+    def timing(k):
+        return lambda r: duration(r[k])
+
+    headings = ["Across ten requests", "Virtual Matter", "Three.js"]
+    scores = [
+        row("Final world features", lambda r: fraction(r["world_verified"], r["world_applicable"])),
+        row(
+            "Final checks including phone and construction",
+            lambda r: fraction(r["verified"], r["applicable"]),
+        ),
+        row("Versions passing the phone check", lambda r: fraction(r["touch_verified_states"], r["turn"])),
+        row("Versions passing construction", lambda r: fraction(r["medium_verified_states"], r["turn"])),
+        row("Prior checks verified again", lambda r: fraction(r["retained"], r["previous"])),
+        row("Regressions", count("regressions")),
+        row("Gaps in verification after a pass", count("verification_gaps")),
+    ]
+    work = [
+        row("First visible result by", timing("visible_by_s")),
+        row("First response to controls by", timing("response_by_s")),
+        row("Total creator time", timing("creator_s")),
+        row("Time with a tool running", timing("tool_wall_s")),
+        row("Sessions reaching the limit", lambda r: fraction(r["time_limits"], r["turn"])),
+        row("Failed calls or nonzero exits", lambda r: fraction(r["failure_actions"], r["actions"])),
+        row("Changes after inspection", count("changes_after_inspection")),
+        row("Lines added or removed in prior code", count("changed_lines_in_prior_files")),
+        row("Lines of custom code at the end", count("custom_lines")),
+        row("Observed output tokens", count("output_tokens")),
+        row("Possible gaps in token data", lambda r: "Yes" if r["partial_usage"] else "No"),
+    ]
+    return (
+        '<section id="project" class="block"><h2>[[comparison.series_title]]</h2>'
+        '<p>[[comparison.series_intro]]</p><div class="pair"><div>'
+        + matrix(headings, scores)
+        + '<p class="sub">[[comparison.series_retention]]</p></div><div>'
+        + matrix(headings, work)
+        + '</div></div><p class="sub">[[comparison.series_effort]]</p><p class="sub">'
+        + words.html("comparison.series_method", slot=slot)
+        + "</p></section>"
+    )
+
+
 def build_pair(slot, directory, start=1):
     d = directory / slot
     numbers = sorted(int(p.name) for p in d.iterdir() if p.is_dir() and p.name.isdigit())
@@ -708,7 +785,7 @@ def build_pair(slot, directory, start=1):
     else:
         output += '<p class="sub">We require editable native voxels in Virtual Matter and editable Three.js geometry in the browser. <a href="/phase2/voxel/">How we verify construction</a>.</p>'
     if task == "evolving" and size == 10 and slot in ORDER:
-        output += f'<p><a class="button" href="/phase2/review/{slot}/">Compare the final revision without labels</a></p>'
+        output += f'<div class="links"><a class="button" href="/phase2/review/{slot}/">Compare the final revision without labels</a><a href="#project">Totals for all ten requests</a></div>'
     output += f'<section data-history data-start="{start}" aria-label="Paired creations">'
     if size > 1:
         ticks = "".join(
@@ -725,6 +802,8 @@ def build_pair(slot, directory, start=1):
             + "".join(map_figure(data, k) for k in ARM)
             + "</div></section>"
         )
+    if slot in ORDER and task == "evolving" and size == 10:
+        output += project_totals(slot, directory)
     output += f'''<section class="block"><h2>[[comparison.about]]</h2><p>[[comparison.method]]</p>
  <div class="links"><a href="/phase2/protocol/">Scoring protocol</a><a href="{GH}">Run the experiment</a><a href="/phase2/calibration/">Calibration pair</a><a href="/">All results</a></div></section>'''
     root = "/phase2/results/" + slot + "/"

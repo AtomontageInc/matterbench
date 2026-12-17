@@ -435,6 +435,45 @@ def hunt_pair(folder, doc, manifest, arm):
             )
 
 
+def festival(records, arm):
+    """Match the final decorations to the measured bridge and balloon locations in E03."""
+    if arm == "vm":
+        banners = ("festival-pole", 1.758, (1.84, 2.7, 3.8), 12.6, -1.1)
+        balloons = [("daybreak", -9.6, 26.1, -40)]
+    else:
+        banners = ("festival-flag", 1.862, (1.53, 1.66, 1.79), 20.78, -1.2)
+        balloons = [("marigold", -26.69, 38.24, -26), ("bluebell", 14.47, 42.52, -42)]
+
+    def check_group(name, targets, direction):
+        matches = [r for r in records if r["group"] == name]
+        check(len(matches) == len(targets), f"{name} sample count")
+        pending = set(targets)
+        hits = []
+        editable = 0
+        for row in matches:
+            origin = point(row)
+            target = next((p for p in pending if math.dist(p, origin) < 1e-5), None)
+            check(target is not None, f"{name} origins")
+            pending.remove(target)
+            check(math.dist(point(row, "d"), direction) < 1e-5, f"{name} direction")
+            result = measured(row, arm)
+            if result is None:
+                continue
+            check(result[1] < 0.01, f"{name} segment discrepancy")
+            hits.append(result[0])
+            if arm == "vm" and row["kind"] == "3" and row["flag_editable"] == "1":
+                editable += 1
+        height = f"{min(hits):.2f} to {max(hits):.2f} m" if hits else "no surface"
+        detail = f", {editable} editable" if arm == "vm" else ""
+        print(f"  Festival    {name}    {len(hits)}/{len(matches)} hits{detail}    {height}")
+
+    name, x, ys, z, dz = banners
+    check_group(name, [(side * x, y, z) for side in (-1, 1) for y in ys], (0, 0, dz))
+    offsets = [(0, 0), (0.32, 0), (-0.32, 0), (0, 0.32), (0, -0.32)]
+    for name, x, y, z in balloons:
+        check_group(name, [(x + dx, y, z + dz) for dx, dz in offsets], (0, -17, 0))
+
+
 def inspect(folder: Path, slot: str, turn: int, arm: str):
     manifest = audit["manifest"](folder, False)
     doc = read(folder / "result.json")
@@ -481,6 +520,10 @@ def inspect(folder: Path, slot: str, turn: int, arm: str):
             if errors and max(errors) > 0.01:
                 print(f"    Inspect coordinate discrepancy up to {max(errors):.4f} m")
     tables = additional_samples(folder, doc, manifest, arm)
+    if slot == "e03" and turn == 10:
+        name = "native/extra-0.csv" if arm == "vm" else "native/landmarks.csv"
+        check(name in outcome["evidence"], "Missing festival table")
+        festival(rows(folder / name), arm)
     if slot == "e03" and arm == "vm":
         bellwater_walks(folder, doc, manifest, tables)
     if slot == "e03" and turn >= 4:

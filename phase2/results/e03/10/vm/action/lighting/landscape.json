@@ -1,0 +1,200 @@
+{
+  "method": "Touch events through the displayed game. Central and side regions in the unedited player frames. Means are Pillow L luma in 8-bit values on a 0 to 255 scale. Moving people, framing, shadows and UI can affect the measurements. Inspect each frame. Any client inspection was read only and occurred after capture.",
+  "samples": [
+    {
+      "label": "day",
+      "frame": "landscape-light-day.jpg",
+      "eye": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "size": [
+        459,
+        338
+      ],
+      "regions": [
+        [
+          69,
+          108,
+          390,
+          226
+        ],
+        [
+          142,
+          139,
+          317,
+          220
+        ],
+        [
+          18,
+          135,
+          115,
+          230
+        ],
+        [
+          344,
+          135,
+          441,
+          230
+        ]
+      ],
+      "mean_8bit": [
+        86.297,
+        88.163,
+        88.531,
+        73.669
+      ],
+      "sha256": "fadeffb8e4b4451faaf20c47b42cd4b70c21fa06af94b3db21f621a5b4b094a0",
+      "lighting": {
+        "night": 0.0,
+        "lightLevel": 0.0,
+        "lamps": 0.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "x": 257.2333,
+        "y": 39.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 31.0
+      }
+    },
+    {
+      "label": "night",
+      "frame": "landscape-light-night.jpg",
+      "eye": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "size": [
+        459,
+        338
+      ],
+      "regions": [
+        [
+          69,
+          108,
+          390,
+          226
+        ],
+        [
+          142,
+          139,
+          317,
+          220
+        ],
+        [
+          18,
+          135,
+          115,
+          230
+        ],
+        [
+          344,
+          135,
+          441,
+          230
+        ]
+      ],
+      "mean_8bit": [
+        103.709,
+        106.659,
+        108.929,
+        117.962
+      ],
+      "sha256": "5118a3b6fe13c1f0515aae04761d0d565dc9cce62e4224b50c57b5fd875396ac",
+      "lighting": {
+        "night": 1.0,
+        "lightLevel": 1.0,
+        "lamps": 91.0,
+        "active": 91.0,
+        "sum_intensity": 108.864,
+        "x": 257.2333,
+        "y": 39.0,
+        "sun_angle_a": 22.0,
+        "sun_angle_b": -19.0
+      }
+    },
+    {
+      "label": "return",
+      "frame": "landscape-light-return.jpg",
+      "eye": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "size": [
+        459,
+        338
+      ],
+      "regions": [
+        [
+          69,
+          108,
+          390,
+          226
+        ],
+        [
+          142,
+          139,
+          317,
+          220
+        ],
+        [
+          18,
+          135,
+          115,
+          230
+        ],
+        [
+          344,
+          135,
+          441,
+          230
+        ]
+      ],
+      "mean_8bit": [
+        85.573,
+        86.512,
+        88.976,
+        76.594
+      ],
+      "sha256": "09bf29bd264563b6c84701d3d666147b1f18c0d1de1617cc5f7a2c1f9dade9e8",
+      "lighting": {
+        "night": 0.0,
+        "lightLevel": 0.0,
+        "lamps": 91.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "x": 257.2333,
+        "y": 39.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 31.0
+      }
+    }
+  ]
+}

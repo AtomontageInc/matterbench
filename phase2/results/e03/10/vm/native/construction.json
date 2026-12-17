@@ -1,0 +1,227 @@
+{
+  "search": {
+    "volume": "\\bVoxelData\\b|\\.voxelData\\b",
+    "brush": "\\bVox\\b",
+    "shape": "\\b(Box|Sphere|Cylinder|Capsule|Polyhedron|Torus|Cone)\\s*\\(",
+    "mesh": "\\bMesh\\b|AddVertex|AddIndex|PrimitiveTopology|\\.mesh\\b",
+    "other": "Billboard|Impostor|Sprite|RenderTexture|CustomShader|Voxelizer|DrawLine|ModelFile|VertexBuffer|LoadModel"
+  },
+  "changed_files": {
+    "Bellwater.lua": {
+      "sha256": "d911051b3c7b4d7a2bdb2a7964816cf946b3816b332c1e48132283e7a6ae6bb6",
+      "lines": {
+        "volume": [
+          97,
+          3709
+        ],
+        "brush": [
+          110,
+          1156,
+          1167,
+          1263,
+          1292,
+          1421,
+          1545,
+          1624,
+          1910,
+          2252,
+          2598,
+          2627,
+          2828,
+          2940,
+          3181
+        ],
+        "shape": [
+          118,
+          121,
+          124,
+          130,
+          192,
+          1088,
+          1156,
+          1167,
+          1168,
+          1263,
+          1292,
+          1408,
+          1421,
+          1544,
+          1624,
+          1910,
+          2236,
+          2252,
+          2325,
+          2399,
+          2400,
+          2598,
+          2607,
+          2627,
+          2828,
+          2943,
+          2955,
+          2956
+        ],
+        "mesh": [
+          1074
+        ]
+      }
+    },
+    "Bellwater/Base.txt": {
+      "sha256": "e471f6925b3e73713a82370728d22e9a79875a3bb8a48371c36569c14460cb4d",
+      "lines": {
+        "volume": [
+          97
+        ],
+        "brush": [
+          110
+        ],
+        "shape": [
+          118,
+          121,
+          124,
+          130
+        ]
+      }
+    },
+    "Bellwater/Charms.txt": {
+      "sha256": "d541848f490410438e2d17810c41d3a22afc571d7526ce78f71104a920cfde1a",
+      "lines": {
+        "shape": [
+          51
+        ]
+      }
+    },
+    "Bellwater/Harbour.txt": {
+      "sha256": "35bf1c3c79521925aca750bc8ddd3d9c73d644aaeb86c0704a9f8cccc06660a8",
+      "lines": {
+        "brush": [
+          163
+        ],
+        "shape": [
+          163,
+          172
+        ]
+      }
+    },
+    "Bellwater/Hills.txt": {
+      "sha256": "25a658f2f08f61247b1ffa4ae39b3ba402f8e7689fd75d08f9573a97617aee95",
+      "lines": {
+        "shape": [
+          15
+        ],
+        "mesh": [
+          1
+        ]
+      }
+    },
+    "Bellwater/Homes.txt": {
+      "sha256": "79f66bca96b3e2c6bc991d9640e96189615c7e6f03c0c0c2eafdd31bc1372c57",
+      "lines": {
+        "shape": [
+          5
+        ]
+      }
+    },
+    "Bellwater/LifeTest.txt": {
+      "sha256": "642e262357e17fb731662d4d26526ab25bdc0f23f146c6d7346eb45cb89b4533",
+      "lines": {
+        "volume": [
+          13
+        ]
+      }
+    },
+    "Bellwater/Lighting.txt": {
+      "sha256": "41c63a6bba89f570e7ee0a97d29d3293f4de9a60fc219cb824f08ea524f91985",
+      "lines": {
+        "brush": [
+          2
+        ]
+      }
+    },
+    "Bellwater/Quay.txt": {
+      "sha256": "57ac565e6b279072fb2c65b12bbbc5e4bdbb79e1088d27c13c91c331e8ed41b9",
+      "lines": {
+        "brush": [
+          6
+        ],
+        "shape": [
+          6,
+          79,
+          153,
+          154
+        ]
+      }
+    },
+    "Bellwater/Railway.txt": {
+      "sha256": "6e6213ca1121c586d35f6c4581e555b26c3267c6e20c0eef53e98c5461a0e038",
+      "lines": {
+        "brush": [
+          6,
+          292
+        ],
+        "shape": [
+          6,
+          292
+        ]
+      }
+    },
+    "Bellwater/River.txt": {
+      "sha256": "ef6ca8fd63a9aafe8a4f1148faf0b3a323800815a8e897ef14c49d8854a7649d",
+      "lines": {
+        "brush": [
+          6,
+          17,
+          113,
+          142
+        ],
+        "shape": [
+          6,
+          17,
+          18,
+          113,
+          142
+        ]
+      }
+    },
+    "Bellwater/Solstice.txt": {
+      "sha256": "82720126f36866231f7b4d39927ca9b3b403e94e933c4b8bdb94831c20817065",
+      "lines": {
+        "brush": [
+          6,
+          207,
+          319
+        ],
+        "shape": [
+          6,
+          207,
+          322,
+          334,
+          335
+        ]
+      }
+    },
+    "Bellwater/Tunnels.txt": {
+      "sha256": "f2626ae41af89526349e41aeca2a139ef48e14097465aea69406d107eda30a91",
+      "lines": {
+        "brush": [
+          18,
+          142
+        ],
+        "shape": [
+          5,
+          18,
+          141
+        ]
+      }
+    },
+    "Bellwater/Walk.txt": {
+      "sha256": "7916e5eddd0d05e7b2afa7bfeacca125b714bbd41d5d2b564d354912520b618a",
+      "lines": {
+        "volume": [
+          411
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

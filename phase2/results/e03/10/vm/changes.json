@@ -1,0 +1,109 @@
+{
+  "turn": 10,
+  "summary": {
+    "inserted": 358,
+    "deleted": 10,
+    "deleted_in_existing": 10,
+    "added_in_existing": 358,
+    "edited_files": 8,
+    "edited_bytes_after": 273494,
+    "bytes_before_edited_or_removed": 263704,
+    "new_files": 3,
+    "new_bytes_after": 26894,
+    "previous_custom_lines": 3848,
+    "previous_custom_bytes": 172484,
+    "current_custom_lines": 4196,
+    "current_custom_bytes": 188860
+  },
+  "group_files": {
+    "code": 2,
+    "document": 9
+  },
+  "files": [
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 172053,
+      "after_bytes": 188406,
+      "path": "Bellwater.lua",
+      "added": 357,
+      "removed": 9,
+      "before_lines": 3845,
+      "after_lines": 4193
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 1070,
+      "after_bytes": 1180,
+      "path": "Bellwater/Finish.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 9557,
+      "after_bytes": 9181,
+      "path": "Bellwater/Harbour.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 4608,
+      "after_bytes": 5032,
+      "path": "Bellwater/Lighting.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 10248,
+      "path": "Bellwater/PreviousChecks.md"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 15898,
+      "path": "Bellwater/Solstice.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 748,
+      "path": "Bellwater/TouchCheck.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 31964,
+      "after_bytes": 32371,
+      "path": "Bellwater/Walk.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 41546,
+      "after_bytes": 34152,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 2475,
+      "after_bytes": 2718,
+      "path": "NOTES.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 431,
+      "after_bytes": 454,
+      "path": "assemble.sh",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 3,
+      "after_lines": 3
+    }
+  ]
+}
