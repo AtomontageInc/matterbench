@@ -1,0 +1,56 @@
+{
+  "turn": 5,
+  "summary": {
+    "edited_files": 2,
+    "edited_bytes_after": 107162,
+    "bytes_before_edited_or_removed": 86226,
+    "inserted": 450,
+    "deleted": 5,
+    "deleted_in_existing": 5,
+    "added_in_existing": 450,
+    "new_files": 2,
+    "new_bytes_after": 2716,
+    "previous_custom_lines": 1932,
+    "previous_custom_bytes": 75455,
+    "current_custom_lines": 2377,
+    "current_custom_bytes": 93529
+  },
+  "group_files": {
+    "document": 3,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 10771,
+      "after_bytes": 13633,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 75455,
+      "after_bytes": 93529,
+      "path": "Vale/Brindle Vale.lua",
+      "added": 450,
+      "removed": 5,
+      "before_lines": 1932,
+      "after_lines": 2377
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1159,
+      "path": "Vale/People checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1557,
+      "path": "Vale/Route checks.txt"
+    }
+  ]
+}

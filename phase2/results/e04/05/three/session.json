@@ -1,0 +1,84 @@
+{
+  "kind": "three",
+  "task": "evolving",
+  "turn": 5,
+  "start": 1797525136.798891,
+  "ended": 1797525720.48387,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "a423669e337251a100dbf35a23c6d7cbfa6a403e53ae6a931ef1524823fd3e4e",
+  "prompt_sha256": "6a386ba7cb90759e0dcbf69dda6a86695193bd6efab5494aa21c30a6bd18c6a5",
+  "duration": 583.685,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 41395109,
+    "cached_input_tokens": 40843810,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 110861,
+    "reasoning_output_tokens": 18724
+  },
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 1204,
+  "changed_code_bytes": 48617,
+  "docs_and_metadata_lines": 111,
+  "allocated_seconds": 600.0,
+  "actions": 45,
+  "tools": {
+    "time_left": 7,
+    "shell": 11,
+    "preview": 25,
+    "errors": 2
+  },
+  "category": {
+    "budget": 7,
+    "inspect": 28,
+    "diagnose": 4,
+    "implement": 3,
+    "build": 3
+  },
+  "tool_seconds": {
+    "budget": 2.656,
+    "inspect": 110.764,
+    "diagnose": 14.978,
+    "implement": 14.982,
+    "build": 17.522
+  },
+  "tool_failures": 1,
+  "screenshots": 21,
+  "first_screenshot_s": 219.481,
+  "changed_source_files": {
+    "world.js": {
+      "bytes": 10349,
+      "lines": 255,
+      "sha256": "a7ce028f01d58eacae9e731f476d2d2e05927964939c964ad25bdceef63300ba"
+    },
+    "check.js": {
+      "bytes": 7446,
+      "lines": 170,
+      "sha256": "fa29dae8bad796edfdb6230f94a2ebef764a19f8c4a683389a49a5dc90330d25"
+    },
+    "main.js": {
+      "bytes": 12723,
+      "lines": 315,
+      "sha256": "f3e95a6ae996b5f897fc81260a652d0bd6d0160973ab225c8c83cd0a6a52426b"
+    },
+    "GUIDE.md": {
+      "bytes": 13515,
+      "lines": 111,
+      "sha256": "db98104969c98a18d31155e8b7becad936c8ddd0d0c86a258f22f3a8c49bcf0f"
+    },
+    "villagers.js": {
+      "bytes": 18099,
+      "lines": 464,
+      "sha256": "d034f090252aabf18bb7e2dbf7c7635c66f1f8fa9dac358d8c6b30a56f8a8afc"
+    }
+  },
+  "changed_source_lines": 1315,
+  "changed_source_bytes": 62132,
+  "audit_events": [
+    20,
+    42
+  ]
+}

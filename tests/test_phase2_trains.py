@@ -62,11 +62,12 @@ def test_missing_or_unordered_samples():
 
 
 @pytest.mark.parametrize("layout", ["desktop", "portrait", "landscape"])
-def test_departure_and_joint_motion_in_both_received_builds(layout):
-    root = api["HERE"] / "results/e04/04"
+@pytest.mark.parametrize("turn", [4, 5])
+def test_departure_and_joint_motion_in_both_received_builds(layout, turn):
+    root = api["HERE"] / "results/e04" / f"{turn:02d}"
     load = api["checks"]["evidence"]
     for arm, distance, gap in (("vm", 15, 0.19), ("three", 16.7, 0.12)):
-        open_record = load(root / arm, "e04", 4)
+        open_record = load(root / arm, "e04", turn)
         if arm == "vm":
             actions, obs = api["guest"](open_record, layout)
             assert actions == ["board", "start-train", "get-off"]
@@ -89,10 +90,11 @@ def test_departure_and_joint_motion_in_both_received_builds(layout):
 
 
 @pytest.mark.parametrize("layout", ["portrait", "landscape"])
-def test_empty_train_reaches_waiting_passenger(layout):
-    root = api["HERE"] / "results/e04/04"
+@pytest.mark.parametrize("turn", [4, 5])
+def test_empty_train_reaches_waiting_passenger(layout, turn):
+    root = api["HERE"] / "results/e04" / f"{turn:02d}"
     load = api["checks"]["evidence"]
-    rows = load(root / "vm", "e04", 4)("halt/travel.csv")
+    rows = load(root / "vm", "e04", turn)("halt/travel.csv")
     call = [r for r in rows if r["step"].startswith(layout + "-")]
     waiting, moving, arrived = call[-3:]
     assert float(moving["ride"]) == 6 and float(arrived["service"]) == 1
@@ -100,7 +102,7 @@ def test_empty_train_reaches_waiting_passenger(layout):
     assert float(arrived["train_x"]) == pytest.approx(15)
     for k in ("actor_x", "actor_z"):
         assert len({r[k] for r in (waiting, moving, arrived)}) == 1
-    read = load(root / "three", "e04", 4)
+    read = load(root / "three", "e04", turn)
     rows = read(f"controls-{layout}/travel.csv")
     events = read(f"controls-{layout}/events.json")
     tap = next(e for e in events if e.get("label") == "Call train" and e.get("touch"))

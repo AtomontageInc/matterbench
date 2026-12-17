@@ -1,0 +1,84 @@
+{
+  "turn": 5,
+  "summary": {
+    "edited_files": 4,
+    "edited_bytes_after": 44033,
+    "bytes_before_edited_or_removed": 39533,
+    "inserted": 517,
+    "deleted": 5,
+    "deleted_in_existing": 5,
+    "added_in_existing": 53,
+    "inserted_in_new_files": 464,
+    "new_files": 1,
+    "new_bytes_after": 18099,
+    "previous_custom_lines": 2952,
+    "previous_custom_bytes": 114272,
+    "current_custom_lines": 3464,
+    "current_custom_bytes": 134411
+  },
+  "group_files": {
+    "document": 1,
+    "code": 4,
+    "bundle": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 11055,
+      "after_bytes": 13515,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6224,
+      "after_bytes": 7446,
+      "path": "check.js",
+      "added": 28,
+      "removed": 1,
+      "before_lines": 143,
+      "after_lines": 170
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 615945,
+      "after_bytes": 630274,
+      "path": "dist/game.js"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 12197,
+      "after_bytes": 12723,
+      "path": "main.js",
+      "added": 17,
+      "removed": 3,
+      "before_lines": 301,
+      "after_lines": 315
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 18099,
+      "path": "villagers.js",
+      "added": 464,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 464
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 10057,
+      "after_bytes": 10349,
+      "path": "world.js",
+      "added": 8,
+      "removed": 1,
+      "before_lines": 248,
+      "after_lines": 255
+    }
+  ]
+}

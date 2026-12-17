@@ -169,6 +169,81 @@ def cellar_steps(probes):
     return offsets
 
 
+def repeat_guest(original, plan, recast, tag):
+    """Count clear or supported readings during repeated live ray casts."""
+    lookup = {p["group"]: p for p in original}
+    result = {}
+    for route, key, *query in plan["rays"]:
+        if route != tag:
+            continue
+        if key in result or key not in lookup:
+            raise ValueError("Duplicate or unknown guest probe")
+        row = lookup[key]
+        same(query, [row[k] for k in ("x", "y", "z", "dx", "dy", "dz")], key)
+        seen = [r for r in recast if r["route"] == route and r["group"] == key]
+        if len(seen) < 2:
+            raise ValueError("Missing second observation")
+        good = 0
+        parts = set()
+        for i, p in enumerate(seen):
+            if int(p["sample"]) != i or (i and number(p["time"]) <= number(seen[i - 1]["time"])):
+                raise ValueError("Invalid sample order")
+            if key.startswith("head-"):
+                ok = p["kind"] == "0" and not p["hit_y"]
+            else:
+                ok = (
+                    p["editable"] == "1"
+                    and p["kind"] == "3"
+                    and abs(number(p["hit_y"]) - (number(row["y"]) - 0.65)) <= 0.30
+                )
+            good += int(ok)
+            if p["object"]:
+                parts.add(p["object"])
+        result[key] = good, len(seen), sorted(parts)
+    return result
+
+
+def recheck_square(original, plan, recast):
+    """Match the original high hits to a second walk and inspect lower surfaces."""
+    queries = {k: xyz for k, *xyz in plan["queries"]}
+    if not queries or len(queries) != len(plan["queries"]):
+        raise ValueError("Missing or repeated square ray")
+    rays = {p["group"]: p for p in original if p["group"] in queries}
+    if set(rays) != set(queries):
+        raise ValueError("Unknown segment in square replay")
+    result = {}
+    for key, ray in rays.items():
+        xyz = [number(ray[k]) for k in ("x", "y", "z", "dx", "dy", "dz")]
+        if queries[key] != xyz or xyz[3:] != [0.0, -1.4, 0.0]:
+            raise ValueError("Square replay differs from saved downward probe")
+        floor_y = xyz[1] - 0.65
+        if number(ray["hit_y"]) <= floor_y + 0.3:
+            raise ValueError("Original probe did not hit a high surface")
+        hits = [p for p in recast if p["group"] == key]
+        for stage in ("arrival", "end", "later"):
+            parts = [p for p in hits if p["shot"] == stage]
+            if not parts or [int(p["order"]) for p in parts] != list(range(len(parts))):
+                raise ValueError("Missing or unordered intersections")
+            heights = [number(p["hit_y"]) for p in parts]
+            if heights != sorted(heights, reverse=True):
+                raise ValueError("Intersections out of depth order")
+            if stage == "end":
+                first = parts[0]
+                if (
+                    not first["resident"]
+                    or first["face"] != ray["face"]
+                    or abs(heights[0] - number(ray["hit_y"])) > 0.0001
+                ):
+                    raise ValueError("High hit did not recur on a resident at the same face and height")
+                result[key] = first["resident"]
+            surface = next((p for p in parts if not p["resident"]), None)
+            if surface is None or abs(number(surface["hit_y"]) - floor_y) > 0.3:
+                raise ValueError("No supporting surface at this position")
+            if stage != "end" and parts[0]["resident"]:
+                raise ValueError("Resident still obscures this probe")
+    return result
+
+
 def report(folder, tag, turn=1):
     hosted = folder.name == "vm"
     eye = 1.67 if hosted else 1.66
@@ -197,7 +272,25 @@ def report(folder, tag, turn=1):
         indices = support["inspect_indices"]
         count = lower(points, indices, load("wheel/below.csv"))
         print(f"  {count}/{len(indices)} shorter probes found support. First hits retained above.")
-    if hosted and turn in (3, 4) and tag == "passage":
+    if hosted and turn == 5 and (obstacles or (tag == "cross" and support["inspect_indices"])):
+        repeated = repeat_guest(rays, load("clearance/plan.json"), load("clearance/replay.csv"), tag)
+        expected = set(obstacles)
+        if tag != "passage":
+            expected.update("foot-" + probes[i]["frame"] for i in support["inspect_indices"])
+        if set(repeated) != expected:
+            raise ValueError("Missing or unexpected guest rechecks")
+        for key, (good, n, names) in repeated.items():
+            detail = ", ".join(names) or "no occupied volumes"
+            print(f"  {key}    {good}/{n} clear or supported. Observed on replay: {detail}.")
+    if not hosted and tag == "cross" and turn == 5:
+        high = recheck_square(
+            load("cross/route-rays.csv"), load("square/plan.json"), load("square/recheck.csv")
+        )
+        expected = {"foot-" + probes[i]["frame"] for i in support["inspect_indices"]}
+        if set(high) != expected:
+            raise ValueError("Unexplained square readings")
+        print(f"  {len(high)} high hits on {', '.join(sorted(set(high.values())))}. Ground below.")
+    if hosted and turn in (3, 4, 5) and tag == "passage":
         offsets = cellar_steps(probes)
         print(
             f"  {len(offsets)} wider eye offsets on stairs or landings. "
@@ -245,13 +338,14 @@ def main():
         print("Alderbeck. Bridges, stopped approach and gallery detour.")
         for tag in ("cross", "passage", "gallery"):
             report(third / "three", tag, 3)
-    fourth = HERE / "results/e04/04"
-    if all((fourth / arm / "result.json").is_file() for arm in ("vm", "three")):
-        print("Request four. Repeat the road, bridge and cellar walks after adding the railway.")
-        for tag in ("walk", "cross", "passage"):
-            report(fourth / "vm", tag, 4)
-        for tag in ("cross", "gallery"):
-            report(fourth / "three", tag, 4)
+    for turn in (4, 5):
+        folder = HERE / "results/e04" / f"{turn:02d}"
+        if all((folder / arm / "result.json").is_file() for arm in ("vm", "three")):
+            print(f"Request {turn}. Repeat the road, bridge and cellar walks.")
+            for tag in ("walk", "cross", "passage"):
+                report(folder / "vm", tag, turn)
+            for tag in ("cross", "gallery"):
+                report(folder / "three", tag, turn)
 
 
 if __name__ == "__main__":

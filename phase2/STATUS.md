@@ -2,7 +2,7 @@
 
 MatterBench compares how often the same coding agent delivers every requested feature in a hosted Virtual Matter world and a Three.js scene. Atomontage develops Virtual Matter and sponsors the study.
 
-**14 of 18 worlds have reached their final request.** Reviewers have checked 40 of 72 scheduled requests. Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
+**14 of 18 worlds have reached their final request.** Reviewers have checked 42 of 72 scheduled requests. Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
 
 ## Results for each creative brief
 
@@ -13,7 +13,7 @@ The fractions show verified functional requirements out of all applicable requir
 | [E03 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e03/#stage-10) | Original | 10/10 | [Bellwater · E03](results/e03/10/vm/result.json) 14/15 · review touch | [Val Fiora](results/e03/10/three/result.json) 15/15 |
 | [L01 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l01/#stage-1) | Original | 1/1 | [Gannet Rock](results/l01/01/vm/result.json) 10/11 · review touch | [Kestrel Head](results/l01/01/three/result.json) 11/11 |
 | [V01 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v01/#stage-1) | Original | 1/1 | [Brinewick Bay](results/v01/01/vm/result.json) 9/10 · review touch | [Brinebell](results/v01/01/three/result.json) 10/10 |
-| [E04 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e04/#stage-4) | Original | 4/10 | [Brindle Vale](results/e04/04/vm/result.json) 9/9 | [Alderbeck](results/e04/04/three/result.json) 9/9 |
+| [E04 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e04/#stage-5) | Original | 5/10 | [Brindle Vale](results/e04/05/vm/result.json) 10/10 | [Alderbeck](results/e04/05/three/result.json) 10/10 |
 | [L02 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l02/#stage-1) | Capture control | 1/1 | [Saltwick Sound](results/l02/01/vm/result.json) 10/11 · review touch | [Gannet Rock](results/l02/01/three/result.json) 11/11 |
 | [V03 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v03/#stage-1) | Capture control | 1/1 | [Skerry](results/v03/01/vm/result.json) 9/10 · review touch | [Brinewick](results/v03/01/three/result.json) 10/10 |
 | [V02 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v02/#stage-1) | Indexed | 1/1 | [Gullhaven](results/v02/01/vm/result.json) 9/10 · review touch | [Gullhaven](results/v02/01/three/result.json) 10/10 |
@@ -24,6 +24,15 @@ The fractions show verified functional requirements out of all applicable requir
 The [28 requests saved before the amendment](https://github.com/AtomontageInc/matterbench/tree/7b5602b/phase2/results) include an entire ten-request town in both environments, two short briefs in both environments and the first two requests of a second town. They establish the original setup, including where the player interfered with phone input. E04 keeps its original tools and conversations. Its later requests measure changes to the same towns.
 
 On the three completed original comparisons before the amendment, Three.js delivered every functional requirement in 3/3 worlds. Virtual Matter did so in 0/3. All three of those Virtual Matter worlds had one partial result for touch. The [last Bellwater and Val Fiora update](https://bench.virtualmatter.ai/phase2/results/e03/#stage-10) retained all 14 and 15 previously verified requirements respectively. A working feature can survive a long sequence of edits even when another check stays partial.
+
+In a full clone of the research branch, this command checks the 28 records, earlier registration files, calibration and the E01 and E02 archives against the last commit before the amendment. No output and exit status 0 mean the tracked versions match.
+
+```sh
+git diff --exit-code 7b5602b4aaae0919cf4263925505c203b581fef4 HEAD -- \
+  phase2/registration phase2/registration-mobile phase2/registration-voxel phase2/calibration \
+  phase2/results/e01 phase2/results/e02 phase2/results/e03 phase2/results/l01 phase2/results/v01 \
+  phase2/results/e04/01 phase2/results/e04/02
+```
 
 ## Does a documentation index help?
 

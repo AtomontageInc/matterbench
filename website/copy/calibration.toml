@@ -40,7 +40,7 @@ we_assign_one_category_per = "The runner assigns one category per completed shel
 
 we_read_a_fixed_sample = "The evaluator checked a fixed sample of 12 actions per session, selected without replacement with Python seed 15001. Twenty-two had a clear match. Web actions 132 and 150 combined an edit and a build. Build took precedence. Category counts depend on the interfaces and command grouping. Durations can overlap and omit reasoning."
 
-a_client_side_command_returned = "A client-side command returned HTTP 409 with no browser connected. One large voxel edit hit the engine’s frame-stall limit. The creator recovered and saved the world. Two attempts to bring a 94 MB terrain asset into the workspace hit our bridge’s 16 MiB limit. The official CLI had retrieved the file successfully."
+a_client_side_command_returned = "A client-side command returned HTTP 409 with no browser connected. One large voxel edit hit the engine’s frame-stall limit. The creator recovered and saved the world. Two attempts to bring a 94 MB terrain asset into the workspace hit the benchmark bridge’s 16 MiB limit. The official CLI had retrieved the file successfully."
 
 provisioning_also_needed_one_retry = "Provisioning also needed one retry of the initial pull after HTTP 403. The project list had no play URL. The ordinary embed command resolved the guest link. These setup and delivery steps happened outside creation time."
 

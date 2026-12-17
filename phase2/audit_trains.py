@@ -104,10 +104,11 @@ def browser(load, layout, tag):
     return actions, journey(rows, False)
 
 
-def main():
-    root = HERE / "results/e04/04"
+def report(turn):
+    root = HERE / "results/e04" / f"{turn:02d}"
+    print(f"Request {turn}")
     for arm in ("vm", "three"):
-        load = checks["evidence"](root / arm, "e04", 4)
+        load = checks["evidence"](root / arm, "e04", turn)
         for layout in ("portrait", "landscape", "desktop"):
             if arm == "vm":
                 actions, result = guest(load, layout)
@@ -119,6 +120,11 @@ def main():
                 f"Maximum horizontal separation {result['largest_gap_m']:.2f} m. "
                 f"Inputs {', '.join(actions)}."
             )
+
+
+def main():
+    for turn in (4, 5):
+        report(turn)
 
 
 if __name__ == "__main__":

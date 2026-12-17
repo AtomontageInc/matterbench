@@ -366,6 +366,23 @@ FEATURES = {
             "Players on the second platforms called the empty trains. Brindle Vale reports progress toward Shepherd’s Halt. Alderbeck shows a train approaching Orchard.",
         ),
     },
+    ("e04", 5): {
+        "people": (
+            "residents/desktop-reset.jpg",
+            "residents/first.jpg",
+            "Nell walks past the bridge in Brindle Vale. In Alderbeck, Lina carries a flower basket and Otto wears a blue postal uniform. Both views are from the desktop player.",
+        ),
+        "later": (
+            "residents/desktop-first.jpg",
+            "residents/meeting.jpg",
+            "The cameras stayed still. Nell has passed the player. Otto and Lina have come closer. The two games ran on different clocks, so these images do not compare walking speed.",
+        ),
+        "guest": (
+            "residents/desktop-square.jpg",
+            "residents/later.jpg",
+            "In Brindle Vale the player walked up to the spring. Ida carries flowers on the left and Bram wears a baker’s hat on the right. In Alderbeck the player stayed on the bridge as Lina walked back toward the square.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
