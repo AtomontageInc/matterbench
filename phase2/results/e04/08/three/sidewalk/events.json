@@ -1,0 +1,232 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.224
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 1.293,
+    "file": "arrival.jpg",
+    "sha256": "4579a8b6ab4301b10fe26db19302ccc180b71febfdc0a4b7a6113b87fc079068"
+  },
+  {
+    "target": [
+      0,
+      8.7
+    ],
+    "from_frame": 8,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 126,
+    "simulation_ms": 7057.8192,
+    "wall_s": 2.652
+  },
+  {
+    "target": [
+      0,
+      5.35
+    ],
+    "from_frame": 126,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "north",
+    "frame": 141,
+    "simulation_ms": 8205.8192,
+    "wall_s": 2.826
+  },
+  {
+    "target": [
+      2.01,
+      2.52
+    ],
+    "from_frame": 141,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "east",
+    "frame": 158,
+    "simulation_ms": 9509.8192,
+    "wall_s": 3.017,
+    "file": "east.jpg",
+    "sha256": "643bc23a022aaaf3655626b207965024c136840f04914d5c5b34a878373b6db3"
+  },
+  {
+    "target": [
+      2.01,
+      1.22
+    ],
+    "from_frame": 158,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "sign",
+    "frame": 167,
+    "simulation_ms": 10166.5736,
+    "wall_s": 3.142,
+    "file": "sign.jpg",
+    "sha256": "8dccaf819586a4c5ded2c92511bcd39a03a97cc18cebf9366194816b88a79cb7"
+  },
+  {
+    "after": 167,
+    "mouse_drag": [
+      320,
+      346,
+      686,
+      325
+    ]
+  },
+  {
+    "target": [
+      2.01,
+      -2.86
+    ],
+    "from_frame": 168,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 186,
+    "simulation_ms": 11626.5736,
+    "wall_s": 3.473,
+    "file": "lane.jpg",
+    "sha256": "bcbba9334fb9532c3f2459119246860b84aa95dc6d00383e08cc1814d98e57fb"
+  },
+  {
+    "target": [
+      6.3,
+      -2.86
+    ],
+    "from_frame": 186,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "paving",
+    "frame": 206,
+    "simulation_ms": 13104.2646,
+    "wall_s": 3.717,
+    "file": "paving.jpg",
+    "sha256": "8b5c91afa958228f2c593613241271ea9871aa8a58ecd67345aade43507de077"
+  },
+  {
+    "target": [
+      8,
+      -2.31
+    ],
+    "from_frame": 206,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "beehives",
+    "frame": 217,
+    "simulation_ms": 13918.5723,
+    "wall_s": 3.876
+  },
+  {
+    "target": [
+      17.31,
+      -2.31
+    ],
+    "from_frame": 217,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "crossroads",
+    "frame": 254,
+    "simulation_ms": 16763.0657,
+    "wall_s": 4.268
+  },
+  {
+    "target": [
+      21.4,
+      -2.31
+    ],
+    "from_frame": 254,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "district",
+    "frame": 272,
+    "simulation_ms": 18145.0657,
+    "wall_s": 4.472,
+    "file": "district.jpg",
+    "sha256": "28b62b2fa333b233eab09bdd556bbc3c344d187937cf7bc6853a3aed9e4553dd"
+  },
+  {
+    "press": "o",
+    "after": 272
+  },
+  {
+    "tag": "map",
+    "frame": 276,
+    "simulation_ms": 18445.0657,
+    "wall_s": 6.196,
+    "file": "map.jpg",
+    "sha256": "ef2f9763c34c97345c1482be914733f9ed7e1e8a82ed97f1a44c5768c24cc0a9"
+  },
+  {
+    "press": "b",
+    "after": 276
+  },
+  {
+    "tag": "roofs",
+    "frame": 280,
+    "simulation_ms": 18745.0657,
+    "wall_s": 6.275,
+    "file": "roofs.jpg",
+    "sha256": "66e97311149ba3e6cf254c064bb5dc30f1d6d16eebf0d57dd1b06a1b4a8850ef"
+  },
+  {
+    "press": "b",
+    "after": 280
+  },
+  {
+    "tag": "back",
+    "frame": 284,
+    "simulation_ms": 19045.0657,
+    "wall_s": 6.35,
+    "file": "back.jpg",
+    "sha256": "881d5cd6302272a7099bab9d908223f2f2637fa9760cb5ac48d5334a3be52b97"
+  },
+  {
+    "press": "r",
+    "after": 284
+  },
+  {
+    "tag": "reset",
+    "frame": 288,
+    "simulation_ms": 19345.0657,
+    "wall_s": 6.431,
+    "file": "reset.jpg",
+    "sha256": "e114b8aee95719cee01633d456242f87814e98f3472d00328da8761eef7e2670"
+  }
+]

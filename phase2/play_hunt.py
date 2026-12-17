@@ -85,6 +85,7 @@ RENDERED = """async () => {
 }"""
 HUNTS = {("e03", i): "hunt" for i in range(7, 11)}
 HUNTS["e04", 7] = "hunt-c"
+HUNTS["e04", 8] = "hunt"
 
 
 def schedule(tracks, expected, slot="e03"):

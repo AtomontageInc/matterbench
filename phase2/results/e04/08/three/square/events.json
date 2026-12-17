@@ -1,0 +1,193 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.637
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 1.717,
+    "file": "arrival.jpg",
+    "sha256": "c84b769d0e01efc4ae76c247c72f080fa1bd3d0e64177eaebf611cceb53da43b"
+  },
+  {
+    "target": [
+      0,
+      20.05
+    ],
+    "from_frame": 8,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "south",
+    "frame": 19,
+    "simulation_ms": 1231.279,
+    "wall_s": 2.053
+  },
+  {
+    "target": [
+      0,
+      13
+    ],
+    "from_frame": 19,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "stone",
+    "frame": 49,
+    "simulation_ms": 3482.5902,
+    "wall_s": 2.409
+  },
+  {
+    "target": [
+      0,
+      6.21
+    ],
+    "from_frame": 49,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 82,
+    "simulation_ms": 5996.2832,
+    "wall_s": 2.792
+  },
+  {
+    "target": [
+      0,
+      1.4
+    ],
+    "from_frame": 82,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 104,
+    "simulation_ms": 7659.9251,
+    "wall_s": 3.046,
+    "file": "square.jpg",
+    "sha256": "aeb6aa0a8ddf502c0aac76c0d55b585013627fa8d7b2d862aae47dc6c6757baa"
+  },
+  {
+    "target": [
+      0,
+      6.2
+    ],
+    "from_frame": 104,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "return",
+    "frame": 125,
+    "simulation_ms": 9259.2785,
+    "wall_s": 3.338
+  },
+  {
+    "target": [
+      0,
+      20.05
+    ],
+    "from_frame": 125,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "bank",
+    "frame": 179,
+    "simulation_ms": 13449.2785,
+    "wall_s": 3.946
+  },
+  {
+    "target": [
+      -8,
+      20.05
+    ],
+    "from_frame": 179,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "path",
+    "frame": 212,
+    "simulation_ms": 15965.3246,
+    "wall_s": 4.338
+  },
+  {
+    "target": [
+      -16.7,
+      20
+    ],
+    "from_frame": 212,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "west",
+    "frame": 248,
+    "simulation_ms": 18711.2209,
+    "wall_s": 4.776
+  },
+  {
+    "target": [
+      -16.7,
+      13
+    ],
+    "from_frame": 248,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "orchard",
+    "frame": 277,
+    "simulation_ms": 20951.2209,
+    "wall_s": 5.09
+  },
+  {
+    "target": [
+      -16.71,
+      6.35
+    ],
+    "from_frame": 277,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "end",
+    "frame": 306,
+    "simulation_ms": 23124.9296,
+    "wall_s": 5.401,
+    "file": "end.jpg",
+    "sha256": "bb8d4d209a192cd748bad3123e96af871a50323fc128d0c629c8a63a6d8e0e0b"
+  },
+  {
+    "tag": "later",
+    "frame": 362,
+    "simulation_ms": 27424.9296,
+    "wall_s": 6.009,
+    "file": "later.jpg",
+    "sha256": "bb8d4d209a192cd748bad3123e96af871a50323fc128d0c629c8a63a6d8e0e0b"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "turn": 8,
+  "summary": {
+    "edited_files": 3,
+    "edited_bytes_after": 155208,
+    "bytes_before_edited_or_removed": 136230,
+    "inserted": 418,
+    "deleted": 10,
+    "deleted_in_existing": 10,
+    "added_in_existing": 418,
+    "new_files": 1,
+    "new_bytes_after": 1385,
+    "previous_custom_lines": 2776,
+    "previous_custom_bytes": 109631,
+    "current_custom_lines": 3184,
+    "current_custom_bytes": 126515
+  },
+  "group_files": {
+    "document": 3,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 16312,
+      "after_bytes": 18326,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 109631,
+      "after_bytes": 126515,
+      "path": "Vale/Brindle Vale.lua",
+      "added": 418,
+      "removed": 10,
+      "before_lines": 2776,
+      "after_lines": 3184
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 10287,
+      "after_bytes": 10367,
+      "path": "Vale/Control checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1385,
+      "path": "Vale/Fair checks.txt"
+    }
+  ]
+}

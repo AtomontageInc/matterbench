@@ -268,3 +268,5 @@ def report(turn, arm, tag):
 if __name__ == "__main__":
     report(7, "vm", "hunt-b")
     report(7, "three", "hunt-c")
+    report(8, "vm", "hunt")
+    report(8, "three", "hunt")

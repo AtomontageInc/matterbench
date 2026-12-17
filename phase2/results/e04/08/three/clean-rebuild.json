@@ -1,0 +1,32 @@
+{
+  "source_sha256": "82c6557ee8febd026f211da8a33a717a9065c61d4afee883f40d884356b19fff",
+  "libraries_sha256": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+  "installed_with": "npm ci --ignore-scripts --no-fund --no-audit",
+  "tool": "esbuild 0.28.2",
+  "arguments": [
+    "main.js",
+    "--bundle",
+    "--outfile=dist/game.js",
+    "--minify"
+  ],
+  "html": "index.html",
+  "files": {
+    "dist/game.js": {
+      "submitted": "8a758c6028786cf78e493a404060a77175ac41e46444cf57af8c0d0bc1bf144c",
+      "rebuilt": "8a758c6028786cf78e493a404060a77175ac41e46444cf57af8c0d0bc1bf144c"
+    },
+    "dist/hunt.css": {
+      "submitted": "3c487398918397ed40bd770ac73f685353017e547e98e1c2f1f7a8647acb1612",
+      "rebuilt": "3c487398918397ed40bd770ac73f685353017e547e98e1c2f1f7a8647acb1612"
+    },
+    "dist/index.html": {
+      "submitted": "b5a4ab2a7ac8d69f241df02f8e371c966add22d3d94e02ec37c1d912ca37f779",
+      "rebuilt": "b5a4ab2a7ac8d69f241df02f8e371c966add22d3d94e02ec37c1d912ca37f779"
+    }
+  },
+  "all_match": true,
+  "time": "2026-12-17T19:48:18.538074+00:00",
+  "static_files": {
+    "hunt.css": "dist/hunt.css"
+  }
+}

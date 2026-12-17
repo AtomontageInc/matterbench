@@ -245,6 +245,16 @@ python -I phase2/play_hunt.py --slot e04 --archive alderbeck-07.zip
 python -I phase2/play_hunt.py --slot e04 --archive alderbeck-07.zip --interactive
 ```
 
+### Walk to Windmill Fair and Copper Row
+
+[Request eight](https://bench.virtualmatter.ai/phase2/results/e04/#stage-8-district) adds three buildings west of the spring in Brindle Vale and four east of the fountain in Alderbeck. Both creators used the full ten minutes. Both saved builds kept 12 of 12 earlier checks. The new district raised each total to 13 of 13.
+
+In Brindle Vale the guest followed the [original movement routine](results/e04/08/vm/district/positions.csv) for 86.41 m. Two of 246 ground probes hit high surfaces. At those two points, [68 later readings](results/e04/08/vm/district-check/replay.csv) found ground 53 times and a passing dog 15 times. The initial probes did not identify objects. One of 33 building probes missed the shop front. [Additional samples](results/e04/08/vm/counters/counter.csv) found an opening above the counter. The [guest and server](ENGINEERING.md#separate-missing-data-from-empty-geometry) give different answers about voxel data availability.
+
+The [87.76 m keyboard route](results/e04/08/three/district/positions.csv) in Alderbeck reached all four buildings. The first inspection, after the walk, found ten eye-level intersections and five high ground hits. A [replay at the corresponding animation frames](results/e04/08/three/street/intersections.json) found support at all five points. Nine intersections were at doors that opened as the player approached. The [remaining hit](https://bench.virtualmatter.ai/phase2/results/e04/#stage-8-signs) came from the Copper Row sign. Another [approach](results/e04/08/three/sidewalk/positions.csv) clipped the sign, the [next one](results/e04/08/three/sidewalk-b/positions.csv) stopped short and the [45.47 m walk](results/e04/08/three/sidewalk-c/positions.csv) reached the district with all 242 eye-level segments clear. The connection is verified. The sign still clips on two paths.
+
+Run `python3 -I phase2/audit_district.py` to recheck the movement, building samples, moving sails and phone map. To replay the hunt with the [request eight archive](https://bench.virtualmatter.ai/phase2/results/e04/08/three/source.zip), pass `--slot e04 --turn 8` to `phase2/play_hunt.py`. The [published request count](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress) opens all nine comparisons.
+
 ## Inspect or reproduce
 
 | Location | Purpose |
