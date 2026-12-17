@@ -1,6 +1,8 @@
 AI boilerplate and language report — https://bench.virtualmatter.ai/
 Date: 2026-12-17
-Scope: live site pages read 2026-12-17 and the clone matterbench/ (HEAD 6c0b231)
+Scope: live site pages read 2026-12-17 and the clone matterbench/ at base
+commit e434317; live /phase2/ page wording source is branch
+origin/research/phase-2-protocol under website/copy/ and website/pages.py.
 
 1. What this report is for
 The site does not state, in plain words, what benchmark it runs, what it
@@ -117,7 +119,10 @@ tab:
 
 5. Finding: vague and vacuous AI boilerplate to delete
 
-Live https://bench.virtualmatter.ai/ (read 2026-12-17):
+Live https://bench.virtualmatter.ai/ (read 2026-12-17; source
+origin/research/phase-2-protocol:website/copy/home.toml line 4 for the title,
+line 16 for the selection sentence, line 26 for the climb sentence, line 32
+for the action-size sentence):
 - "We show the first registered pair for each task as results become available,
   including unsuccessful attempts." — delete; the table already shows rows.
 - "The preference vote needs outside reviewers and has its own status." —
@@ -143,13 +148,15 @@ Live https://bench.virtualmatter.ai/ (read 2026-12-17):
   components, 17/17 voxel hits" (already in the table above it); delete the
   sentence.
 
-Live https://bench.virtualmatter.ai/phase2/voxel/:
+Live https://bench.virtualmatter.ai/phase2/voxel/ (source
+origin/research/phase-2-protocol:website/copy/voxel.toml line 9):
 - "Two earlier agents drew polygon towns inside Virtual Matter." — vague
   actor; name the trial IDs (Larkwater, Bellwater) or delete.
 - "We aimed five vertical rays at each house, from 18 m above street level to
   4 m below." — keep the numbers, delete the narrative around them.
 
-Live https://bench.virtualmatter.ai/phase2/calibration/:
+Live https://bench.virtualmatter.ai/phase2/calibration/ (source
+origin/research/phase-2-protocol:website/copy/calibration.toml lines 7 and 9):
 - "From the pier to the lantern" — poetic title; replace with "Lighthouse
   calibration: excluded from scoring".
 - "Two independent coding agents built two working islands. We followed each
