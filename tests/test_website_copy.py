@@ -29,7 +29,7 @@ def test_complete_site_layer_and_registered_counts():
     progress = json.loads(generated["phase2/benchmarks/data.json"])["scene_progress"]
     assert f"{data['submitted_requests']} of 72 requests published" in home
     assert f"{progress['at_final_request']} of 18 worlds at their final request" in home
-    scheduled = generated["phase2/benchmarks/scene/index.html"].decode()
+    scheduled = generated["phase2/benchmarks/iterated-scene/index.html"].decode()
     scheduled = scheduled.split("data-schedule>", 1)[1].split("</details>", 1)[0]
     assert scheduled.count("<progress ") == 9
     for group in progress["comparisons"]:

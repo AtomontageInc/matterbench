@@ -1021,7 +1021,7 @@ def build_pair(slot, directory, start=1):
         output += '<p class="sub">The briefs require editable voxels in Virtual Matter and editable Three.js geometry in the browser. <a href="/phase2/voxel/">Construction checks</a>.</p>'
     if slot in ORDER:
         setup = benchmarks["API"]["amendment"](a)
-        output += f'<p class="sub">Setup · {benchmarks["label"](setup)} · <a href="/phase2/benchmarks/scene/">Compare all scene trials</a></p>'
+        output += f'<p class="sub">Setup · {benchmarks["label"](setup)} · <a href="/phase2/benchmarks/iterated-scene/">Compare all scene trials</a></p>'
         if "amendment" in a:
             indexed = a["amendment"]["skill_available"]
             opened = sum(x["received"] for step in data for x in step[0]["amendment"]["skill_reads"])
@@ -1032,7 +1032,7 @@ def build_pair(slot, directory, start=1):
             )
             output += f'<p class="sub">Virtual Matter stills include a two-second wait. {note} <a href="{GH}/indexed">Creator tools and method</a></p>'
             if task in ("lighthouse", "village"):
-                output += '<p class="sub"><a href="/phase2/benchmarks/scene/#documentation">Compare indexed and original guides on this brief</a></p>'
+                output += '<p class="sub"><a href="/phase2/benchmarks/iterated-scene/#documentation">Compare indexed and original guides on this brief</a></p>'
     if slot == "e04":
         output += '<aside class="call"><p>[[comparison.e04_pause]]</p></aside>'
     if task == "evolving" and size == 10 and slot in ORDER:
@@ -1261,7 +1261,7 @@ def homepage(pairs, data, progress):
         "[[home.devices]]",
         latest_town(pairs),
         '<a href="#all-pairs">[[home.all_scores]]</a>',
-        '<a href="/phase2/benchmarks/scene/">Filter trials and view charts</a>',
+        '<a href="/phase2/benchmarks/iterated-scene/">Filter trials and view charts</a>',
     ]
     content = intro("MatterBench &nbsp; / &nbsp; Phase 2", "[[home.title]]", text, meta)
     pilot = benchmarks["API"]["read"](PHASE / "family-trials.json")
@@ -1275,7 +1275,7 @@ def homepage(pairs, data, progress):
             loaded=sum(h["valid"] for h in attempts),
             attempts=len(attempts),
         )
-        content += f'<aside class="call"><p class="label"><a href="/phase2/benchmarks/object/">Controlled object trials</a></p><p>{pilot_text}</p></aside>'
+        content += f'<aside class="call"><p class="label"><a href="/phase2/benchmarks/small-object-benchmark/">Controlled object trials</a></p><p>{pilot_text}</p></aside>'
     sample = "".join(card(slot, pairs[slot]) for slot in ORDER[:3] if slot in pairs)
     content += (
         '<div id="experiments">' + sample + '<p class="sub">[[home.selection]]</p></div>' + table(data)

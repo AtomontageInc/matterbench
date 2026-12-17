@@ -9,6 +9,18 @@ import runpy
 HERE = Path(__file__).resolve().parent
 API = runpy.run_path(str(HERE.parent / "phase2/families.py"))
 ROOT = "/phase2/benchmarks/"
+SLUGS = {
+    "object": "small-object-benchmark",
+    "iteration": "iterated-small-object",
+    "scene": "iterated-scene",
+    "photo": "photo-matching",
+    "changes": "diff-instruction-following",
+}
+PLACEHOLDER_MODELS = ("gpt-6.3-astra", "claude-opus", "claude-sonnet-5", "deepseek", "qwen")
+
+
+def family_url(key):
+    return ROOT + SLUGS[key] + "/"
 GITHUB = "https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/"
 SETUP = {
     "objects-01": "Object pilot",
@@ -44,7 +56,7 @@ def label(value):
 def nav(path):
     tabs = []
     for key in API["FAMILIES"]:
-        url = ROOT + key + "/"
+        url = family_url(key)
         current = ' aria-current="page"' if path == url else ""
         tabs.append(f'<a href="{url}"{current}>[[families.{key}_name]]</a>')
     return '<nav class="benchmark-tabs wrap" aria-label="Benchmarks">' + "".join(tabs) + "</nav>"
@@ -369,6 +381,70 @@ def coverage_details(key, info):
     <p>Find the matching trial IDs and gaps in <code>configuration_coverage</code> in the <a href="{ROOT}data.json" download>trial data</a>. Untested settings have no score.</p></details>"""
 
 
+def ranking_rows(trials):
+    """Exact model, size, harness and max context; Elo and instruction following are placeholders."""
+    rows, seen = [], set()
+    for r in trials:
+        key = (r["model_id"], r["harness_id"], r["max_context_tokens"])
+        if key in seen:
+            continue
+        seen.add(key)
+        context = "unrecorded" if r["max_context_tokens"] is None else f"{r['max_context_tokens']:,}"
+        rows.append(
+            (r["model_id"], "unrecorded", r["harness_id"], context, 1500, "placeholder")
+        )
+    for model in PLACEHOLDER_MODELS:
+        for window in API["WINDOWS"]:
+            key = (model, "placeholder", window)
+            if key in seen or (model, "placeholder", window) in seen:
+                continue
+            rows.append(
+                (model, "placeholder", "placeholder", f"{window:,}", 1500, "placeholder")
+            )
+    return rows
+
+
+def ranking_section(trials):
+    rows = ranking_rows(trials)
+    bars, cells, pairs = [], [], []
+    for model, size, harness, context, elo, follow in rows:
+        label_text = f"{model} · {harness} · max context {context}"
+        pct = (elo - 1000) / 1000 * 100
+        bars.append(
+            f'<div class="elo-row"><b>{esc(label_text)}</b>'
+            f'<div class="elo-track"><span class="elo-bar" style="width:{pct:.1f}%"></span></div>'
+            f'<span class="elo-score">{elo} <small>placeholder</small></span></div>'
+        )
+        cells.append(
+            f'<tr><th scope="row">{esc(model)}</th><td>{esc(size)}</td><td>{esc(harness)}</td>'
+            f'<td>{esc(context)}</td><td>{elo} <small>placeholder</small></td><td>{esc(follow)}</td></tr>'
+        )
+    for i, (a, *_rest) in enumerate(rows):
+        for b, *_more in rows[i + 1 :]:
+            pairs.append(f"<li>{esc(a)} vs {esc(b)} — placeholder</li>")
+    return f'''<section class="block bench-elo" id="ranking" data-elo-chart="linear">
+      <div class="row heading"><h2>Model Elo ranking</h2><span class="label">placeholder</span></div>
+      <p class="sub" data-elo-note>Linear Elo scale from 1,000 to 2,000. Bars show placeholder values (1,500) until pairwise votes are recorded. Model names, harnesses and max context are exact recorded values; unrecorded and placeholder fields are labeled.</p>
+      <div class="elo-axis"><span>1,000</span><span>1,250</span><span>1,500</span><span>1,750</span><span>2,000</span></div>
+      {"".join(bars)}
+      <div class="bench-scroll"><table class="elo-table"><thead><tr><th scope="col">Model</th><th scope="col">Size</th><th scope="col">Harness</th><th scope="col">Max context</th><th scope="col">Elo score</th><th scope="col">Instruction following</th></tr></thead><tbody>{"".join(cells)}</tbody></table></div>
+      <h3>A vs B</h3><ul class="elo-pairs">{"".join(pairs)}</ul>
+      </section>'''
+
+
+def redirect_page(target, page):
+    doc = page(
+        target,
+        "Moved",
+        f"This benchmark moved to {target}.",
+        f'<section class="intro"><p class="lede">This benchmark moved to <a href="{esc(target)}">{esc(target)}</a>.</p></section>',
+    )
+    return doc.replace(
+        "</head>",
+        f'<meta http-equiv="refresh" content="0; url={esc(target)}"><meta name="robots" content="noindex"></head>',
+    )
+
+
 def build(key, info, words, page):
     trials = [r for r in info["trials"] if r["family"] == key]
     name = words.plain(f"families.{key}_name")
@@ -412,6 +488,7 @@ def build(key, info, words, page):
     body = f'''<div class="bench-view" data-benchmark="{key}" data-report="{payload}">
     <section class="intro"><p class="eyebrow">Benchmark {API["FAMILIES"].index(key) + 1:02d} / 05</p>
     <h1>{esc(name)}</h1><p class="lede">{esc(purpose)}</p><dl class="bench-intent">{desc}</dl></section>
+    {ranking_section(trials)}
     {schedule(info, words) if key == "scene" else ""}
     {controls(trials)}
     <div class="row bench-info"><p aria-live="polite" data-count>{len(trials)} trials · {available} complete</p>
@@ -429,7 +506,7 @@ def build(key, info, words, page):
         body += """<section class="block"><h2>Calibration and excluded trials</h2><p>Separate rules apply to the calibration, earlier towns and authored controls.</p>
         <div class="links"><a href="/phase2/calibration/">Lighthouse calibration</a><a href="/phase2/results/e01/">Town E01 · keyboard</a><a href="/phase2/results/e02/">Town E02 · touch</a>
         <a href="/archive.html#tasks">Underground Railway and Cooperative Treasure Island · archive</a></div></section>"""
-    doc = page(ROOT + key + "/", name, purpose, body + "</div>")
+    doc = page(family_url(key), name, purpose, body + "</div>")
     return doc.replace("</head>", '<script defer src="/phase2/benchmarks/filters.js"></script></head>')
 
 
@@ -437,7 +514,8 @@ def render(words, page):
     report = API["data"]()
     pages = {}
     for key in API["FAMILIES"]:
-        pages[f"phase2/benchmarks/{key}/index.html"] = build(key, report, words, page)
+        pages[f"phase2/benchmarks/{SLUGS[key]}/index.html"] = build(key, report, words, page)
+        pages[f"phase2/benchmarks/{key}/index.html"] = redirect_page(family_url(key), page)
     for row in report["trials"]:
         if row["condition_id"] == "objects-01":
             doc = object_page(row, words, page)
@@ -486,7 +564,7 @@ def object_page(row, words, page):
     name = words.html(f"families.{family}_name")
     description = row["review"]
     cover = None
-    header = f'''<section class="intro"><p class="eyebrow"><a href="{ROOT}{family}/">{name}</a> / Controlled pilot</p>
+    header = f'''<section class="intro"><p class="eyebrow"><a href="{family_url(family)}">{name}</a> / Controlled pilot</p>
         <h1>{esc(row["title"])}</h1><p class="lede">{esc(description)}</p>
         <div class="meta"><span>{label(row["model_id"])}</span><span>{label(row["harness_version"])}</span>
         <span>{label(row["scaffold_mode"])}</span><span>{row["turn"]} of {row["planned"]} requests run</span></div></section>'''
@@ -547,7 +625,7 @@ def object_page(row, words, page):
         body.append(f"<p>Requests left unrun ({remaining}) required an earlier, readable construction.</p>")
     notes = f'''<section class="block"><h2>How to read this trial</h2>
         <p>The model supplied the part list. The shared Three.js player supplied controls and lighting. For readable responses, the evaluator tried walking, turning, overview and reset on desktop and in two emulated phone layouts. No physical phone was used.</p>
-        <div class="links"><a href="{esc(row["record"])}">Trial record</a><a href="{GITHUB}phase2/objects/PROTOCOL.md">Pilot protocol</a><a href="/phase2/objects/sha256.txt">Checksums</a><a href="{ROOT}{family}/">All trials in this benchmark</a></div></section>'''
+        <div class="links"><a href="{esc(row["record"])}">Trial record</a><a href="{GITHUB}phase2/objects/PROTOCOL.md">Pilot protocol</a><a href="/phase2/objects/sha256.txt">Checksums</a><a href="{family_url(family)}">All trials in this benchmark</a></div></section>'''
     return page(
         url,
         row["title"],

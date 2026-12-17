@@ -101,10 +101,12 @@ def test_registration_and_bridge_controls():
 
 def test_separate_pages_and_local_ballot():
     rendered, _ = runpy.run_path("website/preview.py")["build"]()
+    slugs = runpy.run_path("website/benchmarks.py")["SLUGS"]
     root = "phase2/benchmarks/"
     assert json.loads(rendered[root + "data.json"]) == data
     for key in api["FAMILIES"]:
-        body = rendered[root + key + "/index.html"].decode()
+        slug = slugs[key]
+        body = rendered[root + slug + "/index.html"].decode()
         assert body.count('aria-current="page"') == 1
         assert body.count('data-dimension="') == 6
         assert body.count("data-chart") == 8
@@ -113,6 +115,12 @@ def test_separate_pages_and_local_ballot():
         assert "Preference Elo" in body
         assert "configuration_coverage" in body
         assert 'class="config-coverage"' in body
+        assert 'data-elo-chart="linear"' in body
+        assert "Max context" in body and "Instruction following" in body
+        assert "placeholder" in body
+        assert " vs " in body
+        old = rendered[root + key + "/index.html"].decode()
+        assert 'http-equiv="refresh"' in old and "/" + slug + "/" in old
     script = rendered[root + "filters.js"].decode()
     for symbol in ("fetch(", "localStorage", "innerHTML", "sendBeacon", "XMLHttpRequest"):
         assert symbol not in script
