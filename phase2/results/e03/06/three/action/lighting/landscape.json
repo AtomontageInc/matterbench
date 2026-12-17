@@ -1,0 +1,197 @@
+{
+  "method": "Touch events through the displayed game. Central and side regions in the unedited player frames. Means are Pillow L luma in 8-bit values on a 0 to 255 scale. Moving people, framing, shadows and UI can affect the measurements. Inspect each frame. Any client inspection was read only and occurred after capture.",
+  "samples": [
+    {
+      "label": "day",
+      "frame": "landscape-light-day.jpg",
+      "eye": {
+        "x": 0,
+        "y": 1.62,
+        "z": 22.36,
+        "yaw": 0,
+        "pitch": 0.084,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        96.262,
+        102.631,
+        69.656,
+        72.299
+      ],
+      "sha256": "0c3a7a8eb962313907142424b71676501ce0792ab00493b343bf865d6c0a98c4",
+      "lighting": {
+        "night": 0,
+        "mix": 0,
+        "sources": 151,
+        "sunlight": 2.03,
+        "hemisphere": 1.72,
+        "moon_visible": 0,
+        "clouds_visible": 1
+      }
+    },
+    {
+      "label": "night",
+      "frame": "landscape-light-night.jpg",
+      "eye": {
+        "x": 0,
+        "y": 1.62,
+        "z": 22.36,
+        "yaw": 0,
+        "pitch": 0.084,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        84.616,
+        88.884,
+        82.316,
+        80.866
+      ],
+      "sha256": "7d099d9ae26f0a4265bfea080b4e15c077a48bf58b99a551ced8da9edff137a4",
+      "lighting": {
+        "night": 1,
+        "mix": 1,
+        "sources": 151,
+        "sunlight": 0.48999999999999977,
+        "hemisphere": 0.34999999999999987,
+        "moon_visible": 1,
+        "clouds_visible": 0
+      }
+    },
+    {
+      "label": "return",
+      "frame": "landscape-light-return.jpg",
+      "eye": {
+        "x": 0,
+        "y": 1.62,
+        "z": 22.36,
+        "yaw": 0,
+        "pitch": 0.084,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        96.597,
+        103.542,
+        69.312,
+        72.299
+      ],
+      "sha256": "c7318ba5c7b8685b8c88f42b70142906e00b7466cf925a126d4eb63735439c97",
+      "lighting": {
+        "night": 0,
+        "mix": 0,
+        "sources": 151,
+        "sunlight": 2.03,
+        "hemisphere": 1.72,
+        "moon_visible": 0,
+        "clouds_visible": 1
+      }
+    }
+  ]
+}

@@ -112,3 +112,13 @@ def test_walk_and_later_visibility_are_distinct(capsys):
     output = capsys.readouterr().out
     assert "194/194 clear eye segments during the walk" in output
     assert "191/194 clear eye segments after the walk" in output
+
+
+def test_day_night_observations_in_each_layout(capsys):
+    for arm in ("vm", "three"):
+        api["inspect"](ROOT / ("e03/06/" + arm), "e03", 6, arm)
+    text = capsys.readouterr().out
+    assert text.count("63 active lamps, sun elevation -23°") == 2
+    assert text.count("0 active lamps, sun elevation 39°") == 4
+    assert text.count("sun intensity 0.49, sky light 0.35") == 2
+    assert text.count("sun intensity 2.03, sky light 1.72") == 4

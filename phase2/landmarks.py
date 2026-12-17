@@ -183,6 +183,37 @@ def bellwater_rail(folder, doc, manifest, arm):
         )
 
 
+def lighting(folder, doc, manifest, arm):
+    """Report each lighting observation at its actual camera position."""
+    evidence = doc["review"]["evidence_digest"]
+    for name in sorted(evidence):
+        if not name.endswith(("/lighting/portrait.json", "/lighting/landscape.json")):
+            continue
+        if not (folder / name).is_file():
+            continue
+        check(manifest.get(name) == evidence[name], "Missing lighting observation")
+        samples = read(folder / name)["samples"]
+        print(f"  {name}    Central mean brightness, 8-bit scale")
+        for sample in samples:
+            if "sha256" not in sample:
+                print(f"  Missing capture    {sample['label']}")
+                continue
+            image = name.split("/lighting/")[0] + "/" + sample["frame"]
+            check(evidence.get(image) == manifest.get(image) == sample["sha256"], "Wrong frame")
+            level = sample["mean_8bit"][0]
+            check(0 <= level <= 255, "Invalid luminance")
+            eye = sample.get("eye")
+            pos = tuple(round(v, 3) for v in point(eye)) if eye and "x" in eye else "unknown"
+            lights = sample.get("lighting", {})
+            if not lights:
+                detail = "engine readings unavailable"
+            elif arm == "vm":
+                detail = f"{lights['active']:g} active lamps, sun elevation {lights['sun_angle_b']:g}°"
+            else:
+                detail = f"sun intensity {lights['sunlight']:g}, sky light {lights['hemisphere']:g}"
+            print(f"    {sample['label']:9} {level:6.1f}    eye {pos}    {detail}")
+
+
 def moving_clearance(folder, doc, manifest):
     """Match the two visibility tests to the sampled camera path."""
     evidence = doc["review"]["evidence_digest"]
@@ -331,6 +362,8 @@ def inspect(folder: Path, slot: str, turn: int, arm: str):
         moving_residents(folder, doc, manifest, arm)
         if arm == "three":
             moving_clearance(folder, doc, manifest)
+    if slot == "e03" and turn >= 6:
+        lighting(folder, doc, manifest, arm)
     print("  " + outcome["observation"])
 
 

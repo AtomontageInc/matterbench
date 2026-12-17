@@ -1,0 +1,65 @@
+{
+  "scope": "Selected creator tool observations. Action numbers follow activity.csv. Calls can overlap. A missed response cannot establish whether an input reached a running game. A test reported by the creator is distinct from the independent player checks. The workstation was under heavy load and other tests were running. No causal attribution is possible.",
+  "events": [
+    {
+      "action": 36,
+      "tool": "guest",
+      "start_s": 245.143,
+      "end_s": 283.994,
+      "status": "failed",
+      "code": null,
+      "term": "no game surface",
+      "note": "A tap in the guest preview failed to return a frame."
+    },
+    {
+      "action": 41,
+      "tool": "guest",
+      "start_s": 284.002,
+      "end_s": 321.394,
+      "status": "failed",
+      "code": null,
+      "term": "no game surface",
+      "note": "The next guest request also failed to return a frame."
+    },
+    {
+      "action": 43,
+      "tool": "capture",
+      "start_s": 313.993,
+      "end_s": 340.478,
+      "status": "completed",
+      "code": "1",
+      "term": "HTTP 504",
+      "note": "A capture timed out."
+    },
+    {
+      "action": 44,
+      "tool": "run_lua",
+      "start_s": 321.417,
+      "end_s": 353.402,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "A client read timed out."
+    },
+    {
+      "action": 58,
+      "tool": "errors",
+      "start_s": 536.679,
+      "end_s": 540.004,
+      "status": "completed",
+      "code": "0",
+      "term": "Lua reload confirmed",
+      "note": "The developer service confirmed a script reload."
+    },
+    {
+      "action": 59,
+      "tool": "guest",
+      "start_s": 540.019,
+      "end_s": 562.983,
+      "status": "completed",
+      "code": null,
+      "term": "landscape",
+      "note": "A later guest request returned a landscape canvas."
+    }
+  ]
+}

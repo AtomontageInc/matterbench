@@ -1,0 +1,234 @@
+{
+  "turn": 6,
+  "summary": {
+    "edited_files": 14,
+    "edited_bytes_after": 101112,
+    "bytes_before_edited_or_removed": 94016,
+    "inserted": 400,
+    "deleted": 20,
+    "deleted_in_existing": 20,
+    "added_in_existing": 112,
+    "inserted_in_new_files": 288,
+    "new_files": 4,
+    "new_bytes_after": 10410,
+    "previous_custom_lines": 3983,
+    "previous_custom_bytes": 153051,
+    "current_custom_lines": 4363,
+    "current_custom_bytes": 167947
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 2,
+    "code": 17
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 13934,
+      "after_bytes": 16544,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 7188,
+      "after_bytes": 8427,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 647040,
+      "after_bytes": 655828,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 2877,
+      "after_bytes": 3093,
+      "path": "src/alps.js",
+      "added": 6,
+      "removed": 1,
+      "before_lines": 71,
+      "after_lines": 76
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 2742,
+      "after_bytes": 2891,
+      "path": "src/decor.js",
+      "added": 5,
+      "removed": 2,
+      "before_lines": 85,
+      "after_lines": 88
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3296,
+      "path": "src/dusk.js",
+      "added": 86,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 86
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2157,
+      "path": "src/evening.js",
+      "added": 61,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 61
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 9750,
+      "after_bytes": 10032,
+      "path": "src/houses.js",
+      "added": 10,
+      "removed": 4,
+      "before_lines": 288,
+      "after_lines": 294
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3557,
+      "path": "src/illumination.js",
+      "added": 105,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 105
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7188,
+      "after_bytes": 8427,
+      "path": "src/index.html",
+      "added": 19,
+      "removed": 0,
+      "before_lines": 82,
+      "after_lines": 101
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6892,
+      "after_bytes": 7467,
+      "path": "src/kit.js",
+      "added": 14,
+      "removed": 2,
+      "before_lines": 166,
+      "after_lines": 178
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 2527,
+      "after_bytes": 3298,
+      "path": "src/light.js",
+      "added": 18,
+      "removed": 2,
+      "before_lines": 64,
+      "after_lines": 80
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 10460,
+      "after_bytes": 10847,
+      "path": "src/main.js",
+      "added": 11,
+      "removed": 1,
+      "before_lines": 228,
+      "after_lines": 238
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 16060,
+      "after_bytes": 16223,
+      "path": "src/railway.js",
+      "added": 7,
+      "removed": 5,
+      "before_lines": 413,
+      "after_lines": 415
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5666,
+      "after_bytes": 5718,
+      "path": "src/river.js",
+      "added": 2,
+      "removed": 1,
+      "before_lines": 174,
+      "after_lines": 175
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7904,
+      "after_bytes": 7967,
+      "path": "src/rooms.js",
+      "added": 3,
+      "removed": 2,
+      "before_lines": 227,
+      "after_lines": 228
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 1857,
+      "after_bytes": 2129,
+      "path": "src/square.js",
+      "added": 8,
+      "removed": 0,
+      "before_lines": 61,
+      "after_lines": 69
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6016,
+      "after_bytes": 6223,
+      "path": "src/world.js",
+      "added": 7,
+      "removed": 0,
+      "before_lines": 169,
+      "after_lines": 176
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 143,
+      "after_bytes": 253,
+      "path": "test.sh",
+      "added": 2,
+      "removed": 0,
+      "before_lines": 5,
+      "after_lines": 7
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1400,
+      "path": "test/night.js",
+      "added": 36,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 36
+    }
+  ]
+}

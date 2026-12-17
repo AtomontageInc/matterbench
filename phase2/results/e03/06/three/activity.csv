@@ -1,0 +1,26 @@
+no,tool,category,begin_s,end_s,elapsed_s,status,cli_exit,note
+1,shell,inspect,20.259,20.279,0.02,completed,0,
+2,shell,inspect,31.469,31.483,0.014,completed,0,
+3,time_left,budget,57.797,57.842,0.045,completed,,
+4,shell,build,57.977,57.984,0.007,completed,0,
+5,shell,implement,112.499,112.824,0.325,completed,0,
+6,time_left,budget,123.99,124.05,0.06,completed,,
+7,shell,build,170.526,172.744,2.218,completed,0,
+8,shell,inspect,184.84,185.131,0.291,completed,0,
+9,shell,implement,218.485,218.588,0.103,completed,0,
+10,shell,inspect,201.277,252.518,51.241,completed,0,
+11,preview,inspect,179.744,261.068,81.324,completed,,image
+12,preview,inspect,252.499,261.074,8.575,completed,,
+13,time_left,budget,230.171,261.075,30.904,completed,,
+14,errors,diagnose,261.11,261.12,0.01,completed,,
+15,shell,build,293.137,293.59,0.453,completed,0,
+16,preview,inspect,281.206,328.635,47.429,completed,,image
+17,shell,build,366.524,371.499,4.975,failed,1,
+18,preview,inspect,311.852,413.232,101.38,completed,,image
+19,time_left,budget,385.49,413.236,27.746,completed,,
+20,shell,build,395.793,440.227,44.434,completed,0,
+21,shell,implement,486.788,486.915,0.127,completed,0,
+22,shell,build,520.653,522.578,1.925,completed,0,
+23,shell,build,554.845,554.848,0.003,completed,0,
+24,preview,inspect,408.755,568.792,160.037,transport error,,
+25,preview,inspect,413.25,573.261,160.011,transport error,,

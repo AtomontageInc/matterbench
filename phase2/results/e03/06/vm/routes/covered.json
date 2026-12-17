@@ -1,0 +1,45 @@
+{
+  "method": "Guest-side call to the original movement code with a separate actor, released desktop keys and a synthetic stick direction. Server voxel tests within 30 cm of expected support height. The real player state is unchanged.",
+  "points": [
+    {
+      "leg": "start-bank",
+      "x": 0.0,
+      "z": 17.77,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "path",
+      "x": -3.1,
+      "z": 17.99,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "south",
+      "x": -6.0,
+      "z": 18.05,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "rowan",
+      "x": -6.0,
+      "z": 9.45,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "far",
+      "x": -6.0,
+      "z": 8.53,
+      "target_miss_m": 0.0
+    }
+  ],
+  "samples": 63,
+  "supported": 63,
+  "by_segment": {
+    "spawn": 1,
+    "start-bank": 3,
+    "path": 12,
+    "south": 11,
+    "rowan": 32,
+    "far": 4
+  }
+}
