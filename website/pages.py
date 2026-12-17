@@ -332,6 +332,23 @@ FEATURES = {
             "Landscape phone views after tapping Overview. Look west of the original crossing for the new route to the opposite bank.",
         ),
     },
+    ("e04", 3): {
+        "tunnels": (
+            "walk/desktop-passage-to-loom.jpg",
+            "gallery/to-clock.jpg",
+            "Inside the passages. The Brindle Vale guest faces the coloured band on the way to the weaver. The Alderbeck player looks along the gallery between the mill and the clock house.",
+        ),
+        "interiors": (
+            "walk/desktop-passage-loom.jpg",
+            "gallery/clock.jpg",
+            "After climbing the stairs. The weaver’s house has a blue diamond above the stairwell. In the clock house a sign marks the way down.",
+        ),
+        "guest": (
+            "action/landscape-overview.jpg",
+            "phone/landscape-overview.jpg",
+            "Both towns from the landscape phone view. The movement traces below record the underground routes between three of the five buildings.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",

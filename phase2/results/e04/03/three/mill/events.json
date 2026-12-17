@@ -1,0 +1,105 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 2.365
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 2.462,
+    "file": "arrival.jpg",
+    "sha256": "79ce7649e299f6f9ae0ea4ad5c070b7a52e28fb8ce98ea24ccb2bc358479cfa4"
+  },
+  {
+    "target": [
+      0,
+      6.2
+    ],
+    "from_frame": 8,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "bank",
+    "frame": 60,
+    "simulation_ms": 4034.1468,
+    "wall_s": 3.372
+  },
+  {
+    "target": [
+      0,
+      2.95
+    ],
+    "from_frame": 60,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "turn-west",
+    "frame": 78,
+    "simulation_ms": 5247.1468,
+    "wall_s": 3.711
+  },
+  {
+    "target": [
+      -5.73,
+      2.95
+    ],
+    "from_frame": 78,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "cart",
+    "frame": 164,
+    "simulation_ms": 10989.6662,
+    "wall_s": 5.192,
+    "file": "cart.jpg",
+    "sha256": "d4b23e7a14781bfd89d3254ea0d316ac74a5cc26dda5ddc1d6e1f9e559cabae0"
+  },
+  {
+    "target": [
+      -5.97,
+      4.35
+    ],
+    "from_frame": 164,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 175,
+    "simulation_ms": 11678.7025,
+    "wall_s": 5.4
+  },
+  {
+    "target": [
+      -8,
+      4.35
+    ],
+    "from_frame": 175,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "mill",
+    "frame": 188,
+    "simulation_ms": 12523.3034,
+    "wall_s": 5.613,
+    "file": "mill.jpg",
+    "sha256": "8ef2f7c23f741c7a7f81989337f2e93ac3b00c3b477f336ed23d0f3b045e4070"
+  }
+]

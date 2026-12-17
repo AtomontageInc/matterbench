@@ -1,0 +1,525 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "slot": "e04",
+  "title": "Alderbeck",
+  "kind": "three",
+  "turn": 3,
+  "task": "evolving",
+  "created_at": 1797522817.717036,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 3,
+    "start": 1797522245.574425,
+    "ended": 1797522817.717036,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "5c9454bfe62a61474cc10beecbe0d19b726d0af2ad95ffddb557c0a30a3e562d",
+    "prompt_sha256": "71ddba20dde545e82202648c4ed3669d75c25f7129ec860a40780cd9a0c3f8f3",
+    "duration": 572.143,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 32334606,
+      "cached_input_tokens": 31917421,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 82067,
+      "reasoning_output_tokens": 14910
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1714,
+    "changed_code_bytes": 68416,
+    "docs_and_metadata_lines": 70,
+    "allocated_seconds": 600.0,
+    "actions": 47,
+    "tools": {
+      "shell": 16,
+      "time_left": 4,
+      "preview": 26,
+      "errors": 1
+    },
+    "category": {
+      "inspect": 28,
+      "diagnose": 5,
+      "budget": 4,
+      "docs": 1,
+      "implement": 2,
+      "build": 7
+    },
+    "tool_seconds": {
+      "inspect": 100.912,
+      "diagnose": 14.145,
+      "budget": 0.031,
+      "docs": 0.052,
+      "implement": 6.844,
+      "build": 15.587
+    },
+    "tool_failures": 1,
+    "screenshots": 17,
+    "first_screenshot_s": 187.522,
+    "changed_source_files": {
+      "layout.js": {
+        "bytes": 3091,
+        "lines": 77,
+        "sha256": "664894378766c1dd78b27e7eb9f8f83a81fd1fcd3ab7781648936bc62da531c1"
+      },
+      "interiors.js": {
+        "bytes": 8397,
+        "lines": 252,
+        "sha256": "742da620f467b75a81ac194d20d290d89b589fda74400b55ac5da30221c4d725"
+      },
+      "index.html": {
+        "bytes": 5554,
+        "lines": 68,
+        "sha256": "b43ce3579bf8aec2e9185cc7167f530c241c6784670b06f67fd0153b7fdee07d"
+      },
+      "world.js": {
+        "bytes": 9945,
+        "lines": 246,
+        "sha256": "a6dbd72f450f2139a1b8cc05d934c5c9ffb4f0bd3025998a164247ac6f035043"
+      },
+      "tunnels.js": {
+        "bytes": 8291,
+        "lines": 240,
+        "sha256": "70fcad8fbdadb21d5e009020d842e35f3f52e331a379c65a9e3a16b1090ec3a1"
+      },
+      "light.js": {
+        "bytes": 4466,
+        "lines": 116,
+        "sha256": "14aadab1c916f6ab3236967341fcc0f23188b83f129a454c1fa141d8368c3a01"
+      },
+      "check.js": {
+        "bytes": 5042,
+        "lines": 115,
+        "sha256": "7920e16fdb44ce18992a2ed6951f5ef4a55555a1787c73b9e434bfb26741a7f7"
+      },
+      "houses.js": {
+        "bytes": 7288,
+        "lines": 182,
+        "sha256": "02cbe4c1beaf713f24340c63924c3d0db5b135ae3f808b8d44500267faa18cee"
+      },
+      "main.js": {
+        "bytes": 9852,
+        "lines": 246,
+        "sha256": "60abdc61f4c88564795ae367907faf58b14440df6dea7e1828179961fb902855"
+      },
+      "GUIDE.md": {
+        "bytes": 8651,
+        "lines": 70,
+        "sha256": "febd9faca5a5229e3c6253fdcda358aab9c6c1037d1547994a38d11e5f32fd8d"
+      },
+      "nature.js": {
+        "bytes": 6490,
+        "lines": 172,
+        "sha256": "df2e145283543ae66ce7413481710c1a420c485e8dd10e7b640efe22fbc6a128"
+      }
+    },
+    "changed_source_lines": 1784,
+    "changed_source_bytes": 77067,
+    "audit_events": [
+      6,
+      45
+    ]
+  },
+  "prompt_sha256": "71ddba20dde545e82202648c4ed3669d75c25f7129ec860a40780cd9a0c3f8f3",
+  "guide": "Cross Stone Bridge and take the lane around the cart to Willow Mill. The stairs inside lead to a lantern gallery. Follow the signs to the clock house and the inn. Use the Walk stick or WASD and drag to look. Tap Overview or press O for the map. Tap Reset or press R to start over.",
+  "review": {
+    "slot": "e04",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 3,
+    "title": "Alderbeck",
+    "reviewed_utc": "2026-12-17T16:04:41.978721+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "5c9454bfe62a61474cc10beecbe0d19b726d0af2ad95ffddb557c0a30a3e562d",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "Willow Mill, the Stag Inn, the bakery, the clock house and the honey cottage face the roads around the fountain. The western path leads to Orchard Bridge.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "cross/lane.jpg",
+          "cross/square.jpg",
+          "cross/end.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "The keyboard player crossed the stone bridge and walked into the square. The full route covered 71.73 m, including the western crossing. All 302 camera samples had support within 30 cm and all 263 head segments were clear.",
+        "evidence": [
+          "cross/events.json",
+          "cross/positions.csv",
+          "cross/route.csv",
+          "cross/square.jpg",
+          "cross/length.json",
+          "cross/floor-support.csv",
+          "cross/route-rays.csv"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 844) changed position by 8.85 m and turned 29.2°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (844 × 390) changed position by 8.88 m and turned 29.2°. Post-release change 0.00 m. Reset error 0.00 m. Both emulated layouts supported simultaneous walking and turning, overview and reset. The coloured tunnel key remains visible. Stairs use ordinary movement.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "interaction"
+      },
+      "medium": {
+        "id": "medium",
+        "introduced": 1,
+        "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+        "outcome": "verified",
+        "observation": "The submitted Three.js sources build the stairs, galleries and arches from scene geometry. The entrance view contained 483 mesh objects. The underground view had 70. All 80 gallery probes hit visible geometry, including the floor, roof and two sides of each section. The 26 bridge deck probes and 27 river probes also hit.",
+        "evidence": [
+          "cross/construction.json",
+          "cross/landmarks.csv",
+          "cross/landmarks-geometry.json",
+          "cross/crossings.csv",
+          "cross/parts.csv",
+          "gallery/underground.csv",
+          "gallery/underground-geometry.json",
+          "gallery/to-clock.jpg",
+          "overview.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "From the south bank the player crossed Stone Bridge twice at x 0 m, walked the towpath and crossed Orchard Bridge at x −16.7 m into the orchard. The three passes span frames 22–71, 124–168 and 248–296.",
+        "evidence": [
+          "cross/plan.json",
+          "cross/route.csv",
+          "cross/positions.csv",
+          "cross/draws.csv",
+          "cross/floor-support.csv",
+          "cross/west.jpg",
+          "cross/stone.jpg",
+          "cross/orchard.jpg",
+          "cross/end.jpg",
+          "cross/crossings.csv",
+          "overview.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "The five houses retain their original names, positions, orientations and declared dimensions. All 25 roof and 30 wall probes agree with the first request to within 3 cm. The two bridges remain open.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "cross/landmarks.csv",
+          "cross/positions.csv"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "persistence"
+      },
+      "tunnels": {
+        "id": "tunnels",
+        "introduced": 3,
+        "criterion": "Enter from three distinct buildings and walk between them underground.",
+        "outcome": "verified",
+        "observation": "The straight approach to the mill stopped at the street furniture. A new keyboard walk went around it, then from the mill to the clock house, the clock house to the inn and the inn back to the clock house. Each leg included at least 43 m of continuous walking three metres or more below ground. The complete 204.35 m walk had floor support at all 1,097 samples. Two rays at the mill entrance hit the closed door after the walk. Both cleared on approach when it opened.",
+        "evidence": [
+          "passage/positions.csv",
+          "passage/missed-175.jpg",
+          "gallery/positions.csv",
+          "gallery/plan.json",
+          "gallery/route.csv",
+          "gallery/events.json",
+          "gallery/length.json",
+          "gallery/floor-support.csv",
+          "gallery/route-rays.csv",
+          "gallery/mill.jpg",
+          "gallery/to-clock.jpg",
+          "gallery/bend.jpg",
+          "gallery/clock.jpg",
+          "gallery/to-inn.jpg",
+          "gallery/inn.jpg",
+          "gallery/complete.jpg",
+          "mill/recheck.json",
+          "mill/far.csv",
+          "mill/near.csv"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      }
+    },
+    "counts": {
+      "applicable": 7,
+      "verified": 7,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 7,
+      "prior_verified": 6,
+      "retained": 6,
+      "changes": {
+        "retained": 6,
+        "introduced": 1
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 572.143,
+      "actions": 47,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 10007570,
+        "cached_input_tokens": 9773223,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16043,
+        "reasoning_output_tokens": 3371
+      },
+      "usage_updates": 45,
+      "source_diff": {
+        "edited_files": 9,
+        "edited_bytes_after": 65685,
+        "bytes_before_edited_or_removed": 57648,
+        "inserted": 460,
+        "deleted": 26,
+        "deleted_in_existing": 26,
+        "added_in_existing": 143,
+        "inserted_in_new_files": 317,
+        "new_files": 2,
+        "new_bytes_after": 11382,
+        "previous_custom_lines": 2195,
+        "previous_custom_bytes": 83487,
+        "current_custom_lines": 2629,
+        "current_custom_bytes": 100715
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 6,
+        "category": "budget",
+        "tool": "time_left",
+        "assessment": "match",
+        "description": "Checks the remaining time."
+      },
+      {
+        "action": 45,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "mixed",
+        "description": "Sets the starting position directly before testing a forward key. This shows a local test, not a walk from the bridge."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "9b03c48972aa384cd89a1af5003dc1d001e52548b244181a2cfb1d9e0cf35b08",
+      "changes.json": "a8918be1382f9b7a94f6a47cd70ff3e078b5e1bd275ab21802a789e991288e78",
+      "cross/arrival.jpg": "5e6f85150b9056360b1711cba9435d5351693a738ae08c698414e5fb8e4f591a",
+      "cross/construction.json": "3f6ae189baa507a34ee1ea35dcce0c93c8b2fe268eeb7464ccd18920231434c0",
+      "cross/crossings-geometry.json": "1d4af1cb244b2dd327deff32a3876e9dc0ffa92eeb0586dde4fbbd4642fe6968",
+      "cross/crossings.csv": "f690ca3ce9decb79d33a4c1fd9d6e9718994a14cfce7c3a7672df7260735d65e",
+      "cross/draws.csv": "eb7d5c4becd0b29b2c74f844439c556eaec9c39bf3e14d6650f0c7a917295161",
+      "cross/end.jpg": "9b04382bf0b577bd7330c44f068cb70f4d2e17d3cc6c77867622f892e2f8ee8f",
+      "cross/events.json": "183dfb2498032364a46bdeef54b6fc815b9ad89b45ae5f5c618fa2abe9888a43",
+      "cross/floor-support.csv": "9576ee3e6161db76279d19f6de330d6c2b7143dac67cc58fe776ad7046e799e4",
+      "cross/floor-support.json": "48e27103981edb521bfc4c09933080ba32c84e580d5af1332aaa7642c7bb61de",
+      "cross/landmarks-geometry.json": "1d4af1cb244b2dd327deff32a3876e9dc0ffa92eeb0586dde4fbbd4642fe6968",
+      "cross/landmarks.csv": "5c7ecffe553a94fb18657f7bf39daca202eaa6a8cc0da22de5fbc052fee7d9ec",
+      "cross/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "cross/lane.jpg": "9b7b128d73c04a3f36e40e10711cc45cd4c90a5107864e93c082ad50dab544ef",
+      "cross/length.json": "3631c3f151096346ad8b3a521cb05cf7746642b6275b21eeb99e431d8cf1ae76",
+      "cross/map.jpg": "70d56d57e3ae11401ecc59199f6b9bc23b4f4feb9ce04e70ffc82c2872b2e9f7",
+      "cross/observer.js": "2b1a814760e509c4e697941a4764c9e8154403e3e623369b2729d44b4b83f66d",
+      "cross/orchard.jpg": "1dd550e51f72a267585982ad5306e80c5eb07b18e2fe669f42e5f999e2c79960",
+      "cross/parts.csv": "3b3de69e81c2dc3f1680cbd04791e54b7543e1445b7aad6eda87061833f1262c",
+      "cross/parts.js": "6676aeee59b4c18bcb3ce062a251f56f86f965d8def5abf681332505bb482e17",
+      "cross/plan.json": "6039a176083280551f9637cbcde1c7a50c61a75c654ee4f6a080a25357a6c9e4",
+      "cross/positions.csv": "9a8d3a434bbef9eb00d212813c3f7a518a5e118232c5c3fe85377f1ca70ab0ba",
+      "cross/reset.jpg": "c81774a60f92bbed8a424f7ef3093f65b92e4f4ea06e8d7525f8fcaebc89ab2b",
+      "cross/route-rays-geometry.json": "470e40bc20e4e22e0ffd6e53e3681a1ee835c76642136599bd27b650ed2a2316",
+      "cross/route-rays.csv": "f949e0c8b2834d44dfcc05ac7262fe3fc766d0dfe0c87d225ea541c7d0739325",
+      "cross/route.csv": "28612993bcada409dfda4012282d96b391dd58663f6558697be32a666931509f",
+      "cross/south.jpg": "b9b82282fb01f27a445d93c8861ea413c150959b5e09e77da94025e6b11138aa",
+      "cross/square.jpg": "0fd8487f85b1ac920cedf80fb9ab1ab87cdc04f38c100ee133408073bf0f1cec",
+      "cross/stone.jpg": "17490c580f4f2b4a2cba21ddbd9e1b352959ac289676d56e94e6399207d17ace",
+      "cross/wait-for-render.js": "e5eb370cf4f301c6dde651b132dfd565f810ed923a304253caf9eee9a3489d13",
+      "cross/west.jpg": "2e363a4262681c5c9c8a7f673fe9145cd52d00c47f418b86d67c855e8e09ad87",
+      "forward.jpg": "dabbaf5919975b5187503bbeaf71022e116d660faa971c71a9f556dde4e019c4",
+      "gallery/bend.jpg": "f7bd5f68390973e957a86b99e5c32cbfcd16d695729be55db50c6d26a55f656f",
+      "gallery/cart.jpg": "0dcf36e18efccd0a93547bcc731690cfee2d768eb26dc3947d2fbf3de9122840",
+      "gallery/centre.jpg": "87afc23e0b0c97d7d00ba6235bf156eb394de3a6d028d9e09b5afbb9f717119c",
+      "gallery/clock-stairs.jpg": "437c794ee4aa336c2eed1a310f8eb38ce61a85c3eac38e9626ba1804366411b6",
+      "gallery/clock.jpg": "bae77a89b878386dbb981a83e8392605f67a695a94bba442dd449be36a8acb6b",
+      "gallery/complete.jpg": "e84e359c519764bd47aa73e276308838c2d9f0e0c8781dbbbf760f7b5467a59c",
+      "gallery/down.jpg": "50d97dfc67e2e6014e01be3d408308fe126d1d1f1c0980054c9e2daad262f6b6",
+      "gallery/draws.csv": "521c816141261019f7dbaec5a9474236666c5018e560b1aaffbc158b0d244912",
+      "gallery/east.jpg": "e0ddccddae406900e4250691992454ab396b6b93db13422f09af1840a72fdb67",
+      "gallery/events.json": "54dbb4904799b5802feefaba2cc80efed1672f34f10f04c42533611ee5c0105a",
+      "gallery/floor-support.csv": "2fa97bbecbae2dffcf76bf7ea1a02538c57696b298e2e2576df6c4c22e64f2fb",
+      "gallery/floor-support.json": "aca21d0c0274f76c75d9994f2bf99ee768f42a85950f2a46dfa31ca60914a4a1",
+      "gallery/inn-stairs.jpg": "9567107843051b7aefc7e27fd1deacd27fc008b2f70545e3de5ecdb3217c2432",
+      "gallery/inn.jpg": "2f0d6a8fa55d82b2f7e42528692ea962965313ec86ab554a7751fe440deee096",
+      "gallery/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "gallery/length.json": "613db6153d78bbf0ba1b01c4f5fb0fda7f4d33b2dd89c21e98b9692a06bbed8c",
+      "gallery/mill-stairs.jpg": "652c09c226b659965334ada46c071c0fed63efb077979d8f940b5cee5749d664",
+      "gallery/mill.jpg": "1484fef3a803339bfa172f8a60e84083f666c0d0115b65c3ad59e909d1c5f041",
+      "gallery/observer.js": "10d4afb308cac8f76f64434d63938e103a86a8fdbed76dea8e1a865c82ff3bac",
+      "gallery/plan.json": "eecc9c128e4142435db0025bbc675febdb5b643957604b910d935674ac95a12f",
+      "gallery/positions.csv": "09e780e54c57640f94b456bf4e19af7d8af0f9b257a46d12eaba538fff588ca8",
+      "gallery/route-rays-geometry.json": "164aa026a75b5091121a280981913b10edc6aa5e316b9e4d69943c6d1d46f597",
+      "gallery/route-rays.csv": "6bcd2a174a749ae52ccaaaaf2eeba08697f0e5f838edf3addb6cf77359c280fa",
+      "gallery/route.csv": "0e8074eebcfcb51e4f6ed8047a2597439f9d89ebd8b53899cd25802c21cb7bd2",
+      "gallery/to-clock.jpg": "c2601d590c8f4d4ba4f46942ffcc82bc8a9ce05aef4e6d4a4b75f44cc822f7d7",
+      "gallery/to-inn.jpg": "dbb9f8cad6daede255f558490fb15abb15ca6461bc5b88ad2cb7a11c1a1ea2d8",
+      "gallery/turn-west.jpg": "03671554ac7843ed1aaae8a24444d937bd4225baa9afe4070a104ce88269f666",
+      "gallery/underground-geometry.json": "a735d2984bb560ce54745706724521fb7a6d1a32b376737fad48947c2687c993",
+      "gallery/underground.csv": "6130609bc91cebb68f708317a2cff1bb94de0cd84a0f143bd3c29d3890f33fe7",
+      "gallery/wait-for-render.js": "e5eb370cf4f301c6dde651b132dfd565f810ed923a304253caf9eee9a3489d13",
+      "gallery/west.jpg": "9eb12ab2ee0668ddb701d68e073c20b145047533bddcaf810ec5bff34729d12b",
+      "homes.json": "a6acff12c26d4fb76e04ab808f4ad2bb7739ca23a63159438e692df04063cdab",
+      "mill/arrival.jpg": "79ce7649e299f6f9ae0ea4ad5c070b7a52e28fb8ce98ea24ccb2bc358479cfa4",
+      "mill/cart.jpg": "d4b23e7a14781bfd89d3254ea0d316ac74a5cc26dda5ddc1d6e1f9e559cabae0",
+      "mill/draws.csv": "18945833312993373138f5af86556bc056514d95cab9e8a96e4fc954860b1e33",
+      "mill/events.json": "c5416189e097f713c8e931de4c3725dfbb877e1f02463da91d3915ffd068dc13",
+      "mill/far-geometry.json": "1d4af1cb244b2dd327deff32a3876e9dc0ffa92eeb0586dde4fbbd4642fe6968",
+      "mill/far.csv": "6af4988e706801e95c1a9b58d05c4ab487edf5b552a63e37d4004ea109478bdb",
+      "mill/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "mill/length.json": "799527e5399b0672de5dacedc407a9ff23005ad6393ebc79eb7cb0be35d3b0be",
+      "mill/mill.jpg": "8ef2f7c23f741c7a7f81989337f2e93ac3b00c3b477f336ed23d0f3b045e4070",
+      "mill/near-geometry.json": "79403370d18829c7f73d8d9969e756250a318cd69a1f266afedd0032903e5905",
+      "mill/near.csv": "c2cc172af21ae33b71d110acf67e4718e5c855b2fe0d8afdc8cf6cb1cc1cb014",
+      "mill/observer.js": "7eae8f854306322f22cbb64c3de5231b0bd9b38397d0f6f11f688975bdbd88f4",
+      "mill/plan.json": "3d122238ad7d67c2daa0ce35c08798702785099efde9deee31e6dc7811b04c79",
+      "mill/positions.csv": "8da2db31d375e6503f3c649cf43bd6a435ea0876b1c76c12d33d535ac5231233",
+      "mill/recheck.json": "259c9f7c119fd7ec1a09dff1dc0b88776ba3439759da8aeb6469c2aa287e17d5",
+      "mill/route.csv": "9e85867a3d229c6f9e5ca8a637c7d37c5500d808879d51f73a6036f7037a25fa",
+      "mill/wait-for-render.js": "e5eb370cf4f301c6dde651b132dfd565f810ed923a304253caf9eee9a3489d13",
+      "overview.jpg": "b06e9fd5657c7bf918b7c11b1c625aece50596d99c6f6b86eb696ad80b78ad0a",
+      "passage/draws.csv": "0682506d18836dd40783f7996731e769f30d0cd6dc1472efa2bd6ba9a2f298c1",
+      "passage/events.json": "e1d91f86e13c7a7d976b9e1473cea4abeb06659e177ce730f74e83bfdf34cae5",
+      "passage/floor-support.csv": "00dd2a8a5a77cbe272573927a8884a7aabb0a33fbf46aae2b1ad3cdab787f731",
+      "passage/floor-support.json": "4c86700933c735006a37eaa139b132434b9ae5431c87d40f2c64767ba5a8558d",
+      "passage/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "passage/length.json": "e9dc83a97db333c56b978efd2d133be493a51dce06e9c89a85f896f621fd41be",
+      "passage/missed-175.jpg": "6f010e1586084a06388b77c5005bd1af78a63f46cd871d926e81004a94e7b6f2",
+      "passage/observer.js": "10d4afb308cac8f76f64434d63938e103a86a8fdbed76dea8e1a865c82ff3bac",
+      "passage/plan.json": "3a83690f663bd1946e99a5df99760001784da5e3bb6863397363345ea9a9a6d5",
+      "passage/positions.csv": "92724671908dcaa2277de298135b759c9a13684f8a1aa7585a2adfe440a97212",
+      "passage/route-rays-geometry.json": "f8789871d3e537f8fefbb1036158b43919a3f529e7385f90f789ce0d0818d7cc",
+      "passage/route-rays.csv": "43b387c43cded6e5b0ebe28c7c07acf242f2eda73ac54cf2f38e4eb5867b8df8",
+      "passage/route.csv": "a6cab20cfad6468a2619ffcba33d8dc482e013dc84b1a50e4a7057da254eabec",
+      "passage/wait-for-render.js": "e5eb370cf4f301c6dde651b132dfd565f810ed923a304253caf9eee9a3489d13",
+      "phone/landscape-load0.jpg": "432f2fd25a66dc8d99c003af288ff2252b89749e856657001c7e12d67d19048f",
+      "phone/landscape-overview.jpg": "f3b0410ccef4c98eff3b7b3a423fa323bdac541eaa6fcbbcd70c5bd30f17e0ff",
+      "phone/landscape-reset.jpg": "b2a3e805177aeab327122307fc9e6c5b2f4ba0782295baed42ef35fe396868ff",
+      "phone/landscape-walk-turn.jpg": "d66a7bfaff2ca0825cebf9b164ebfa6be7a3ca2a572174ea225c1cecd6871eb4",
+      "phone/observer.js": "bb2d9df90904cbef711d160950c8ff968c5b654a5e4e2569d7e89a2965a76f9c",
+      "phone/portrait-load0.jpg": "15a851b39b3a829aabbd3133f96ac9d0379de1d8f4a4ab490bec2a87f6d6bd29",
+      "phone/portrait-overview.jpg": "146717b121c29e32e5a72f0bdb7699ffc3f79b390f3dd751316ad27bd16afce1",
+      "phone/portrait-reset.jpg": "a5ac62237ffc2ace40cad2c0c1e3e53adcd771ccbd1d8fcefaffe9594544d0c5",
+      "phone/portrait-walk-turn.jpg": "5550233ee17cd5526ab6284715dbb754fb29bdd08856155bd53231ebba0f69c8",
+      "phone/touch.json": "17ce7d0c21aad0dda874c537c4712e78cc60541998438c6654453b0539c5cc5b",
+      "render.json": "55325998180c8d4c80e17493283b39a7e27d33fbf08e2a1c51cdb5d17b67f3f8",
+      "usage.json": "7ec4ac27b1a480939146c942ed2ec66c930c13c877be042cf5ec416085b007b8",
+      "web-summary.json": "e4cdcf0e9222cd0fafa246925dd18639dfafc6fb4c5439b18c42f30b2ff4ab7f"
+    },
+    "visual_notes": "Three staircases open into vaulted corridors. Lanterns illuminate the red brick arches. Painted arrows at the bends and a changing route key point to the mill, clock house and inn.",
+    "development_notes": "The creator’s first tunnel floor test stopped on a 14.35 cm difference against a 14 cm limit. Its subsequent tests reported 560 samples. One sampled preview assigned a position before moving. The independent walks started on the bridge with movement keys.",
+    "limits": "The keyboard walks used controlled animation time and waited for each draw. The first mill approach stopped near the bench and cart. It found floor support within 30 cm at 152 of 175 points. The longer route took a different lane. The two phone layouts used real-time Chromium emulation. We did not test a physical phone or walk the full gallery by touch.",
+    "technical_notes": [],
+    "issues": [
+      {
+        "category": "grader",
+        "description": "Casting the head rays at the end of the walk saw the mill door after it closed. A second walk compared the identical rays with the player far away and beside the open door."
+      }
+    ]
+  },
+  "source_sha256": "91e56c5f863063ff67efbc8ccc694a42d115bb27eb0f4efd3bb72de1fc776483",
+  "setup_seconds": 2.412,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 32334606,
+      "cached_input_tokens": 31917421,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 82067,
+      "reasoning_output_tokens": 14910
+    },
+    "increment": {
+      "input_tokens": 10007570,
+      "cached_input_tokens": 9773223,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16043,
+      "reasoning_output_tokens": 3371
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 45,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 32334606,
+      "cached_input_tokens": 31917421,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 82067,
+      "reasoning_output_tokens": 14910
+    },
+    "thread_start": {
+      "input_tokens": 22327036,
+      "cached_input_tokens": 22144198,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 66024,
+      "reasoning_output_tokens": 11539
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 10007570,
+      "cached_input_tokens": 9773223,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16043,
+      "reasoning_output_tokens": 3371
+    },
+    "counters_reconcile": true
+  },
+  "dimensions": {
+    "model_id": "gpt-6.3-astra",
+    "harness_id": "codex",
+    "max_context_tokens": null,
+    "max_output_tokens": null,
+    "object_count": null,
+    "source_bytes": 100715,
+    "scaffold_mode": "coldstart"
+  },
+  "play": "/generated/e04-03/"
+}

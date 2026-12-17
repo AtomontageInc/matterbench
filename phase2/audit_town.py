@@ -1,4 +1,4 @@
-"""Recheck the approach and road circuits in the first Brindle Vale and Alderbeck submissions.
+"""Recheck the roads, bridges and cellars of Brindle Vale and Alderbeck.
 
 Read only the recorded paths. These observations cannot establish the appearance of a
 house or whether the inputs were appropriate. See the accompanying frames and scripts.
@@ -100,15 +100,85 @@ def spans(points, center, north, south, half_width):
     return found
 
 
+def passages(points, entrances, ground):
+    """Find continuous floor-to-floor journeys through the lower galleries.
+
+    Use foot coordinates and surveyed room centres, independent of waypoint names
+    and in-game labels. A large step breaks the trace. Count at least five metres
+    in one stretch with both ends of each step at least three metres below ground.
+    """
+    trips = []
+    previous = room = None
+    last_frame = -1
+    deep = longest = 0.0
+    for row in points:
+        frame = int(row["frame"])
+        if frame <= last_frame:
+            raise ValueError("Non-increasing frames")
+        last_frame = frame
+        x, y, z = position = routes["location"](row)
+        if previous is not None:
+            if math.dist(previous, position) > 0.65:
+                room = None
+                deep = longest = 0.0
+            elif max(y, previous[1]) <= ground - 3:
+                deep += math.hypot(previous[0] - x, previous[2] - z)
+                longest = max(longest, deep)
+            else:
+                deep = 0.0
+        previous = position
+        if abs(y - ground) > 0.48:
+            continue
+        found = [k for k, (u, v) in entrances.items() if math.hypot(x - u, z - v) <= 2.45]
+        if len(found) != 1:
+            room = None
+        else:
+            if room and room[0] != found[0] and longest >= 5:
+                trips.append((room[0], found[0], room[1], frame, longest))
+            room = (found[0], frame)
+        deep = longest = 0.0
+    return trips
+
+
+def cellar_steps(probes):
+    """Compare the largest eye offsets to the submitted stair slope and hall floors.
+
+    The guest smooths eye height after each step. This second check keeps all
+    original distances and compares each floor hit to the unsmoothed target.
+    """
+    stairs = [(0, -15, 0), (-11, -8, 32), (11, -8, -32)]
+    offsets = []
+    for p in probes:
+        height = number(p["hit_y"])
+        if abs(number(p["foot_y"]) - height) <= 0.30:
+            continue
+        for x, z, angle in stairs:
+            c, s = math.cos(math.radians(angle)), math.sin(math.radians(angle))
+            dx, dz = number(p["x"]) - x, number(p["z"]) - z
+            u, v = dx * c - dz * s, dx * s + dz * c
+            if abs(u) < 0.695 and -7.65 < v <= 0.36:
+                target = 80.2 - 4.86 * min(1.0, (0.36 - v) / 5.5)
+            elif abs(u) < 0.695 and 0.36 < v <= 0.65:
+                target = 80.18
+            else:
+                continue
+            offsets.append(abs(height - target))
+            break
+        else:
+            raise ValueError(f"Outside the stair and landing region at frame {p['frame']}")
+    return offsets
+
+
 def report(folder, tag, turn=1):
     hosted = folder.name == "vm"
     eye = 1.67 if hosted else 1.66
     load = checks["evidence"](folder, "e04", turn)
     points = load(tag + "/positions.csv")
-    if hosted and tag in ("network", "cross"):
+    if hosted and tag in ("network", "cross", "passage"):
         result = routes["walk"](points)
         error = loop(points, load(tag + "/plan.json")["steps"])
-        print(f"  Separate actor, maximum endpoint error {error:.3f} m.")
+        mode = "Separate actor" if turn < 3 else "Guest movement function"
+        print(f"  {mode}, maximum endpoint error {error:.3f} m.")
     else:
         stream = load(tag + ("/touch.json" if hosted else "/route.csv"))
         result = checks["check_positions"](points, stream, eye, hosted)
@@ -127,7 +197,21 @@ def report(folder, tag, turn=1):
         indices = support["inspect_indices"]
         count = lower(points, indices, load("wheel/below.csv"))
         print(f"  {count}/{len(indices)} shorter probes found support. First hits retained above.")
-    if turn == 2 and tag == "cross":
+    if hosted and turn == 3 and tag == "passage":
+        offsets = cellar_steps(probes)
+        print(
+            f"  {len(offsets)} wider eye offsets on stairs or landings. "
+            f"Largest difference from the target floor {max(offsets, default=0):.3f} m."
+        )
+    if tag in ("passage", "gallery"):
+        rooms = (
+            {"clock": (0, -15), "loom": (-11, -8), "herb": (11, -8)}
+            if hosted
+            else {"mill": (-10, 4.35), "clock": (-1.6, -14), "inn": (10.7, 3.3)}
+        )
+        for start, end, a, b, depth in passages(points, rooms, 80 if hosted else 0):
+            print(f"  {start} to {end}, frames {a}–{b}. {depth:.2f} m at least 3 m underground.")
+    if turn >= 2 and tag == "cross":
         specs = (
             [(0, 13.4, 20.7, 1.3), (-10.3, 12.7, 21.6, 1.1)]
             if hosted
@@ -153,6 +237,14 @@ def main():
             report(second / "vm", tag, 2)
         print("Alderbeck. Keyboard crossings.")
         report(second / "three", "cross", 2)
+    third = HERE / "results/e04/03"
+    if all((third / arm / "result.json").is_file() for arm in ("vm", "three")):
+        print("Request three. Brindle Vale keyboard approach, bridges and cellars.")
+        for tag in ("walk", "cross", "passage"):
+            report(third / "vm", tag, 3)
+        print("Alderbeck. Bridges, stopped approach and gallery detour.")
+        for tag in ("cross", "passage", "gallery"):
+            report(third / "three", tag, 3)
 
 
 if __name__ == "__main__":

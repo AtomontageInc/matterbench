@@ -202,6 +202,12 @@ Run `python3 -I phase2/landmarks.py e04` to recheck the house coordinates and su
 
 [Request two](https://bench.virtualmatter.ai/phase2/results/e04/#stage-2) is the last saved request before the pause. It adds one western crossing to each world. Use `python3 -I phase2/landmarks.py e04 --turn 2` and select **Bridges** on the page. The Brindle Vale close-up is a posed camera view. Use the movement records to check the crossings. The route script reports the frames on opposite banks and requires consecutive recorded positions within a half metre and inside the deck corridor. The routes use a separate controller in Brindle Vale and keyboard events in Alderbeck. E04 remains outside the completed town counts.
 
+[Request three](https://bench.virtualmatter.ai/phase2/results/e04/#stage-3) resumed both original conversations with their existing tool settings. Each added a tunnel network. Run `python3 -I phase2/landmarks.py e04 --turn 3` and `python3 -I phase2/audit_town.py`. The latter finds trips from measured positions, without using the game’s room names. It checks for a start and finish near different ground-floor rooms and a continuous stretch at least three metres below ground. A step over 65 cm breaks the trace. These are diagnostic distances for these two towns.
+
+In Brindle Vale the reviewer used W on the bridge approach, then steered the guest through the submitted movement routine. This version’s routine uses the active guest even when called on a separate actor. The guest climbed out at the weaver’s house, the botanist’s house and the clockmaker’s shop. All 461 samples had editable ground. The moving eye estimate was within 30 cm at 441 positions. At the other 20, compare the hit to the target level specified by the stairs and landing code. The largest difference was 19.2 cm or less.
+
+In Alderbeck the first walk stopped by the bench and cart. The next walk went around them. It connected Willow Mill, the clock house and the inn, then returned to the clock house. Casting head rays at the end of the walk found two intersections at the mill. In [the doorway check](results/e04/03/three/mill/recheck.json) the same two segments cleared when the player approached and the door swung open. The [first route](results/e04/03/three/passage/positions.csv) and [second route](results/e04/03/three/gallery/positions.csv) are separate observations.
+
 ## Inspect or reproduce
 
 | Location | Purpose |

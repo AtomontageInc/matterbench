@@ -1,0 +1,63 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.531
+  },
+  {
+    "target": [
+      0,
+      6.2
+    ],
+    "from_frame": 2,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "bank",
+    "frame": 54,
+    "simulation_ms": 3634.1468,
+    "wall_s": 2.193
+  },
+  {
+    "target": [
+      0,
+      4.35
+    ],
+    "from_frame": 54,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 67,
+    "simulation_ms": 4468.1579,
+    "wall_s": 2.361
+  },
+  {
+    "target": [
+      -8,
+      4.35
+    ],
+    "from_frame": 67,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "missed-175",
+    "frame": 175,
+    "simulation_ms": 12136.1579,
+    "wall_s": 3.772,
+    "file": "missed-175.jpg",
+    "sha256": "6f010e1586084a06388b77c5005bd1af78a63f46cd871d926e81004a94e7b6f2"
+  }
+]

@@ -51,15 +51,22 @@ def link_guides(path, supplements):
     for z in (path / "downloads").glob("exp-*.zip"):
         locations["examples/" + z.name] = "downloads/" + z.name
     with ZipFile(path / "repository.zip") as snapshot:
-        for name in snapshot.namelist():
-            if not re.fullmatch(r"[\w./-]+", name) or name.startswith("/") or ".." in name.split("/"):
-                continue
-            if name in locations or name.endswith("/"):
+        files = {
+            name
+            for name in snapshot.namelist()
+            if re.fullmatch(r"[\w./-]+", name) and not {"", ".", ".."}.intersection(name.split("/"))
+        }
+        for name in files:
+            if name in locations:
                 continue
             if name.startswith("examples/") and name.removeprefix("examples/") in EXAMPLE_SOURCES:
                 locations[name] = "downloads/" + name.removeprefix("examples/")
             elif name.startswith("docs/controls-replay/") and name.endswith((".png", ".json")):
                 locations[name] = name.removeprefix("docs/")
+            elif name in ("website/static/OFL.txt", "phase2/settled-views.patch") or re.fullmatch(
+                r"website/copy/[\w-]+\.toml", name
+            ):
+                locations[name] = name
             elif name.startswith("phase2/") and name.endswith((".txt", ".zip", ".csv")):
                 locations[name] = name
             elif name.endswith((".md", ".json", ".png")):
@@ -87,6 +94,16 @@ def link_guides(path, supplements):
                 key = posixpath.normpath(posixpath.join(posixpath.dirname(src), target))
                 if src.startswith("phase2/") and target.startswith("/phase2/"):
                     return "](https://bench.virtualmatter.ai" + match[1] + ")"
+                if target.endswith("/") and not target.startswith("/") and key not in locations:
+                    # An archive directory has no page. List its tracked children without
+                    # installing templates, application scripts or styles in the gallery.
+                    prefix = key + "/"
+                    children = {f[len(prefix) :].split("/")[0] for f in files if f.startswith(prefix)}
+                    if children:
+                        listing = prefix + "contents.txt"
+                        body = f"Open repository.zip and browse to {prefix}\n\n"
+                        write(path / listing, body + "\n".join(sorted(children)) + "\n")
+                        return "](" + posixpath.relpath(listing, posixpath.dirname(base) or ".") + ")"
                 if not target or target.startswith("/") or key not in locations:
                     return match[0]
                 pending.add(key)
