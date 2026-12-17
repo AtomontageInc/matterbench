@@ -44,6 +44,7 @@ BUILD = (
 )
 PUBLIC_SOURCE = (
     *BUILD,
+    "phase2",
     "scripts",
     "tests",
     "docs",

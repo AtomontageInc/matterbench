@@ -3,14 +3,14 @@ import runpy
 import pytest
 
 from matterbench.cli import parser
-from matterbench.core import catalog, digest, read, suite
+from matterbench.core import archive_catalog, catalog, digest, read, suite
 from matterbench.offline import pinned
 from matterbench.plan import plan
 
 
 def test_farm_design_is_neutral_isolated_and_balanced():
     task = catalog()["farm"]
-    assert suite("farm")["tasks"] == {"farm": "1.0.0"}
+    assert suite("farm")["tasks"] == {"farm": "1.1.0"}
     assert "farm" not in suite("starter")["tasks"]
     assert task["assets"] == "scratch" and task["domain"] == "general"
     assert len(task["turns"]) == 1
@@ -22,6 +22,8 @@ def test_farm_design_is_neutral_isolated_and_balanced():
     p = script["design"]()
     planned = read("docs/farm-plan.json")
     assert planned["order"] == script["summary"](p)["order"]
+    assert planned["task_sha256"] == digest(archive_catalog()["farm"])
+    assert digest(task) != planned["task_sha256"]
     assert p["routes"]["farm"] == []
     assert len(p["jobs"]) == 10
     for seed in range(811, 816):
@@ -29,7 +31,8 @@ def test_farm_design_is_neutral_isolated_and_balanced():
         assert {c["environment"] for c in pair} == {"threejs", "virtualmatter"}
         for c in pair:
             assert pinned(c["model"], c["model_config"])
-            assert c["task_sha256"] == digest(task) == planned["task_sha256"]
+            assert c["task_sha256"] == digest(task)
+            assert c["variant"] == "farm-source-touch-v2"
             assert c["model_config"]["max_output"] == 4096
             assert c["workflow"] == "direct" and c["seconds"] == 2100
             assert not c["vm_test"] and c.get("vm_source_only", False) == (

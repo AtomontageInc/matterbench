@@ -8,7 +8,7 @@ from unittest.mock import Mock
 import pytest
 
 from matterbench.audit import historical_task, PILOT_REVISION
-from matterbench.core import read
+from matterbench.core import archive_catalog
 
 FETCH = runpy.run_path("scripts/fetch_examples.py")
 ARCHIVE = "exp-ab1234567890-001.zip"
@@ -20,7 +20,7 @@ def test_released_history_standalone(monkeypatch, tmp_path):
 
     monkeypatch.setattr(subprocess, "run", no_git)
     assert historical_task(PILOT_REVISION, "evolving")["version"] == "1.0.0"
-    assert historical_task(PILOT_REVISION, "signal") == read("tasks/signal.json")
+    assert historical_task(PILOT_REVISION, "signal") == archive_catalog()["signal"]
     with pytest.raises(ValueError):
         historical_task(PILOT_REVISION, "other")
     monkeypatch.chdir(tmp_path)

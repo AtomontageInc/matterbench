@@ -1,7 +1,7 @@
 {
   "id": "farm",
   "number": "006",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "Litterbox Two",
   "kind": "open-ended",
   "domain": "general",
@@ -17,8 +17,9 @@
     "Uncut evidence of two feeding cycles when available",
     "Per-requirement observations, with missing evidence identified"
   ],
-  "evaluation": "From a fresh start walk into the barn and return. Observe idle animals at normal speed. Activate sound with a user gesture. Wait with the trough empty, then refill it. Observe the same cow approach, eat, deplete the feed and leave. Repeat without resetting. Use the same time windows and allow any documented input or spatial layout on either platform.",
+  "evaluation": "From a fresh start walk into the barn and return. Observe idle animals at normal speed. Activate sound with a user gesture. Wait with the trough empty, then refill it. Observe the same cow approach, eat, deplete the feed and leave. Repeat without resetting. Use the same time windows and allow any documented input or spatial layout on either platform. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input.",
   "rubric": [
+    "phone controls and legibility in portrait and landscape",
     "prompt adherence",
     "animal recognizability at play distance",
     "distinctive silhouettes and movement",
@@ -31,7 +32,7 @@
   ],
   "turns": [
     {
-      "prompt": "Build Litterbox Two, a cheerful 3D farm I can walk around. Put a farmhouse, a furnished barn I can enter, a chicken coop, a vegetable patch and an apple tree among rolling hills. Give a toy-like cow, pig and hen distinct sounds and ways of wandering, pausing and foraging. Let me refill an empty trough. A visibly hungry cow should walk over, lower its head to eat, use up the feed and wander away. Let me feed it again without restarting. Show the controls and use bright colors, rounded shapes and weathered details.",
+      "prompt": "Build Litterbox Two, a cheerful 3D farm I can walk around. Put a farmhouse, a furnished barn I can enter, a chicken coop, a vegetable patch and an apple tree among rolling hills. Give a toy-like cow, pig and hen distinct sounds and ways of wandering, pausing and foraging. Let me refill an empty trough. A visibly hungry cow should walk over, lower its head to eat, use up the feed and wander away. Let me feed it again without restarting. Show the controls and use bright colors, rounded shapes and weathered details.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
       "requirements": [
         {"id":"setting","probe":"review","criterion":"Rolling terrain, a farmhouse, a barn and a separate chicken coop are recognizable in the same navigable scene."},
         {"id":"crops","probe":"review","criterion":"A planted vegetable patch and a tree bearing visible apples are present."},

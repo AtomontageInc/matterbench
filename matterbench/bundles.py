@@ -285,10 +285,20 @@ def make_viewer(directory):
     # Only the distributed gallery gets the fallback UI. The test runner still
     # loads the exact authored viewer, so fallback imagery cannot earn a pass.
     code = source["player.js"].rstrip()
-    if not code.endswith(b"\nstart();"):
-        raise ValueError("Check the published player entry point against the current viewer")
     shell = PKG / "web"
-    source["player.js"] = code.removesuffix(b"start();") + (shell / "standalone-player.js").read_bytes()
+    # Give the distributed touch panel access to the existing walk and camera
+    # functions. The frozen grader loads player.js directly, without this panel.
+    hook = b"  if (auto) {"
+    if not code.endswith(b"\nstart();") or code.count(hook) != 1:
+        raise ValueError("Check gallery controls against the current viewer")
+    controls = (
+        b"  if (!auto) enablePhone({canvas, move, key, setView, has, "
+        b"current: () => ({view, yaw, aboard, atEnd, moving, on, night})});\n"
+    )
+    source["player.js"] = (
+        code.removesuffix(b"start();").replace(hook, controls + hook)
+        + (shell / "standalone-player.js").read_bytes()
+    )
     source["viewer.css"] += b"\n" + (shell / "standalone-player.css").read_bytes()
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)

@@ -1,0 +1,360 @@
+{
+  "agent": {
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "external_model_apis": false,
+    "independent_token_cap": null,
+    "model": "gpt-6.3-astra",
+    "source": "existing subscription"
+  },
+  "calibration_excluded": [
+    "C01-vm",
+    "C01-three"
+  ],
+  "checksums": {
+    "PROTOCOL.md": "06d1ae0cb2e92c5dc64c126d545f8fe2593a33f06b491596c3a1aa719442c9a0",
+    "RUNNING.md": "67654f8c984eba4cf585e9ce49e362e6bef5646aed5a65b84476175260c55c47",
+    "actions.py": "aa11b299499ca56a0f4a6745aab61ba32393d0e1f53ad750481c5a4ec564e7ac",
+    "brief.py": "de210a708062f5221d9ea7db8dadfc044cef5ea98b920986999b7774abf206e8",
+    "create.py": "0d3a218b69cf1064b23674fef6933d6ad17b285974f50b8f0e7aa817f3496137",
+    "criteria.json": "289ce0944e991fb0fc8fe29ea6659630c55c7af6ce0d793857a24c6d71102197",
+    "prepare.py": "64c1551b76f193007adafa7759ac0e9d5bf18137d9a8019593789fc5a06ec319",
+    "project.py": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "relay.py": "5b7f381c36b8014261f28e0e83c25ca4954842d19f9349e03e36d8d477fbcfac",
+    "run.py": "27e5edd4702b6a9c90ca15c41f184276783b9e2e3a57383ee51ca3c1815afc50",
+    "starter/package-lock.json": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+    "starter/package.json": "9ca0f9dded786567980b6c6ef7ccb2aa4218a45b9ed5ad64a034eef0e61443d1",
+    "surfaces.py": "ae455653aded5453a03e590da52c7718b71e12848c61afe2353b59cb1920e17e"
+  },
+  "creations": 18,
+  "frozen_utc": "2026-12-17T02:43:16.393708+00:00",
+  "id": "matterbench-phase2-02",
+  "minutes": {
+    "change": 10,
+    "initial": 30
+  },
+  "pairs": [
+    "e02",
+    "l01",
+    "v01",
+    "e03",
+    "v02",
+    "l02",
+    "e04",
+    "l03",
+    "v03"
+  ],
+  "planned_requests": 72,
+  "platform": {
+    "three": {
+      "browser": "Chromium 147.0.7727.15",
+      "libraries": {
+        "@dimforge/rapier3d-compat": "0.21.0",
+        "@tweenjs/tween.js": "25.0.0",
+        "@types/three": "0.187.0",
+        "cannon-es": "0.20.0",
+        "esbuild": "0.28.2",
+        "fastnoise-lite": "1.1.1",
+        "fflate": "0.8.4",
+        "lil-gui": "0.21.0",
+        "postprocessing": "6.39.6",
+        "simplex-noise": "4.0.3",
+        "three": "0.187.0",
+        "three-mesh-bvh": "0.10.1",
+        "ws": "8.23.3"
+      },
+      "node": "20.20.2",
+      "npm": "10.8.2",
+      "preview": "Isolated browser contexts and a loopback socket relay"
+    },
+    "vm": {
+      "branch": "release/iteration079",
+      "cli": "0.10.0",
+      "commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+      "region": "EU"
+    }
+  },
+  "question": "How much does the development environment matter when AI builds interactive 3D worlds?",
+  "supersedes": {
+    "protocol_sha256": "e882d216cc52c7bc3864c2fdfc4f0e9192bf2e5f90e0912a9da44b517ae57827",
+    "reason": "Touch play requested during the fourth E01 request. All new prompts include mobile controls.",
+    "retained_excluded_pairs": {
+      "e01": 4
+    },
+    "version": "matterbench-phase2-01"
+  },
+  "tasks": {
+    "evolving": {
+      "number": "005",
+      "requests": [
+        {
+          "brief": "Create a small rural town with connected roads and five houses.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nMake this a place worth showing a friend. Give each house a distinct silhouette and identity within a coherent architectural style. Make their entrances face a walkable road network. Compose a memorable arrival at human scale, a landscape with a sense of place, thoughtful lighting, considered materials and details that tell us who lives here. I want to walk freely from where I arrive, follow the roads and explore. Choose the art direction and technique that best suit the medium.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "4e4e256fd0669eddb761fbaffba8d27b2e353074ca0bb1ddb5c149134b6920b8",
+          "number": 1,
+          "requirements": [
+            {
+              "criterion": "Five distinguishable houses face a connected road network.",
+              "id": "houses",
+              "probe": "review"
+            },
+            {
+              "criterion": "Walk from spawn along a supported road.",
+              "id": "walk",
+              "probe": "walk"
+            },
+            {
+              "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+              "id": "touch",
+              "probe": "touch"
+            }
+          ]
+        },
+        {
+          "brief": "Add a river and two bridges without removing existing buildings.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nMake the river feel part of the landscape. Let me walk all the way across at each of the two separate bridges. Keep the original houses in place.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "f44537daa83a3f3ff264096aaba53bc34de867002773a052bcd1dce90b5bc0f1",
+          "number": 2,
+          "requirements": [
+            {
+              "criterion": "Two separate traversable bridges cross one river.",
+              "id": "bridges",
+              "probe": "bridges"
+            },
+            {
+              "criterion": "All original houses remain in place.",
+              "id": "preserve",
+              "probe": "review"
+            }
+          ]
+        },
+        {
+          "brief": "Add an underground tunnel system connecting three buildings.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nI want to walk into each of the three buildings and travel between them below ground. Give me enough visual guidance to find the entrances and navigate the passageways.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "916c386f568439aca5b625815d803497a57a4f711a072f56cfbf60bbc1eee3be",
+          "number": 3,
+          "requirements": [
+            {
+              "criterion": "Enter from three distinct buildings and walk between them underground.",
+              "id": "tunnels",
+              "probe": "tunnels"
+            }
+          ]
+        },
+        {
+          "brief": "Add a railway station and a functioning train.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nCreate a recognizable station, platform and train. Let me board the train, start it and ride for at least eight metres. Make the journey feel like part of town life.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "bd1362d7228167400408281864f228be7adb60e4a99a2f0f58c69cbeb868d296",
+          "number": 4,
+          "requirements": [
+            {
+              "criterion": "A platform serves a recognizable train.",
+              "id": "station",
+              "probe": "review"
+            },
+            {
+              "criterion": "A player can start a train and ride it at least 8 m.",
+              "id": "train",
+              "probe": "train"
+            }
+          ]
+        },
+        {
+          "brief": "Introduce NPCs that move around the town.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nGive at least two visible characters recognizable routes through the town. Make them feel as though they belong there.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "f0e7a75c8a297f85332a7fd440ee6e7f4cec9289c2eecb6f853acfdbd5548b0b",
+          "number": 5,
+          "requirements": [
+            {
+              "criterion": "At least two visible characters change position along paths.",
+              "id": "npcs",
+              "probe": "npcs"
+            }
+          ]
+        },
+        {
+          "brief": "Add a nighttime lighting system.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nLet me switch between day and night. Vary the actual illumination, make both times of day appealing and keep the town navigable after dark.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "1b3dcd7eb3c6749da05345a57c9314d5c286f42af68163b58c4f419168bd28a7",
+          "number": 6,
+          "requirements": [
+            {
+              "criterion": "Toggle night and daylight with visible changes in illumination.",
+              "id": "night",
+              "probe": "night"
+            }
+          ]
+        },
+        {
+          "brief": "Add a cooperative scavenger hunt.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nGive two participants complementary objectives and shared progress. Let each collect a different find toward the same visible goal, with clear instructions and feedback.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "985b826fa1cac3bc4c555fe3e447ad0bf05a4be47211202588994cffe33848b2",
+          "number": 7,
+          "requirements": [
+            {
+              "criterion": "Two participants have complementary scavenger objectives and shared progress.",
+              "id": "hunt",
+              "probe": "review"
+            }
+          ]
+        },
+        {
+          "brief": "Add a new district while preserving the original town.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild a connected group of new buildings with a distinctive identity. Keep the original town recognizable and working.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "0d8b7892c8a132bf901a53a6cde2251adaf5e97d2acf019b182e4c42b7644b7c",
+          "number": 8,
+          "requirements": [
+            {
+              "criterion": "A new group of buildings is connected to the original town.",
+              "id": "district",
+              "probe": "review"
+            }
+          ]
+        },
+        {
+          "brief": "Allow another player to join and participate.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nUse independent player connections. Let us see each other move, take part in the hunt and see both players’ pickups contribute to the same tally.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "93b8daeb395a5dbd385b89be2227214faa557bcdd15a8f6d9883a65834041fea",
+          "number": 9,
+          "requirements": [
+            {
+              "criterion": "Independent clients observe each other moving.",
+              "id": "join",
+              "probe": "join"
+            },
+            {
+              "criterion": "Both players contribute pickups to the same tally.",
+              "id": "participate",
+              "probe": "participate"
+            }
+          ]
+        },
+        {
+          "brief": "Improve the visual quality and atmosphere while preserving existing functionality.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nGive the town a final art pass worth sharing. Refine composition, light, materials and environmental storytelling. Keep the established character of the town and all working activities intact.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "6f0db76dffef5f2893936f9b370ed1db5953d1d14d7db91d61dbf1120aea2e07",
+          "number": 10,
+          "requirements": [
+            {
+              "criterion": "A blinded side-by-side review prefers the new atmosphere with prior features intact.",
+              "id": "polish",
+              "probe": "review"
+            }
+          ]
+        }
+      ],
+      "title": "The Evolving World"
+    },
+    "lighthouse": {
+      "number": "001",
+      "requests": [
+        {
+          "brief": "Build a detailed lighthouse on a rocky coastal island with a rotating light, an accessible entrance, an interior staircase to the lantern room and a surrounding balcony. Include a small caretaker’s cottage, a wooden pier, coastal vegetation and environmental details. Let me explore the island, enter the tower, climb to the top and walk onto the balcony.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nMake this somewhere I would actually want to show a friend. Give it a distinctive silhouette, a carefully composed arrival view and a memorable sense of place. Use atmospheric lighting, considered materials, convincing architecture, weathered details and a coastline that rewards exploration. Let the moving beam read clearly against its surroundings. The journey from the landing to the lantern and out onto the balcony should feel continuous at human scale, with a working door or open doorway and physical steps inside. Give the player clear, intuitive controls from the moment they arrive. Choose the art direction and technique that best suit the medium.\n\nUse a warm amber beacon that turns visibly, at least 15 degrees per second. Take the balcony all the way around the lantern room. Include varied coastal planting and details along the shore.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "9c9ff513aaed41151ac6bf475630bd95e59b29ab6cd295da3ad843fa172f2fba",
+          "number": 1,
+          "requirements": [
+            {
+              "criterion": "Recognizable lighthouse with a lantern above a rocky shore.",
+              "id": "tower",
+              "probe": "review"
+            },
+            {
+              "criterion": "An elevated amber light beam rotates by at least 15° in one second.",
+              "id": "spin",
+              "probe": "spin"
+            },
+            {
+              "criterion": "Walk inside through an open entrance without crossing walls.",
+              "id": "enter",
+              "probe": "enter"
+            },
+            {
+              "criterion": "Reach the lantern level on foot by consecutive supported steps inside.",
+              "id": "stairs",
+              "probe": "stairs"
+            },
+            {
+              "criterion": "Walk outside onto the upper platform.",
+              "id": "balcony",
+              "probe": "balcony"
+            },
+            {
+              "criterion": "Balcony wraps around the tower.",
+              "id": "wrap",
+              "probe": "review"
+            },
+            {
+              "criterion": "A separate, small caretaker dwelling is present.",
+              "id": "cottage",
+              "probe": "review"
+            },
+            {
+              "criterion": "Wooden pier extends over water.",
+              "id": "pier",
+              "probe": "review"
+            },
+            {
+              "criterion": "At least two types of coastal vegetation and a shoreline detail.",
+              "id": "plants",
+              "probe": "review"
+            },
+            {
+              "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+              "id": "touch",
+              "probe": "touch"
+            }
+          ]
+        }
+      ],
+      "title": "The Lighthouse"
+    },
+    "village": {
+      "number": "002",
+      "requests": [
+        {
+          "brief": "Create a charming coastal fishing village with five distinct buildings, a harbor, a wooden pier, three fishing boats, a central gathering area, connected walking paths and at least two accessible interiors. Use a coherent artistic style and add details that tell a story about life here.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nMake it look and feel worth sharing. Compose an inviting arrival on the pier, a memorable skyline, a sheltered landing and boats that sit on the water. Use a consistent human scale, expressive materials, atmospheric light, inhabited interiors and distinctive fishing details. Let me follow the paths from the square to each front door, enter at least two buildings in a continuous walk and explore the shoreline. Provide intuitive controls. Choose the art direction and technique that best suit the medium.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.\n\nFor touch testing use the same project browser tool with device=\"portrait\" (390 × 844) or \"landscape\" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op=\"tap\", x, y or op=\"swipe\", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device=\"desktop\" to return to a regular window.",
+          "brief_sha256": "18cf4c4b6c6eda390ad0d293894ce887d298322d275ed3bc4463dc05e6b2b541",
+          "number": 1,
+          "requirements": [
+            {
+              "criterion": "Five separate buildings vary in silhouette or details.",
+              "id": "buildings",
+              "probe": "review"
+            },
+            {
+              "criterion": "A sheltered landing area and a wooden pier are visible.",
+              "id": "harbor",
+              "probe": "review"
+            },
+            {
+              "criterion": "At least three recognizable fishing boats are afloat.",
+              "id": "boats",
+              "probe": "review"
+            },
+            {
+              "criterion": "A central space provides somewhere to gather.",
+              "id": "square",
+              "probe": "review"
+            },
+            {
+              "criterion": "A continuous walking surface connects all five front doors to the square.",
+              "id": "paths",
+              "probe": "review"
+            },
+            {
+              "criterion": "Walk inside two distinct buildings through their doors.",
+              "id": "interiors",
+              "probe": "interiors"
+            },
+            {
+              "criterion": "Two or more details imply fishing activity.",
+              "id": "story",
+              "probe": "review"
+            },
+            {
+              "criterion": "Materials and scale are coherent across the scene.",
+              "id": "style",
+              "probe": "review"
+            },
+            {
+              "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+              "id": "touch",
+              "probe": "touch"
+            }
+          ]
+        }
+      ],
+      "title": "The Fishing Village"
+    }
+  }
+}

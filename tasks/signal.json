@@ -17,11 +17,12 @@
   ],
   "difficulty": 1,
   "domain": "general",
-  "evaluation": "Move from spawn. Compare the rendered light geometry at two times. Turn it off and restore it from the keyboard.",
+  "evaluation": "Move from spawn. Compare the rendered light geometry at two times. Turn it off and restore it from the keyboard. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input.",
   "id": "signal",
   "kind": "specified",
   "number": "000",
   "rubric": [
+    "phone controls and legibility in portrait and landscape",
     "prompt adherence",
     "recognizability",
     "proportions",
@@ -38,7 +39,7 @@
   "title": "Signal Rock",
   "turns": [
     {
-      "prompt": "Build a small 3D coastal signal on a rocky islet. Let me walk forward, watch the elevated amber beacon rotate, and press E to switch its light off and back on.",
+      "prompt": "Build a small 3D coastal signal on a rocky islet. Let me walk forward, watch the elevated amber beacon rotate, and press E to switch its light off and back on.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
       "requirements": [
         {
           "criterion": "W moves the player at least 0.6 m on supported ground.",
@@ -58,5 +59,5 @@
       ]
     }
   ],
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

@@ -4,7 +4,9 @@
 
 How much does the development environment matter when AI builds interactive 3D worlds? MatterBench compares the same coding agent in a hosted Virtual Matter editor and a conventional Three.js environment. Atomontage develops Virtual Matter and sponsors this research.
 
-Start with [the first Lighthouse comparison](https://bench.virtualmatter.ai/phase2/calibration/). Both worlds ran. One calibration pair cannot establish a winner. It is separate from the [18 registered creations](phase2/registration/PROTOCOL.md) and from the original archive, which used offline checks for its Virtual Matter model trials.
+Start with [the first Lighthouse comparison](https://bench.virtualmatter.ai/phase2/calibration/). Both worlds ran. One calibration pair cannot establish a winner. It is separate from the [18 registered creations](phase2/registration-mobile/PROTOCOL.md) and from the original archive, which used offline checks for its Virtual Matter model trials.
+
+Every new brief requires walking, looking and interacting by touch as well as desktop controls. Try [Eider Light](https://play.virtualmatter.ai/p/matterbench-eider-light-touch-uirkj50t) or [Vesper Light](https://bench.virtualmatter.ai/generated/vesper-touch/). These player editions add touch after calibration. The [original evidence](phase2/README.md) remains available.
 
 ## Five-minute quickstart
 

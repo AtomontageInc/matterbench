@@ -5,7 +5,7 @@ from pathlib import Path
 
 from . import axes, study
 from .bundles import playable
-from .core import digest, encode, ident, read, write
+from .core import ARCHIVE_PATH, digest, encode, ident, read, write
 from .world import assets, validate
 
 PROTOCOL = "b63a19d72dfea9fe46e341c02361677a1664c00318d07bfbf88e30932b9ff459"
@@ -16,7 +16,7 @@ STATES = ("both", "new", "lost", "neither", "unobserved")
 LOCATION = Path("docs/floor-replay")
 
 
-def inputs():
+def inputs(*, historical=False):
     """Bind the descriptive evidence to the tools, task and documented replay rule."""
     names = (
         "docs/STARTING_FLOOR.md",
@@ -28,7 +28,16 @@ def inputs():
         "matterbench/grading.py",
         "matterbench/world.py",
     )
-    files = {k: digest(Path(k).read_bytes()) for k in names}
+
+    # Replays always use the pre-mobile task. Fresh runs record their current drivers.
+    def source(name):
+        if name.startswith("tasks/"):
+            return ARCHIVE_PATH / name
+        if historical and name in ("scripts/inspect_floor.py", "matterbench/floor_replay.py"):
+            return ARCHIVE_PATH / (name + ".txt")
+        return Path(name)
+
+    files = {k: digest(source(k).read_bytes()) for k in names}
     if files["docs/STARTING_FLOOR.md"] != PROTOCOL:
         raise ValueError("Restore the documented starting floor protocol")
     return {"files": files, "assets": {k: digest(v) for k, v in assets().items()}}
@@ -176,7 +185,7 @@ def image_bytes(entry, folder, saved):
 
 
 def validate_report(log, sessions, folder, archives, saved):
-    if log["inputs"] != inputs() or log["archives"] != {
+    if log["inputs"] not in (inputs(historical=True), inputs()) or log["archives"] != {
         b["plan"] + "-001": archives[b["plan"] + "-001"] for b in blocks()
     }:
         raise ValueError("Starting floor evidence needs its original runner and archives")

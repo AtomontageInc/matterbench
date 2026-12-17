@@ -17,11 +17,12 @@
   ],
   "difficulty": 3,
   "domain": "general",
-  "evaluation": "Start at the landing, walk through the tower door, climb the internal stairs and step onto the gallery. Watch the light and inspect the other structures from shore.",
+  "evaluation": "Start at the landing, walk through the tower door, climb the internal stairs and step onto the gallery. Watch the light and inspect the other structures from shore. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input.",
   "id": "lighthouse",
   "kind": "open-ended",
   "number": "001",
   "rubric": [
+    "phone controls and legibility in portrait and landscape",
     "prompt adherence",
     "recognizability",
     "proportions",
@@ -38,7 +39,7 @@
   "title": "The Lighthouse",
   "turns": [
     {
-      "prompt": "Build a detailed lighthouse on a rocky coastal island with a rotating light, an accessible entrance, an interior staircase to the lantern room and a surrounding balcony. Include a small caretaker’s cottage, a wooden pier, coastal vegetation and environmental details. Let me explore the island, enter the tower, climb to the top and walk onto the balcony.",
+      "prompt": "Build a detailed lighthouse on a rocky coastal island with a rotating light, an accessible entrance, an interior staircase to the lantern room and a surrounding balcony. Include a small caretaker’s cottage, a wooden pier, coastal vegetation and environmental details. Let me explore the island, enter the tower, climb to the top and walk onto the balcony.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
       "requirements": [
         {
           "criterion": "Recognizable lighthouse with a lantern above a rocky shore.",
@@ -88,5 +89,5 @@
       ]
     }
   ],
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

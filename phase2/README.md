@@ -10,7 +10,7 @@ From a clean Git clone with Python 3.12, run the following command at the reposi
 python3 -I phase2/verify.py
 ```
 
-The verifier uses the standard library and no network. It compares all 13 registered files to their frozen SHA-256 values, checks the creative prompts and task order, reads every listed calibration artifact and validates each member of both generated source archives. It independently recomputes rotation and stair support from the recorded observations.
+The verifier uses the standard library and no network. It compares the files in both registrations to their frozen SHA-256 values, checks the creative prompts and task order, reads every listed calibration artifact and validates each member of both generated source archives. It independently recomputes rotation and stair support from the recorded observations.
 
 | Lighthouse C01 | Virtual Matter | Three.js |
 |---|---:|---:|
@@ -19,25 +19,33 @@ The verifier uses the standard library and no network. It compares all 13 regist
 | Measured angular speed | 21.20°/s | 24.06°/s |
 | Stair samples with support within 30 cm | 48 of 48 | 48 of 48 |
 
-[Play Eider Light](https://play.virtualmatter.ai/p/matterbench-lighthouse-c01-g9wl86y5) · [Play Vesper Light](https://bench.virtualmatter.ai/generated/vesper-light/) · [Compare six views and inspect failures](https://bench.virtualmatter.ai/phase2/calibration/)
+**Play with touch controls** · [Eider Light](https://play.virtualmatter.ai/p/matterbench-eider-light-touch-uirkj50t) · [Vesper Light](https://bench.virtualmatter.ai/generated/vesper-touch/)
+
+Tap the scene, hold the left stick to walk and swipe on the right to turn. These player editions add controls after calibration. Measurements and source archives refer to the unmodified originals.
+
+[Original Eider Light](https://play.virtualmatter.ai/p/matterbench-lighthouse-c01-g9wl86y5) · [Original Vesper Light](https://bench.virtualmatter.ai/generated/vesper-light/) · [Compare six views and inspect failures](https://bench.virtualmatter.ai/phase2/calibration/)
 
 The hosted test applied movement inputs to an independent walker using the submitted Lua movement code. We separately opened the game as a guest. The browser test drove a continuous keyboard route. Its first attempt missed a turn and one geometry test encountered a billboard. The inspection used the same saved build throughout. The verifier reports the height change from spawn to the gallery, which includes the approach as well as the climb. These checks do not determine artistic preference or test every possible route.
+
+## Which registration to use
+
+[Registration 02](registration-mobile/PROTOCOL.md) requires mobile controls in every prompt. The creator can open either orientation and test simultaneous touch gestures with the same preview actions in both environments. We assess touch once per world, reassessing it after each change. The earlier [keyboard registration](registration/PROTOCOL.md) stopped after four requests in the first town pair when the mobile requirement arrived. Inspect all [eight original submissions](https://bench.virtualmatter.ai/phase2/results/e01/) separately. Fresh town projects begin at E02.
 
 ## Inspect or reproduce
 
 | Location | Purpose |
 |---|---|
-| [registration/PROTOCOL.md](registration/PROTOCOL.md) | Population, exposure rules, endpoints, failure handling and uncertainty |
-| [registration/protocol.json](registration/protocol.json) | Machine-readable briefs, criteria, conditions and file hashes |
-| [registration/RUNNING.md](registration/RUNNING.md) | Live execution with your own subscription, editor and isolated workspace |
+| [registration-mobile/PROTOCOL.md](registration-mobile/PROTOCOL.md) | Population, exposure rules, endpoints, failure handling and uncertainty |
+| [registration-mobile/protocol.json](registration-mobile/protocol.json) | Machine-readable briefs, criteria, conditions and file hashes |
+| [registration-mobile/RUNNING.md](registration-mobile/RUNNING.md) | Live execution with your own subscription, editor and isolated workspace |
 | [calibration/brief.txt](calibration/brief.txt) | Byte-identical task wording supplied to each creator |
-| [calibration/vm](calibration/vm) and [calibration/three](calibration/three) | Source ZIPs, exact prompts, ledgers, direct captures and route files |
+| [Eider package manifest](calibration/vm/source.json) and [Vesper package manifest](calibration/three/source.json) | Source ZIPs, exact prompts, ledgers, direct captures and route files |
 | [calibration/inspection.zip](calibration/inspection.zip) | Original runtime observation code for these specific creations |
 | [calibration/audit.csv](calibration/audit.csv) | Deterministic action sample with a review of mixed categories |
 
-The calibration preceded the [public registration](https://bench.virtualmatter.ai/phase2/protocol/). Its two sessions are excluded from the scored study. The scored study comprises three independent attempts per environment for each of the Lighthouse, Fishing Village and Evolving World. A town stays in one conversation through ten requests, with nine changes after initial creation.
+The calibration preceded the [mobile registration](https://bench.virtualmatter.ai/phase2/mobile/). Its two sessions are excluded from the scored study. The scored study comprises three independent attempts per environment for each of the Lighthouse, Fishing Village and Evolving World. A town stays in one conversation through ten requests, with nine changes after initial creation.
 
-For a new paired run, change into `phase2/registration` and follow the setup instructions there. The launcher checks the original versions and requires the original hosted revision. A different toolchain belongs in a separately named condition. The stored agent code expects the macOS execution environment described in the guide. Review generated work before execution and use your own resources. No platform access, deployment or AI provider credentials are embedded.
+For a new paired run, change into `phase2/registration-mobile` and follow the setup instructions there. The launcher checks the original versions and requires the original hosted revision. A different toolchain belongs in a separately named condition. The stored agent code expects the macOS execution environment described in the guide. Review generated work before execution and use your own resources. No platform access, deployment or AI provider credentials are embedded.
 
 ## Independent challenges
 

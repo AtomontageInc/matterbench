@@ -14,6 +14,14 @@ A task is one JSON document under `tasks/`, named after its stable ID. [The sche
 | [005 evolving](tasks/evolving.json) | Ten persistent edits | Recheck previous routes after every change, including movement, two bridge crossings, a blocked water route, three underground connections, train, NPC motion, illumination, a second player and contributions to the same tally. | Building count and retention, rail architecture, design of the hunt, connected new district and last-turn aesthetic preference. |
 | [006 farm](tasks/farm.json) | Litterbox Two | Separate practical source pilot. No equivalent validated behavior probe on both platforms yet. | [Inspect two feeding cycles](docs/FARM_PROTOCOL.md), a walk through the barn, sound, distinct foraging, crops and surface detail. |
 
+## Mobile controls
+
+Starter 1.2.0, farm 1.1.0 and smoke 1.1.0 require touch in every request. Evolving World is now 1.2.0 and the other tasks are 1.1.0. Include the same final paragraph as Signal Rock in each new prompt, including every update to an existing world. Give each new gameplay action an on-screen control. Test two simultaneous touches and verify release, reset, overview, readable instructions and thumb access at 390 × 844 and 844 × 390. Keep desktop input working.
+
+The [active Phase 2 registration](https://bench.virtualmatter.ai/phase2/mobile/) adds a separate touch criterion. The controlled archive kit reports phone usability in the evaluation rubric and supplies player controls. Its existing automatic score covers the same original probes. A passing historical score is insufficient evidence of touch support. The [frozen task catalog](docs/history/keyboard/README.md) keeps archived prompts and hashes available offline.
+
+## Earlier versions
+
 The standalone farm suite 1.0.0 is a separate extension. It keeps the original starter and field study intact. Its standard source pilot uses an empty workspace on both targets.
 
 Starter 1.1.0 pins Evolving World 1.1.0 and four 1.0.0 tasks. The 1.0.0 evolving task left bridges and tunnels entirely manual. Keep the two task versions separate. The later renderer also checks enclosure and visible light changes. Do not attribute a change in coverage to the agent.
@@ -25,9 +33,10 @@ python - <<'PY'
 import json
 from pathlib import Path
 task = json.loads(Path("tasks/signal.json").read_text())
-task.update(id="harbor-study", number="101", title="Harbor study")
+task.update(id="harbor-study", number="101", title="Harbor study", version="1.0.0")
+phone = task["turns"][0]["prompt"].split("\n\n")[-1]
 task["turns"][0] = {
-    "prompt": "Make a navigable tidal pool with a timber footbridge.",
+    "prompt": "Make a navigable tidal pool with a timber footbridge.\n\n" + phone,
     "requirements": [
         {"id":"cross", "criterion":"Walk from one bank to the other without entering water.", "probe":"review"}
     ]

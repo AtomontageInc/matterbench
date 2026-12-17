@@ -12,7 +12,7 @@ from pathlib import Path
 from zipfile import ZipFile
 from . import PKG, VERSION
 from .bundles import archive, export, make_viewer, playable, portable, verify
-from .core import RUNS, catalog, digest, encode, ident, read, write
+from .core import ARCHIVE_PATH, RUNS, archive_catalog, catalog, digest, encode, ident, read, write
 from .grading import aggregate
 from .experiment_index import experiment_index
 from .runner import records
@@ -60,6 +60,8 @@ def link_guides(path, supplements):
                 locations[name] = "downloads/" + name.removeprefix("examples/")
             elif name.startswith("docs/controls-replay/") and name.endswith((".png", ".json")):
                 locations[name] = name.removeprefix("docs/")
+            elif name.startswith("phase2/") and name.endswith((".txt", ".zip", ".csv")):
+                locations[name] = name
             elif name.endswith((".md", ".json", ".png")):
                 locations[name] = name
             elif name.endswith((".py", ".mjs", ".js", ".lua", ".gbnf")):
@@ -83,6 +85,8 @@ def link_guides(path, supplements):
             def relative(match, base=locations[src]):
                 target, _, anchor = match[1].partition("#")
                 key = posixpath.normpath(posixpath.join(posixpath.dirname(src), target))
+                if src.startswith("phase2/") and target.startswith("/phase2/"):
+                    return "](https://bench.virtualmatter.ai" + match[1] + ")"
                 if not target or target.startswith("/") or key not in locations:
                     return match[0]
                 pending.add(key)
@@ -108,7 +112,8 @@ def validation_cases(path, data):
     for key, sha in log["inputs"].items():
         if not re.fullmatch(r"(matterbench|scripts|tasks)/[\w/.-]+", key) or ".." in key.split("/"):
             raise ValueError("Unexpected validation source path")
-        if digest(Path(key).read_bytes()) != sha:
+        source = ARCHIVE_PATH / key if key.startswith("tasks/") else Path(key)
+        if source.is_symlink() or digest(source.read_bytes()) != sha:
             raise ValueError(f"Grader validation input changed {key}")
     with gzip.open(root / "cases.json.gz", "rb") as stream:
         worlds = json.loads(stream.read(4_000_000))
@@ -396,7 +401,7 @@ def build_site(out, experiments=None, reviewed=(), examples=False, *, public_rep
             shutil.copyfile(src / "LICENSE", path / (family + "-LICENSE.txt"))
         runs = []
         excerpts = {}
-        tasks = catalog()
+        tasks = archive_catalog() if examples else catalog()
         for tid, task in tasks.items():
             write(path / "briefs" / (ident(tid) + ".json"), task)
         experiments = {}

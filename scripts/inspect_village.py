@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 from matterbench.assembly import assemble
 from matterbench.browser import BASE, SIZE, Probe
 from matterbench.bundles import open_example
-from matterbench.core import catalog, digest, encode, read, write
+from matterbench.core import archive_catalog, digest, encode, read, write
 from matterbench.offline import strip_wrapping
 from matterbench.study import plan_data, verify_block
 from matterbench.world import validate, assets
@@ -171,7 +171,7 @@ def cases(folder):
         )
     meta = read(folder / "experiment.json")
     rows = {r: read(folder / r / "result.json") for r in meta["runs"]}
-    verify_block(BLOCK, meta, rows, catalog())
+    verify_block(BLOCK, meta, rows, archive_catalog())
     for rid, row in rows.items():
         c = row["configuration"]
         check = next(t for t in row["grade"]["checks"] if t["id"] == "interiors")

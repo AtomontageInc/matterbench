@@ -17,11 +17,12 @@
   ],
   "difficulty": 4,
   "domain": "general",
-  "evaluation": "Walk down from the town. Inspect the connecting tunnel, board, start, travel, exit and surface at the other station.",
+  "evaluation": "Walk down from the town. Inspect the connecting tunnel, board, start, travel, exit and surface at the other station. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input.",
   "id": "railway",
   "kind": "specified",
   "number": "003",
   "rubric": [
+    "phone controls and legibility in portrait and landscape",
     "prompt adherence",
     "recognizability",
     "proportions",
@@ -38,7 +39,7 @@
   "title": "The Underground Railway",
   "turns": [
     {
-      "prompt": "Make a small town above two underground stations. Link them with a tunnel and provide walkable entrances from the surface. Let me board a train carriage, start or call the train, ride between stations and get out at the other end.",
+      "prompt": "Make a small town above two underground stations. Link them with a tunnel and provide walkable entrances from the surface. Let me board a train carriage, start or call the train, ride between stations and get out at the other end.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
       "requirements": [
         {
           "criterion": "Several buildings form a town above ground.",
@@ -73,5 +74,5 @@
       ]
     }
   ],
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

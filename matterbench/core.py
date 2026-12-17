@@ -124,6 +124,32 @@ def catalog():
     return tasks
 
 
+ARCHIVE_REVISION = "4346fbbb900b26c11bcf0b2b39dd81ac7d199eca"
+ARCHIVE_SHA256 = "5c120868b72465f54e4e570e8f7a01d0c06f4cce414c39d86c1a434347c1c4a5"
+ARCHIVE_PATH = Path("docs/history/keyboard")
+
+
+def archive_catalog():
+    """Frozen briefs from the keyboard studies. Never use these for a new allocation."""
+    files = {}
+    tasks = {}
+    for p in sorted(ARCHIVE_PATH.rglob("*")):
+        if p.is_symlink() or p.stat().st_size > 100_000:
+            raise ValueError("Unexpected archived source")
+        if not p.is_file():
+            continue
+        name = p.relative_to(ARCHIVE_PATH).as_posix()
+        if not (name.endswith(".py.txt") or name.endswith(".json")):
+            continue
+        raw = p.read_bytes()
+        files[name] = digest(raw)
+        if name.startswith("tasks/"):
+            tasks[ident(p.stem)] = raw
+    if digest(files) != ARCHIVE_SHA256:
+        raise ValueError("Archived source hash mismatch")
+    return {k: check_task(json.loads(raw)) for k, raw in tasks.items()}
+
+
 def suite(name):
     s = read(Path("suites") / (ident(name) + ".json"))
     tasks = catalog()

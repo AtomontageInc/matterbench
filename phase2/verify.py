@@ -44,10 +44,17 @@ def manifest(root: Path, name: str) -> None:
         require(sha(safe_file(root, member).read_bytes()) == digest, member)
 
 
-def check_registration(folder: Path) -> None:
+MOBILE = "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6"
+
+
+def check_registration(folder: Path, expected: str) -> None:
     file = folder / "protocol.json"
-    require(sha(file.read_bytes()) == REGISTRATION, "The registered condition differs")
+    require(sha(file.read_bytes()) == expected, "The registered condition differs")
     plan = read(file)
+    if expected == MOBILE:
+        require(plan["supersedes"]["protocol_sha256"] == REGISTRATION, "Previous registration")
+        require(plan["supersedes"]["retained_excluded_pairs"] == {"e01": 4}, "Earlier results")
+        require("e01" not in plan["pairs"], "Do not pool the earlier town pair")
     for name, digest in plan["checksums"].items():
         require(sha(safe_file(folder, name).read_bytes()) == digest, name)
     criteria = read(folder / "criteria.json")
@@ -57,6 +64,10 @@ def check_registration(folder: Path) -> None:
             zip(details["requests"], criteria[task]["turns"], strict=True), 1
         ):
             require(req["number"] == number, task)
+            if expected == MOBILE:
+                require("phone in portrait and landscape" in req["brief"], task)
+                ids = [row["id"] for row in req["requirements"]]
+                require(ids.count("touch") == int(number == 1), "Touch starts once per world")
             require(req["brief"].startswith(original["prompt"]), task)
             require(sha(req["brief"].encode()) == req["brief_sha256"], task)
             require(req["requirements"] == original["requirements"], task)
@@ -121,12 +132,14 @@ def inspect(folder: Path, arm: str) -> dict:
 
 
 def main() -> None:
-    check_registration(ROOT / "registration")
+    check_registration(ROOT / "registration", REGISTRATION)
+    check_registration(ROOT / "registration-mobile", MOBILE)
     cal = ROOT / "calibration"
     manifest(cal, "SHA256SUMS")
     results = read(cal / "pair.json")
     common = (cal / "brief.txt").read_bytes()
-    print("Protocol 01 verified. 18 registered creations and 72 planned requests.")
+    print("Both protocols verified. Protocol 02 has 18 registered creations and 72 planned requests.")
+    print("The four earlier E01 requests per world are reported separately.")
     print("Calibration C01 is excluded from scoring.")
     for arm in ("vm", "three"):
         session = read(cal / arm / "session.json")
