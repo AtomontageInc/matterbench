@@ -10,5 +10,29 @@
     "reason": "The initial review overstated the hits at the tower by two. The count of five buildings and the score stand.",
     "measurement": "walk/landmarks.csv",
     "sha256": "9dea722d9b953927688374a089d593d07f2231e482c307fd4bb1e5720d36fd19"
+  },
+  {
+    "slot": "e04",
+    "turn": 5,
+    "kind": "three",
+    "requirement": "medium",
+    "outcome": "verified",
+    "original": "The residents have separate jointed arms, legs, heads and bodies. The start view contained 547 mesh objects. The moving train had 32 visible mesh objects and 9,636 triangles. All 54 railway probes hit, along with 26 deck probes, 27 channel probes and 80 gallery probes.",
+    "observation": "The residents have separate jointed arms, legs, heads and bodies. The start view contained 547 mesh objects. The moving train had 27 visible mesh objects and 9,636 triangles. All 54 railway probes hit, along with 26 deck probes, 27 channel probes and 80 gallery probes.",
+    "reason": "The first review repeated the count from request four. All three train rides here recorded 27 visible meshes and 9,636 triangles. The construction score is unchanged.",
+    "measurement": "ride-desktop/travel.csv",
+    "sha256": "4b21a3a387f2cceebd11fc9ef82827ca5dacbda714cb471d4a36b17937707a3a"
+  },
+  {
+    "slot": "e04",
+    "turn": 6,
+    "kind": "three",
+    "requirement": "medium",
+    "outcome": "verified",
+    "original": "The lamps use editable boxes, cylinders and spheres. All 12 probes struck the raised tops. The arrival view had 547 mesh objects. The moving train had 32 visible mesh objects and 9,636 triangles. All 54 railway probes hit, along with 26 deck probes, 27 channel probes and 80 gallery probes.",
+    "observation": "The lamps use editable boxes, cylinders and spheres. All 12 probes struck the raised tops. The arrival view had 547 mesh objects. The moving train had 27 visible mesh objects and 9,636 triangles. All 54 railway probes hit, along with 26 deck probes, 27 channel probes and 80 gallery probes.",
+    "reason": "The first review repeated the count from request four. All three train rides here recorded 27 visible meshes and 9,636 triangles. The construction score is unchanged.",
+    "measurement": "ride-desktop/travel.csv",
+    "sha256": "f8660af0f4f4818236da63f033eab15cc2ee309b7e18edf075b4b77f55d9439d"
   }
 ]

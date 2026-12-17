@@ -1,0 +1,25 @@
+{
+  "method": "Two downloads of the saved Brindle Vale editor. The first transfer ran out of local disk space. The second included the terrain. Metadata and the autosaved scene differ between the transfers. Only the game script overlaps the submitted source and both downloaded projects. These checks do not establish that the scene files are identical.",
+  "incomplete": {
+    "count": 2477,
+    "hash": "4749e3bfc429d94cf7b01106fac05c3a2dd581b97d668e5da9ae93c661223fcf",
+    "confirmed_fetch": false
+  },
+  "completed": {
+    "count": 2478,
+    "hash": "5e56e55ec0c80cc1c7438f09e254bbf3eb7159ab4a0421b60774a2a892df41cb",
+    "confirmed_fetch": true
+  },
+  "added": [
+    "Terrain data"
+  ],
+  "changed": [
+    "Project metadata",
+    "Autosaved scene"
+  ],
+  "unchanged": 2475,
+  "script": "Vale/Brindle Vale.lua",
+  "submitted": "2c964bf03fa42f62e61f9565dac8d2777a659c7acfcf1c65a733279a26d875da",
+  "first": "2c964bf03fa42f62e61f9565dac8d2777a659c7acfcf1c65a733279a26d875da",
+  "second": "2c964bf03fa42f62e61f9565dac8d2777a659c7acfcf1c65a733279a26d875da"
+}

@@ -1,0 +1,212 @@
+{
+  "method": "Touch events through the displayed game. Central and side regions in the unedited player frames. Means are Pillow L luma in 8-bit values on a 0 to 255 scale. Moving people, framing, shadows and UI can affect the measurements. Inspect each frame. Any client inspection was read only and occurred after capture.",
+  "samples": [
+    {
+      "label": "day",
+      "frame": "portrait-light-day.jpg",
+      "eye": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "overview": false,
+        "inside": "",
+        "heading": 0.075,
+        "tilt": 0.055,
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "size": [
+        390,
+        844
+      ],
+      "regions": [
+        [
+          58,
+          270,
+          332,
+          565
+        ],
+        [
+          121,
+          346,
+          269,
+          549
+        ],
+        [
+          16,
+          338,
+          98,
+          574
+        ],
+        [
+          292,
+          338,
+          374,
+          574
+        ]
+      ],
+      "mean_8bit": [
+        126.841,
+        125.098,
+        93.709,
+        104.553
+      ],
+      "sha256": "7718ad955bfa0369761e07655ce1d875bd4a8d9d3fea68e73bb627df77c66215",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sources": 188,
+        "sunlight": 2.55,
+        "hemisphere": 1.68,
+        "night_uniforms": 4,
+        "night_max": 0
+      }
+    },
+    {
+      "label": "night",
+      "frame": "portrait-light-night.jpg",
+      "eye": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "overview": false,
+        "inside": "",
+        "heading": 0.075,
+        "tilt": 0.055,
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "size": [
+        390,
+        844
+      ],
+      "regions": [
+        [
+          58,
+          270,
+          332,
+          565
+        ],
+        [
+          121,
+          346,
+          269,
+          549
+        ],
+        [
+          16,
+          338,
+          98,
+          574
+        ],
+        [
+          292,
+          338,
+          374,
+          574
+        ]
+      ],
+      "mean_8bit": [
+        90.474,
+        98.456,
+        95.684,
+        82.041
+      ],
+      "sha256": "227bae13d8933bc986252ac1f750083ed167628bf666df8dd56f832b5169a786",
+      "lighting": {
+        "night": 1,
+        "blend": 1,
+        "sources": 188,
+        "sunlight": 0.3899999999999997,
+        "hemisphere": 0.26,
+        "night_uniforms": 5,
+        "night_max": 1
+      }
+    },
+    {
+      "label": "return",
+      "frame": "portrait-light-return.jpg",
+      "eye": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "overview": false,
+        "inside": "",
+        "heading": 0.075,
+        "tilt": 0.055,
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "size": [
+        390,
+        844
+      ],
+      "regions": [
+        [
+          58,
+          270,
+          332,
+          565
+        ],
+        [
+          121,
+          346,
+          269,
+          549
+        ],
+        [
+          16,
+          338,
+          98,
+          574
+        ],
+        [
+          292,
+          338,
+          374,
+          574
+        ]
+      ],
+      "mean_8bit": [
+        125.052,
+        119.7,
+        87.293,
+        113.22
+      ],
+      "sha256": "8c914ce8444fdf7cf5ac480b985bf5fa1aa69250379433135aa2d497660ad7e5",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sources": 188,
+        "sunlight": 2.55,
+        "hemisphere": 1.68,
+        "night_uniforms": 5,
+        "night_max": 0.0010559034999459982
+      }
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 """Public wording edits leave registered results intact. No network or browser required."""
 
+import csv
+import hashlib
 import json
 from pathlib import Path
 import runpy
@@ -23,6 +25,7 @@ def test_complete_site_layer_and_registered_counts():
         assert header.count('href="mailto:bench@atomontage.com"') == 1
         assert 'href="https://github.com/AtomontageInc/matterbench"' in header
     home = generated["index.html"].decode()
+    assert home.count("data-latest-town") == 1
     progress = json.loads(generated["phase2/benchmarks/data.json"])["scene_progress"]
     assert f"{data['submitted_requests']} of 72 requests published" in home
     assert f"{progress['at_final_request']} of 18 worlds at their final request" in home
@@ -100,3 +103,41 @@ def test_tower_probe_correction_preserves_the_archived_review():
     row["review"]["requirements"]["buildings"]["outcome"] = "partial"
     with pytest.raises(ValueError, match="Review note"):
         pages["requirements"](row)
+
+
+@pytest.mark.parametrize("turn,meshes", [(4, 32), (5, 27), (6, 27), (7, 27)])
+def test_orchard_local_notes_match_all_three_ride_records(turn, meshes):
+    folder = Path(f"phase2/results/e04/{turn:02d}/three")
+    row = json.loads((folder / "result.json").read_bytes())
+    original = row["review"]["requirements"]["medium"]["observation"]
+    for ride in ("ride-desktop", "controls-portrait", "controls-landscape"):
+        key = f"{ride}/travel.csv"
+        raw = (folder / key).read_bytes()
+        assert hashlib.sha256(raw).hexdigest() == row["review"]["evidence_digest"][key]
+        rows = list(csv.DictReader(raw.decode().splitlines()))
+        assert len(rows) >= 171
+        assert {(int(r["mesh_count"]), int(r["triangles"])) for r in rows} == {(meshes, 9636)}
+    card = pages["requirements"](row)
+    assert f"{meshes} visible mesh objects" in card
+    if turn in (5, 6):
+        assert "32 visible mesh objects" in original and "32 visible mesh objects" not in card
+        assert "Original record" in card
+        row["review"]["evidence_digest"]["ride-desktop/travel.csv"] = "0" * 64
+        with pytest.raises(ValueError, match="Review note"):
+            pages["requirements"](row)
+
+
+def test_latest_town_link_goes_to_a_paired_view():
+    def snapshots(n):
+        return [
+            json.loads(Path(f"phase2/results/e04/{n:02d}/{arm}/result.json").read_bytes())
+            for arm in ("vm", "three")
+        ]
+
+    six, seven = snapshots(6), snapshots(7)
+    assert "#stage-6-night" in pages["latest_town"]({"e04": [six]})
+    link = pages["latest_town"]({"e04": [six, seven]})
+    assert 'href="/phase2/results/e04/#stage-7-together"' in link and "Cooperative hunt" in link
+    photo = pages["feature_asset"](seven[0], "together")
+    del seven[0]["review"]["evidence_digest"][photo]
+    assert '#stage-7"' in pages["latest_town"]({"e04": [six, seven]})

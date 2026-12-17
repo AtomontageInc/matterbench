@@ -2,7 +2,7 @@
 
 MatterBench compares how often the same coding agent delivers every requested feature in a hosted Virtual Matter world and a Three.js scene. Atomontage develops Virtual Matter and sponsors the study.
 
-**14 of 18 worlds have reached their final request.** Reviewers have checked 44 of 72 scheduled requests. Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
+**14 of 18 worlds have reached their final request.** Reviewers have checked 46 of 72 scheduled requests. Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
 
 ## Results for each creative brief
 
@@ -13,7 +13,7 @@ The fractions show verified functional requirements out of all applicable requir
 | [E03 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e03/#stage-10) | Original | 10/10 | [Bellwater · E03](results/e03/10/vm/result.json) 14/15 · review touch | [Val Fiora](results/e03/10/three/result.json) 15/15 |
 | [L01 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l01/#stage-1) | Original | 1/1 | [Gannet Rock](results/l01/01/vm/result.json) 10/11 · review touch | [Kestrel Head](results/l01/01/three/result.json) 11/11 |
 | [V01 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v01/#stage-1) | Original | 1/1 | [Brinewick Bay](results/v01/01/vm/result.json) 9/10 · review touch | [Brinebell](results/v01/01/three/result.json) 10/10 |
-| [E04 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e04/#stage-6) | Original | 6/10 | [Brindle Vale](results/e04/06/vm/result.json) 11/11 | [Alderbeck](results/e04/06/three/result.json) 10/11 · review bridges |
+| [E04 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e04/#stage-7) | Original | 7/10 | [Brindle Vale](results/e04/07/vm/result.json) 12/12 | [Alderbeck](results/e04/07/three/result.json) 12/12 |
 | [L02 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l02/#stage-1) | Capture control | 1/1 | [Saltwick Sound](results/l02/01/vm/result.json) 10/11 · review touch | [Gannet Rock](results/l02/01/three/result.json) 11/11 |
 | [V03 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v03/#stage-1) | Capture control | 1/1 | [Skerry](results/v03/01/vm/result.json) 9/10 · review touch | [Brinewick](results/v03/01/three/result.json) 10/10 |
 | [V02 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v02/#stage-1) | Indexed | 1/1 | [Gullhaven](results/v02/01/vm/result.json) 9/10 · review touch | [Gullhaven](results/v02/01/three/result.json) 10/10 |
@@ -22,6 +22,10 @@ The fractions show verified functional requirements out of all applicable requir
 ### Interrupted lighting request
 
 In [E04 request six](https://bench.virtualmatter.ai/phase2/results/e04/#stage-6-night) the workspace credit limit ended both turns early. Brindle Vale used 347 of 600 seconds and Alderbeck used 369. The saved builds are the original submissions. Each switched between day and night on desktop and in portrait and landscape phone emulation. In [Alderbeck](results/e04/06/three/result.json), both bridges still carried the player. A [shader error](results/e04/06/three/water/diagnostic.json) left only the ripples visible in the channel. The combined river and bridges requirement moved from verified to partial.
+
+### Two players and the return of the river
+
+In [request seven](https://bench.virtualmatter.ai/phase2/results/e04/#stage-7-together) two players in each town took separate items. Both screens went from 0/2 through 1/2 to 2/2. The [Brindle Vale guests](results/e04/07/vm/hunt-b/pair.json) switched roles on replay. The [Alderbeck players](results/e04/07/three/hunt-c/pair.json) voted for the next round. The public Three.js player has no shared server. [Replay both players locally](README.md#replay-the-alderbeck-hunt) using the saved code and relay. Alderbeck’s [river surface and ripples](results/e04/07/three/water/gl.json) rendered together again. Both bridges carried the player. The Brindle Vale creator timed out at ten minutes. The reviewer repeated an interrupted project download and two-player check on the saved build.
 
 ### What earlier work tells us
 

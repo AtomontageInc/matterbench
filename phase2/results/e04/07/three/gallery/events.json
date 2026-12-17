@@ -1,0 +1,397 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.148
+  },
+  {
+    "target": [
+      0,
+      6.2
+    ],
+    "from_frame": 2,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "bank",
+    "frame": 54,
+    "simulation_ms": 3634.1468,
+    "wall_s": 1.735
+  },
+  {
+    "target": [
+      0,
+      2.95
+    ],
+    "from_frame": 54,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "turn-west",
+    "frame": 72,
+    "simulation_ms": 4847.1468,
+    "wall_s": 1.939,
+    "file": "turn-west.jpg",
+    "sha256": "c1b1b56bdf02f2489eac345c66c2a24becc593a1ffafbe5b5fdd34cf0e8dffc8"
+  },
+  {
+    "target": [
+      -5.73,
+      2.95
+    ],
+    "from_frame": 72,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "cart",
+    "frame": 158,
+    "simulation_ms": 10589.6662,
+    "wall_s": 2.884,
+    "file": "cart.jpg",
+    "sha256": "8ade260e90d5ed08510d9d415e406676dec8a73615755675b30761b18016df92"
+  },
+  {
+    "target": [
+      -5.97,
+      4.35
+    ],
+    "from_frame": 158,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 169,
+    "simulation_ms": 11278.7025,
+    "wall_s": 3.031
+  },
+  {
+    "target": [
+      -8,
+      4.35
+    ],
+    "from_frame": 169,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "mill",
+    "frame": 182,
+    "simulation_ms": 12123.3034,
+    "wall_s": 3.173,
+    "file": "mill.jpg",
+    "sha256": "e7fed326484980f2ec5842b484b5660d45c90dab15d4ef2c46b582a5676b2f86"
+  },
+  {
+    "target": [
+      -11.78,
+      4.35
+    ],
+    "from_frame": 182,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "mill-stairs",
+    "frame": 205,
+    "simulation_ms": 13648.7254,
+    "wall_s": 3.44,
+    "file": "mill-stairs.jpg",
+    "sha256": "aa0d6cee5e6c8aa0343d01d3df5b29f1947a1fb124d8c8059ba372c3d8e2ad87"
+  },
+  {
+    "target": [
+      -15.83,
+      4.35
+    ],
+    "from_frame": 205,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "west",
+    "frame": 231,
+    "simulation_ms": 15407.0699,
+    "wall_s": 3.729,
+    "file": "west.jpg",
+    "sha256": "bb0ceaa415ccfcaae6460ab30b0bb9052e10d9f1639405f5fcd58644c76ed71f"
+  },
+  {
+    "target": [
+      -15.83,
+      -7
+    ],
+    "from_frame": 231,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "to-clock",
+    "frame": 292,
+    "simulation_ms": 19646.1836,
+    "wall_s": 4.35,
+    "file": "to-clock.jpg",
+    "sha256": "d51c109b5bda0c2f2da1e35a938e3bde08be62ee2e8e4fefe9ec3d0c37db1a31"
+  },
+  {
+    "target": [
+      -15.83,
+      -19.83
+    ],
+    "from_frame": 292,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "bend",
+    "frame": 361,
+    "simulation_ms": 24431.944,
+    "wall_s": 5.164,
+    "file": "bend.jpg",
+    "sha256": "45ed98aa1958bd265889f4992f3905e37ddb64998a57f1f8e6d74e95028848e2"
+  },
+  {
+    "target": [
+      -1.6,
+      -19.83
+    ],
+    "from_frame": 361,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "centre",
+    "frame": 436,
+    "simulation_ms": 29665.4448,
+    "wall_s": 5.905,
+    "file": "centre.jpg",
+    "sha256": "9b29bc520dd593dea133267611b618acb7c2b0b25f4ee4fd74c9e77d83756fb9"
+  },
+  {
+    "target": [
+      -1.6,
+      -15.52
+    ],
+    "from_frame": 436,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "clock-stairs",
+    "frame": 462,
+    "simulation_ms": 31446.4448,
+    "wall_s": 6.194,
+    "file": "clock-stairs.jpg",
+    "sha256": "c62484006e146111c9cc75d37484f08bc3c3860ea9969c2f342f5161cd4e6128"
+  },
+  {
+    "target": [
+      -1.6,
+      -12.1
+    ],
+    "from_frame": 462,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "clock",
+    "frame": 484,
+    "simulation_ms": 32920.363,
+    "wall_s": 6.449,
+    "file": "clock.jpg",
+    "sha256": "935dce014baf2cfd3abea0d5599112bdad844bf42d7786d3ab64ac56dceb0cc7"
+  },
+  {
+    "target": [
+      -1.6,
+      -19.83
+    ],
+    "from_frame": 484,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "return",
+    "frame": 527,
+    "simulation_ms": 35875.6875,
+    "wall_s": 6.916
+  },
+  {
+    "target": [
+      16.53,
+      -19.83
+    ],
+    "from_frame": 527,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "turn",
+    "frame": 621,
+    "simulation_ms": 42458.1676,
+    "wall_s": 7.796
+  },
+  {
+    "target": [
+      16.53,
+      -6
+    ],
+    "from_frame": 621,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "to-inn",
+    "frame": 694,
+    "simulation_ms": 47549.0453,
+    "wall_s": 8.495,
+    "file": "to-inn.jpg",
+    "sha256": "1519ca993d2bfc8c3fad74b7be97ed768d1b5a0deb11804cbfac51b34b65a0ad"
+  },
+  {
+    "target": [
+      16.53,
+      3.3
+    ],
+    "from_frame": 694,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "east",
+    "frame": 746,
+    "simulation_ms": 51115.3281,
+    "wall_s": 9.052,
+    "file": "east.jpg",
+    "sha256": "b9b8c59605799db054fe75c3ebd567a2b34b7880202a73acf5cb67864c9384c3"
+  },
+  {
+    "target": [
+      12.46,
+      3.3
+    ],
+    "from_frame": 746,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "inn-stairs",
+    "frame": 772,
+    "simulation_ms": 52843.9749,
+    "wall_s": 9.365,
+    "file": "inn-stairs.jpg",
+    "sha256": "585d8ffc196ceb7aab5295416d204e8796093f23fc093b0c54be0c76f115e51b"
+  },
+  {
+    "target": [
+      8.49,
+      3.3
+    ],
+    "from_frame": 772,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "inn",
+    "frame": 796,
+    "simulation_ms": 54466.9434,
+    "wall_s": 9.661,
+    "file": "inn.jpg",
+    "sha256": "ad535b50f5ecd421e88e88b18834941a2214ae0ebc0ba3be9b329a501f2979df"
+  },
+  {
+    "target": [
+      16.53,
+      3.3
+    ],
+    "from_frame": 796,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "down",
+    "frame": 840,
+    "simulation_ms": 57505.583,
+    "wall_s": 10.161,
+    "file": "down.jpg",
+    "sha256": "b94690448fbd847456c0905d87082fa31d0dd05ae4a71bb881619340d5f1c774"
+  },
+  {
+    "target": [
+      16.53,
+      -19.83
+    ],
+    "from_frame": 840,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "repeat",
+    "frame": 960,
+    "simulation_ms": 65917.6702,
+    "wall_s": 11.333
+  },
+  {
+    "target": [
+      -1.6,
+      -19.83
+    ],
+    "from_frame": 960,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "hub",
+    "frame": 1055,
+    "simulation_ms": 72587.5413,
+    "wall_s": 12.261
+  },
+  {
+    "target": [
+      -1.6,
+      -12.2
+    ],
+    "from_frame": 1055,
+    "speed": 3.65,
+    "max_step_ms": 71,
+    "keys": []
+  },
+  {
+    "tag": "complete",
+    "frame": 1097,
+    "simulation_ms": 75490.9221,
+    "wall_s": 12.711,
+    "file": "complete.jpg",
+    "sha256": "435a39274720a81a660a44493b9c17f423d47101c2d74091f1f6c4746ab9f1a8"
+  }
+]

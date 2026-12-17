@@ -226,6 +226,25 @@ Alderbeck retained [both crossings](results/e04/06/three/cross/positions.csv). A
 
 The evaluator ran out of disk space while recording the [first Brindle Vale keyboard check](results/e04/06/vm/keyboard-incomplete/touch.json). The [second check](results/e04/06/vm/keyboard/touch.json) used the same saved creation and a new visitor. Neither check changed the creator’s submission.
 
+### Replay the Alderbeck hunt
+
+[Request seven](https://bench.virtualmatter.ai/phase2/results/e04/#stage-7-together) gave the two players different roles. Select **Roles**, **First**, **Together** and **Again**. In each town the first player found the Sun. The other player's screen already showed 1/2 before they took the Moon. The first screen then showed 2/2. Both pieces moved to the fountain. The [Brindle Vale guests](results/e04/07/vm/hunt-b/pair.json) swapped roles after a single restart. The [Alderbeck players](results/e04/07/three/hunt-c/pair.json) kept their roles after voting together.
+
+Run `python3 -I phase2/audit_hunt.py` to match joystick approaches, touch positions, roles, visible scores and the two inventories in each game. These are separate Chromium sessions in portrait and landscape emulation. The two samples in each pair are sequential. The tests establish agreement at the measured stops. They do not measure physical phone performance or network delay.
+
+The Brindle Vale creator reached the ten-minute limit. A full local disk interrupted the first project download and the first attempt to observe two guests. The [two downloads](results/e04/07/vm/fetch-review.json) contain the same game script. The second includes the missing terrain, with different project metadata and autosaved scene. The reviewer repeated the guest test. Low storage also interrupted the [landscape walk](results/e04/07/vm/halt-incomplete/touch.json) to call the train, so the [railway checks](results/e04/07/vm/halt/touch.json) used fresh guests. In Alderbeck the first pair stopped when the evaluator could not load its measurement module. A second pair stopped short of an evaluator waypoint. Those records remain separate from the complete observations. No creator repeated the request.
+
+Alderbeck's [river programs](results/e04/07/three/water/gl.json) both linked in all four views. The player crossed both bridges. The combined requirement recovered after the [failure in request six](results/e04/06/three/water/diagnostic.json). In the square, four [floor checks](results/e04/07/three/cross/floor-support.csv) hit high. A second walk found the [dog above the paving](results/e04/07/three/square/recheck.csv) at those coordinates. Two face indices differed and the largest height change was 12.36 mm. Only the replay identifies the dog. Run `python3 -I phase2/audit_town.py` for the individual discrepancies.
+
+The public Three.js player has no shared room. For a fresh two-player replay of this request, review the [Alderbeck source](https://bench.virtualmatter.ai/phase2/results/e04/07/three/source.zip) and use the registered local relay. The last command opens two windows for manual play.
+
+```sh
+curl -fL https://bench.virtualmatter.ai/phase2/results/e04/07/three/source.zip -o alderbeck-07.zip
+python -I phase2/play_hunt.py --slot e04 --archive alderbeck-07.zip --check-only
+python -I phase2/play_hunt.py --slot e04 --archive alderbeck-07.zip
+python -I phase2/play_hunt.py --slot e04 --archive alderbeck-07.zip --interactive
+```
+
 ## Inspect or reproduce
 
 | Location | Purpose |

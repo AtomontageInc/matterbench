@@ -141,6 +141,14 @@ def passages(points, entrances, ground):
 
 
 def cellar_steps(probes):
+    """Require every unusual hit to fall on the submitted stairs or landings."""
+    offsets, outside = cellar_observations(probes)
+    if outside:
+        raise ValueError(f"Outside the stair and landing region at frame {outside[0]}")
+    return offsets
+
+
+def cellar_observations(probes):
     """Compare the largest eye offsets to the submitted stair slope and hall floors.
 
     The guest smooths eye height after each step. This second check keeps all
@@ -148,6 +156,7 @@ def cellar_steps(probes):
     """
     stairs = [(0, -15, 0), (-11, -8, 32), (11, -8, -32)]
     offsets = []
+    outside = []
     for p in probes:
         height = number(p["hit_y"])
         if abs(number(p["foot_y"]) - height) <= 0.30:
@@ -165,8 +174,8 @@ def cellar_steps(probes):
             offsets.append(abs(height - target))
             break
         else:
-            raise ValueError(f"Outside the stair and landing region at frame {p['frame']}")
-    return offsets
+            outside.append(p["frame"])
+    return offsets, outside
 
 
 def repeat_guest(original, plan, recast, tag):
@@ -217,6 +226,18 @@ def square_observations(original, plan, recast):
     A face index alone cannot establish that the same object was present.
     Check the paving under it and the same location earlier and later.
     """
+    repeated = moving_surface_recheck(original, plan, recast)
+    if any(not match for _, _, match in repeated.values()):
+        raise ValueError("High hit did not recur on a resident with the same face index")
+    return {key: (name, error) for key, (name, error, _) in repeated.items()}
+
+
+def moving_surface_recheck(original, plan, recast):
+    """Report changed face indices as disagreements, even if the same ground is visible.
+
+    The first probe did not identify a resident. Only the replay identifies
+    what is above the paving. This cannot identify the original object.
+    """
     queries = {k: xyz for k, *xyz in plan["queries"]}
     if not queries or len(queries) != len(plan["queries"]):
         raise ValueError("Missing or repeated square ray")
@@ -241,9 +262,13 @@ def square_observations(original, plan, recast):
                 raise ValueError("Intersections out of depth order")
             if stage == "end":
                 first = parts[0]
-                if not first["resident"] or first["face"] != ray["face"] or heights[0] <= floor_y + 0.3:
-                    raise ValueError("High hit did not recur on a resident with the same face index")
-                result[key] = first["resident"], abs(heights[0] - number(ray["hit_y"]))
+                if not first["resident"] or heights[0] <= floor_y + 0.3:
+                    raise ValueError("High hit did not recur on a resident")
+                result[key] = (
+                    first["resident"],
+                    abs(heights[0] - number(ray["hit_y"])),
+                    first["face"] == ray["face"],
+                )
             surface = next((p for p in parts if not p["resident"]), None)
             if surface is None or abs(number(surface["hit_y"]) - floor_y) > 0.3:
                 raise ValueError("No supporting surface at this position")
@@ -276,7 +301,7 @@ def report(folder, tag, turn=1):
     if hosted and tag == "walk":
         middle = intermediate(points, load("walk/between.csv"), load("walk/between-support.csv"))
         print(f"  {middle['within_30cm']}/{middle['observed']} intermediate locations within 30 cm.")
-        if turn == 6:
+        if turn >= 6 and middle["inspect_indices"]:
             original = load("walk/between.csv")
             repeat = repeat_guest(
                 original, load("between/plan.json"), load("between/replay.csv"), "between"
@@ -290,9 +315,18 @@ def report(folder, tag, turn=1):
         indices = support["inspect_indices"]
         count = lower(points, indices, load("wheel/below.csv"))
         print(f"  {count}/{len(indices)} shorter probes found support. First hits retained above.")
-    if hosted and turn in (5, 6) and (obstacles or (tag == "cross" and support["inspect_indices"])):
+    outside = []
+    if hosted and tag == "passage" and turn >= 7:
+        _, outside = cellar_observations(probes)
+        print(f"  Wider ground offsets outside stairs or landings at frames {outside}.")
+    if (
+        hosted
+        and turn in (5, 6, 7)
+        and (outside or obstacles or (tag == "cross" and support["inspect_indices"]))
+    ):
         repeated = repeat_guest(rays, load("clearance/plan.json"), load("clearance/replay.csv"), tag)
         expected = set(obstacles)
+        expected.update("foot-" + frame for frame in outside)
         if tag != "passage":
             expected.update("foot-" + probes[i]["frame"] for i in support["inspect_indices"])
         if set(repeated) != expected:
@@ -300,6 +334,19 @@ def report(folder, tag, turn=1):
         for key, (good, n, names) in repeated.items():
             detail = ", ".join(names) or "no occupied volumes"
             print(f"  {key}    {good}/{n} clear or supported. Observed on replay: {detail}.")
+    if not hosted and tag == "cross" and turn >= 7 and support["inspect_indices"]:
+        repeated = moving_surface_recheck(
+            load("cross/route-rays.csv"), load("square/plan.json"), load("square/recheck.csv")
+        )
+        expected = {"foot-" + probes[i]["frame"] for i in support["inspect_indices"]}
+        if set(repeated) != expected:
+            raise ValueError("Missing or unexpected rechecks in the square")
+        for key, (name, error, same) in repeated.items():
+            face = "same" if same else "different"
+            print(
+                f"  {key}    {name} on replay, ground below. "
+                f"Height difference {error * 1000:.3f} mm, {face} face index."
+            )
     if not hosted and tag == "cross" and turn in (5, 6):
         high = square_observations(
             load("cross/route-rays.csv"), load("square/plan.json"), load("square/recheck.csv")
@@ -312,8 +359,8 @@ def report(folder, tag, turn=1):
             print(
                 f"  {key}    {name} on replay, ground below. Height difference {error * 1000:.3f} mm, {match}."
             )
-    if hosted and turn in (3, 4, 5, 6) and tag == "passage":
-        offsets = cellar_steps(probes)
+    if hosted and turn in (3, 4, 5, 6, 7) and tag == "passage":
+        offsets = cellar_steps(probes) if turn < 7 else cellar_observations(probes)[0]
         print(
             f"  {len(offsets)} wider eye offsets on stairs or landings. "
             f"Largest difference from the target floor {max(offsets, default=0):.3f} m."
@@ -360,7 +407,7 @@ def main():
         print("Alderbeck. Bridges, stopped approach and gallery detour.")
         for tag in ("cross", "passage", "gallery"):
             report(third / "three", tag, 3)
-    for turn in (4, 5, 6):
+    for turn in (4, 5, 6, 7):
         folder = HERE / "results/e04" / f"{turn:02d}"
         if all((folder / arm / "result.json").is_file() for arm in ("vm", "three")):
             print(f"Request {turn}. Repeat the road, bridge and cellar walks.")

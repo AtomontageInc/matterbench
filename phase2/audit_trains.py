@@ -123,7 +123,7 @@ def report(turn):
 
 
 def main():
-    for turn in (4, 5, 6):
+    for turn in (4, 5, 6, 7):
         report(turn)
 
 

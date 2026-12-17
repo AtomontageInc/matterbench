@@ -1,0 +1,127 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.101
+  },
+  {
+    "tag": "arrival",
+    "frame": 7,
+    "simulation_ms": 436.6667,
+    "wall_s": 1.162,
+    "file": "arrival.jpg",
+    "sha256": "f75c2f987211999b93b5c508e0b7172de7ae56be5734b3a2574a68d08e3d44e0"
+  },
+  {
+    "target": [
+      0,
+      23.34
+    ],
+    "from_frame": 7,
+    "speed": 3.65,
+    "max_step_ms": 86,
+    "keys": []
+  },
+  {
+    "tag": "platform",
+    "frame": 29,
+    "simulation_ms": 2303.7941,
+    "wall_s": 1.609,
+    "file": "platform.jpg",
+    "sha256": "e645f688a40ef5eb734871613dc4f31c1dba75cc5411d0abce13be6212892ae5"
+  },
+  {
+    "press": "e",
+    "after": 29
+  },
+  {
+    "tag": "board",
+    "frame": 35,
+    "simulation_ms": 2763.7941,
+    "wall_s": 1.704,
+    "file": "board.jpg",
+    "sha256": "cfe1f7fd7af22a95dd62caadb3a67d23bd325e61e7e9f341ed4a803292218511"
+  },
+  {
+    "press": "v",
+    "after": 35
+  },
+  {
+    "tag": "outside",
+    "frame": 41,
+    "simulation_ms": 3223.7941,
+    "wall_s": 1.801,
+    "file": "outside.jpg",
+    "sha256": "65d90455d14e7f5f68710bb6bbc76191d3b58192148ac958c4a20f97ac317555"
+  },
+  {
+    "press": "e",
+    "after": 41
+  },
+  {
+    "tag": "start-train",
+    "frame": 49,
+    "simulation_ms": 3863.7941,
+    "wall_s": 1.925,
+    "file": "start-train.jpg",
+    "sha256": "d2e0c47aef0339f35c19b748225278a841f28eb9f3d0c95c11bb7665d8401523"
+  },
+  {
+    "tag": "journey",
+    "frame": 97,
+    "simulation_ms": 7983.7941,
+    "wall_s": 2.484,
+    "file": "journey.jpg",
+    "sha256": "e62e2e5a3547adbcae72a001adc0f3af5fb1b4d1cec0bfa7e841c5d69e4e1275"
+  },
+  {
+    "tag": "destination",
+    "frame": 153,
+    "simulation_ms": 12783.7941,
+    "wall_s": 3.141,
+    "file": "destination.jpg",
+    "sha256": "ef1db396c8dc4e50b989eedba7f1db021ea01d315b1d8138d3f65ac12717fb8b"
+  },
+  {
+    "press": "v",
+    "after": 153
+  },
+  {
+    "tag": "inside",
+    "frame": 159,
+    "simulation_ms": 13243.7941,
+    "wall_s": 3.235,
+    "file": "inside.jpg",
+    "sha256": "55aa5e7d57311716cf68d606536123456bbd3ea29986c393e9e93d013ea42f40"
+  },
+  {
+    "press": "f",
+    "after": 159
+  },
+  {
+    "tag": "leave",
+    "frame": 165,
+    "simulation_ms": 13703.7941,
+    "wall_s": 3.33,
+    "file": "leave.jpg",
+    "sha256": "74b4f9ed53a4f3da8bff488379bd00b462bf6807c19d3861a43d8df50f92d125"
+  },
+  {
+    "press": "r",
+    "after": 165
+  },
+  {
+    "tag": "reset",
+    "frame": 171,
+    "simulation_ms": 14163.7941,
+    "wall_s": 3.426,
+    "file": "reset.jpg",
+    "sha256": "31d7dcdae3048892b36d2dc31e4b33f6ce88a50c116afea40de5b6422091c504"
+  }
+]

@@ -405,6 +405,28 @@ FEATURES = {
             "The players switched to night a second time and walked from the bridges toward the squares in portrait phone emulation. Each covered more than eight metres.",
         ),
     },
+    ("e04", 7): {
+        "roles": (
+            "hunt-b/start-1.jpg",
+            "hunt-c/player-1/start.jpg",
+            "Player one starts on the bridge with a Sun to find. A second player in each town has a different task, finding the Moon. The score starts at 0/2.",
+        ),
+        "first": (
+            "hunt-b/collect-1-2.jpg",
+            "hunt-c/player-2/collect-1.jpg",
+            "Player two is still on the bridge. The score has already reached 1/2 because the other player found the Sun.",
+        ),
+        "together": (
+            "hunt-b/collect-2-1.jpg",
+            "hunt-c/player-1/collect-2.jpg",
+            "Player two took the Moon. Look at player one’s screen. Both towns show 2/2 and the Sun and Moon have moved to the fountain.",
+        ),
+        "again": (
+            "hunt-b/next-round-2.jpg",
+            "hunt-c/player-2/vote-2.jpg",
+            "Both games are back at 0/2. One player restarted Brindle Vale at the spring and the roles switched. In Alderbeck both players voted to play again and kept their roles.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -854,6 +876,8 @@ def section(duo, nmax, d):
         )
     if a["slot"] == "e04" and i == 6:
         original += '<aside class="call"><p>[[comparison.e04_lighting]]</p></aside>'
+    if a["slot"] == "e04" and i == 7:
+        original += '<aside class="call"><p>[[comparison.e04_hunt]]</p></aside>'
     return f'''<article data-stage data-step="{action}" id="stage-{i}">{gallery}{original}
  <p class="brief"><b>Shared request</b> &nbsp; {e(entry["brief"].split(chr(10))[0])}</p>
  <div class="proof"><details><summary>[[comparison.details]]</summary><p class="brief-text">{common}</p><p>[[comparison.intro]]</p></details>
@@ -1197,6 +1221,27 @@ REFERENCE = {
 }
 
 
+def latest_town(pairs):
+    """Point to the latest reviewed town pair, including its feature view when available."""
+    candidates = [rows[-1] for slot, rows in pairs.items() if slot.startswith("e") and rows]
+    duo = max(candidates, key=lambda pair: max(r["session"]["ended"] for r in pair))
+    slot, turn = duo[0]["slot"], duo[0]["turn"]
+    path = f"/phase2/results/{slot}/#stage-{turn}"
+    names = feature_views(duo[0])
+    # Choose a scene only if both worlds supplied it for this request.
+    key = next(
+        (name for name in ("together", "district", "partner", "night", "people") if name in names), None
+    )
+    if key and all(
+        feature_asset(r, key) in r["review"]["evidence_digest"]
+        and has_image(PHASE / "results" / slot / f"{turn:02d}" / r["kind"], feature_asset(r, key))
+        for r in duo
+    ):
+        path += "-" + key
+    label = words.html("home.latest_town", slot=slot.upper(), feature=STEPS[turn - 1])
+    return f'<a href="{e(path)}" data-latest-town>{label}</a>'
+
+
 def homepage(pairs, data, progress):
     first = data["pairs"][0]
     vm = first["vm"]["final_counts"]
@@ -1214,6 +1259,7 @@ def homepage(pairs, data, progress):
             "home.world_count", count=progress["at_final_request"], total=progress["planned_creations"]
         ),
         "[[home.devices]]",
+        latest_town(pairs),
         '<a href="#all-pairs">[[home.all_scores]]</a>',
         '<a href="/phase2/benchmarks/scene/">Filter trials and view charts</a>',
     ]

@@ -164,6 +164,7 @@ def main():
     for arm, metric in (("vm", "sum_intensity"), ("three", "sunlight")):
         report("e03", 6, arm, "action", metric)
         report("e04", 6, arm, "ride" if arm == "vm" else "phone", metric)
+        report("e04", 7, arm, "ride" if arm == "vm" else "phone", metric)
 
 
 if __name__ == "__main__":

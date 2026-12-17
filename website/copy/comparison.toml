@@ -52,6 +52,8 @@ series_method = "From a checkout, run python3 -I phase2/compare.py {slot} --out 
 
 e04_lighting = "Both creators ran out of workspace credits during this request, after 347 seconds in Virtual Matter and 369 seconds in Three.js. We tested the work each had saved. Both towns switch between day and night. In Alderbeck both bridges still carry the player, but the river surface no longer draws. Only the ripples appear."
 
+e04_hunt = "Two players in each town found the Sun and Moon. Their screens agreed after each pickup. In Alderbeck the river also returned. The Three.js test used a local server to connect the players. The public Three.js replay has no shared room."
+
 e04_pause = "Both E04 creators paused after the bridges in request 2. They resumed their original conversations for the tunnels in request 3 with the same tools and documentation. L03 and V02 tested the indexed guides separately."
 
 evolving_intro = "Compare {vm} in Virtual Matter with {three} in Three.js. Each request changes the same town. The evaluator checks the new features and retests the earlier ones."
