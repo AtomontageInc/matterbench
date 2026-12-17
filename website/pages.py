@@ -1085,7 +1085,7 @@ REFERENCE = {
 }
 
 
-def homepage(pairs, data):
+def homepage(pairs, data, progress):
     first = data["pairs"][0]
     vm = first["vm"]["final_counts"]
     web = first["three"]["final_counts"]
@@ -1095,7 +1095,12 @@ def homepage(pairs, data):
         "Model · GPT-6.3 Astra",
         "Harness · Codex CLI 0.178.0",
         "Context cap · unrecorded",
-        words.html("home.pair_count", count=len(pairs)),
+        words.html(
+            "home.pair_count", count=progress["published_requests"], total=progress["planned_requests"]
+        ),
+        words.html(
+            "home.world_count", count=progress["at_final_request"], total=progress["planned_creations"]
+        ),
         "[[home.devices]]",
         '<a href="#all-pairs">[[home.all_scores]]</a>',
         '<a href="/phase2/benchmarks/scene/">Filter trials and view charts</a>',
@@ -1156,8 +1161,15 @@ def render():
     pairs = gather([slot for slot in ORDER if slot in present])
     data = overview(pairs)
     yield "phase2/overview.json", (json.dumps(data, indent=2, ensure_ascii=False) + "\n").encode()
-    contents = {"index.html": homepage(pairs, data)}
     family_pages, report = benchmarks["render"](words, page)
+    progress = json.loads(report)["scene_progress"]
+    validate(
+        progress["published_requests"] == data["submitted_requests"]
+        and progress["started_creations"] == data["published_scored_creations"]
+        and progress["at_final_request"] == 2 * sum(item["sequence_complete"] for item in data["pairs"]),
+        "Request counts disagree",
+    )
+    contents = {"index.html": homepage(pairs, data, progress)}
     contents.update(family_pages)
     yield "phase2/benchmarks/data.json", report
     yield from benchmarks["object_files"]()

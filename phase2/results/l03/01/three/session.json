@@ -1,0 +1,90 @@
+{
+  "kind": "three",
+  "task": "lighthouse",
+  "turn": 1,
+  "start": 1797516181.402057,
+  "ended": 1797517951.874033,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+  "prompt_sha256": "aefcbe05d4a675e8ad69eeb516b522a23e9b5992b8b828ede4af2ac0d44825ba",
+  "duration": 1770.472,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 12823202,
+    "cached_input_tokens": 12712997,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 46663,
+    "reasoning_output_tokens": 9932
+  },
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 1163,
+  "changed_code_bytes": 52557,
+  "docs_and_metadata_lines": 74,
+  "allocated_seconds": 1800.0,
+  "actions": 132,
+  "tools": {
+    "shell": 61,
+    "time_left": 7,
+    "preview": 62,
+    "errors": 2
+  },
+  "category": {
+    "inspect": 68,
+    "budget": 7,
+    "docs": 1,
+    "build": 18,
+    "implement": 35,
+    "diagnose": 3
+  },
+  "tool_seconds": {
+    "inspect": 454.92,
+    "budget": 27.271,
+    "docs": 0.0,
+    "build": 23.043,
+    "implement": 9.547,
+    "diagnose": 6.297
+  },
+  "tool_failures": 1,
+  "screenshots": 45,
+  "first_screenshot_s": 312.25,
+  "changed_source_files": {
+    "index.html": {
+      "bytes": 4271,
+      "lines": 39,
+      "sha256": "e0ffd80390fa526c29e2a1207da6e2e56c35fde415a0c1a96cce1c35e602ee40"
+    },
+    "main.js": {
+      "bytes": 45542,
+      "lines": 1049,
+      "sha256": "cca092f8cf329f9e16a5e3666245976ace0b4ca90bbf2bc5accbcf8d4b2e84c9"
+    },
+    "build.sh": {
+      "bytes": 118,
+      "lines": 4,
+      "sha256": "b1ddd831c6af1aea4ed72b2d0ce90e8b1dde934808e94c9639b69737a2780dba"
+    },
+    "verify.js": {
+      "bytes": 2626,
+      "lines": 71,
+      "sha256": "81c0e2ba6bd57d6696ceb69f8abdac6e2847374c8e28c15ca20b0f68d9a6592d"
+    },
+    "GUIDE.md": {
+      "bytes": 5529,
+      "lines": 74,
+      "sha256": "fbe997bcbb75912bc4c9443e5d6cd3ca320a0f904133cb6eec3f619d3129116c"
+    }
+  },
+  "changed_source_lines": 1237,
+  "changed_source_bytes": 58086,
+  "audit_events": [
+    37,
+    69,
+    86,
+    112,
+    121,
+    129
+  ]
+}

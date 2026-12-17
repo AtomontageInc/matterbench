@@ -13,7 +13,9 @@ pilot = "In the Claude Code pilot, Sonnet produced {loaded} readable objects in 
 
 all_scores = "All scores"
 
-pair_count = "{count} of 9 comparisons published"
+pair_count = "{count} of {total} requests published"
+
+world_count = "{count} of {total} worlds at their final request"
 
 selection = "Featured worlds · first scheduled attempt per task, including failures."
 

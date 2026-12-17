@@ -23,6 +23,17 @@ def test_complete_site_layer_and_registered_counts():
         assert header.count('href="mailto:bench@atomontage.com"') == 1
         assert 'href="https://github.com/AtomontageInc/matterbench"' in header
     home = generated["index.html"].decode()
+    progress = json.loads(generated["phase2/benchmarks/data.json"])["scene_progress"]
+    assert f"{data['submitted_requests']} of 72 requests published" in home
+    assert f"{progress['at_final_request']} of 18 worlds at their final request" in home
+    scheduled = generated["phase2/benchmarks/scene/index.html"].decode()
+    scheduled = scheduled.split("data-schedule>", 1)[1].split("</details>", 1)[0]
+    assert scheduled.count("<progress ") == 9
+    for group in progress["comparisons"]:
+        assert (
+            f'<progress value="{group["published_requests"]}" max="{group["planned_requests"]}" '
+            f'aria-label="{group["slot"].upper()} published requests"'
+        ) in scheduled
     for pair in data["pairs"]:
         slot = pair["slot"]
         assert pair["path"] in home

@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 312.207,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "fef430fe9fe5437757bd5bc23cb8f2c7f161fda8453520e59a2dc784bb826cef"
+    },
+    {
+      "index": 1,
+      "by_seconds": 327.562,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "o"
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-1.jpg",
+      "sha256": "238d6974bd430cf0a3e1a0fbcede1bc96971b98b77e7714aafa7620a4fbf1b8a"
+    }
+  ],
+  "by_seconds": 327.562,
+  "observation": "Pressing O changed the view from the pier to an elevated view of the island. The accompanying script read the renderer statistics and player state."
+}

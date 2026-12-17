@@ -1,0 +1,476 @@
+{
+  "arm": "three",
+  "slot": "l03",
+  "turn": 1,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "portrait"
+      },
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "60b038df66b155cf7f6d9c76d83a2f8f5538879c72780cd3938ba7cf3b7c3d85",
+      "reading": {
+        "x": -4,
+        "y": 3.1,
+        "z": 37.85,
+        "yaw": -0.028,
+        "pitch": 0.202,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": 0.7967151792017152,
+          "dy": 0,
+          "dz": -0.6043549645941356,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": false,
+        "step": null,
+        "high": false,
+        "label": "South landing",
+        "player_x": -4,
+        "player_y": 1.48,
+        "player_z": 37.85
+      },
+      "elapsed": 3.492
+    },
+    {
+      "step": "portrait-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 83.0,
+            "y": 755.0,
+            "to_x": 83.0,
+            "to_y": 701.0,
+            "x2": 214.50000000000003,
+            "y2": 430.44,
+            "to_x2": 282.5,
+            "to_y2": 442.44,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-walk-turn.jpg",
+      "sha256": "befa3d88a5e487a735bb7ba81fc3cbc65777ed9eda5cc318a9946615b4e9016b",
+      "reading": {
+        "x": -2.716860667907633,
+        "y": 3.1,
+        "z": 28.565030668337975,
+        "yaw": 0.38000000000000006,
+        "pitch": 0.12999999999999995,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": -0.9299392770410445,
+          "dy": 0,
+          "dz": -0.36771312325830796,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": false,
+        "step": null,
+        "high": false,
+        "label": "South landing",
+        "player_x": -2.716860667907633,
+        "player_y": 1.48,
+        "player_z": 28.565030668337975
+      },
+      "elapsed": 7.562
+    },
+    {
+      "step": "portrait-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "device": "portrait",
+      "reading": {
+        "x": -2.716860667907633,
+        "y": 3.1,
+        "z": 28.565030668337975,
+        "yaw": 0.38000000000000006,
+        "pitch": 0.12999999999999995,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": -0.9999966631625182,
+          "dy": 0,
+          "dz": 0.002583343536803606,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": false,
+        "step": null,
+        "high": false,
+        "label": "South landing",
+        "player_x": -2.716860667907633,
+        "player_y": 1.48,
+        "player_z": 28.565030668337975
+      },
+      "elapsed": 8.289
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 336.422,
+            "y": 43.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "c7e20fcca972d8fbda1019de91d51b5832a44618c0281323e6458018cf58d2e6",
+      "reading": {
+        "x": -40.47,
+        "y": 46.007999999999996,
+        "z": 79.804,
+        "yaw": 0.38000000000000006,
+        "pitch": 0.12999999999999995,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": -0.8075280085959387,
+          "dy": 0,
+          "dz": 0.5898292255670938,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": true,
+        "step": null,
+        "high": false,
+        "label": "Island overview",
+        "player_x": -2.716860667907633,
+        "player_y": 1.48,
+        "player_z": 28.565030668337975
+      },
+      "elapsed": 9.494
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 269.5,
+            "y": 43.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "04d16a87a04e041d74a585d0343194e1f8066838a15b0d66a9a87f4ac09be5e5",
+      "reading": {
+        "x": -4,
+        "y": 3.1,
+        "z": 37.85,
+        "yaw": -0.028,
+        "pitch": 0.202,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": -0.4113192834975699,
+          "dy": 0,
+          "dz": 0.911491331293417,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": false,
+        "step": null,
+        "high": false,
+        "label": "South landing",
+        "player_x": -4,
+        "player_y": 1.48,
+        "player_z": 37.85
+      },
+      "elapsed": 10.487
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "landscape"
+      },
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "8911ed8cdc77249a902d72faaf931be8c46d3f076d52b39761931ee4da764569",
+      "reading": {
+        "x": -4,
+        "y": 3.1,
+        "z": 37.85,
+        "yaw": -0.028,
+        "pitch": 0.202,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": 0.8794570664747892,
+          "dy": 0,
+          "dz": -0.47597822242993254,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": false,
+        "step": null,
+        "high": false,
+        "label": "South landing",
+        "player_x": -4,
+        "player_y": 1.48,
+        "player_z": 37.85
+      },
+      "elapsed": 13.72
+    },
+    {
+      "step": "landscape-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 76.0,
+            "y": 316.0,
+            "to_x": 76.0,
+            "to_y": 262.0,
+            "x2": 464.20000000000005,
+            "y2": 198.9,
+            "to_x2": 532.2,
+            "to_y2": 210.9,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-walk-turn.jpg",
+      "sha256": "8b2205f388565a3c08b763766e6003c80994ea51435acaba2bec02bd4e9b9403",
+      "reading": {
+        "x": -2.712467056949193,
+        "y": 3.1,
+        "z": 28.464621618269604,
+        "yaw": 0.38,
+        "pitch": 0.12999999999999995,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": -0.859529143802574,
+          "dy": 0,
+          "dz": -0.5110867352553911,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": false,
+        "step": null,
+        "high": false,
+        "label": "South landing",
+        "player_x": -2.712467056949193,
+        "player_y": 1.48,
+        "player_z": 28.464621618269604
+      },
+      "elapsed": 17.771
+    },
+    {
+      "step": "landscape-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "device": "landscape",
+      "reading": {
+        "x": -2.712467056949193,
+        "y": 3.1,
+        "z": 28.464621618269604,
+        "yaw": 0.38,
+        "pitch": 0.12999999999999995,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": -0.9887267030706579,
+          "dy": 0,
+          "dz": -0.14973144838352204,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": false,
+        "step": null,
+        "high": false,
+        "label": "South landing",
+        "player_x": -2.712467056949193,
+        "player_y": 1.48,
+        "player_z": 28.464621618269604
+      },
+      "elapsed": 18.515
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 771.93,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-overview.jpg",
+      "sha256": "6a0cee4a8637a6cd0526fab2d2ec7471ad0917d5dc813e0d1b61db5f95da9c9e",
+      "reading": {
+        "x": -28.5,
+        "y": 32.4,
+        "z": 56.2,
+        "yaw": 0.38,
+        "pitch": 0.12999999999999995,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": -0.8975129328436002,
+          "dy": 0,
+          "dz": 0.4409881351901421,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": true,
+        "step": null,
+        "high": false,
+        "label": "Island overview",
+        "player_x": -2.712467056949193,
+        "player_y": 1.48,
+        "player_z": 28.464621618269604
+      },
+      "elapsed": 19.687
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 681.07,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "525372571fe01585ed9d6d1855ca9cb2b558dfdda1a8163b321a7131cd5711c7",
+      "reading": {
+        "x": -4,
+        "y": 3.1,
+        "z": 37.85,
+        "yaw": -0.028,
+        "pitch": 0.202,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": -0.5629881783774483,
+          "dy": 0,
+          "dz": 0.8264649484444229,
+          "x": 0,
+          "y": 25.2,
+          "z": 0,
+          "active": 1
+        },
+        "overview": false,
+        "step": null,
+        "high": false,
+        "label": "South landing",
+        "player_x": -4,
+        "player_y": 1.48,
+        "player_z": 37.85
+      },
+      "elapsed": 20.676
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation",
+  "portrait": {
+    "width": 390,
+    "height": 844,
+    "net_change_m": 9.3732,
+    "turn_degrees": 23.377,
+    "post_release_m": 0.0,
+    "overview_state": true,
+    "overview_elevation_delta_m": 42.908,
+    "reset_error_m": 0.0,
+    "final_overview": false,
+    "inputs_enabled": null
+  },
+  "landscape": {
+    "width": 844,
+    "height": 390,
+    "net_change_m": 9.4733,
+    "turn_degrees": 23.377,
+    "post_release_m": 0.0,
+    "overview_state": true,
+    "overview_elevation_delta_m": 29.3,
+    "reset_error_m": 0.0,
+    "final_overview": false,
+    "inputs_enabled": null
+  }
+}

@@ -161,3 +161,38 @@ def test_documentation_primary_measure_keeps_each_brief_separate():
         assert set(group["reported"]) == set(group["all_verified"])
         assert (group["gap_between_starts_seconds"] is None) == (len(rows) < 2)
         assert (group["indexed_minus_control_checks"] is None) == (len(rows) < 2)
+
+
+def test_registration_progress_counts_requests_and_finished_worlds_separately():
+    from copy import deepcopy
+
+    rows = data["scene_requests"]
+    report = data["scene_progress"]
+    assert report == api["scene_progress"](rows[::-1])
+    assert (report["planned_requests"], report["planned_creations"]) == (72, 18)
+    assert report["published_requests"] == len(rows)
+    assert report["remaining_requests"] == 72 - len(rows)
+    assert sum(r["published_requests"] for r in report["comparisons"]) == len(rows)
+    earlier = [
+        r
+        for r in rows
+        if r["comparison"] in ("e03", "l01", "v01", "e04") and (r["comparison"] != "e04" or r["turn"] <= 2)
+    ]
+    prior = api["scene_progress"](earlier)
+    assert prior["published_requests"] == 28
+    assert prior["at_final_request"] == 6
+    assert prior["started_creations"] == 8
+    assert prior["remaining_requests"] == 44
+    assert prior["comparisons"][3]["remaining_requests"] == 16
+    assert prior["comparisons"][3]["condition_id"] == "original-03"
+    assert prior["comparisons"][4]["condition_id"] == "indexed-v1"
+    assert api["scene_progress"]([])["remaining_requests"] == 72
+    for invalid in [rows[:-1], rows + [rows[0]], rows[1:]]:
+        with pytest.raises(ValueError):
+            api["scene_progress"](invalid)
+    modified = deepcopy(earlier)
+    modified[0]["condition_id"] = "indexed-v1"
+    with pytest.raises(ValueError, match="condition"):
+        api["scene_progress"](modified)
+    cli = subprocess.check_output([sys.executable, "-I", "phase2/families.py", "--progress"])
+    assert json.loads(cli) == report

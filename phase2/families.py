@@ -401,6 +401,52 @@ def documentation(trials):
     return groups
 
 
+def scene_progress(requests):
+    """Count published requests without treating intermediate saves as independent trials."""
+    path = HERE / "registration-voxel/protocol.json"
+    require(digest(path) == PHASE, "Unknown schedule")
+    plan = read(path)
+    conditions = read(HERE / "indexed/lock.json")["comparisons"]
+    by_code = {"e": "evolving", "l": "lighthouse", "v": "village"}
+    schedule = {s: len(plan["tasks"][by_code[s[0]]]["requests"]) for s in plan["pairs"]}
+    require(len(schedule) * len(LABEL) == plan["creations"], "World allocation")
+    require(sum(schedule.values()) * len(LABEL) == plan["planned_requests"], "Request allocation")
+    observed = defaultdict(list)
+    for r in requests:
+        s = r["comparison"]
+        require(
+            s in schedule and r["task"] == TASKS[by_code[s[0]]] and r["family"] == "scene",
+            "Different schedule",
+        )
+        require(r["condition_id"] == conditions.get(s, "original-03"), "Unexpected study condition")
+        require(type(r["turn"]) is int and 1 <= r["turn"] <= schedule[s], "Unexpected request")
+        require(r["environment"] in LABEL.values(), "Unknown environment")
+        observed[s, r["environment"]].append(r["turn"])
+    comparisons = []
+    for s, planned in schedule.items():
+        vm, web = (sorted(observed[s, k]) for k in LABEL.values())
+        require(vm == web == list(range(1, len(vm) + 1)), "Duplicate, unpaired or skipped request")
+        comparisons.append(
+            dict(
+                slot=s,
+                task=TASKS[by_code[s[0]]],
+                condition_id=conditions.get(s, "original-03"),
+                planned_requests=planned * len(LABEL),
+                published_requests=len(vm) * len(LABEL),
+                remaining_requests=(planned - len(vm)) * len(LABEL),
+            )
+        )
+    return dict(
+        planned_creations=plan["creations"],
+        started_creations=len(LABEL) * sum(c["published_requests"] > 0 for c in comparisons),
+        at_final_request=len(LABEL) * sum(c["remaining_requests"] == 0 for c in comparisons),
+        planned_requests=plan["planned_requests"],
+        published_requests=len(requests),
+        remaining_requests=plan["planned_requests"] - len(requests),
+        comparisons=comparisons,
+    )
+
+
 def data():
     scene, requests = scenes(HERE / "results")
     trials = scene + read(HERE / "family-trials.json")
@@ -412,6 +458,7 @@ def data():
         schema=1,
         trials=trials,
         scene_requests=requests,
+        scene_progress=scene_progress(requests),
         documentation=documentation(scene),
         ballots=possible_ballots(trials),
         votes=votes,
@@ -424,6 +471,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--plan", nargs="+", metavar="MODEL")
+    mode.add_argument(
+        "--progress", action="store_true", help="Count published requests and worlds at their final request"
+    )
     mode.add_argument("--check-votes", type=Path, nargs="+")
     mode.add_argument(
         "--documentation",
@@ -441,6 +491,8 @@ def main():
         )
         return
     report = data()
+    if args.progress:
+        report = report["scene_progress"]
     if args.documentation:
         trials = {r["trial_id"]: r for r in report["trials"]}
         for group in report["documentation"]:

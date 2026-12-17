@@ -309,6 +309,29 @@ def documentation(info, words):
     </section>'''
 
 
+def schedule(report, words):
+    """Count both environments in every slot. No scores or forecasts."""
+    x = report["scene_progress"]
+    title = words.html("families.schedule", saved=x["published_requests"], planned=x["planned_requests"])
+    note = words.html(
+        "families.schedule_detail", at_end=x["at_final_request"], worlds=x["planned_creations"]
+    )
+    cards = []
+    for group in x["comparisons"]:
+        s = group["slot"]
+        name = f"{s.upper()} · {esc(group['task'])}"
+        if group["published_requests"]:
+            name = f'<a href="/phase2/results/{s}/">{name}</a>'
+        total = group["planned_requests"]
+        saved = group["published_requests"]
+        text = f"{saved} / {total}"
+        cards.append(f"""<li><div>{name}<b>{text}</b></div>
+        <span class="sub">{label(group["condition_id"])}</span>
+        <progress value="{saved}" max="{total}" aria-label="{s.upper()} published requests">{text}</progress></li>""")
+    return f"""<details class="schedule" data-schedule><summary>{title}</summary>
+    <p>{note}</p><ul>{"".join(cards)}</ul></details>"""
+
+
 def build(key, info, words, page):
     trials = [r for r in info["trials"] if r["family"] == key]
     name = words.plain(f"families.{key}_name")
@@ -352,6 +375,7 @@ def build(key, info, words, page):
     body = f'''<div class="bench-view" data-benchmark="{key}" data-report="{payload}">
     <section class="intro"><p class="eyebrow">Benchmark {API["FAMILIES"].index(key) + 1:02d} / 05</p>
     <h1>{esc(name)}</h1><p class="lede">{esc(purpose)}</p><dl class="bench-intent">{desc}</dl></section>
+    {schedule(info, words) if key == "scene" else ""}
     {controls(trials)}
     <div class="row bench-info"><p aria-live="polite" data-count>{len(trials)} trials · {available} complete</p>
     <a href="{ROOT}data.json" download>Download trial data</a><a href="{GITHUB}phase2/FAMILIES.md">Definitions</a></div>

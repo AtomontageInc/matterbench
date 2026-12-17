@@ -1,0 +1,100 @@
+{
+  "kind": "vm",
+  "task": "lighthouse",
+  "turn": 1,
+  "start": 1797516181.8965209,
+  "ended": 1797517975.7913759,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+  "prompt_sha256": "75ebeda3b05c1ec80dd3a26599606ac4f80593c25b91e3e5dc865ff6b9eb07e3",
+  "duration": 1793.895,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 27813145,
+    "cached_input_tokens": 27665445,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 35752,
+    "reasoning_output_tokens": 5588
+  },
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 3501,
+  "changed_code_bytes": 161960,
+  "docs_and_metadata_lines": 94,
+  "allocated_seconds": 1800.0,
+  "actions": 178,
+  "tools": {
+    "shell": 42,
+    "skill": 2,
+    "run_lua": 53,
+    "push": 11,
+    "errors": 19,
+    "logs": 3,
+    "guest": 40,
+    "capture": 7,
+    "time_left": 1
+  },
+  "category": {
+    "docs": 25,
+    "inspect": 101,
+    "implement": 18,
+    "deploy": 11,
+    "diagnose": 22,
+    "budget": 1
+  },
+  "tool_seconds": {
+    "docs": 0.085,
+    "inspect": 824.796,
+    "implement": 24.174,
+    "deploy": 45.129,
+    "diagnose": 88.46,
+    "budget": 59.294
+  },
+  "tool_failures": 13,
+  "screenshots": 18,
+  "first_screenshot_s": 259.682,
+  "changed_source_files": {
+    "views.json": {
+      "bytes": 118,
+      "lines": 4,
+      "sha256": "f1018636be75e4d2e2e29cae73082d49dd936709a1da4778814fcd9838194249"
+    },
+    "GUIDE.md": {
+      "bytes": 6187,
+      "lines": 76,
+      "sha256": "cc1448490893ce8dd4d561445b08e55ba793888f281353bf296c812c3e8d2e28"
+    },
+    "Skerry Works.lua": {
+      "bytes": 22224,
+      "lines": 605,
+      "sha256": "77e741993d3285c346f71c291be68e762e7e60afabf7b8c9ef45a94693023db4"
+    },
+    "Skerry Walk.lua": {
+      "bytes": 11280,
+      "lines": 279,
+      "sha256": "76de4ca03aa3a722eeaf50fc3696cdf076bed82bd78705786ab3288866c21cc8"
+    },
+    "NOTES.md": {
+      "bytes": 2211,
+      "lines": 14,
+      "sha256": "d8f359e95e08fc50d66cca9982928b1b28ccaa9771e6e3b17b7613520ec88011"
+    },
+    "Starter Experience/Starting Experience.lua": {
+      "bytes": 128456,
+      "lines": 2617,
+      "sha256": "498a6128cc13a0d45347baf4267f867eee74505574cbfe557511921ca3e2d3ed"
+    }
+  },
+  "changed_source_lines": 3595,
+  "changed_source_bytes": 170476,
+  "audit_events": [
+    69,
+    86,
+    112,
+    135,
+    136,
+    178
+  ]
+}

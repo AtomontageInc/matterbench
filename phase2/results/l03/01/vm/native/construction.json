@@ -1,0 +1,70 @@
+{
+  "search": {
+    "volume": "\\bVoxelData\\b|\\.voxelData\\b",
+    "brush": "\\bVox\\b",
+    "shape": "\\b(Box|Sphere|Cylinder|Capsule|Polyhedron|Torus|Cone)\\s*\\(",
+    "mesh": "\\bMesh\\b|AddVertex|AddIndex|PrimitiveTopology|\\.mesh\\b",
+    "other": "Billboard|Impostor|Sprite|RenderTexture|CustomShader|Voxelizer|DrawLine|ModelFile|VertexBuffer|LoadModel"
+  },
+  "changed_files": {
+    "Skerry Works.lua": {
+      "sha256": "77e741993d3285c346f71c291be68e762e7e60afabf7b8c9ef45a94693023db4",
+      "lines": {
+        "volume": [
+          29,
+          564
+        ],
+        "brush": [
+          1,
+          581
+        ],
+        "shape": [
+          44,
+          49,
+          52,
+          53,
+          91,
+          237,
+          351,
+          432,
+          440,
+          452
+        ]
+      }
+    },
+    "Starter Experience/Starting Experience.lua": {
+      "sha256": "498a6128cc13a0d45347baf4267f867eee74505574cbfe557511921ca3e2d3ed",
+      "lines": {
+        "volume": [
+          430,
+          459,
+          466,
+          857,
+          868,
+          1447,
+          1463,
+          1470,
+          1719,
+          1720
+        ],
+        "brush": [
+          1475
+        ],
+        "shape": [
+          1656,
+          1669,
+          1684,
+          1697,
+          1984,
+          1990,
+          2009,
+          2236,
+          2240,
+          2247,
+          2252
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

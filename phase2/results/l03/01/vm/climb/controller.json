@@ -1,0 +1,18 @@
+{
+  "slices": [
+    {
+      "first_line": 3,
+      "line_count": 19,
+      "sha256": "fe1dfa0618be3530539cd3b21d722fb96771cfa309cd0f595931ac91a6564fd6"
+    },
+    {
+      "first_line": 147,
+      "line_count": 64,
+      "sha256": "58540d345dd5ae99a91ecd11ed8deb77fe76bee891683238add645d7784b572d"
+    }
+  ],
+  "source": "Skerry Walk.lua",
+  "sha256": "76de4ca03aa3a722eeaf50fc3696cdf076bed82bd78705786ab3288866c21cc8",
+  "step_seconds": 0.008333333333333333,
+  "method": "The submitted script binds the walk to the active player. Re-run the exact two source slices with a fresh actor, then supply direction inputs. World x equals local x plus 256 metres. See the guest observations for actual player inputs."
+}
