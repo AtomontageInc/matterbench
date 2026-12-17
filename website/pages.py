@@ -232,6 +232,8 @@ def count_text(r):
     return f"{c['verified']} of {c['applicable']} checks"
 
 
+# PURPOSE: state retained checks with numerator, denominator and unit
+# ("N of M prior checks") instead of a bare ratio.
 def retention_text(r):
     c = r["review"]["counts"]
     return f"{c['retained']} of {c['prior_verified']} prior checks" if c["prior_verified"] else "—"
@@ -1015,6 +1017,9 @@ def project_totals(slot, directory):
     )
 
 
+# PURPOSE: render one recorded town comparison page from the paired evidence;
+# request labels state "Request N of M requests" and result links use the new
+# benchmark URLs.
 def build_pair(slot, directory, start=1):
     d = directory / slot
     numbers = sorted(int(p.name) for p in d.iterdir() if p.is_dir() and p.name.isdigit())

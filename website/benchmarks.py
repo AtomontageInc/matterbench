@@ -129,6 +129,8 @@ def controls(trials):
     )
 
 
+# PURPOSE: format one trial score as "N of M checks" so no table cell shows a
+# bare ratio or percentage.
 def ratio(row):
     return f"{row['earned']} of {row['possible']} checks" if row["possible"] else "Unavailable"
 
@@ -344,6 +346,8 @@ def documentation(info, words):
     groups = []
     by_id = {row["trial_id"]: row for row in info["trials"]}
 
+    # PURPOSE: render one guide documentation cell with its verified check count
+    # and denominator ("N of M checks verified").
     def cell(title, trial_id):
         row = by_id.get(trial_id)
         code = trial_id.split("-")[0].upper()
