@@ -27,6 +27,10 @@ Tap the scene, hold the left stick to walk and swipe on the right to turn. These
 
 The hosted test applied movement inputs to an independent walker using the submitted Lua movement code. We separately opened the game as a guest. The browser test drove a continuous keyboard route. Its first attempt missed a turn and one geometry test encountered a billboard. The inspection used the same saved build throughout. The verifier reports the height change from spawn to the gallery, which includes the approach as well as the climb. These checks do not determine artistic preference or test every possible route.
 
+## Compare engine releases
+
+Run `python3 -I phase2/releases.py` to check the engine commit and web build at every published checkpoint in the native comparison. See [rerunning on another release](RELEASES.md) for the controls, setup receipts and a comparison with an optional new Three.js run.
+
 ## Which registration to use
 
 Start with [registration 03](registration-voxel/PROTOCOL.md). Both creators receive the same creative request and phone controls. Each also receives an explicit [construction rule](registration-voxel/medium.py) for its environment on every request. Virtual Matter uses native Vox operations to make editable physical content. Three.js uses editable scene geometry. Normal controls, lighting and non-solid effects remain available. Judge play, touch and construction separately. A failure to build in the assigned medium prevents a complete pass. Keep the attempt in the comparison.
