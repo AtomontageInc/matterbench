@@ -412,22 +412,22 @@ FEATURES = {
         "roles": (
             "hunt-b/start-1.jpg",
             "hunt-c/player-1/start.jpg",
-            "Player one starts on the bridge with a Sun to find. A second player in each town has a different task, finding the Moon. The score starts at 0/2.",
+            "Player one starts on the bridge with a Sun to find. A second player in each town has a different task, finding the Moon. The score starts at 0 of 2 prizes collected.",
         ),
         "first": (
             "hunt-b/collect-1-2.jpg",
             "hunt-c/player-2/collect-1.jpg",
-            "Player two is still on the bridge. The score has already reached 1/2 because the other player found the Sun.",
+            "Player two is still on the bridge. The score has already reached 1 of 2 prizes collected because the other player found the Sun.",
         ),
         "together": (
             "hunt-b/collect-2-1.jpg",
             "hunt-c/player-1/collect-2.jpg",
-            "Player two took the Moon. Look at player one’s screen. Both towns show 2/2 and the Sun and Moon have moved to the fountain.",
+            "Player two took the Moon. Look at player one’s screen. Both towns show 2 of 2 prizes collected and the Sun and Moon have moved to the fountain.",
         ),
         "again": (
             "hunt-b/next-round-2.jpg",
             "hunt-c/player-2/vote-2.jpg",
-            "Both games are back at 0/2. One player restarted Brindle Vale at the spring and the roles switched. In Alderbeck both players voted to play again and kept their roles.",
+            "Both games are back at 0 of 2 prizes collected. One player restarted Brindle Vale at the spring and the roles switched. In Alderbeck both players voted to play again and kept their roles.",
         ),
     },
     ("e04", 8): {
@@ -498,7 +498,7 @@ FEATURES = {
         "finish": (
             "visitors-b/collect-2-1.jpg",
             "hunt/player-1/collect-2.jpg",
-            "Both players found their prizes. The first screen in each world shows 2/2. The records include the other players’ views and the earlier missed approach.",
+            "Both players found their prizes. The first screen in each world shows 2 of 2 prizes collected. The records include the other players’ views and the earlier missed approach.",
         ),
     },
     ("e03", 9): {
@@ -534,17 +534,17 @@ FEATURES = {
         "sun": (
             "hunt/reach-1-1.jpg",
             "hunt/player-1/reach-1.jpg",
-            "Player one. Each portrait guest has walked to a Sun pickup. In Bellwater the Sun is beside the bakery. In Val Fiora the Sun is on the path to the mill. Both scores are 0/2.",
+            "Player one. Each portrait guest has walked to a Sun pickup. In Bellwater the Sun is beside the bakery. In Val Fiora the Sun is on the path to the mill. Both scores are 0 of 2 prizes collected.",
         ),
         "moon": (
             "hunt/reach-2-2.jpg",
             "hunt/player-2/reach-2.jpg",
-            "Player two. The landscape guests see 1/2 after their partners took the Sun. They can now collect the Moon. The Virtual Matter host overlaps a top control in this layout.",
+            "Player two. The landscape guests see 1 of 2 prizes collected after their partners took the Sun. They can now collect the Moon. The Virtual Matter host overlaps a top control in this layout.",
         ),
         "finish": (
             "hunt/collect-2-1.jpg",
             "hunt/player-1/collect-2.jpg",
-            "Back on the first screens. Both players now see 2/2. The tests used two live guests on the hosted engine and two browsers connected by the registered local relay for Three.js.",
+            "Back on the first screens. Both players now see 2 of 2 prizes collected. The tests used two live guests on the hosted engine and two browsers connected by the registered local relay for Three.js.",
         ),
     },
     ("e03", 6): {
@@ -649,6 +649,19 @@ def figure(row, nmax, views):
 REVIEW_NOTES = record(PHASE / "REVIEW_NOTES.json")
 
 
+# PURPOSE: state the unit of the two-prize game score ("0 of 2 prizes
+# collected") when archived observations show a bare 0/2, 1/2 or 2/2 ratio,
+# without editing the recorded result.json files.
+def with_units(text):
+    return (
+        text.replace("0/2", "0 of 2 prizes collected")
+        .replace("1/2", "1 of 2 prizes collected")
+        .replace("2/2", "2 of 2 prizes collected")
+    )
+
+
+# PURPOSE: show corrections against an exact archived observation without
+# rewriting it, adding the prize unit to bare score ratios.
 def observation(row, key, item):
     """Show corrections against an exact archived observation without rewriting it."""
     for note in REVIEW_NOTES:
@@ -660,12 +673,12 @@ def observation(row, key, item):
             ):
                 raise ValueError("Review note does not match the recorded observation")
             return (
-                e(note["observation"])
+                e(with_units(note["observation"]))
                 + "</p><p><strong>Correction</strong> · "
                 + e(note["reason"])
                 + f' <a href="{shots(row)}/result.json">Original record</a>'
             )
-    return e(item["observation"])
+    return e(with_units(item["observation"]))
 
 
 def requirements(row):
@@ -954,6 +967,7 @@ def project_totals(slot, directory):
     def row(label, measure):
         return [label] + [e(str(measure(r))) for r in results]
 
+    # PURPOSE: state numerator, denominator and unit for one comparison metric.
     def fraction(a, b, unit="checks"):
         return f"{a} of {b} {unit}" if b else "—"
 
@@ -1195,11 +1209,13 @@ def overview(pairs):
     return original
 
 
+# PURPOSE: show one creator's verified checks with unit and denominator.
 def side(row):
     c = row["final_counts"]
     return f"<b>{c['verified']} of {c['applicable']} checks</b><span>{duration(row['agent_s'])}</span>"
 
 
+# PURPOSE: render the homepage table of all scored comparison pairs.
 def table(data):
     lines = []
     for item in data["pairs"]:

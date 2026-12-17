@@ -139,6 +139,7 @@ def image_ref(path, text):
     return f'<a href="{esc(path)}"><img loading="lazy" src="{esc(path)}" alt="{esc(text)}" width="160"></a>'
 
 
+# PURPOSE: render the filterable trial table with unit-bearing headers and values.
 def trial_table(key, trials):
     names = (
         "Model run (trial) · evidence",
@@ -291,6 +292,8 @@ def plot(trials, name, axis, metric, blank):
     )
 
 
+# PURPOSE: render the visual preference Elo section; ratings stay empty until
+# eligible votes are recorded.
 def elo(key, info, trials):
     ratings = [r for r in info["ratings"] if r["family"] == key]
     comparisons = [c for c in info["ballots"] if c["family"] == key]
@@ -336,6 +339,7 @@ def elo(key, info, trials):
       <p class="sub">Start 1,500 Elo · K = 24 Elo points per update · <a href="{GITHUB}METHODOLOGY.md">Rating method</a> · <a href="{GITHUB}phase2/family-votes.json">Reviewed votes</a>. Trial filters leave these pools intact.</p>{review}</section>'''
 
 
+# PURPOSE: compare Virtual Matter trials with and without indexed guides.
 def documentation(info, words):
     groups = []
     by_id = {row["trial_id"]: row for row in info["trials"]}
@@ -623,6 +627,36 @@ def showcase_records():
                 "image": "/" + str(image.relative_to(HERE / "media").as_posix()),
             }
         )
+    # Include recorded object-pilot renders (phase2/objects/results) so the
+    # render-type tag has real values: overview render and object render.
+    for summary_path in sorted((project / "phase2/objects/results").glob("*/summary.json")):
+        summary = json.loads(summary_path.read_text(encoding="utf-8"))
+        trial_id = summary.get("trial_id", summary_path.parent.name)
+        for req in summary.get("history", []):
+            turn = req.get("turn")
+            image = summary_path.parent / str(turn) / "render.jpg"
+            if not image.is_file():
+                continue
+            verified = req.get("verified")
+            applicable = req.get("applicable")
+            if not isinstance(verified, int) or not isinstance(applicable, int):
+                continue
+            records.append(
+                {
+                    "title": summary.get("title", trial_id),
+                    "slot": trial_id,
+                    "turn": turn,
+                    "task": summary.get("task", "unrecorded"),
+                    "model": summary.get("model_id", "unrecorded"),
+                    "harness": summary.get("harness_id", "unrecorded"),
+                    "environment": summary.get("environment", "Three.js"),
+                    "render": "object render",
+                    "verified": verified,
+                    "applicable": applicable,
+                    "url": f"/phase2/objects/results/{trial_id}/",
+                    "image": "/" + str(image.relative_to(project).as_posix()),
+                }
+            )
     records.sort(key=lambda r: (-r["verified"] / max(r["applicable"], 1), r["slot"], r["turn"]))
     return records
 
@@ -668,7 +702,9 @@ def showcase_page(words, page):
     harnesses = sorted({r["harness"].split(" ")[0] for r in records})
     tasks = sorted({r["task"] for r in records})
     envs = sorted({r["environment"] for r in records})
+    renders = sorted({r["render"] for r in records})
 
+    # PURPOSE: build filter options from the recorded tag values only.
     def options(values):
         return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in values)
 
@@ -677,7 +713,7 @@ def showcase_page(words, page):
   <label>Harness<select data-showcase-filter="harness"><option value="all">All harnesses</option>{options(harnesses)}</select></label>
   <label>Task<select data-showcase-filter="task"><option value="all">All tasks</option>{options(tasks)}</select></label>
   <label>Environment<select data-showcase-filter="environment"><option value="all">All environments</option>{options(envs)}</select></label>
-  <label>Render type<select data-showcase-filter="render"><option value="all">All render types</option><option value="overview render">overview render</option></select></label>
+  <label>Render type<select data-showcase-filter="render"><option value="all">All render types</option>{options(renders)}</select></label>
   <label>Sort by<select data-showcase-sort>
     <option value="score">Score: most checks passed first</option>
     <option value="task">Task name</option>
@@ -717,6 +753,7 @@ def ranking_page(info, page):
     windows = [f"{w // 1024}k tokens" for w in API["WINDOWS"]] + ["1,000k tokens"]
     windows = list(dict.fromkeys(windows))
 
+    # PURPOSE: render one linear Elo chart with placeholder bars and the shared 1,000-2,000 axis.
     def chart(title, labels):
         bars = "".join(
             f'<div class="elo-row"><b>{esc(label)}</b>'
@@ -734,6 +771,7 @@ def ranking_page(info, page):
     harness_labels = [f"{h} · max context {', '.join(windows)}" for h in harnesses]
     combined_labels = [f"{m} · {h} · max context {', '.join(windows)}" for m in models for h in harnesses[:2]]
 
+    # PURPOSE: render one ranking table with the exact recorded names and labeled placeholders.
     def table(headers, rows):
         head = "".join(f'<th scope="col">{esc(h)}</th>' for h in headers)
         body = "".join(
@@ -830,7 +868,7 @@ def object_page(row, words, page):
     # without editing the recorded evidence file.
     description = row["review"].replace(
         "Its orange outline is 45.2% as wide as it is high, compared with 65.7% in the photo. Normalizing the two outlines separately gives 91.4% overlap and hides much of this difference.",
-        "Its orange outline width is 45.2% of its height, compared with 65.7% in the photo. Normalizing the two outlines separately gives 91.4% of the outline area overlapping and hides much of this difference.",
+        "Its orange outline width is 45.2% of its height, compared with 65.7% of its height in the photo. Normalizing the two outlines separately gives 91.4% of the outline area overlapping and hides much of this difference.",
     )
     cover = None
     header = f'''<section class="intro"><p class="eyebrow"><a href="{family_url(family)}">{name}</a> / Controlled pilot</p>
