@@ -151,3 +151,42 @@ def test_walk_from_original_town_to_three_new_interiors(capsys):
     assert out.count("upper hits 5/5") == 6
     assert "81.67 m horizontally, maximum step 0.27 m" in out
     assert "69.85 m horizontally, maximum step 0.72 m" in out
+
+
+@pytest.mark.parametrize("arm", ["vm", "three"])
+def test_witness_tracks_both_guests_after_separation(arm):
+    readings = api["read"](ROOT / f"e03/09/{arm}/hunt/pair.json")["readings"]
+    report = api["moving_peers"](readings, arm)
+    assert all(r["distance_m"] > 1 for r in report)
+    assert all(r["paired_samples"] == r["active_samples"] == 2 for r in report)
+    assert all(r["received_error_m"] < 0.001 and r["rendered_error_m"] < 0.001 for r in report)
+    first = next(r for r in readings if r["stage"] == "peer-1")
+    first["two"]["x_peer"] += 1
+    first["two"]["visible"] = 0
+    changed = api["moving_peers"](readings, arm)
+    assert changed[0]["active_samples"] == 1 and changed[0]["rendered_error_m"] > 0.99
+    assert changed[0]["received_error_m"] < 0.001
+    assert changed[1] == report[1]
+    with pytest.raises(ValueError, match="Incomplete walk"):
+        api["moving_peers"]([r for r in readings if r["stage"] != "peer-4"], arm)
+
+
+@pytest.mark.parametrize("n", [7, 8, 9])
+def test_replay_preserves_order_of_each_phone(n):
+    player = runpy.run_path("phase2/play_hunt.py")
+    folder = ROOT / f"e03/{n:02d}/three/hunt"
+    records = api["read"](folder / "pair.json")["readings"]
+    tracks = [api["read"](folder / f"player-{i}/events.json") for i in [1, 2]]
+    plan = player["schedule"](tracks, records)
+    assert list(plan) == [r["stage"] for r in records]
+    assert [i for events in plan.values() for i, e in events if "touch" in e] == [0, 1]
+    if n == 9:
+        assert [
+            i
+            for stage, events in plan.items()
+            if stage.startswith("peer-")
+            for i, e in events
+            if "stick" in e
+        ] == [0, 0, 1, 1]
+    with pytest.raises(ValueError, match="Mismatched checkpoints"):
+        player["schedule"]([tracks[0], tracks[1][:-1]], records)

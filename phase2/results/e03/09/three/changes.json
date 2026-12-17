@@ -1,0 +1,146 @@
+{
+  "turn": 9,
+  "summary": {
+    "edited_files": 9,
+    "edited_bytes_after": 69900,
+    "bytes_before_edited_or_removed": 59842,
+    "inserted": 300,
+    "deleted": 28,
+    "inserted_in_new_files": 112,
+    "new_files": 1,
+    "new_bytes_after": 4385,
+    "deleted_in_existing": 28,
+    "added_in_existing": 188,
+    "previous_custom_lines": 5168,
+    "previous_custom_bytes": 198639,
+    "current_custom_lines": 5440,
+    "current_custom_bytes": 210013
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 2,
+    "code": 9
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 21306,
+      "after_bytes": 24375,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 2056,
+      "after_bytes": 2094,
+      "path": "dist/hunt.css"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 674276,
+      "after_bytes": 680024,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4385,
+      "path": "src/companions.js",
+      "added": 112,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 112
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 2056,
+      "after_bytes": 2094,
+      "path": "src/hunt.css",
+      "added": 4,
+      "removed": 4,
+      "before_lines": 34,
+      "after_lines": 34
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 2150,
+      "after_bytes": 2500,
+      "path": "src/huntUI.js",
+      "added": 10,
+      "removed": 2,
+      "before_lines": 47,
+      "after_lines": 55
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 2479,
+      "after_bytes": 2491,
+      "path": "src/line.js",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 66,
+      "after_lines": 66
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 12031,
+      "after_bytes": 12717,
+      "path": "src/main.js",
+      "added": 14,
+      "removed": 6,
+      "before_lines": 260,
+      "after_lines": 268
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 11240,
+      "after_bytes": 12821,
+      "path": "src/people.js",
+      "added": 38,
+      "removed": 4,
+      "before_lines": 284,
+      "after_lines": 318
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 3368,
+      "after_bytes": 5228,
+      "path": "src/team.js",
+      "added": 59,
+      "removed": 10,
+      "before_lines": 101,
+      "after_lines": 150
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 4091,
+      "after_bytes": 4098,
+      "path": "src/village.js",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 114,
+      "after_lines": 114
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 1121,
+      "after_bytes": 3576,
+      "path": "test/hunt.js",
+      "added": 61,
+      "removed": 0,
+      "before_lines": 37,
+      "after_lines": 98
+    }
+  ]
+}

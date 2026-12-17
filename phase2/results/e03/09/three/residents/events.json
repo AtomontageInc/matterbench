@@ -1,0 +1,99 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.304
+  },
+  {
+    "tag": "first",
+    "frame": 3,
+    "simulation_ms": 296.6667,
+    "wall_s": 1.316,
+    "file": "first.jpg",
+    "sha256": "bffc315ccb8cd6eec7b6e1fbca1f5836496adfc71613841589af69ef36cb9ac3"
+  },
+  {
+    "tag": "along",
+    "frame": 9,
+    "simulation_ms": 1926.6667,
+    "wall_s": 1.54,
+    "file": "along.jpg",
+    "sha256": "49af1cd686d73863b4f39e603feb85b2237b8c8a4ec40c36fcdf34dc41137375"
+  },
+  {
+    "tag": "meeting",
+    "frame": 16,
+    "simulation_ms": 3816.6667,
+    "wall_s": 1.675,
+    "file": "meeting.jpg",
+    "sha256": "ef50fb4b87b1265392695038eda43234176f43442d4e44a90ee53987f715976e"
+  },
+  {
+    "tag": "watch",
+    "frame": 25,
+    "simulation_ms": 6356.6667,
+    "wall_s": 1.804,
+    "file": "watch.jpg",
+    "sha256": "4f504dcfaf3b1e85c64da243fb7d53cc233318cb3069aaeb4c882d22b424d31b"
+  },
+  {
+    "tag": "later",
+    "frame": 36,
+    "simulation_ms": 9586.6667,
+    "wall_s": 1.939,
+    "file": "later.jpg",
+    "sha256": "f938c31c5f7b0eb92f73e56b931469f0bb59155ff2e905608fbfae79c5055997"
+  },
+  {
+    "press": "o",
+    "after": 36
+  },
+  {
+    "tag": "aerial",
+    "frame": 37,
+    "simulation_ms": 9846.6667,
+    "wall_s": 2.019,
+    "file": "aerial.jpg",
+    "sha256": "b4b8f4948232fa9563c6403ec157505253a4679253905ed35b5f7ba5f3290674"
+  },
+  {
+    "tag": "plan-1",
+    "frame": 46,
+    "simulation_ms": 12326.6667,
+    "wall_s": 2.136
+  },
+  {
+    "tag": "plan-2",
+    "frame": 55,
+    "simulation_ms": 14806.6667,
+    "wall_s": 2.22,
+    "file": "plan-2.jpg",
+    "sha256": "65d5b1e9e0302a75b5ffe097e631f5475ee6f3325c202e45c701b623076f787c"
+  },
+  {
+    "tag": "plan-3",
+    "frame": 64,
+    "simulation_ms": 17286.6667,
+    "wall_s": 2.341
+  },
+  {
+    "tag": "plan-4",
+    "frame": 73,
+    "simulation_ms": 19766.6667,
+    "wall_s": 2.432
+  },
+  {
+    "tag": "plan-5",
+    "frame": 82,
+    "simulation_ms": 22246.6667,
+    "wall_s": 2.523,
+    "file": "plan-5.jpg",
+    "sha256": "a1b588cc48093cdd52abef7ba64837fd7738617289746e9a4944a23331c0e77c"
+  }
+]

@@ -1,4 +1,4 @@
-"""Replay both players of E03 request seven, using only reviewed public files.
+"""Replay both players of a saved E03 hunt using reviewed public files.
 
 The game gets two disposable Chromium contexts, original static files and
 the registered loopback relay. No login or game installation is needed.
@@ -35,19 +35,63 @@ CLOCK = """(() => {
  };
 })()"""
 STATE = """() => {
- const {team:t,player:p,treasure:a}=window.valFiora;
+ const {team:t,player:p,treasure:a,party,camera}=window.valFiora;
+ const partner=party?.partner;
+ const peer={};
+ if(partner){
+   const v=partner.position.clone(); v.y+=1.02; v.project(camera);
+   let active=0;
+   partner.traverseVisible(o=>{if(o.isMesh)active++});
+   Object.assign(peer,{x_peer:partner.position.x,z_peer:partner.position.z,
+      rx:t.remote?.x,rz:t.remote?.z,active,visible:partner.visible,
+      in_frame:Math.max(Math.abs(v.x),Math.abs(v.y),Math.abs(v.z))<=1});
+ }
  return {role:t.role+1,count:t.count,mask:t.mask,paired:Boolean(t.peer),
          visible_count:parseInt(document.querySelector('#score').textContent,10),
-         seal:a.seal.visible,x:p.x,z:p.z};
+         seal:a.seal.visible,x:p.x,z:p.z,...peer};
 }"""
 TYPES = {"index.html": "text/html; charset=utf-8", "village.js": "text/javascript", "hunt.css": "text/css"}
 
 
-def inputs(folder, archive=None):
+def schedule(tracks, expected):
+    """Use each page's own frame boundaries to preserve the order of the two players."""
+    labels = [r["stage"] for r in expected]
+    check(
+        len(labels) == len(set(labels)) and labels[0] == "start" and labels[-1] == "collect-2",
+        "Wrong stages",
+    )
+    check(len(tracks) == 2, "Two players required")
+    plan = {key: [] for key in labels}
+    for player, entries in enumerate(tracks):
+        seen, pending = [], []
+        for e in entries:
+            if "stick" in e or "touch" in e:
+                check("stick" in e or e.get("control") == "#collect", "Unexpected touch")
+                pending.append((player, e))
+            if "tag" in e:
+                tag = e["tag"]
+                check(tag in plan, "Unknown stop")
+                seen.append(tag)
+                plan[tag].extend(pending)
+                pending = []
+        check(not pending and labels == seen, "Mismatched checkpoints")
+    for tag, events in plan.items():
+        check(len({i for i, _ in events}) <= 1, "Simultaneous guest motion is not supported")
+        if tag.startswith("collect-"):
+            check(
+                len(events) == 1 and events[0][0] + 1 == int(tag[-1]) and "touch" in events[0][1],
+                "Wrong collector",
+            )
+        else:
+            check(all("stick" in e for _, e in events), "Unexpected pickup")
+    return plan
+
+
+def inputs(folder, archive=None, turn=7):
     files = AUDIT["manifest"](folder, False)
     doc = read(folder / "result.json")
     check(doc["protocol"] == AUDIT["VOXEL"] and doc["kind"] == "three", "Wrong environment")
-    check(doc["slot"] == "e03" and doc["turn"] == 7, "Wrong application")
+    check(doc["slot"] == "e03" and doc["turn"] == turn and 7 <= turn <= 10, "Wrong application")
     check(digest(REG / "protocol.json") == AUDIT["VOXEL"], "Protocol digest")
     check(digest(REG / "relay.py") == read(REG / "protocol.json")["checksums"]["relay.py"], "Relay digest")
     archive = archive or folder / "source.zip"
@@ -66,6 +110,7 @@ def inputs(folder, archive=None):
             assets[key] = chunk
     tracks = [read(folder / f"hunt/player-{i}/events.json") for i in [1, 2]]
     expected = read(folder / "hunt/pair.json")["readings"]
+    schedule(tracks, expected)
     return assets, tracks, expected
 
 
@@ -154,9 +199,17 @@ def replay(pages, tracks, expected):
             flush=True,
         )
         for key, observed in zip(("one", "two"), actual, strict=True):
-            for field, value in observed.items():
-                target = reference[key][field]
-                same = abs(target - value) < 0.10 if field in ("x", "z") else value == target
+            target_fields = ["role", "count", "mask", "paired", "visible_count", "seal", "x", "z"]
+            if label.startswith("peer-") and key == ("two" if int(label[-1]) <= 2 else "one"):
+                target_fields.extend(["x_peer", "z_peer", "rx", "rz", "active", "visible", "in_frame"])
+            for field in target_fields:
+                check(field in observed, f"{label} {key} missing {field}")
+                target, value = reference[key][field], observed[field]
+                same = (
+                    abs(target - value) < 0.10
+                    if field in ("x", "z", "x_peer", "z_peer", "rx", "rz")
+                    else value == target
+                )
                 check(same, f"{label} {key} {field} expected {target}, observed {value}")
 
     def drag(p, entry):
@@ -184,30 +237,38 @@ def replay(pages, tracks, expected):
     tick(16.666667)
     tick(16.666667)
     settle(500)
-    settle(860)
-    sample("start")
-    for number, (p, events) in enumerate(zip(pages, tracks, strict=True), start=1):
-        for entry in events:
+    for tag, events in schedule(tracks, expected).items():
+        for player, entry in events:
             if "stick" in entry:
-                drag(p, entry)
-        settle(860)
-        sample(f"reach-{number}")
-        taps = [e["touch"] for e in events if e.get("control") == "#collect"]
-        check(len(taps) == 1, "Expected one recorded collection tap")
-        p.touchscreen.tap(*taps[0])
-        settle(1490)
-        sample(f"collect-{number}")
+                drag(pages[player], entry)
+            else:
+                pages[player].touchscreen.tap(*entry["touch"])
+        delay = (
+            1290
+            if tag.startswith("peer-")
+            else 1490
+            if tag.startswith("collect-")
+            else 2200
+            if tag == "linked"
+            else 860
+        )
+        settle(delay)
+        sample(tag)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--archive", type=Path, help="Local copy of the E03 request 7 Three.js source ZIP")
+    available = [n for n in range(7, 11) if (HERE / f"results/e03/{n:02d}/three/hunt/pair.json").is_file()]
+    parser.add_argument(
+        "--turn", type=int, default=7, choices=available, help="Saved request to replay (default 7)"
+    )
+    parser.add_argument("--archive", type=Path, help="Local copy of the matching E03 Three.js source ZIP")
     parser.add_argument("--interactive", action="store_true")
     parser.add_argument("--software", action="store_true", help="Use Chromium's software WebGL backend")
     parser.add_argument("--check-only", action="store_true", help="Verify files without running game code")
     args = parser.parse_args()
-    folder = HERE / "results/e03/07/three"
-    assets, tracks, expected = inputs(folder, args.archive)
+    folder = HERE / f"results/e03/{args.turn:02d}/three"
+    assets, tracks, expected = inputs(folder, args.archive, args.turn)
     if args.check_only:
         print("Checked the relay, source archive, three static files and paired observations.")
         return
@@ -229,7 +290,7 @@ def main():
                     raise
         else:
             replay(pages, tracks, expected)
-            print("Both new players agreed with all five observed states.", room.stats())
+            print(f"Both new players agreed with all {len(expected)} observed states.", room.stats())
 
 
 if __name__ == "__main__":

@@ -1,0 +1,15 @@
+{
+  "scope": "Creator action record. The timeout does not determine the result of the separate paired test.",
+  "events": [
+    {
+      "action": 39,
+      "tool": "run_lua",
+      "start_s": 292.619,
+      "end_s": 305.251,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "A guest query to read the pose of the other participant timed out during development."
+    }
+  ]
+}

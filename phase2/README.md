@@ -63,6 +63,8 @@ The [ceiling and side probes](results/e03/03/vm/routes/roof.csv) should hit the 
 
 [Request eight](https://bench.virtualmatter.ai/phase2/results/e03/#stage-8) adds a district. Run `python3 -I phase2/landmarks.py e03 --turn 8` to remeasure the walks. In Bellwater a separate actor using the submitted movement routine followed an 81.67 m route into the Sail Loft, Smokehouse and Gannet Light. In Val Fiora the keyboard-controlled camera travelled 69.85 m into the foundry, pottery and lantern shop. These are lengths of the routes we tried. The length of a walk is not a quality score.
 
+[Request nine](https://bench.virtualmatter.ai/phase2/results/e03/#stage-9) asks whether independent players can see each other move. Select **Sun**, **Moon** and **Ahead**. In each town one player walked to two stops while the other watched. Then the players swapped roles. Run `python3 -I phase2/landmarks.py e03 --turn 9` to check each visitor’s position against the coordinates received and displayed on the other screen. Both towns agreed within 1 mm at the four stops. This comparison excludes the overlap at spawn. It measures agreement after movement, so it cannot tell you the network delay. Look at the images for occlusion by other characters.
+
 ### Replay both sides of the hunt
 
 Run `python3 -I phase2/landmarks.py e03 --turn 7` to inspect the paired readings for each world offline. Download the [Val Fiora snapshot](https://bench.virtualmatter.ai/phase2/results/e03/07/three/source.zip) and replay the recorded touches from the repository root with the [development environment](../AGENTS.md#first-ten-minutes) active.
@@ -74,6 +76,14 @@ python -I phase2/play_hunt.py --archive hunt.zip
 ```
 
 The first command after the download verifies the checksums without running the world. The second runs the archived game in two disposable Chromium contexts with the original local relay. It uses a controlled frame clock and real messages. It compares five pairs of observations, including the score, roles, prizes and positions. The published static player has no relay. Its **Pass device** option lets one person try both parts of the hunt.
+
+To replay the view of a moving partner, use the matching code and event record. This version checks nine stops, including the other player’s position, active geometry and visibility at each of the four additional stops. The replay tolerates 10 cm of positioning variation between runs. The measured errors in `landmarks.py` compare clients within the original run.
+
+```sh
+curl -fL https://bench.virtualmatter.ai/phase2/results/e03/09/three/source.zip -o visitors.zip
+python -I phase2/play_hunt.py --turn 9 --archive visitors.zip --check-only
+python -I phase2/play_hunt.py --turn 9 --archive visitors.zip
+```
 
 If WebGL is unavailable, try `--software`. To control the players yourself, install the full browser with `python -m playwright install chromium` and use `--interactive` in a graphical session. Repeating the hosted run requires a separate authorized editor, the matching runtime and two guests. The public Virtual Matter link can advance beyond this checkpoint.
 

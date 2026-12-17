@@ -352,6 +352,55 @@ def new_district(folder, doc, manifest, arm):
     print("    Check doorway and room images. A nearby camera alone cannot establish entry.")
 
 
+def moving_peers(readings, arm):
+    """Compare reported and rendered positions after two stops per walker.
+
+    Ignore initial overlap. The games offset or hide the partner at spawn.
+    Use the other client's view each time. Do not equate an enabled scene
+    object with an unobscured view or infer latency from a settled sample.
+    """
+    peers = [r for r in readings if r["stage"].startswith("peer-")]
+    check([r["stage"] for r in peers] == [f"peer-{i}" for i in range(1, 5)], "Incomplete walk")
+    report = []
+    for index, (walker, witness) in enumerate([("one", "two"), ("two", "one")]):
+        positions, remote, drawn, live, visible = [], [], [], [], []
+        for record in peers[2 * index : 2 * index + 2]:
+            a, b = record[walker], record[witness]
+            original = (a["x"], a["z"])
+            state = (b["rx"], b["rz"])
+            pose = (b["x_peer"], b["z_peer"])
+            check(
+                all(isinstance(x, (int, float)) and math.isfinite(x) for x in (*original, *state, *pose)),
+                "Invalid position",
+            )
+            same_session = (
+                all(p["paired"] for p in (a, b))
+                and a["round"] == b["round"]
+                and sorted([a["role"], b["role"]]) == [1, 2]
+            )
+            if arm == "vm":
+                present = b["meshes"] == 0 and b["active"] == b["native"] == b["parts"] > 0
+            else:
+                same_session = same_session and record["relay"]["clients"] == 2
+                present = b["in_frame"] and b["active"] == b["meshes"] > 0
+            positions.append(original)
+            remote.append(math.dist(original, state))
+            drawn.append(math.dist(original, pose))
+            live.append(bool(same_session and b["shared"]))
+            visible.append(bool(present and b["visible"]))
+        report.append(
+            {
+                "player": index + 1,
+                "distance_m": math.dist(*positions),
+                "received_error_m": max(remote),
+                "rendered_error_m": max(drawn),
+                "paired_samples": sum(live),
+                "active_samples": sum(visible),
+            }
+        )
+    return report
+
+
 def hunt_pair(folder, doc, manifest, arm):
     """Report each guest separately. Agreement is meaningful only on a common round."""
     evidence = doc["review"]["evidence_digest"]
@@ -361,6 +410,14 @@ def hunt_pair(folder, doc, manifest, arm):
         check(manifest.get(path) == evidence[path], "Missing pair record")
         trace = read(folder / path)
         print(f"  Two-player observations    {path}")
+        if any(r["stage"].startswith("peer-") for r in trace["readings"]):
+            for item in moving_peers(trace["readings"], arm):
+                print(
+                    f"    Player {item['player']} walked {item['distance_m']:.2f} m between stops."
+                    f" Linked {item['paired_samples']}/2, partner model active {item['active_samples']}/2."
+                    f" Maximum error in received and rendered positions"
+                    f" {item['received_error_m']:.6f} m / {item['rendered_error_m']:.6f} m."
+                )
         for row in trace["readings"]:
             a, b = row["one"], row["two"]
             fields = ("count", "mask", "round")

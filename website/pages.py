@@ -265,6 +265,23 @@ def phone_asset(row, orientation):
 # Additional media is evidence selected to show the requested interaction.
 # Enable a button only when both sides have a checked, published image.
 FEATURES = {
+    ("e03", 9): {
+        "sun": (
+            "hunt/peer-2-2.jpg",
+            "hunt/player-2/peer-2.jpg",
+            "The second player watches the orange Sun visitor cross the bridge. In Val Fiora the resident in yellow is walking in the opposite direction.",
+        ),
+        "moon": (
+            "hunt/peer-3-1.jpg",
+            "hunt/player-1/peer-3.jpg",
+            "Now the second player moves. Look for the blue Moon visitor on the right of each portrait screen.",
+        ),
+        "ahead": (
+            "hunt/peer-4-1.jpg",
+            "hunt/player-1/peer-4.jpg",
+            "The Moon visitor has walked further down the bridge. Both observers stayed still. The paired records include the position reported by the walking player and the position the other player saw.",
+        ),
+    },
     ("e03", 8): {
         "district": (
             "quay/approach.jpg",

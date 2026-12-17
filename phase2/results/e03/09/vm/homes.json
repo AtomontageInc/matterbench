@@ -1,0 +1,48 @@
+{
+  "file": "Bellwater.lua",
+  "sha256": "49d1c327bb31378fe0788b6e7cf0a8d09462be78e1eea23c02d4def6bd0ccca0",
+  "placements": [
+    {
+      "name": "Rose Bakery",
+      "x": -10.0,
+      "z": 4.8,
+      "a": 56.0,
+      "w": 3.7,
+      "d": 3.1
+    },
+    {
+      "name": "Kingfisher",
+      "x": 10.0,
+      "z": 5.1,
+      "a": -59.0,
+      "w": 3.45,
+      "d": 3.0
+    },
+    {
+      "name": "Apple House",
+      "x": -11.0,
+      "z": -8.0,
+      "a": 79.0,
+      "w": 4.0,
+      "d": 3.2
+    },
+    {
+      "name": "Sun Loom",
+      "x": 11.0,
+      "z": -7.65,
+      "a": -75.0,
+      "w": 3.85,
+      "d": 3.0
+    },
+    {
+      "name": "Crown Mill",
+      "x": 0.0,
+      "z": -17.8,
+      "a": 0.0,
+      "w": 4.0,
+      "d": 3.2
+    }
+  ],
+  "match_first": 5,
+  "method": "House plan in submitted Lua source. Angles in degrees and half-extents in metres. Compare with independent geometry and visual checks."
+}
