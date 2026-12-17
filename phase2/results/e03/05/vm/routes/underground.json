@@ -1,0 +1,115 @@
+{
+  "method": "Guest-side call to the original movement code with a separate actor, released desktop keys and a synthetic stick direction. Server voxel tests within 30 cm of expected support height. The real player state is unchanged.",
+  "points": [
+    {
+      "leg": "bridge",
+      "x": 0.0,
+      "z": 7.8,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "road",
+      "x": -4.0,
+      "z": 7.5,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "avenue",
+      "x": -3.45,
+      "z": -2.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "street",
+      "x": -4.15,
+      "z": -6.25,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "apple",
+      "x": -7.86,
+      "z": -7.39,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "inside",
+      "x": -9.45,
+      "z": -8.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "apple-steps",
+      "x": -16.0,
+      "z": -8.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "apple-tunnel",
+      "x": -16.0,
+      "z": -23.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "mill-junction",
+      "x": -0.0,
+      "z": -23.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "mill-steps",
+      "x": 0.0,
+      "z": -16.2,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "return",
+      "x": 0.0,
+      "z": -23.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "loom-tunnel",
+      "x": 16.0,
+      "z": -23.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "loom-cellar",
+      "x": 16.0,
+      "z": -7.65,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "loom-steps",
+      "x": 9.4,
+      "z": -7.65,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "down",
+      "x": 16.0,
+      "z": -7.65,
+      "target_miss_m": 0.0
+    }
+  ],
+  "samples": 480,
+  "supported": 476,
+  "by_segment": {
+    "spawn": 1,
+    "bridge": 31,
+    "road": 15,
+    "avenue": 35,
+    "street": 16,
+    "apple": 15,
+    "inside": 7,
+    "apple-steps": 25,
+    "apple-tunnel": 56,
+    "mill-junction": 59,
+    "mill-steps": 25,
+    "return": 25,
+    "loom-tunnel": 59,
+    "loom-cellar": 57,
+    "loom-steps": 25,
+    "down": 25
+  }
+}

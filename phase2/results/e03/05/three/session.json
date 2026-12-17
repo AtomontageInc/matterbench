@@ -1,0 +1,90 @@
+{
+  "kind": "three",
+  "task": "evolving",
+  "turn": 5,
+  "start": 1797485399.019878,
+  "ended": 1797485999.898284,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "a423669e337251a100dbf35a23c6d7cbfa6a403e53ae6a931ef1524823fd3e4e",
+  "prompt_sha256": "a97476ae4cfe69f88db901243f46ba6eda62894dff898ceacdbdc07a85db9c87",
+  "duration": 600.878,
+  "timeout": true,
+  "exit": 1,
+  "usage": null,
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 1152,
+  "changed_code_bytes": 46613,
+  "docs_and_metadata_lines": 113,
+  "allocated_seconds": 600.0,
+  "actions": 32,
+  "tools": {
+    "shell": 12,
+    "time_left": 7,
+    "preview": 13
+  },
+  "category": {
+    "inspect": 16,
+    "budget": 7,
+    "build": 4,
+    "implement": 5
+  },
+  "tool_seconds": {
+    "inspect": 235.41,
+    "budget": 113.645,
+    "build": 1.898,
+    "implement": 31.716
+  },
+  "tool_failures": 0,
+  "screenshots": 12,
+  "first_screenshot_s": 234.059,
+  "changed_source_files": {
+    "GUIDE.md": {
+      "bytes": 13934,
+      "lines": 113,
+      "sha256": "c57a84bcfdb0a3e0dc69ac79bb93c52fa45a5db66ccc76bc75d214b30e5cd638"
+    },
+    "test/residents.js": {
+      "bytes": 1369,
+      "lines": 44,
+      "sha256": "3e8f1d1cbffa5ad6fff0cf8902efbcfacffda25ef49b9cdce085f6b73368117a"
+    },
+    "test/routes.js": {
+      "bytes": 8898,
+      "lines": 206,
+      "sha256": "d87888a008fef23de93fc5f2e6b814d29126b1e97684c5173c6840bcd4f657e1"
+    },
+    "src/rounds.js": {
+      "bytes": 4539,
+      "lines": 107,
+      "sha256": "6f6bb9ff05995af7bb18fd638f90f3c7b689d1a25c9270df4d5a4b48bbf858f7"
+    },
+    "src/world.js": {
+      "bytes": 6016,
+      "lines": 169,
+      "sha256": "a1493262105f53eb01f6b614b42b664316ce27cb4ef4c379628d8d6853bdbf4c"
+    },
+    "src/main.js": {
+      "bytes": 10460,
+      "lines": 228,
+      "sha256": "eded4466ff58bfd6b19ac803b0dc16d94440339e053679abb86cd4d3b44c3db0"
+    },
+    "src/village.js": {
+      "bytes": 4091,
+      "lines": 114,
+      "sha256": "9eba2a50515390d0a78488a6c678b2fead68772a58b839e6388aebc1d2e0ad78"
+    },
+    "src/people.js": {
+      "bytes": 11240,
+      "lines": 284,
+      "sha256": "79ed705231a32f07e34d259779c3606dd8cd93e932ec18799b8925f674ff1a60"
+    }
+  },
+  "changed_source_lines": 1265,
+  "changed_source_bytes": 60547,
+  "audit_events": [
+    11,
+    20
+  ]
+}

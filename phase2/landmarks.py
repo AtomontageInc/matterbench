@@ -183,6 +183,100 @@ def bellwater_rail(folder, doc, manifest, arm):
         )
 
 
+def moving_clearance(folder, doc, manifest):
+    """Match the two visibility tests to the sampled camera path."""
+    evidence = doc["review"]["evidence_digest"]
+    for name in sorted(evidence):
+        if not name.endswith("/timed.csv"):
+            continue
+        base = name.removesuffix("/timed.csv")
+        keys = [base + "/" + part for part in ("route.csv", "timed.csv", "last.csv")]
+        if not all((folder / key).is_file() for key in keys):
+            print(f"  Incomplete timed route    {base}")
+            continue
+        for key in keys:
+            check(key in manifest and evidence[key] == manifest[key], "Missing clearance observation")
+        route, timed, after = [rows(folder / key) for key in keys]
+        expected = {}
+        for i, (a, b) in enumerate(zip(route, route[1:]), 1):
+            start, end = point(a), point(b)
+            if math.dist(start, end) > 0.028:
+                expected[f"path-{i}"] = start, end
+        for label, series in (("during the walk", timed), ("after the walk", after)):
+            check([p["group"] for p in series] == list(expected), "Segment mismatch")
+            hits = 0
+            for row in series:
+                origin, end = expected[row["group"]]
+                direction = point(row, "d")
+                target = tuple(a + b for a, b in zip(origin, direction, strict=True))
+                check(math.dist(point(row), origin) < 1e-5, "Ray origin differs from route")
+                check(math.dist(target, end) < 1e-5, "Ray end differs from route")
+                if int(row["intersections"]) > 0:
+                    hits += 1
+                    length = math.dist(origin, end)
+                    check(0 <= float(row["first_distance"]) <= length + 1e-5, "Hit beyond segment")
+                else:
+                    check(row["first_distance"] == "", "Unexpected distance")
+            print(f"  {len(series) - hits}/{len(series)} clear eye segments {label}")
+
+
+def moving_residents(folder, doc, manifest, arm):
+    """Match character parts to server volumes and measure motion in client space."""
+    evidence = doc["review"]["evidence_digest"]
+    parts = {}
+    if arm == "vm":
+        for key in evidence:
+            if key.endswith("native/parts.csv") and (folder / key).exists():
+                check(manifest.get(key) == evidence[key], "Missing part inventory")
+                parts = {r["part"]: r for r in rows(folder / key)}
+    for name in sorted(evidence):
+        if not name.endswith("/people.csv"):
+            continue
+        file = folder / name
+        check(manifest.get(name) == evidence[name], "Missing motion evidence")
+        if not file.exists():
+            print(f"  Character table absent from this copy    {name}")
+            continue
+        positions = defaultdict(list)
+        unmatched = defaultdict(set)
+        all_parts = defaultdict(set)
+        for row in rows(file):
+            who = row["name"]
+            x, _, z = point(row)
+            if arm == "vm":
+                piece = who + " " + row["part"]
+                all_parts[who].add(piece)
+                obj = parts.get(piece, {})
+                if not (
+                    all(obj.get(k) == "1" for k in ("nonempty", "editable", "volume"))
+                    and obj.get("meshes") == "0"
+                    and row["voxel"] == "1"
+                    and row["meshes"] == "0"
+                ):
+                    unmatched[who].add(piece)
+                if row["part"] != "Coat" or row["active"] != "1":
+                    continue
+            elif not (int(row["visible_rays"]) > 0 and int(row["triangles"]) > 0):
+                continue
+            positions[who].append((float(row["clock"]), x, z))
+        print(f"  {name}    Horizontal spans, measured between pairs of observed positions")
+        for who, samples in sorted(positions.items()):
+            check(all(math.isfinite(s[0]) for s in samples), "Invalid character time")
+            span = max(
+                (math.hypot(b[1] - a[1], b[2] - a[2]) for a in samples for b in samples if b[0] > a[0]),
+                default=0.0,
+            )
+            detail = "visible ray samples"
+            if arm == "vm":
+                detail = (
+                    f"active torso samples    {len(all_parts[who] - unmatched[who])}/{len(all_parts[who])} "
+                    "parts matched editable volumes on every observation"
+                )
+            print(f"  {who:12} {span:7.3f} m    {len(samples)} {detail}")
+        if arm == "vm":
+            print("  An active part may be hidden. Compare the guest images to confirm visibility.")
+
+
 def inspect(folder: Path, slot: str, turn: int, arm: str):
     manifest = audit["manifest"](folder, False)
     doc = read(folder / "result.json")
@@ -233,6 +327,10 @@ def inspect(folder: Path, slot: str, turn: int, arm: str):
         bellwater_walks(folder, doc, manifest, tables)
     if slot == "e03" and turn >= 4:
         bellwater_rail(folder, doc, manifest, arm)
+    if slot == "e03" and turn >= 5:
+        moving_residents(folder, doc, manifest, arm)
+        if arm == "three":
+            moving_clearance(folder, doc, manifest)
     print("  " + outcome["observation"])
 
 

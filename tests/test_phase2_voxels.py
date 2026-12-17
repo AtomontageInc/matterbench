@@ -70,3 +70,45 @@ def test_sequence_unit_and_partial_unknowns(tmp_path):
     actions = stats["activity"](tmp_path, 10)
     assert actions["tool_wall_s"] == 8
     assert actions["changes_after_inspection"] == actions["failure_actions"] == 1
+
+
+def test_resident_timing_and_medium_are_separate(tmp_path, capsys):
+    parts = tmp_path / "native/parts.csv"
+    parts.parent.mkdir()
+    parts.write_text("part,volume,nonempty,editable,meshes\nUma Coat,1,1,1,0\nUma Head,1,1,1,0\n")
+    people = tmp_path / "residents/people.csv"
+    people.parent.mkdir()
+    # A missing sample would still move the character. Count only active poses.
+    # A later mesh contradicts an earlier native volume for the same part.
+    people.write_text(
+        "name,clock,x,y,z,part,voxel,meshes,active\n"
+        "Uma,1,0,1,0,Coat,1,0,1\nUma,1,0,2,0,Head,1,0,1\n"
+        "Uma,2,3,1,4,Coat,1,0,1\nUma,2,3,2,4,Head,0,1,1\n"
+        "Uma,3,99,1,0,Coat,1,0,0\n"
+    )
+    manifest = {"native/parts.csv": "p", "residents/people.csv": "r"}
+    doc = {"review": {"evidence_digest": manifest}}
+    api["moving_residents"](tmp_path, doc, manifest, "vm")
+    output = capsys.readouterr().out
+    assert "5.000 m" in output and "1/2 parts matched" in output
+    people.write_text(
+        "name,clock,x,y,z,triangles,visible_rays\n"
+        "Uma,0,0,1,0,100,2\nUma,1,0,1,0,100,2\nUma,2,12,1,0,100,0\n"
+    )
+    api["moving_residents"](tmp_path, doc, manifest, "three")
+    output = capsys.readouterr().out
+    assert "0.000 m" in output and "2 visible ray samples" in output
+
+
+def test_native_moving_residents(capsys):
+    api["inspect"](ROOT / "e03/05/vm", "e03", 5, "vm")
+    output = capsys.readouterr().out
+    assert output.count("8/8 parts matched") == 4
+    assert "13.269 m" in output and "18.184 m" in output
+
+
+def test_walk_and_later_visibility_are_distinct(capsys):
+    api["inspect"](ROOT / "e03/05/three", "e03", 5, "three")
+    output = capsys.readouterr().out
+    assert "194/194 clear eye segments during the walk" in output
+    assert "191/194 clear eye segments after the walk" in output
