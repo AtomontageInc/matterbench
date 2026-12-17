@@ -1,0 +1,73 @@
+{
+  "method": "Guest-side call to the original movement code with a separate actor, released desktop keys and a synthetic stick direction. Server voxel tests within 30 cm of expected support height. The real player state is unchanged.",
+  "points": [
+    {
+      "leg": "start-bank",
+      "x": 0.0,
+      "z": 17.77,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "trail1",
+      "x": 4.24,
+      "z": 18.37,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "trail2",
+      "x": 7.4,
+      "z": 18.9,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "trail3",
+      "x": 9.72,
+      "z": 18.49,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "trail4",
+      "x": 12.3,
+      "z": 18.15,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "trail5",
+      "x": 15.0,
+      "z": 18.47,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "south",
+      "x": 16.65,
+      "z": 18.41,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "heron",
+      "x": 16.65,
+      "z": 9.45,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "far",
+      "x": 16.65,
+      "z": 7.9,
+      "target_miss_m": 0.0
+    }
+  ],
+  "samples": 107,
+  "supported": 107,
+  "by_segment": {
+    "spawn": 1,
+    "start-bank": 3,
+    "trail1": 16,
+    "trail2": 12,
+    "trail3": 9,
+    "trail4": 10,
+    "trail5": 10,
+    "south": 7,
+    "heron": 33,
+    "far": 6
+  }
+}

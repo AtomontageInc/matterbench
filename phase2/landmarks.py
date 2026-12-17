@@ -144,6 +144,45 @@ def bellwater_walks(folder, doc, manifest, tables):
             print(f"    Misses by section    {dict(misses)}")
 
 
+def bellwater_rail(folder, doc, manifest, arm):
+    """Report each ride attempt. Relate the rendered vehicle to its passenger."""
+    for name, digest in sorted(doc["review"]["evidence_digest"].items()):
+        if not (name.endswith("/travel.csv") or ("/rail/" in name and name.endswith(".csv"))):
+            continue
+        check(manifest.get(name) == digest, "Missing railway record")
+        file = folder / name
+        if not file.exists():
+            print(f"  Railway table absent from this copy    {name}")
+            continue
+        data = rows(file)
+        if arm == "vm":
+            ride = [r for r in data if float(r["aboard"]) and not float(r["transition"])]
+            axis, body = "x", "car_x"
+            rendered = all(float(r["voxel"]) == 1 and float(r["mesh_count"]) == 0 for r in ride)
+        else:
+            ride = [r for r in data if r["mode"] == "running"]
+            axis, body = "camera_z", "coach_z"
+            rendered = all(r["coach_visible"] == "True" and float(r["coach_triangles"]) > 0 for r in ride)
+        if len(ride) < 2:
+            print(f"  {name}    Insufficient onboard samples")
+            continue
+        passenger = [float(r[axis]) for r in ride]
+        carriage = [float(r[body]) for r in ride]
+        check(all(map(math.isfinite, passenger + carriage)), "Nonfinite position on the train")
+        offset = [a - b for a, b in zip(passenger, carriage, strict=True)]
+
+        def displacement(series):
+            return max(abs(v - series[0]) for v in series)
+
+        print(
+            f"  {name}    {len(ride)} onboard samples    "
+            f"passenger {displacement(passenger):.3f} m    "
+            f"train {displacement(carriage):.3f} m    "
+            f"change in separation {max(offset) - min(offset):.4f} m    "
+            f"medium recorded throughout {rendered}"
+        )
+
+
 def inspect(folder: Path, slot: str, turn: int, arm: str):
     manifest = audit["manifest"](folder, False)
     doc = read(folder / "result.json")
@@ -192,6 +231,8 @@ def inspect(folder: Path, slot: str, turn: int, arm: str):
     tables = additional_samples(folder, doc, manifest, arm)
     if slot == "e03" and arm == "vm":
         bellwater_walks(folder, doc, manifest, tables)
+    if slot == "e03" and turn >= 4:
+        bellwater_rail(folder, doc, manifest, arm)
     print("  " + outcome["observation"])
 
 

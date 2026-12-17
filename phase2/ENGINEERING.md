@@ -2,13 +2,25 @@
 
 The team sponsoring MatterBench also develops Virtual Matter. These are engineering hypotheses with specific tests. Priorities weigh the effect on the user, strength of the evidence and likely cost of testing a fix. We have no measured return on implementing these changes. Frozen submissions and their grades stay unchanged.
 
+## First priority for reliability · recover a save after a restart
+
+**Potential work loss. Begin with diagnostics and a recovery test.**
+
+The [fourth request](https://bench.virtualmatter.ai/phase2/results/e03/#stage-4) added a station and moving train. During a save the engine service reported a crash and automatic restart. This is one incident in one ongoing creation. The [event extract](results/e03/04/vm/recovery.json) and [action log](results/e03/04/vm/activity.csv) show what the creator could observe.
+
+- The full save at action 40 returned HTTP 504. The next hierarchy operation returned HTTP 503. At action 43 the diagnostics service dated a crash to 05:13:06 UTC on December 17, 2026 and reported that earlier errors were gone. These observations cannot establish the triggering operation.
+- After the restart the town had 74 children. The train and remote halt were missing. The creator invoked its own build again. It found 91 children, completed another save, then received a clean hierarchy report. The 143 seconds between the failed reply and the clean report include work and testing. This is about 24% of the ten-minute request budget. We cannot assign all of that time to the incident.
+- The [server samples](results/e03/04/vm/native/railway.csv) and [guest ride](results/e03/04/vm/phone3/rail/landscape.csv) show the recovered result. A repeated reminder of the same crash in the error stream should count as one incident.
+- In the short term, return a durable operation identifier with the last acknowledged save, restart timestamp and status of any prior request whose response was lost. Keep a short diagnostic history across a restart. Describe how to compare object counts and named landmark presence before deciding whether to rebuild. A screenshot alone cannot establish what survived a save.
+- Reproduce with a separate non-scored copy. Compare a save immediately after the final edit queue drains with one after a stable interval. Test persistence of hierarchy and content separately after reopening. Record operation traces and memory use. If the restart reproduces, investigate the failing save stage. Consider atomic recovery of the last complete revision if partial persistence recurs. We lack evidence to prescribe an engine redesign.
+
 ## 1. Keep app offers clear of movement controls
 
 **High impact for phone access. Start with the player interface.**
 
 A visitor can walk and turn at the same time, inspect the town and reset. The host can then cover the joystick with an offer to download the native app. The game cannot reliably choose a free corner if the host can place a panel over its canvas during play.
 
-- The issue affected the third of four saved requests in the [earlier phone study](https://bench.virtualmatter.ai/phase2/results/e02/#stage-3). It appeared again in both orientations in each of the first three states of Bellwater E03. These are repeated observations in a small set of environments, not an incidence rate for phone owners.
+- The issue affected the third of four saved requests in the [earlier phone study](https://bench.virtualmatter.ai/phase2/results/e02/#stage-3). It appeared again in both orientations in the first three states of Bellwater E03 and in the software-rendered portrait test of the fourth. These are repeated observations in a small set of environments, not an incidence rate for phone owners.
 - Compare [before](https://bench.virtualmatter.ai/phase2/results/e03/01/vm/phone/portrait-walk-turn.jpg), [after reset](https://bench.virtualmatter.ai/phase2/results/e03/01/vm/phone/portrait-reset.jpg) and [landscape](https://bench.virtualmatter.ai/phase2/results/e03/02/vm/phone/landscape-reset.jpg). The [input log](results/e03/01/vm/phone/touch.json) records movement and reset even with the user-facing obstruction.
 - Close the notice with its × for an immediate workaround. Test placing the offer outside the game or presenting it before play. Keep it dismissible. If overlays are essential, expose the unobstructed rectangle and a change event to the SDK. Instructions about thumb placement alone cannot solve the overlap.
 - Replay the same signed-out Chromium test from a clean profile on a slow renderer. Capture the host and game together after every action, then walk again without dismissing a notice. Repeat on actual Android and iOS hardware. Check both orientations, including after a viewport resize.
@@ -55,6 +67,8 @@ The scored setup permits a retry against the same editor and removed the bridge 
 
 A screenshot lookup can fail even when movement worked. In the [third request’s portrait log](results/e03/03/vm/phone/touch.json), the frame after the gesture was unavailable. The release reading showed 2.95 m of displacement and 21.1° of rotation. The following views showed the host app offer, which is an actual accessibility problem. Starting with the next request, the evaluator records a failed lookup and retries the observation once without repeating input. The creator tools and criteria stay frozen.
 
+During request four, both creator sessions reached their time limit. A separate evaluator experienced very slow software rendering while other programs were using the same machine. We retained the incomplete touch and navigation records. We closed two evaluator processes as disk space fell below 500 MB and finished the observations sequentially. The additional runs used the same Chromium version with ANGLE Metal acceleration, unchanged assets and longer waits for browser controls. The original software-rendered phone probe still counts. Compare the [initial portrait](results/e03/04/vm/phone/touch.json), [accelerated portrait](results/e03/04/vm/phone2/touch.json) and [accelerated landscape](results/e03/04/vm/phone3/touch.json). The overlap appeared in the first portrait test but did not recur in the accelerated runs. This merits a controlled replication. It does not show how often real users will see the notice.
+
 The initial lighthouse diagnostic used a local height in a world-space query. The [misplaced rays](construction/cal/landmarks.csv) and [corrected rays](construction/cal/anchored.csv) show why this is a grader issue. In E03 a central wall sample also passed through a window. Verify the submitted placement, visible surface and nearby samples before grading a miss. Use the same rule for a gap between bridge planks in either environment.
 
-The first three E03 states used the same continuous creator conversations. They contribute one developing project per environment. The platform did not receive any of the suggested product fixes during these requests. A future intervention needs a new registration.
+The first four E03 states used the same continuous creator conversations. They contribute one developing project per environment. The platform did not receive any of the suggested product fixes during these requests. A future intervention needs a new registration.

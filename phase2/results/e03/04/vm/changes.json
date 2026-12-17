@@ -1,0 +1,95 @@
+{
+  "turn": 4,
+  "summary": {
+    "inserted": 509,
+    "deleted": 7,
+    "deleted_in_existing": 7,
+    "added_in_existing": 509,
+    "edited_files": 6,
+    "edited_bytes_after": 151931,
+    "bytes_before_edited_or_removed": 117639,
+    "new_files": 3,
+    "new_bytes_after": 17056,
+    "previous_custom_lines": 1950,
+    "previous_custom_bytes": 83753,
+    "current_custom_lines": 2452,
+    "current_custom_bytes": 106479
+  },
+  "group_files": {
+    "code": 2,
+    "document": 7
+  },
+  "files": [
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 83513,
+      "after_bytes": 106217,
+      "path": "Bellwater.lua",
+      "added": 508,
+      "removed": 6,
+      "before_lines": 1947,
+      "after_lines": 2449
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 6400,
+      "after_bytes": 6476,
+      "path": "Bellwater/Base.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 695,
+      "after_bytes": 786,
+      "path": "Bellwater/Finish.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 936,
+      "path": "Bellwater/RailCheck.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 15122,
+      "path": "Bellwater/Railway.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 998,
+      "path": "Bellwater/RideTest.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 12929,
+      "after_bytes": 20435,
+      "path": "Bellwater/Walk.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 13862,
+      "after_bytes": 17755,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 240,
+      "after_bytes": 262,
+      "path": "assemble.sh",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 3,
+      "after_lines": 3
+    }
+  ]
+}

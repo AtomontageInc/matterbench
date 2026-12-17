@@ -1,0 +1,303 @@
+{
+  "arm": "vm",
+  "slot": "e03",
+  "turn": 4,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "portrait"
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "0fcc51cfd9bff46ac261fbdb7c618a1883b6a620752a70a62d572d5d6e85cf19",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 37.513
+    },
+    {
+      "step": "portrait-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 93.0,
+            "to_y": 558.0,
+            "x2": 234.0,
+            "y2": 435.53999999999996,
+            "to_x2": 302.0,
+            "to_y2": 447.53999999999996,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-walk-turn.jpg",
+      "sha256": "ef6b138b46555f69a8c5f241a6d67094a9b8d2095b1cab67cd14b40ad6fdc2ae",
+      "reading": {
+        "x": 0.658541,
+        "y": 3.24,
+        "z": 14.972588,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 72.834
+    },
+    {
+      "step": "portrait-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 80.451
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 238.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "fec0fc9b1825ba10367e5b135500b307f8f0935d0599ccc390dc176ba0e8c6fe",
+      "reading": {
+        "x": 0.0,
+        "y": 50.0,
+        "z": 27.0,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 99.62
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 127.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "1043c761decb6db005c16bcdd896c8605ba2727130ad421e857af5da16719782",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 117.383
+    },
+    {
+      "step": "portrait-dismiss",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 315,
+            "y": 561
+          }
+        ],
+        "wait_ms": 630,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-dismiss.jpg",
+      "sha256": "6ad06c0e24f7ca0eb47adf9a2f94df16e146089e740211424806d6e91e71f309",
+      "elapsed": 138.331
+    },
+    {
+      "step": "portrait-platform-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 93.0,
+            "to_y": 664.0,
+            "steps": 6,
+            "ms": 480,
+            "hold_ms": 3250
+          }
+        ],
+        "wait_ms": 760,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-platform-1.jpg",
+      "sha256": "929c21ff0b696c43301c2427ecad0aa29202699447f958b881d3d4b38bdd6b98",
+      "elapsed": 163.353
+    },
+    {
+      "step": "portrait-platform-2",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 93.0,
+            "to_y": 664.0,
+            "steps": 6,
+            "ms": 480,
+            "hold_ms": 4400
+          }
+        ],
+        "wait_ms": 760,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-platform-2.jpg",
+      "sha256": "53f3c0fe97a4adea8152934f9575e160c87bd799635805a5acd89e3540924a64",
+      "elapsed": 198.755
+    },
+    {
+      "step": "portrait-board",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 195.0,
+            "y": 511.0
+          }
+        ],
+        "wait_ms": 2140,
+        "image": true
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 213.495
+    },
+    {
+      "step": "portrait-seated-1",
+      "args": {
+        "actions": [],
+        "wait_ms": 1980,
+        "image": true
+      },
+      "capture_error": "Hosted player has no game surface",
+      "capture_retry": {
+        "actions": [],
+        "wait_ms": 1200,
+        "image": true
+      },
+      "capture_retry_error": "Hosted player has no game surface",
+      "elapsed": 237.506
+    },
+    {
+      "step": "portrait-seated-2",
+      "args": {
+        "actions": [],
+        "wait_ms": 1980,
+        "image": true
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 263.192
+    },
+    {
+      "step": "portrait-seated-3",
+      "args": {
+        "actions": [],
+        "wait_ms": 1980,
+        "image": true
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 280.693
+    }
+  ],
+  "portrait": {
+    "width": 390,
+    "height": 714,
+    "net_change_m": 2.227,
+    "turn_degrees": 21.134,
+    "post_release_m": null,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 46.76,
+    "reset_error_m": 0.0,
+    "final_overview": 0.0,
+    "inputs_enabled": 1.0
+  }
+}

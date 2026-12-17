@@ -49,6 +49,10 @@ The initial scores were 3/4 and 4/4. Both worlds passed houses, walking and nati
 
 The [ceiling and side probes](results/e03/03/vm/routes/roof.csv) should hit the gallery. The [head-height path](results/e03/03/vm/routes/clearance.csv) should be clear. In Val Fiora the underground meshes are hidden from the spawn view. See the [second clearance scan](results/e03/03/three/eyeinside/clearance.csv) made near the weaver with the underground geometry present. These scripts inspect recorded readings. For a live reproduction, use the generated source and developer tools on your own resources.
 
+[Request four](https://bench.virtualmatter.ai/phase2/results/e03/#stage-4) tests a train. Run `python3 -I phase2/landmarks.py e03 --turn 4` to compare each passenger with a moving vehicle. Bellwater uses a client-side voxel transform and a local timetable. Val Fiora moves the coach with a Three.js group. Vehicle motion is independent of the camera position in the measurements. The two track directions and lengths differ. Additional distance beyond 8 m earns no additional credit. Look at the actions, boarding frames and rendered rides before trusting a numerical result.
+
+The [hosted engine incident](results/e03/04/vm/recovery.json) and [browser creator’s route failures](results/e03/04/three/recovery.json) both happened before handoff. Both sessions hit the time limit. Counts from the last received usage events may be incomplete. The evaluator kept the initial software-rendered readings, then used the same Chromium version with ANGLE Metal for additional checks. See [engineering observations](ENGINEERING.md) for what was retried and why.
+
 ```sh
 python3 -I phase2/audit_results.py --partial
 python3 -I phase2/landmarks.py e03 --turn 1

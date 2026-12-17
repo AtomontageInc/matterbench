@@ -1,0 +1,134 @@
+{
+  "source": "Selected observations from the original E03 request 4 Virtual Matter ledger. Numbers refer to activity.csv. Replies are restricted to the listed terms. Read the downloaded Bellwater/Finish.txt alongside the two save actions.",
+  "events": [
+    {
+      "no": "40",
+      "tool": "run_lua",
+      "category": "implement",
+      "begin_s": "319.526",
+      "end_s": "323.908",
+      "elapsed_s": "4.382",
+      "status": "completed",
+      "cli_exit": "3",
+      "note": "",
+      "observed_terms": [
+        "HTTP 504"
+      ],
+      "observation": "The server command checked that construction had finished and requested a full scene save. The command timed out. Its effect was unknown."
+    },
+    {
+      "no": "41",
+      "tool": "run_lua",
+      "category": "implement",
+      "begin_s": "323.919",
+      "end_s": "329.769",
+      "elapsed_s": "5.85",
+      "status": "completed",
+      "cli_exit": "1",
+      "note": "",
+      "observed_terms": [
+        "HTTP 503",
+        "bridge unreachable"
+      ],
+      "observation": "A hierarchy save and status request could not reach the engine bridge."
+    },
+    {
+      "no": "43",
+      "tool": "errors",
+      "category": "diagnose",
+      "begin_s": "329.774",
+      "end_s": "340.6",
+      "elapsed_s": "10.826",
+      "status": "completed",
+      "cli_exit": "0",
+      "note": "",
+      "observed_terms": [
+        "2026-12-17T05:13:06Z",
+        "crashed and restarted by itself",
+        "Errors from before then are gone"
+      ],
+      "observation": "The diagnostics service reported an automatic restart and the loss of earlier errors."
+    },
+    {
+      "no": "54",
+      "tool": "run_lua",
+      "category": "inspect",
+      "begin_s": "395.411",
+      "end_s": "396.918",
+      "elapsed_s": "1.507",
+      "status": "completed",
+      "cli_exit": "0",
+      "note": "",
+      "observed_terms": [
+        "74",
+        "false",
+        "false"
+      ],
+      "observation": "The town had 74 children. The named train and terminal were both absent."
+    },
+    {
+      "no": "59",
+      "tool": "run_lua",
+      "category": "inspect",
+      "begin_s": "408.082",
+      "end_s": "409.484",
+      "elapsed_s": "1.402",
+      "status": "completed",
+      "cli_exit": "0",
+      "note": "",
+      "observed_terms": [
+        "Building"
+      ],
+      "observation": "The creator started a new build using its own code."
+    },
+    {
+      "no": "74",
+      "tool": "run_lua",
+      "category": "inspect",
+      "begin_s": "444.793",
+      "end_s": "446.221",
+      "elapsed_s": "1.428",
+      "status": "completed",
+      "cli_exit": "0",
+      "note": "",
+      "observed_terms": [
+        "91"
+      ],
+      "observation": "The town had 91 children after the new build."
+    },
+    {
+      "no": "78",
+      "tool": "run_lua",
+      "category": "implement",
+      "begin_s": "450.517",
+      "end_s": "455.205",
+      "elapsed_s": "4.688",
+      "status": "completed",
+      "cli_exit": "0",
+      "note": "",
+      "observed_terms": [
+        "Scenes/InitScene"
+      ],
+      "observation": "The full scene save call returned a scene name."
+    },
+    {
+      "no": "79",
+      "tool": "run_lua",
+      "category": "implement",
+      "begin_s": "464.959",
+      "end_s": "466.881",
+      "elapsed_s": "1.922",
+      "status": "completed",
+      "cli_exit": "0",
+      "note": "",
+      "observed_terms": [
+        "clean"
+      ],
+      "observation": "The hierarchy status after saving was clean."
+    }
+  ],
+  "reported_crash_utc": "2026-12-17T05:13:06Z",
+  "seconds_first_full_save_start_to_second_full_save_reply": 135.679,
+  "seconds_first_failure_reply_to_clean_check": 142.973,
+  "conclusion": "The platform reported an engine crash during a period of saving. The first save was followed by a timeout. The available evidence cannot determine which operation triggered the crash. These intervals include creator work and checks. They do not measure service downtime."
+}
