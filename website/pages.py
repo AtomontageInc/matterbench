@@ -895,6 +895,8 @@ def build_pair(slot, directory, start=1):
                 else "The project used its original documentation."
             )
             output += f'<p class="sub">Virtual Matter stills include a two-second wait. {note} <a href="{GH}/indexed">Creator tools and method</a></p>'
+            if task in ("lighthouse", "village"):
+                output += '<p class="sub"><a href="/phase2/benchmarks/scene/#documentation">Compare indexed and original guides on this brief</a></p>'
     if slot == "e04":
         output += '<aside class="call"><p>[[comparison.e04_pause]]</p></aside>'
     if task == "evolving" and size == 10 and slot in ORDER:

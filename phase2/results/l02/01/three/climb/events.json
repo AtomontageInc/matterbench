@@ -1,0 +1,521 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 3.28
+  },
+  {
+    "tag": "pier",
+    "frame": 3,
+    "simulation_ms": 148.6667,
+    "wall_s": 4.303,
+    "file": "pier.jpg",
+    "sha256": "5f971fb78ebd30aba38814f35afb3952c9e5c1b078f3f96547f896dea5da609b"
+  },
+  {
+    "tag": "sweep",
+    "frame": 14,
+    "simulation_ms": 1717.6667,
+    "wall_s": 4.394,
+    "file": "sweep.jpg",
+    "sha256": "77a4c02e3dc284111a0b0b442e40e6e37ed63fef279398d69ef721e3e09b05e0"
+  },
+  {
+    "target": [
+      0,
+      19.5
+    ],
+    "from_frame": 14,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      17.92
+    ],
+    "from_frame": 37,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "landfall",
+    "frame": 41,
+    "simulation_ms": 6201.2587,
+    "wall_s": 4.53,
+    "file": "landfall.jpg",
+    "sha256": "54f89fb0b8e69574fffdb3cb764e6de93675ab308c5d0e0ebe8cc1dbd744084a"
+  },
+  {
+    "target": [
+      0.79628255483648,
+      16
+    ],
+    "from_frame": 41,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      0.7437824144693277,
+      14
+    ],
+    "from_frame": 45,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.02876485130798656,
+      12
+    ],
+    "from_frame": 48,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.3486120312456098,
+      10
+    ],
+    "from_frame": 52,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.8434793033108723,
+      8
+    ],
+    "from_frame": 56,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.0778737766546875,
+      6
+    ],
+    "from_frame": 61,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.717529655650456,
+      4
+    ],
+    "from_frame": 66,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.6488170687748,
+      2
+    ],
+    "from_frame": 71,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -4,
+      1.15
+    ],
+    "from_frame": 75,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "door",
+    "frame": 79,
+    "simulation_ms": 11757.4104,
+    "wall_s": 4.742,
+    "file": "door.jpg",
+    "sha256": "113cf2758f1650b2de9c67c164b8227c44ebc9822886acfb3d7651ab5d697560"
+  },
+  {
+    "target": [
+      -4,
+      -0.14
+    ],
+    "from_frame": 79,
+    "speed": 3.65,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "threshold",
+    "frame": 82,
+    "simulation_ms": 12250.7778,
+    "wall_s": 4.789,
+    "file": "threshold.jpg",
+    "sha256": "bf4e559af4b1c864e3cbecd77cad537ca25b0b72854b7de6aaa45ef8b2724fa1"
+  },
+  {
+    "tag": "flight-0",
+    "frame": 92,
+    "simulation_ms": 13219.7778,
+    "wall_s": 4.852,
+    "file": "flight-0.jpg",
+    "sha256": "4671e6c39542b8286d6f5586bc1a2bcc645d18e502b183c131aaaae8a9e4eebb"
+  },
+  {
+    "tag": "flight-1",
+    "frame": 104,
+    "simulation_ms": 14437.7778,
+    "wall_s": 4.917,
+    "file": "flight-1.jpg",
+    "sha256": "a1bfa69f00c13399cd2cadc9b19613fb8f0d52d4589642df3d1097e702818f50"
+  },
+  {
+    "tag": "flight-2",
+    "frame": 133,
+    "simulation_ms": 17755.7778,
+    "wall_s": 5.013,
+    "file": "flight-2.jpg",
+    "sha256": "5bb2a84363c6a4dd8fbda07bf78331723bf8d32bbde06d32162ea4302b88ecba"
+  },
+  {
+    "tag": "flight-3",
+    "frame": 161,
+    "simulation_ms": 20923.7778,
+    "wall_s": 5.112,
+    "file": "flight-3.jpg",
+    "sha256": "dba387715e80b3b6dbfcc84726791fe19e9c4b5206c5e27069b8cfd8506bcc2b"
+  },
+  {
+    "tag": "flight-4",
+    "frame": 189,
+    "simulation_ms": 24041.7778,
+    "wall_s": 5.215,
+    "file": "flight-4.jpg",
+    "sha256": "e747672663edfe228ea82621b2bbab288403a0791add61d70fd48044c589817c"
+  },
+  {
+    "tag": "flight-6",
+    "frame": 202,
+    "simulation_ms": 25297.7778,
+    "wall_s": 5.298,
+    "file": "flight-6.jpg",
+    "sha256": "b8b8330ae3cd1fcf3f99fed95e4770d5628b712483d056307b51bc4e16d4aabe"
+  },
+  {
+    "tag": "lantern",
+    "frame": 204,
+    "simulation_ms": 25427.7778,
+    "wall_s": 5.339,
+    "file": "lantern.jpg",
+    "sha256": "ba5df5d68049dbeb3a0a4484f7f85f9c622be327b53d17b1c65837856e805cdb"
+  },
+  {
+    "target": [
+      -5.41,
+      -3.04
+    ],
+    "from_frame": 204,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.99,
+      -2.59
+    ],
+    "from_frame": 205,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -4,
+      -2.31
+    ],
+    "from_frame": 207,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -4,
+      -0.41
+    ],
+    "from_frame": 209,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "tag": "balcony",
+    "frame": 214,
+    "simulation_ms": 26666.7163,
+    "wall_s": 5.447,
+    "file": "balcony.jpg",
+    "sha256": "32c26dbb5fec94bf505db47ddbb22cec2f1785c358baa5467f5668065564b67b"
+  },
+  {
+    "target": [
+      -3.4399646151559735,
+      -0.46407574066940693
+    ],
+    "from_frame": 214,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.8937191601376884,
+      -0.5952176716633502
+    ],
+    "from_frame": 216,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.3747140109324225,
+      -0.8101966434056429
+    ],
+    "from_frame": 218,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.895728796792946,
+      -1.103719160137688
+    ],
+    "from_frame": 219,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.46855772335216,
+      -1.4685577233521596
+    ],
+    "from_frame": 220,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.103719160137688,
+      -1.895728796792946
+    ],
+    "from_frame": 222,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.8101966434056429,
+      -2.374714010932422
+    ],
+    "from_frame": 224,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.5952176716633502,
+      -2.893719160137688
+    ],
+    "from_frame": 226,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.46407574066940693,
+      -3.439964615155973
+    ],
+    "from_frame": 228,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.41999999999999993,
+      -4.0
+    ],
+    "from_frame": 229,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "tag": "ring-10",
+    "frame": 232,
+    "simulation_ms": 28435.1249,
+    "wall_s": 5.643,
+    "file": "ring-10.jpg",
+    "sha256": "5b002d0ca1a6e96a4ac283f86954a95707418986a63e8bf497802b60afb8a356"
+  },
+  {
+    "target": [
+      -0.46407574066940693,
+      -4.560035384844025
+    ],
+    "from_frame": 232,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.5952176716633497,
+      -5.106280839862311
+    ],
+    "from_frame": 234,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.8101966434056429,
+      -5.625285989067578
+    ],
+    "from_frame": 236,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.103719160137688,
+      -6.104271203207054
+    ],
+    "from_frame": 237,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.4685577233521596,
+      -6.53144227664784
+    ],
+    "from_frame": 238,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.895728796792946,
+      -6.896280839862312
+    ],
+    "from_frame": 240,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.374714010932422,
+      -7.189803356594357
+    ],
+    "from_frame": 242,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.893719160137688,
+      -7.404782328336649
+    ],
+    "from_frame": 244,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.439964615155973,
+      -7.535924259330593
+    ],
+    "from_frame": 246,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.9999999999999996,
+      -7.58
+    ],
+    "from_frame": 247,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "tag": "ring-20",
+    "frame": 250,
+    "simulation_ms": 30203.2454,
+    "wall_s": 5.79,
+    "file": "ring-20.jpg",
+    "sha256": "27baa2067dc3c6c62784e90129dbf9a66712a7fff44013b46f7ff19439bfe624"
+  },
+  {
+    "target": [
+      -4.560035384844026,
+      -7.535924259330593
+    ],
+    "from_frame": 250,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "target": [
+      -5.106280839862309,
+      -7.40478232833665
+    ],
+    "from_frame": 252,
+    "speed": 3.65,
+    "max_step_ms": 175,
+    "keys": []
+  },
+  {
+    "tag": "missed-264",
+    "frame": 264,
+    "simulation_ms": 32307.4923,
+    "wall_s": 5.873,
+    "file": "missed-264.jpg",
+    "sha256": "bf4ae31529e6445dc0dd313739c73a90c060da523ded16d92384ad765780f975"
+  }
+]

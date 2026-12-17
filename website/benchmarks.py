@@ -265,6 +265,50 @@ def elo(key, info, trials):
       <p class="sub">Start 1,500 · K = 24 · <a href="{GITHUB}METHODOLOGY.md">Rating method</a> · <a href="{GITHUB}phase2/family-votes.json">Reviewed votes</a>. Trial filters leave these pools intact.</p>{review}</section>'''
 
 
+def documentation(info, words):
+    groups = []
+    by_id = {row["trial_id"]: row for row in info["trials"]}
+
+    def cell(title, trial_id):
+        row = by_id.get(trial_id)
+        code = trial_id.split("-")[0].upper()
+        name = f"<h4>{esc(title)} · {esc(code)}</h4>"
+        if not row:
+            return f'<div>{name}<p class="sub">No published result</p></div>'
+        read = ""
+        if row["skill_available"]:
+            read = f" · {row['skill_reads']} successful lookups"
+            if row["lookup_errors"]:
+                read += f" · {row['lookup_errors']} failed"
+        flags = [f"{row[k]} {k}" for k in ("partial", "failed", "unverified") if row[k]]
+        status = " · " + " · ".join(flags) if flags else ""
+        return f'''<div>{name}
+        <div data-doc-id="{esc(trial_id)}"><a href="{esc(row["url"])}">{row["verified"]}/{row["applicable"]} verified{status}</a>
+        <p class="sub">Touch {esc(row["touch"])} · construction {esc(row["construction"])}{read}</p></div>
+        <p class="sub" hidden>Hidden by filters</p></div>'''
+
+    for g in info["documentation"]:
+        diff = g["indexed_minus_control_checks"]
+        if diff is None:
+            label = ""
+        else:
+            gap = g["gap_between_starts_seconds"]
+            first = esc(g["first"].split("-")[0].upper())
+            label = f"{diff:+d} verified checks with the index · {first} started first · {gap / 3600:.2f} h between starts"
+            if diff == 0:
+                label = f"Same number verified · {first} started first · {gap / 3600:.2f} h between starts"
+        groups.append(f"""<article data-documentation>
+            <h3>{esc(g["task"])}</h3>
+            <div class="doc-brief">{cell("Indexed guides", g["indexed"])}{cell("Original guides", g["control"])}</div>
+            <p class="sub" data-doc-diff>{label}</p>
+        </article>""")
+    return f'''<section class="block documentation" id="documentation" data-doc-panel>
+    <h2>{words.html("families.doc_heading")}</h2><p>{words.html("families.doc_method")}</p>
+    {"".join(groups)}
+    <p class="sub">{words.html("families.doc_limits")} <a href="{GITHUB}phase2/indexed/DESIGN.md">Study design</a></p>
+    </section>'''
+
+
 def build(key, info, words, page):
     trials = [r for r in info["trials"] if r["family"] == key]
     name = words.plain(f"families.{key}_name")
@@ -315,6 +359,7 @@ def build(key, info, words, page):
     <section class="bench-data"><h2>{esc(name)} by model and harness</h2>
     {trial_table(key, trials)}<p data-empty class="bench-empty"{" hidden" if trials else ""}>{empty}</p>
     <p class="sub">One trial is one creation. A comparison matches two trials on a brief. Unrecorded limits and object counts remain unknown. Source size excludes dependency and build output.</p>{extra}</section>
+    {documentation(info, words) if key == "scene" else ""}
     <section class="block"><h2>Scores by model, harness and task size</h2><p>Only completed trials with a recorded value enter each chart. Each bar reports the checks passed and the number of trials (n) for that task, environment and setup.</p>
     <div class="bench-duo">{axes}</div><h2 class="start-title">Coldstart and scaffold by environment</h2><div class="bench-duo">{starts}</div></section>
     {elo(key, info, trials)}'''

@@ -29,3 +29,7 @@ changes_measure = "Requested changes applied, left unchanged or attempted unsucc
 changes_method = "Compare the starting source and submitted version, then replay each affected behavior and the features that should stay unchanged."
 changes_decision = "Choose a workflow for editing an existing project."
 changes_metric = "Requested changes applied"
+
+doc_heading = "Virtual Matter with and without indexed guides"
+doc_method = "For each brief, two Virtual Matter trials use the same capture timing. One creator can open the indexed guides. The other has the original project documentation. Both use GPT-6.3 Astra in Codex."
+doc_limits = "Each setup has one planned trial per brief. A lookup shows that the tool returned text. It cannot tell us whether the creator used it. The ten-request town has no matching documentation control."

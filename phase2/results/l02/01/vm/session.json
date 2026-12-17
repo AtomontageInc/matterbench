@@ -1,0 +1,94 @@
+{
+  "kind": "vm",
+  "task": "lighthouse",
+  "turn": 1,
+  "start": 1797513498.364757,
+  "ended": 1797515271.123123,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+  "prompt_sha256": "99e7875c02504c9287a9035f8719fe8af5ad624250f8eaf4db24b72e95f8f15b",
+  "duration": 1772.758,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 25482340,
+    "cached_input_tokens": 25323429,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 39597,
+    "reasoning_output_tokens": 5613
+  },
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 1073,
+  "changed_code_bytes": 43113,
+  "docs_and_metadata_lines": 90,
+  "allocated_seconds": 1800.0,
+  "actions": 210,
+  "tools": {
+    "shell": 63,
+    "run_lua": 52,
+    "push": 14,
+    "errors": 31,
+    "logs": 2,
+    "capture": 7,
+    "guest": 40,
+    "time_left": 1
+  },
+  "category": {
+    "docs": 17,
+    "inspect": 109,
+    "implement": 36,
+    "deploy": 14,
+    "diagnose": 33,
+    "budget": 1
+  },
+  "tool_seconds": {
+    "docs": 0.214,
+    "inspect": 788.264,
+    "implement": 35.075,
+    "deploy": 35.385,
+    "diagnose": 114.483,
+    "budget": 0.0
+  },
+  "tool_failures": 6,
+  "screenshots": 34,
+  "first_screenshot_s": 256.062,
+  "changed_source_files": {
+    "views.json": {
+      "bytes": 243,
+      "lines": 26,
+      "sha256": "6bf3ffdcf760a9019213c270d038eb4e1bc5dd625bcdeb9315baeecc256f2f38"
+    },
+    "GUIDE.md": {
+      "bytes": 6590,
+      "lines": 64,
+      "sha256": "1b47ba4b17b30efbe6bbac68ca40c5859b6a54c0cb6ea3e227c6227fee65b017"
+    },
+    "Surf.py": {
+      "bytes": 1173,
+      "lines": 37,
+      "sha256": "2b67fc1bd07b07b4f7fe2777e753262f1297eebf2943606f5a32d587aaf71164"
+    },
+    "Saltwick/Watch.lua": {
+      "bytes": 12682,
+      "lines": 295,
+      "sha256": "9f86e9ff5c30f5a75b51b2bf8b78aec293284ecad1724efc0cc72a20896ae75a"
+    },
+    "Saltwick/Mason.lua": {
+      "bytes": 29258,
+      "lines": 741,
+      "sha256": "23c74198a60736c2fa52b19e1f4f539ed2a70fd61e65396d42f93c0e61fae495"
+    }
+  },
+  "changed_source_lines": 1163,
+  "changed_source_bytes": 49946,
+  "audit_events": [
+    69,
+    86,
+    112,
+    135,
+    136,
+    197
+  ]
+}

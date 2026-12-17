@@ -92,3 +92,11 @@
 .shot-list b{font-variant-numeric:tabular-nums}
 .shot-trial .links{flex-wrap:wrap}
 .shot-trial h2{overflow-wrap:anywhere}
+
+.documentation article{border-top:1px solid var(--line);margin:18px 0;padding-top:16px}
+.documentation h3{margin:0 0 12px}
+.doc-brief{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 30px}
+.doc-brief h4{margin:0 0 6px;font-size:.96rem}
+.doc-brief a{font-weight:620;font-variant-numeric:tabular-nums}
+.doc-brief p.sub{margin:4px 0}
+@media(max-width:680px){.doc-brief{grid-template-columns:1fr}}

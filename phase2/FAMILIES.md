@@ -23,6 +23,12 @@ The main chart includes unfinished projects with their progress marked. Axis cha
 - **condition_id** distinguishes the original inputs, the [indexed documentation](indexed/DESIGN.md) and its capture-matched control. Three.js has the same comparison label as its Virtual Matter counterpart. The **skill_available** flag applies to one creator only. **skill_reads** counts successful calls, including index lookups.
 - The [trial builder](families.py) joins the original evidence without editing it. Newly reviewed scene observations carry the same fields under dimensions. Other reviewed, versioned studies can supply rows in [family-trials.json](family-trials.json). Each links to evidence, the source prompt and the registered comparison. Check images and permissions before publication.
 
+## Indexed guides and original documentation
+
+Run `python3 -I phase2/families.py --documentation` for the two Virtual Matter comparisons from the [registered extension](indexed/DESIGN.md). Check V02 against V03 and L03 against L02. The primary outcome for each scheduled trial is whether it verified all applicable requirements. The report lists each published outcome in `all_verified`. An unpublished result is absent from that mapping. No change in check count or start interval is calculated until both records are present.
+
+The signed difference counts verified checks with the indexed guides minus those verified with the original project documentation. Both trials use the same capture waits. Each cell has one scheduled creation, so the counts cannot separate documentation effects from variation across sessions. The earlier capture rules, Three.js trials and the E05 town stay outside this comparison. Times are Unix seconds in UTC. The per-trial budget sums the allowances of the issued requests. The [download](https://bench.virtualmatter.ai/phase2/benchmarks/data.json) keeps the per-request rows as well.
+
 ## Test coverage and plans
 
 ```sh

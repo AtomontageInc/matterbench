@@ -135,6 +135,12 @@ def observation(r):
         "condition_id": condition,
         "skill_available": a.get("skill_available", False),
         "skill_reads": len([x for x in a.get("skill_reads", []) if x["received"]]),
+        "lookup_errors": sum(not x["received"] for x in a.get("skill_reads", [])),
+        "started_utc_seconds": r["session"]["start"],
+        "budget_seconds": r["session"]["allocated_seconds"],
+        "effort": r["effort"],
+        "touch": r["review"]["requirements"]["touch"]["outcome"],
+        "construction": r["review"]["requirements"]["medium"]["outcome"],
         "verified": c["verified"],
         "applicable": c["applicable"],
         "partial": c["partial"],
@@ -172,6 +178,9 @@ def scenes(folder):
             trial = {
                 **last,
                 "skill_reads": sum(x["skill_reads"] for x in sequence),
+                "started_utc_seconds": sequence[0]["started_utc_seconds"],
+                "budget_seconds": sum(x["budget_seconds"] for x in sequence),
+                "lookup_errors": sum(x["lookup_errors"] for x in sequence),
                 "earned": last["verified"],
                 "possible": last["applicable"],
             }
@@ -332,6 +341,66 @@ def check_trial(row):
     )
 
 
+def documentation(trials):
+    """Compare only the two registered changes of documentation within Virtual Matter."""
+    groups = []
+    by_id = {row["trial_id"]: row for row in trials}
+    for task, indexed, control in (
+        ("Fishing Village", "v02-vm", "v03-vm"),
+        ("Lighthouse", "l03-vm", "l02-vm"),
+    ):
+        present = []
+        for trial_id, setup in ((indexed, "indexed-v1"), (control, "settled-v1")):
+            row = by_id.get(trial_id)
+            if row is None:
+                continue
+            require(
+                row["environment"] == "Virtual Matter"
+                and row["task"] == task
+                and row["condition_id"] == setup
+                and row["skill_available"] is (setup == "indexed-v1")
+                and row["turn"] == 1
+                and row["complete"] is True,
+                "Invalid documentation comparison",
+            )
+            present.append(row)
+        gap = None
+        first = None
+        difference = None
+        if len(present) == 2:
+            a, b = present
+            for key in (
+                "brief_sha256",
+                "harness_id",
+                "harness_version",
+                "model_id",
+                "scaffold_mode",
+                "max_context_tokens",
+                "max_output_tokens",
+                "budget_seconds",
+                "effort",
+                "applicable",
+            ):
+                require(a[key] == b[key], f"Different {key} in documentation comparison")
+            start = min(present, key=lambda x: x["started_utc_seconds"])
+            first = start["trial_id"]
+            gap = round(abs(a["started_utc_seconds"] - b["started_utc_seconds"]), 3)
+            difference = a["verified"] - b["verified"]
+        groups.append(
+            dict(
+                task=task,
+                indexed=indexed,
+                control=control,
+                reported=[x["trial_id"] for x in present],
+                first=first,
+                gap_between_starts_seconds=gap,
+                indexed_minus_control_checks=difference,
+                all_verified={r["trial_id"]: r["verified"] == r["applicable"] for r in present},
+            )
+        )
+    return groups
+
+
 def data():
     scene, requests = scenes(HERE / "results")
     trials = scene + read(HERE / "family-trials.json")
@@ -343,6 +412,7 @@ def data():
         schema=1,
         trials=trials,
         scene_requests=requests,
+        documentation=documentation(scene),
         ballots=possible_ballots(trials),
         votes=votes,
         ratings=ranking,
@@ -355,6 +425,11 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--plan", nargs="+", metavar="MODEL")
     mode.add_argument("--check-votes", type=Path, nargs="+")
+    mode.add_argument(
+        "--documentation",
+        action="store_true",
+        help="Compare indexed guides with the capture-matched controls",
+    )
     parser.add_argument("--family", choices=FAMILIES)
     parser.add_argument("--contexts", nargs="+", type=int, default=WINDOWS)
     args = parser.parse_args()
@@ -366,6 +441,11 @@ def main():
         )
         return
     report = data()
+    if args.documentation:
+        trials = {r["trial_id"]: r for r in report["trials"]}
+        for group in report["documentation"]:
+            group["evidence"] = [trials[k] for k in group["reported"]]
+        report = report["documentation"]
     if args.check_votes:
         require(
             all(p.is_file() and p.stat().st_size <= 8192 for p in args.check_votes),

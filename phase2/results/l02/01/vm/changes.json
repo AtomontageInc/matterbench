@@ -1,0 +1,110 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 11,
+    "new_bytes_after": 918426,
+    "inserted": 1073,
+    "deleted": 0,
+    "inserted_in_new_files": 1073,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1073,
+    "current_custom_bytes": 43113
+  },
+  "group_files": {
+    "document": 4,
+    "code": 3,
+    "content": 4
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1578,
+      "path": "Checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6590,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2092,
+      "path": "Prepare.txt"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 29258,
+      "path": "Saltwick/Mason.lua",
+      "added": 741,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 741
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 12832,
+      "path": "Saltwick/Saltwick Boot.wav"
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 793844,
+      "path": "Saltwick/Saltwick Surf.wav"
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 54216,
+      "path": "Saltwick/Shingle.mp3"
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3918,
+      "path": "Saltwick/Tread.mp3"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 12682,
+      "path": "Saltwick/Watch.lua",
+      "added": 295,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 295
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1173,
+      "path": "Surf.py",
+      "added": 37,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 37
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 243,
+      "path": "views.json"
+    }
+  ]
+}

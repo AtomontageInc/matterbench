@@ -1,0 +1,482 @@
+{
+  "arm": "three",
+  "slot": "l02",
+  "turn": 1,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "portrait"
+      },
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "8610a03d9e9d7b90d437cf96d3796aa5ab648899a1ab74a33e647c544d5932ef",
+      "reading": {
+        "x": 0,
+        "y": 3.44,
+        "z": 33.7,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": 0.882194704527874,
+          "dy": 0,
+          "dz": -0.470884808953291,
+          "x": 19.819257022252593,
+          "y": 23.81,
+          "z": -16.713889841738855,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": false,
+        "step": 0,
+        "dir": 1,
+        "label": "South pier",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 3.55
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 333.43,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 690,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "d84bca452fae579a71155257538d7b0b2775f8c5287fdb56850811e605c10127",
+      "reading": {
+        "x": 65.97592066053,
+        "y": 39.877181961862874,
+        "z": 60.79961082035027,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": 0.6743671111531264,
+          "dy": 0,
+          "dz": -0.7383962346836465,
+          "x": 14.207912001134414,
+          "y": 23.81,
+          "z": -23.936698336458456,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": true,
+        "step": 0,
+        "dir": 1,
+        "label": "Island overview",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 4.362
+    },
+    {
+      "step": "portrait-orbit",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 195.0,
+            "y": 405.12,
+            "to_x": 269.09999999999997,
+            "to_y": 362.92,
+            "steps": 9,
+            "ms": 650
+          }
+        ],
+        "wait_ms": 690,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-orbit.jpg",
+      "sha256": "8a0aa84441030bad72400a59568b4767fbba141c10ad859eb102c22038a14f69",
+      "reading": {
+        "x": 37.2349446054477,
+        "y": 17.052615941988762,
+        "z": 88.42026812924492,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": 0.08226797128381383,
+          "dy": 0,
+          "dz": -0.9966102452317281,
+          "x": -1.778764775337026,
+          "y": 23.81,
+          "z": -30.908476621256668,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": true,
+        "step": 0,
+        "dir": 1,
+        "label": "Island overview",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 5.946
+    },
+    {
+      "step": "portrait-return",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 341.773,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 690,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-return.jpg",
+      "sha256": "72ca77382ee9701057630062b8bb9be693ae27d9aaab82a395849ca627905e40",
+      "reading": {
+        "x": 0,
+        "y": 3.44,
+        "z": 33.7,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": -0.2355620445223067,
+          "dy": 0,
+          "dz": -0.9718593124421203,
+          "x": -10.360175202102281,
+          "y": 23.81,
+          "z": -30.24020143593725,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": false,
+        "step": 0,
+        "dir": 1,
+        "label": "South pier",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 6.699
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 257.883,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 690,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "da4c617d75da4ceaf099f372d2abc58f091ebc802a94f1700849db8b6e7abfca",
+      "reading": {
+        "x": 0,
+        "y": 3.44,
+        "z": 33.7,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "beam": {
+          "dx": -0.5218243315043273,
+          "dy": 0,
+          "dz": -0.8530529684902703,
+          "x": -18.089256950616836,
+          "y": 23.81,
+          "z": -27.0324301492373,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": false,
+        "step": 0,
+        "dir": 1,
+        "label": "South pier",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 7.439
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "landscape"
+      },
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "7ec4fbdc0fb6a1b4014e84e04182ef462e81b3fd5fb509249cb2e30b4a8f6b01",
+      "reading": {
+        "x": 0,
+        "y": 3.44,
+        "z": 33.7,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": 0.8853121856027877,
+          "dy": 0,
+          "dz": -0.46499713334945986,
+          "x": 19.903429011275264,
+          "y": 23.81,
+          "z": -16.554922600435415,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": false,
+        "step": 0,
+        "dir": 1,
+        "label": "South pier",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 11.008
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 773.43,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 690,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-overview.jpg",
+      "sha256": "4e71f3fc55e170cf7c48a4967d7641a73ea4c25a818a2146ab9f89fc3e3df023",
+      "reading": {
+        "x": 36.29345669375803,
+        "y": 25.535687436705206,
+        "z": 35.245554361228564,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": 0.6917477195507377,
+          "dy": 0,
+          "dz": -0.7221392473036997,
+          "x": 14.677188427869918,
+          "y": 23.81,
+          "z": -23.497759677199895,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": true,
+        "step": 0,
+        "dir": 1,
+        "label": "Island overview",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 11.784
+    },
+    {
+      "step": "landscape-orbit",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 422.0,
+            "y": 187.2,
+            "to_x": 582.3599999999999,
+            "to_y": 167.7,
+            "steps": 9,
+            "ms": 650
+          }
+        ],
+        "wait_ms": 690,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-orbit.jpg",
+      "sha256": "fa23b098a6141961d7e61e3be261a0c607ea2d1885b5db7b3c1375222924c4db",
+      "reading": {
+        "x": -5.059350405690427,
+        "y": 19.82538810049602,
+        "z": 53.351425204801195,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": 0.07742309419453365,
+          "dy": 0,
+          "dz": -0.9969983272229419,
+          "x": -1.9095764567475912,
+          "y": 23.81,
+          "z": -30.91895483501943,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": true,
+        "step": 0,
+        "dir": 1,
+        "label": "Island overview",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 13.424
+    },
+    {
+      "step": "landscape-return",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 781.773,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 690,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-return.jpg",
+      "sha256": "336cb2392e7f69fe1fa70f559ffcfc57bc1a35b037118ce837ef2ae28c32f312",
+      "reading": {
+        "x": 0,
+        "y": 3.44,
+        "z": 33.7,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": -0.23755687100098047,
+          "dy": 0,
+          "dz": -0.971373632049081,
+          "x": -10.414035517026473,
+          "y": 23.81,
+          "z": -30.22708806532519,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": false,
+        "step": 0,
+        "dir": 1,
+        "label": "South pier",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 14.179
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 666.883,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 690,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "75ffae1c22b180cd420c557f429d2e420e23cfe1f69c5648ab53105abedaa60b",
+      "reading": {
+        "x": 0,
+        "y": 3.44,
+        "z": 33.7,
+        "yaw": 0.018,
+        "pitch": 0.199,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "beam": {
+          "dx": -0.5334274808532224,
+          "dy": 0,
+          "dz": -0.8458458031287884,
+          "x": -18.402541983037004,
+          "y": 23.81,
+          "z": -26.837836684477285,
+          "active": 1
+        },
+        "mode": "island",
+        "overview": false,
+        "step": 0,
+        "dir": 1,
+        "label": "South pier",
+        "player_x": 0,
+        "player_y": 1.81,
+        "player_z": 33.7
+      },
+      "elapsed": 14.948
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation",
+  "portrait": {
+    "overview": true,
+    "orbit_m": 45.93370471418348,
+    "returned": true,
+    "error": 0.0,
+    "reset": 0.0
+  },
+  "landscape": {
+    "overview": true,
+    "orbit_m": 45.50257940510009,
+    "returned": true,
+    "error": 0.0,
+    "reset": 0.0
+  }
+}

@@ -114,3 +114,50 @@ def test_separate_pages_and_local_ballot():
     script = rendered[root + "filters.js"].decode()
     for symbol in ("fetch(", "localStorage", "innerHTML", "sendBeacon", "XMLHttpRequest"):
         assert symbol not in script
+
+
+def test_documentation_separates_controls_and_unavailable_scores():
+    documentation = api["documentation"]
+    sample = next(t for t in data["trials"] if t["trial_id"] == "v02-vm")
+    others = [t for t in data["trials"] if t["trial_id"] not in {"v03-vm", "l02-vm", "l03-vm"}]
+    village, lighthouse = documentation(others)
+    assert village["reported"] == ["v02-vm"]
+    assert village["all_verified"] == {"v02-vm": False}
+    assert village["indexed_minus_control_checks"] is None
+    assert lighthouse["reported"] == [] and lighthouse["first"] is None
+    control = dict(
+        sample,
+        trial_id="v03-vm",
+        comparison="v03",
+        skill_available=False,
+        skill_reads=0,
+        condition_id="settled-v1",
+        verified=10,
+        partial=0,
+        started_utc_seconds=sample["started_utc_seconds"] + 7200,
+    )
+    full = documentation([sample, control])[0]
+    assert full["gap_between_starts_seconds"] == 7200 and full["first"] == "v02-vm"
+    assert full["indexed_minus_control_checks"] == -1
+    assert full["all_verified"] == {"v02-vm": False, "v03-vm": True}
+    for change in (
+        dict(brief_sha256="b" * 64),
+        dict(environment="Three.js"),
+        dict(skill_available=True),
+        dict(model_id="wrong"),
+        dict(applicable=9),
+        dict(budget_seconds=900),
+        dict(complete=False),
+    ):
+        with pytest.raises(ValueError):
+            documentation([sample, dict(control, **change)])
+
+
+def test_documentation_primary_measure_keeps_each_brief_separate():
+    for group in data["documentation"]:
+        rows = [r for r in data["trials"] if r["trial_id"] in group["reported"]]
+        assert all(r["environment"] == "Virtual Matter" and r["task"] == group["task"] for r in rows)
+        assert all(r["budget_seconds"] == 1800 for r in rows)
+        assert set(group["reported"]) == set(group["all_verified"])
+        assert (group["gap_between_starts_seconds"] is None) == (len(rows) < 2)
+        assert (group["indexed_minus_control_checks"] is None) == (len(rows) < 2)

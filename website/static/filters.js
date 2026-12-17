@@ -22,6 +22,22 @@
     count.textContent = message;
     empty.hidden = !!matches.length;
     box.querySelectorAll("[data-trial]").forEach(r => { r.hidden = !ids.has(r.dataset.trial); });
+    const panel = box.querySelector("[data-doc-panel]");
+    if (panel) {
+      const filtering = fields.some(field => field.value);
+      let shown = 0;
+      for (const group of panel.querySelectorAll("[data-documentation]")) {
+        const entries = [...group.querySelectorAll("[data-doc-id]")];
+        for (const entry of entries) {
+          entry.hidden = !ids.has(entry.dataset.docId);
+          entry.nextElementSibling.hidden = !entry.hidden;
+        }
+        group.hidden = filtering && !entries.some(entry => !entry.hidden);
+        group.querySelector("[data-doc-diff]").hidden = entries.some(entry => entry.hidden);
+        if (!group.hidden) shown++;
+      }
+      panel.hidden = !shown;
+    }
     for (const chart of box.querySelectorAll("[data-chart]")) {
       let visible = false;
       for (const bar of chart.querySelectorAll("[data-items]")) {

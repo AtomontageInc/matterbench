@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 252.505,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "24aa9415d56450ff948ee40b9a1c1881e1f4beabf687c341208f2bd3ffa493ad"
+    },
+    {
+      "index": 1,
+      "by_seconds": 258.314,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "o"
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-1.jpg",
+      "sha256": "631aceb529a61590196dcd48c6df6c07eee17d926208f17917a47fbc7ec0cf11"
+    }
+  ],
+  "by_seconds": 258.314,
+  "observation": "Pressing O switched from the view along the pier to a high view of the island, showing the pier, lighthouse and roof of the cottage."
+}

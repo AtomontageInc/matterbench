@@ -1,0 +1,84 @@
+{
+  "kind": "three",
+  "task": "lighthouse",
+  "turn": 1,
+  "start": 1797513498.0098948,
+  "ended": 1797515251.6046112,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+  "prompt_sha256": "13c035cc7f7045b864a179720f0214aeafbe419c02fffd257fea71d0a906bae2",
+  "duration": 1753.595,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 11256941,
+    "cached_input_tokens": 11143624,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 46809,
+    "reasoning_output_tokens": 9524
+  },
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 1223,
+  "changed_code_bytes": 55379,
+  "docs_and_metadata_lines": 48,
+  "allocated_seconds": 1800.0,
+  "actions": 104,
+  "tools": {
+    "shell": 29,
+    "time_left": 9,
+    "preview": 60,
+    "errors": 5,
+    "edit": 1
+  },
+  "category": {
+    "inspect": 68,
+    "budget": 9,
+    "build": 16,
+    "implement": 6,
+    "diagnose": 5
+  },
+  "tool_seconds": {
+    "inspect": 439.311,
+    "budget": 13.417,
+    "build": 5.072,
+    "implement": 8.791,
+    "diagnose": 0.012
+  },
+  "tool_failures": 0,
+  "screenshots": 48,
+  "first_screenshot_s": 252.505,
+  "changed_source_files": {
+    "index.html": {
+      "bytes": 4132,
+      "lines": 46,
+      "sha256": "d931f4dbc0a700db83934b6599a2bac0896c426bb5f3ac68bf5cba3609499b68"
+    },
+    "main.js": {
+      "bytes": 51116,
+      "lines": 1172,
+      "sha256": "f1355a3ca1ff2b280fd728fc16e94e66d74f91a311bc49d73041e3d801e53b33"
+    },
+    "build.sh": {
+      "bytes": 131,
+      "lines": 5,
+      "sha256": "9f2171f284287d7b13d66d7212c534a9f212d710b98a0fc07045ef788228fa4e"
+    },
+    "GUIDE.md": {
+      "bytes": 4366,
+      "lines": 48,
+      "sha256": "b36dbacd2d6ca5de7f08b4fb15ebbb2972c47d932cb38bc641505e60b467b4fc"
+    }
+  },
+  "changed_source_lines": 1271,
+  "changed_source_bytes": 59745,
+  "audit_events": [
+    35,
+    43,
+    56,
+    68,
+    89,
+    99
+  ]
+}
