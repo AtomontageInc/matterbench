@@ -97,6 +97,7 @@ HUNTS = {("e03", i): "hunt" for i in range(7, 11)}
 HUNTS["e04", 7] = "hunt-c"
 HUNTS["e04", 8] = "hunt"
 HUNTS["e04", 9] = "hunt"
+HUNTS["e04", 10] = "hunt"
 
 
 def schedule(tracks, expected, slot="e03"):

@@ -277,3 +277,5 @@ if __name__ == "__main__":
     extra = checks["evidence"](vm, "e04", 9)
     hashes = json.loads((vm / "result.json").read_bytes())["review"]["evidence_digest"]
     print("  Saved views of the interrupted replay check", frame_links(extra, True, "replay", hashes))
+    report(10, "vm", "hunt")
+    report(10, "three", "hunt")

@@ -325,8 +325,13 @@ def schedule(report, words):
         total = group["planned_requests"]
         saved = group["published_requests"]
         text = f"{saved} / {total}"
+        detail = label(group["condition_id"])
+        if total > 2 and saved:
+            latest = saved // 2
+            link = words.html("families.town_step", latest=latest, total=total // 2)
+            detail += f' · <a href="/phase2/results/{s}/#stage-{latest}" data-town-step="{s}">{link}</a>'
         cards.append(f"""<li><div>{name}<b>{text}</b></div>
-        <span class="sub">{label(group["condition_id"])}</span>
+        <span class="sub">{detail}</span>
         <progress value="{saved}" max="{total}" aria-label="{s.upper()} published requests">{text}</progress></li>""")
     return f"""<details class="schedule" id="progress" data-schedule><summary>{title}</summary>
     <p>{note}</p><ul>{"".join(cards)}</ul></details>"""

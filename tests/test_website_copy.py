@@ -39,6 +39,15 @@ def test_complete_site_layer_and_registered_counts():
             f'<progress value="{group["published_requests"]}" max="{group["planned_requests"]}" '
             f'aria-label="{group["slot"].upper()} published requests"'
         ) in scheduled
+        slot = group["slot"]
+        saved = group["published_requests"]
+        if group["planned_requests"] > 2 and saved:
+            n = saved // 2
+            assert (
+                f'href="/phase2/results/{slot}/#stage-{n}" data-town-step="{slot}">Open request {n} of 10</a>'
+            ) in scheduled
+        else:
+            assert f'data-town-step="{slot}"' not in scheduled
     episode = generated["phase2/results/e04/index.html"].decode()
     saved = episode.count("<article data-stage")
     assert f"{saved} of 10 requests published per world" in episode
@@ -150,13 +159,15 @@ def test_latest_town_link_goes_to_a_paired_view():
     nine = snapshots(9)
     visitors = pages["latest_town"]({"e04": [six, seven, eight, nine]})
     assert 'href="/phase2/results/e04/#stage-9-partner"' in visitors and "A second player" in visitors
+    final = pages["latest_town"]({"e04": [six, seven, eight, nine, snapshots(10)]})
+    assert 'href="/phase2/results/e04/#stage-10-night"' in final and "Visual polish" in final
     photo = pages["feature_asset"](seven[0], "together")
     del seven[0]["review"]["evidence_digest"][photo]
     assert '#stage-7"' in pages["latest_town"]({"e04": [six, seven]})
 
 
 @pytest.mark.parametrize("arm", ["vm", "three"])
-@pytest.mark.parametrize("turn", [7, 8, 9])
+@pytest.mark.parametrize("turn", [7, 8, 9, 10])
 def test_links_point_to_the_two_player_trace_used_in_the_review(arm, turn):
     folder = Path(f"phase2/results/e04/{turn:02d}/{arm}")
     row = json.loads((folder / "result.json").read_bytes())
@@ -173,5 +184,25 @@ def test_links_point_to_the_two_player_trace_used_in_the_review(arm, turn):
     if turn == 7:
         assert pairs[0] == ("hunt-b/pair.json" if arm == "vm" else "hunt-c/pair.json")
     if arm == "three":
-        anchor = "follow-a-second-player" if turn >= 9 else "replay-the-alderbeck-hunt"
+        anchor = {
+            7: "replay-the-alderbeck-hunt",
+            8: "replay-the-alderbeck-hunt",
+            9: "follow-a-second-player",
+            10: "repeat-the-two-player-check",
+        }[turn]
         assert f'phase2/README.md#{anchor}">Replay both players locally' in proof
+    if turn == 10:
+        files = (
+            [
+                "roofs/replay.csv",
+                "interior-check/replay.csv",
+                "festival/replay.csv",
+                "trains/pair.json",
+                "trains-b/pair.json",
+            ]
+            if arm == "vm"
+            else ["festival/air.json", "festival/roofs.json", "wave/pair.json"]
+        )
+        for path in files:
+            assert f'/{arm}/{path}">' in proof
+            assert path in row["review"]["evidence_digest"]

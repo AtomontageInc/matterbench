@@ -1,0 +1,33 @@
+{
+  "method": "An active sample has a projected torso or head position on screen with the first visible opaque ray intersection on that resident. The recorded location is the root world transform. Time uses a controlled animation clock. The maximum span is the largest separation in the horizontal plane between observed positions. It is not a path length.",
+  "measurements": {
+    "Lina": {
+      "observations": 21,
+      "max_span_m": 19.5589,
+      "active_samples": 21,
+      "active_span_m": 19.5589,
+      "elapsed": 46.75
+    },
+    "Otto": {
+      "observations": 21,
+      "max_span_m": 17.8754,
+      "active_samples": 18,
+      "active_span_m": 17.0572,
+      "elapsed": 46.75
+    },
+    "Bea": {
+      "observations": 21,
+      "max_span_m": 14.4287,
+      "active_samples": 18,
+      "active_span_m": 14.4287,
+      "elapsed": 46.75
+    },
+    "Pip": {
+      "observations": 21,
+      "max_span_m": 26.2512,
+      "active_samples": 7,
+      "active_span_m": 26.2512,
+      "elapsed": 46.75
+    }
+  }
+}

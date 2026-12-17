@@ -1,0 +1,154 @@
+{
+  "issued": "2026-12-17T21:26:09.702596+00:00",
+  "steps": [
+    {
+      "name": "load-0-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 8200,
+        "image": false,
+        "device": "portrait"
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 19.735
+    },
+    {
+      "name": "load-0-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 8200,
+        "image": false,
+        "device": "landscape"
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "seconds": 44.05
+    },
+    {
+      "name": "start-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ],
+        "post_input_wait_ms": 2000
+      },
+      "image_sha256": "418967097b3de7e982eda01fb95792658bfa7ac96359e5203ea0a984323aeb4c",
+      "seconds": 58.966
+    },
+    {
+      "name": "start-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ],
+        "post_input_wait_ms": 2000
+      },
+      "image_sha256": "acb04177eb5a95834d7346eb3db1af3367699d5fb1d56af10c6b61250baa131a",
+      "seconds": 63.481
+    },
+    {
+      "name": "to-rail-0-1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 91.0,
+            "y": 612.0,
+            "to_x": 91.0,
+            "to_y": 666.0,
+            "steps": 6,
+            "ms": 342,
+            "hold_ms": 2642
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 72.491
+    },
+    {
+      "name": "platform-1-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ],
+        "post_input_wait_ms": 2000
+      },
+      "image_sha256": "9d41991d408265a67490e755655572eb50a06bcad75d7db25def634d755cabf5",
+      "seconds": 79.567
+    },
+    {
+      "name": "platform-1-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ],
+        "post_input_wait_ms": 2000
+      },
+      "image_sha256": "ab014e4fa571535f4d8eead14605c2ebc0922257c0babb5afc44b47727dfb355",
+      "seconds": 84.192
+    }
+  ],
+  "method": "Two signed-out browser contexts in Chromium with ordinary hosted player input. Each connection is associated with its newly joined guest. Session identifiers are omitted. The resulting client readings are sequential and can differ slightly in time.",
+  "observer": "Chromium with ANGLE Metal enabled for additional observation"
+}

@@ -35,4 +35,5 @@ doc_method = "For each brief, two Virtual Matter trials use the same capture tim
 doc_limits = "Each setup has one planned trial per brief. A successful lookup confirms delivery of the guide. Whether the creator followed it remains unknown. The ten-request town has no matching documentation control."
 
 schedule = "Registration 03 · {saved} of {planned} requests published"
-schedule_detail = "{at_end} of {worlds} worlds reached their final request. Each comparison assigns the same brief once in each environment. The counts below include all nine comparisons, regardless of the filters."
+schedule_detail = "{at_end} of {worlds} worlds reached their final request. Each town request counts twice, once per environment. Open the latest reviewed request from the link below each town. Counts include all nine comparisons, regardless of the filters."
+town_step = "Open request {latest} of {total}"

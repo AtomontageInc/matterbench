@@ -1,0 +1,469 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.373
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 1.446,
+    "file": "arrival.jpg",
+    "sha256": "9bef8d41b9192f8a205924ef88ab1594b3eed4c9ca7ec1004d812bc73370b586"
+  },
+  {
+    "target": [
+      0,
+      8.7
+    ],
+    "from_frame": 8,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 126,
+    "simulation_ms": 7057.8192,
+    "wall_s": 2.987
+  },
+  {
+    "target": [
+      0,
+      5.35
+    ],
+    "from_frame": 126,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "north",
+    "frame": 141,
+    "simulation_ms": 8205.8192,
+    "wall_s": 3.189
+  },
+  {
+    "target": [
+      2.52,
+      2.42
+    ],
+    "from_frame": 141,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "east",
+    "frame": 159,
+    "simulation_ms": 9570.7822,
+    "wall_s": 3.384
+  },
+  {
+    "target": [
+      2.59,
+      1.22
+    ],
+    "from_frame": 159,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "sign",
+    "frame": 168,
+    "simulation_ms": 10224.5079,
+    "wall_s": 3.488,
+    "file": "sign.jpg",
+    "sha256": "cc706c5f5277b7e8b0f4f725bc2824b4b3ac1b1e5b22d343abf564464880c987"
+  },
+  {
+    "after": 168,
+    "mouse_drag": [
+      320,
+      346,
+      686,
+      325
+    ]
+  },
+  {
+    "target": [
+      2.59,
+      -2.31
+    ],
+    "from_frame": 169,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 185,
+    "simulation_ms": 11528.5079,
+    "wall_s": 3.819,
+    "file": "lane.jpg",
+    "sha256": "89e46b52486a08a616f2e42a6b3f9013e26d0c236bca828a0520f31d6436a91b"
+  },
+  {
+    "target": [
+      8,
+      -2.31
+    ],
+    "from_frame": 185,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "beehives",
+    "frame": 209,
+    "simulation_ms": 13320.5535,
+    "wall_s": 4.134
+  },
+  {
+    "target": [
+      17.31,
+      -2.31
+    ],
+    "from_frame": 209,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "crossroads",
+    "frame": 246,
+    "simulation_ms": 16161.2366,
+    "wall_s": 4.52
+  },
+  {
+    "target": [
+      21.4,
+      -2.31
+    ],
+    "from_frame": 246,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "district",
+    "frame": 264,
+    "simulation_ms": 17543.2366,
+    "wall_s": 4.713
+  },
+  {
+    "target": [
+      24,
+      -2.31
+    ],
+    "from_frame": 264,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "pottery-road",
+    "frame": 278,
+    "simulation_ms": 18574.112,
+    "wall_s": 4.863
+  },
+  {
+    "after": 278,
+    "mouse_drag": [
+      960,
+      346,
+      611,
+      346
+    ]
+  },
+  {
+    "target": [
+      24,
+      -5.8
+    ],
+    "from_frame": 279,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "pottery-door",
+    "frame": 295,
+    "simulation_ms": 19878.112,
+    "wall_s": 5.153,
+    "file": "pottery-door.jpg",
+    "sha256": "c30e1b1bee8e98f978b1677bd486407a9d59643081e0d879f4ef51aafe94686b"
+  },
+  {
+    "target": [
+      24,
+      -7.76
+    ],
+    "from_frame": 295,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "pottery",
+    "frame": 306,
+    "simulation_ms": 20714.112,
+    "wall_s": 5.321
+  },
+  {
+    "target": [
+      24,
+      -2.31
+    ],
+    "from_frame": 306,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "back",
+    "frame": 329,
+    "simulation_ms": 22480.8356,
+    "wall_s": 5.584
+  },
+  {
+    "after": 329,
+    "mouse_drag": [
+      320,
+      346,
+      669,
+      346
+    ]
+  },
+  {
+    "target": [
+      25.93,
+      -2.31
+    ],
+    "from_frame": 330,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "tea-road",
+    "frame": 341,
+    "simulation_ms": 23377.6008,
+    "wall_s": 5.822
+  },
+  {
+    "after": 341,
+    "mouse_drag": [
+      320,
+      346,
+      669,
+      346
+    ]
+  },
+  {
+    "target": [
+      26,
+      0.39
+    ],
+    "from_frame": 342,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "tea-door",
+    "frame": 356,
+    "simulation_ms": 24475.6722,
+    "wall_s": 6.091
+  },
+  {
+    "target": [
+      26,
+      2.52
+    ],
+    "from_frame": 356,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "tea",
+    "frame": 368,
+    "simulation_ms": 25366.456,
+    "wall_s": 6.238
+  },
+  {
+    "after": 368,
+    "mouse_drag": [
+      960,
+      346,
+      611,
+      346
+    ]
+  },
+  {
+    "target": [
+      26,
+      -0.77
+    ],
+    "from_frame": 369,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "bypass",
+    "frame": 385,
+    "simulation_ms": 26635.8253,
+    "wall_s": 6.539
+  },
+  {
+    "target": [
+      29,
+      -0.77
+    ],
+    "from_frame": 385,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "far",
+    "frame": 400,
+    "simulation_ms": 27747.1871,
+    "wall_s": 6.728
+  },
+  {
+    "target": [
+      30,
+      -2.31
+    ],
+    "from_frame": 400,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "east-end",
+    "frame": 411,
+    "simulation_ms": 28573.6964,
+    "wall_s": 6.857
+  },
+  {
+    "target": [
+      31.6,
+      -2.31
+    ],
+    "from_frame": 411,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "observatory-door",
+    "frame": 421,
+    "simulation_ms": 29302.0523,
+    "wall_s": 6.976,
+    "file": "observatory-door.jpg",
+    "sha256": "6e14bf22f5134889827c0b0c4468b4ca4f4f9df61a8e187761444d57b66335df"
+  },
+  {
+    "target": [
+      34,
+      -2.31
+    ],
+    "from_frame": 421,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "observatory",
+    "frame": 433,
+    "simulation_ms": 30216.0523,
+    "wall_s": 7.146
+  },
+  {
+    "target": [
+      30,
+      -2.31
+    ],
+    "from_frame": 433,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "north-road",
+    "frame": 451,
+    "simulation_ms": 31568.4081,
+    "wall_s": 7.359
+  },
+  {
+    "after": 451,
+    "mouse_drag": [
+      960,
+      346,
+      653,
+      346
+    ]
+  },
+  {
+    "target": [
+      30.7,
+      -5.7
+    ],
+    "from_frame": 452,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "weavers-lane",
+    "frame": 468,
+    "simulation_ms": 32872.4081,
+    "wall_s": 7.656
+  },
+  {
+    "target": [
+      31.14,
+      -7.69
+    ],
+    "from_frame": 468,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "weavers-door",
+    "frame": 480,
+    "simulation_ms": 33742.9819,
+    "wall_s": 7.803
+  },
+  {
+    "target": [
+      31.5,
+      -9.74
+    ],
+    "from_frame": 480,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "weavers",
+    "frame": 491,
+    "simulation_ms": 34578.9819,
+    "wall_s": 7.929,
+    "file": "weavers.jpg",
+    "sha256": "a6adb4c8a4e26a733972c57d1c87aeb358fdd16068f5d798ca89c52632ac411f"
+  }
+]

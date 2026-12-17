@@ -276,6 +276,49 @@ python -I phase2/play_hunt.py --slot e04 --turn 9 --archive alderbeck-09.zip
 python -I phase2/play_hunt.py --slot e04 --turn 9 --archive alderbeck-09.zip --interactive
 ```
 
+### Compare the harvest revisions
+
+Open the [unlabelled comparison](https://bench.virtualmatter.ai/phase2/review/e04/) before reading about the changes. It uses the two original arrival views and two original overviews for each town, in shuffled order. The form saves a local ballot. Readers who saw the results or worked on the study can try the interface. Their answers do not count toward the independent panel.
+
+[Request ten](https://bench.virtualmatter.ai/phase2/results/e04/#stage-10) asked the creators to improve the look and feel of their towns and preserve earlier activities. Brindle Vale's creator reached the 600-second cutoff. One guest check found no game surface and a later tap reached a loading screen. The evaluation covers the last saved work and the available usage updates. No final creator message arrived. Alderbeck's creator finished after 588 seconds. Two early preview calls could not find the town object. An automated scene check failed on geometry without an index. The creator updated the check to count vertices on those meshes and ran it again successfully.
+
+Run these commands from the repository root.
+
+```sh
+python3 -I phase2/audit_views.py
+python3 -I phase2/audit_festival.py
+python3 -I phase2/audit_roofs.py
+python3 -I phase2/audit_results.py --partial
+```
+
+The [view check](audit_views.py) matches the saved camera records to image hashes in the review and the release manifest. In Brindle Vale the camera settings for each regular view match across all ten requests. The recorder waited at least two seconds between the warmup and the saved image at each pose. The E03 records predate these wait receipts. In Three.js the evaluator used the initial view and the Overview control. Those records omit camera coordinates, so identical framing cannot be established from the settings.
+
+The [construction check](audit_festival.py) reads observations taken after both creators stopped. Brindle Vale's clock hands changed direction by about 2.55° and 30.55°. The four ducks each spanned over four metres horizontally between sampled positions. The spans use the greatest separation between four observations of each duck. Four passes over the [same 40 rays](results/e04/10/vm/festival/plan.json) found the dial 47 times and the moving minute hand once. The dog intercepted one paving measurement. The remaining 71 hit the sandstone path. Three layer lookups initially used the wrong name suffix. The [first query](results/e04/10/vm/festival/probes/layers-0.lua) and the [revision check](results/e04/10/vm/festival/revisions.csv) account for all 14 layers.
+
+In Alderbeck five swallows moved between 39.83 and 40.76 m across the sampled positions. The smallest measured change in a wing angle was 0.23 radians. All ten rays cast at the two [bridge banners](results/e04/10/three/festival/banners.csv) found scene geometry. The [six observations](results/e04/10/three/festival/air.json) also record the visibility flags and positions of 81 leaves by day, 90 fireflies by night and 40 moving puffs of smoke. These measurements establish motion in the scene. The visibility flags alone cannot tell which objects a player could see on screen.
+
+### Check the houses under the new details
+
+The [roof check](audit_roofs.py) repeats the first request's 55 measurements for each town. All five placements matched in each town. The first intersection moved at least 3 cm at five points in Brindle Vale and three in Alderbeck. The 3 cm threshold flags differences for inspection. It does not determine the grade.
+
+* **Brindle Vale.** The five [first hits](results/e04/10/vm/roofs/replay.csv) were 3.1 to 7.8 cm higher. All five struck ridge tiles. Probes starting 16 mm above the old surface still began inside the tiles. [Probes starting 1.6 m below](results/e04/10/vm/interior-check/replay.csv) began inside the named buildings, the apiary, weaver and botanist. A hit at zero distance confirms material at the starting point. The old surface beneath a tile could not be located exactly. Of 30 wall probes, 29 hit the expected building. One started inside an orchard tree. Reversing the same segment found the weaver's wall. The largest difference between a reported hit and the position implied by its ray and distance was 6.58 mm.
+* **Alderbeck.** Three rays hit moving chimney smoke 4.11 to 5.17 m above Briar Bakery's original roof. In the first of [three new passes](results/e04/10/three/festival/roofs.json), the geometry, instances and faces matched the earlier final-build measurements. The three smoke positions differed by 2.99 to 7.45 mm. Across the passes, smoke came first on three, three and four rays. The first surface below the smoke, or the nearest hit when there was no smoke, matched the initial build's recorded coordinates in all 165 comparisons. The file retains the full stacks of intersections.
+
+### Repeat the two-player check
+
+In [both final builds](https://bench.virtualmatter.ai/phase2/results/e04/#stage-10-score) each player collected a different token. Both screens showed 0, 1 and 2 in sequence. Two new guests in Brindle Vale could start another round and exchange roles at the fountain. This supplies a new observation for request ten. Request nine's interrupted attempt remains unresolved. In Alderbeck both players voted to play again and both scores returned to zero.
+
+The first extra two-passenger ride stopped when the local recorder ran out of space before boarding. The [first seven events](results/e04/10/vm/trains/guest.json) and four images remain available. On the [same build with fresh guests](results/e04/10/vm/trains-b/pair.json), one player started the train and moved 15 m while the other saw the new position but stayed at the station. The second player reached the same stop after pressing Start too. In [Alderbeck](results/e04/10/three/wave/pair.json) one player started a 16.7 m ride for both passengers, then the other took them back. Run `python3 -I phase2/audit_visitors.py` to check the taps and positions. These extra measurements carry no points.
+
+After reviewing the archive, use a separate workspace for the local Alderbeck replay. The hosted public Three.js page runs without the relay.
+
+```sh
+curl -fL https://bench.virtualmatter.ai/phase2/results/e04/10/three/source.zip -o alderbeck-10.zip
+python -I phase2/play_hunt.py --slot e04 --turn 10 --archive alderbeck-10.zip --check-only
+python -I phase2/play_hunt.py --slot e04 --turn 10 --archive alderbeck-10.zip
+python -I phase2/play_hunt.py --slot e04 --turn 10 --archive alderbeck-10.zip --interactive
+```
+
 ## Inspect or reproduce
 
 | Location | Purpose |

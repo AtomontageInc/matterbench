@@ -315,6 +315,8 @@ def separate_trains(load, tag="trains"):
     marks = hunt["screen_map"](steps, "name")
     if len(rows) != len(by_id):
         raise ValueError("Repeated train observation")
+    if not {"board-2", "settled", "caught-up", "leave-2"}.issubset(by_id):
+        raise ValueError("Incomplete train observations")
     for player, key, previous in [(1, "one", "board-2"), (2, "two", "settled")]:
         for before, action, after, service in [
             (f"platform-{player}", "board", f"board-{player}", 1),
@@ -377,11 +379,20 @@ def report(slot, turn, arm, tag="hunt"):
             print("  Identified hits per nine rays, ten later samples", crest_hits(load))
             bodies = walker_bodies(load, tag, samples)
             print("  Server volumes, Sun and Moon jacket differences from the guest observations", bodies)
-    if slot == "e04" and turn == 9:
+    if slot == "e04" and turn in (9, 10):
         if hosted:
+            if turn == 10:
+                first = load("trains/pair.json")["readings"]
+                steps = load("trains/guest.json")["steps"]
+                print(
+                    "  First supplementary ride stopped before boarding.",
+                    len(steps),
+                    "actions. Recorded stages",
+                    [s["stage"] for s in first],
+                )
             print(
                 "  Supplementary ride. Train X, player X, received partner X and local ride state",
-                separate_trains(load),
+                separate_trains(load, "trains-b" if turn == 10 else "trains"),
             )
         else:
             print("  Supplementary arm gestures", wave(load))
@@ -395,3 +406,5 @@ if __name__ == "__main__":
         report("e03", turn, "three")
     report("e04", 9, "vm")
     report("e04", 9, "three")
+    report("e04", 10, "vm", "hunt")
+    report("e04", 10, "three", "hunt")

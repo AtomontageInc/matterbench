@@ -447,7 +447,7 @@ def report(turn, arm, tag="district", construction=None):
     print(
         f"  {floors['within_30cm']}/{floors['observed']} floor hits within 30 cm, {len(obstacles)} head hits."
     )
-    if turn in (8, 9):
+    if turn in (8, 9, 10):
         repeats = repeat_fair(load) if hosted else repeat_row(load)
         if not hosted:
             approaches = attempts(load) if turn == 8 else attempts(load, ("sidewalk-c",))
@@ -459,7 +459,7 @@ def report(turn, arm, tag="district", construction=None):
         marks = ", ".join(f"{k} {hits}/{total}" for k, (hits, total) in r["probes"].items())
         print(f"  {name}   {r['gap']:.3f} m from footprint, {marks}.")
     if hosted:
-        if turn in (8, 9):
+        if turn in (8, 9, 10):
             print("  Component availability by observer", availability(load))
             print("  Additional storefront hits out of two per height", counters(load))
         print(
@@ -478,3 +478,5 @@ if __name__ == "__main__":
     report(8, "three")
     report(9, "vm")
     report(9, "three")
+    report(10, "vm")
+    report(10, "three")

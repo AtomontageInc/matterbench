@@ -1,0 +1,133 @@
+{
+  "search": {
+    "geometry": "Geometry|Mesh|Instanced|setAttribute",
+    "shader": "ShaderMaterial|onBeforeCompile|fragShader|vertexShader",
+    "other": "Billboard|Sprite|Impostor|PointsMaterial|loadModel|GLTFLoader|TextureLoader|createElementNS|backgroundImage|createImageBitmap"
+  },
+  "changed_files": {
+    "breeze.js": {
+      "sha256": "b5fffeaf18901ebc540c71ae7f47fd53ca70690c0bae04ae953c26f0165b4570",
+      "lines": {
+        "geometry": [
+          68,
+          88,
+          89,
+          90,
+          92
+        ],
+        "shader": [
+          50,
+          52
+        ]
+      }
+    },
+    "check.js": {
+      "sha256": "0a1424d4bc345793699b9b02199268e7bf43d1e240f1fe69495366244d690c15",
+      "lines": {
+        "geometry": [
+          26,
+          63
+        ]
+      }
+    },
+    "light.js": {
+      "sha256": "3df122a96fcb6e4fe6b736a3e1cec1eafcbf2477a766346e61bd0da4cb4e639f",
+      "lines": {
+        "shader": [
+          50,
+          66
+        ]
+      }
+    },
+    "main.js": {
+      "sha256": "118a4f7d87b568dd9728f1770bfa1f998006c10a8c70ccd2ce2c19289616bc6b",
+      "lines": {
+        "geometry": [
+          8,
+          48,
+          56
+        ]
+      }
+    },
+    "nature.js": {
+      "sha256": "23de4f7c68aa4948542c955323c1ea48c8ee65a003416ed0757d295fd2dca050",
+      "lines": {
+        "geometry": [
+          9
+        ],
+        "shader": [
+          9,
+          11
+        ]
+      }
+    },
+    "night.js": {
+      "sha256": "b92eae641e4227ad8b6f23764c665d668b070b839e8a25b183023e084e417066",
+      "lines": {
+        "geometry": [
+          104,
+          106,
+          115,
+          116,
+          158
+        ],
+        "shader": [
+          131,
+          134
+        ]
+      }
+    },
+    "river.js": {
+      "sha256": "d45d68aa82e81a245eea08ce80cf8fc6f4d3d2ef034f5be10b9e8c981da0ee07",
+      "lines": {
+        "geometry": [
+          43,
+          44,
+          45,
+          49,
+          135,
+          151,
+          152,
+          153,
+          155
+        ],
+        "shader": [
+          50,
+          57
+        ]
+      }
+    },
+    "villagers.js": {
+      "sha256": "11e7333f0dce3c056976f0ce5387dc96d0177cf0fe82ab29f15d43a68bc71f32",
+      "lines": {
+        "geometry": [
+          275,
+          276,
+          277,
+          278
+        ]
+      }
+    },
+    "world.js": {
+      "sha256": "a5dd3287f41aaf2911add378e28d29ee5cc461bcb3d62e87469c9ce2502a5390",
+      "lines": {
+        "geometry": [
+          29,
+          32,
+          49,
+          61,
+          62,
+          63,
+          64,
+          66,
+          128,
+          131,
+          145,
+          156,
+          157
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

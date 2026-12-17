@@ -167,6 +167,7 @@ def main():
         report("e04", 7, arm, "ride" if arm == "vm" else "phone", metric)
         report("e04", 8, arm, "ride" if arm == "vm" else "phone", metric)
         report("e04", 9, arm, "ride" if arm == "vm" else "phone", metric)
+        report("e04", 10, arm, "ride" if arm == "vm" else "phone", metric)
 
 
 if __name__ == "__main__":

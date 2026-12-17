@@ -486,6 +486,28 @@ FEATURES = {
             "Both players boarded and only the first pressed Start train. These are the second players’ screens. One is still at Brindle Station, with Shepherd’s Halt listed as the next stop. The other has arrived at Orchard with the first player.",
         ),
     },
+    ("e04", 10): {
+        "day": (
+            "keyboard/desktop-day.jpg",
+            "sunset/day.jpg",
+            "The first daytime check in each desktop player. A resident passes close to the camera in Brindle Vale. Banners for the Sun and Moon hang on opposite sides of the bridge in Alderbeck.",
+        ),
+        "night": (
+            "keyboard/desktop-night.jpg",
+            "sunset/night.jpg",
+            "The same view after pressing N. Brindle Vale lights the bridge and the path to the clock tower. In Alderbeck the moon rises over the rooftops. Both players could return to daylight.",
+        ),
+        "clocks": (
+            "ride/portrait-dark-step.jpg",
+            "phone/portrait-dark-step.jpg",
+            "The players walked toward the fountains in portrait mode after switching to night. Compare the clock faces, paths and shop windows. The hosted player has a smaller game area.",
+        ),
+        "score": (
+            "hunt/collect-2-1.jpg",
+            "hunt/player-1/collect-2.jpg",
+            "Both teams finished the hunt on the revised streets. Each player contributed one pickup. These are the first players’ screens in portrait mode.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -843,8 +865,23 @@ def replication(r, folder):
                 label = "Interrupted Play again check"
             extra += f'<a href="{root}/{e(paired)}">{label}</a>'
         if r["kind"] == "three":
-            anchor = "follow-a-second-player" if r["turn"] >= 9 else "replay-the-alderbeck-hunt"
+            anchor = {9: "follow-a-second-player", 10: "repeat-the-two-player-check"}.get(
+                r["turn"], "replay-the-alderbeck-hunt"
+            )
             extra += f'<a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/README.md#{anchor}">Replay both players locally</a>'
+        if r["turn"] == 10:
+            for path, label in [
+                ("roofs/replay.csv", "Roof and wall samples"),
+                ("interior-check/replay.csv", "Inside the roofs"),
+                ("festival/roofs.json", "Smoke and roof samples"),
+                ("festival/air.json", "Swallows and fireflies"),
+                ("festival/replay.csv", "Clock and paving samples"),
+                ("trains/pair.json", "Interrupted train check"),
+                ("trains-b/pair.json", "Second train check"),
+                ("wave/pair.json", "Shared train and gestures"),
+            ]:
+                if path in evidence:
+                    extra += f'<a href="{root}/{path}">{label}</a>'
     if (folder / "handoff.md").is_file():
         extra += f'<a href="{root}/handoff.md">Creator handoff</a>'
     return (
@@ -952,6 +989,8 @@ def section(duo, nmax, d):
         original += '<aside class="call"><p>[[comparison.e04_district]]</p></aside>'
     if a["slot"] == "e04" and i == 9:
         original += '<aside class="call"><p>[[comparison.e04_visitors]]</p></aside>'
+    if a["slot"] == "e04" and i == 10:
+        original += '<aside class="call"><p>[[comparison.e04_harvest]]</p></aside>'
     return f'''<article data-stage data-step="{action}" id="stage-{i}">{gallery}{original}
  <p class="brief"><b>Shared request</b> &nbsp; {e(entry["brief"].split(chr(10))[0])}</p>
  <div class="proof"><details><summary>[[comparison.details]]</summary><p class="brief-text">{common}</p><p>[[comparison.intro]]</p></details>

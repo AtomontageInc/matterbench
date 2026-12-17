@@ -5,7 +5,7 @@ import pytest
 
 api = runpy.run_path("phase2/audit_visitors.py")
 checks = api["hunt"]["checks"]
-cases = [("e03", 9), ("e03", 10), ("e04", 9)]
+cases = [("e03", 9), ("e03", 10), ("e04", 9), ("e04", 10)]
 
 
 def source(slot="e03", turn=9, arm="three"):
@@ -126,8 +126,9 @@ def test_a_wave_from_each_phone_reaches_the_other_character():
         api["wave"](lambda k: events if k == "wave/player-2/events.json" else load(k))
 
 
-def test_two_passengers_share_a_train_in_alderbeck():
-    trips = api["shared_train"](source("e04", 9, "three"))
+@pytest.mark.parametrize("turn", [9, 10])
+def test_two_passengers_share_a_train_in_alderbeck(turn):
+    trips = api["shared_train"](source("e04", turn, "three"))
     for i, trip in enumerate(trips, 1):
         for reading in trip:
             assert reading["trip"] == [i, i]
@@ -137,8 +138,9 @@ def test_two_passengers_share_a_train_in_alderbeck():
     assert [t[-1]["x"] for t in trips] == [[-16.7, -16.7], [0, 0]]
 
 
-def test_brindle_vale_shares_positions_while_the_train_runs_locally():
-    positions = api["separate_trains"](source("e04", 9, "vm"))
+@pytest.mark.parametrize("turn,tag", [(9, "trains"), (10, "trains-b")])
+def test_brindle_vale_shares_positions_while_the_train_runs_locally(turn, tag):
+    positions = api["separate_trains"](source("e04", turn, "vm"), tag)
     assert positions["board-2"][0] == [0, 0]
     assert positions["settled"][:3] == [[15, 0], [15, 0], [0, 15]]
     assert positions["caught-up"][0] == [15, 15]
@@ -154,3 +156,13 @@ def test_first_round_retained_separately_from_fresh_play_again_check():
     assert [r["stage"] for r in load("replay/pair.json")["readings"]] == ["start"]
     with pytest.raises(ValueError):
         hunt["progress"](load("replay/pair.json")["readings"], hosted=True)
+
+
+def test_first_extra_ride_ends_before_boarding():
+    vm = source("e04", 10, "vm")
+    assert [r["stage"] for r in vm("trains/pair.json")["readings"]] == ["start"]
+    steps = vm("trains/guest.json")["steps"]
+    assert len(steps) == 7
+    assert sum(bool(s.get("image_sha256")) for s in steps) == 4
+    with pytest.raises(ValueError, match="Incomplete train observations"):
+        api["separate_trains"](vm)
