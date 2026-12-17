@@ -1,0 +1,278 @@
+{
+  "method": "Touch events through the displayed game. Central and side regions in the unedited player frames. Means are Pillow L luma in 8-bit values on a 0 to 255 scale. Moving people, framing, shadows and UI can affect the measurements. Inspect each frame. Any client inspection was read only and occurred after capture.",
+  "samples": [
+    {
+      "label": "day",
+      "frame": "portrait-light-day.jpg",
+      "eye": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 91.0,
+        "pad_y": 612.0,
+        "map_x": 252.0,
+        "map_y": 580.0,
+        "reset_x": 252.0,
+        "reset_y": 516.0,
+        "actor_x": 0.0,
+        "actor_z": 19.65,
+        "actor_eye": 1.81,
+        "train_x": 0.0,
+        "train_y": 80.0,
+        "train_z": 33.200001,
+        "ride": 0.0,
+        "service": 0.0,
+        "rail_x": 0.0,
+        "button_x": 252.0,
+        "button_y": 644.0,
+        "timer": 0.0,
+        "voxel": 1.0,
+        "mesh_count": 0.0,
+        "visible": 0.0
+      },
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        107.681,
+        96.225,
+        94.068,
+        81.025
+      ],
+      "sha256": "6d783ec35d08ddc9b0685f8de3452e9aba5eb407b09748ecf10e9a337ab44f7b",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 68.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 310.0,
+        "button_y": 478.0,
+        "sun_angle_a": 36.0,
+        "sun_angle_b": 37.0,
+        "pane_y": 42.0,
+        "pane_voxel": 1.0
+      }
+    },
+    {
+      "label": "night",
+      "frame": "portrait-light-night.jpg",
+      "eye": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 91.0,
+        "pad_y": 612.0,
+        "map_x": 252.0,
+        "map_y": 580.0,
+        "reset_x": 252.0,
+        "reset_y": 516.0,
+        "actor_x": 0.0,
+        "actor_z": 19.65,
+        "actor_eye": 1.81,
+        "train_x": 0.0,
+        "train_y": 80.0,
+        "train_z": 33.200001,
+        "ride": 0.0,
+        "service": 0.0,
+        "rail_x": 0.0,
+        "button_x": 252.0,
+        "button_y": 644.0,
+        "timer": 0.0,
+        "voxel": 1.0,
+        "mesh_count": 0.0,
+        "visible": 0.0
+      },
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        77.181,
+        79.368,
+        95.322,
+        89.362
+      ],
+      "sha256": "31a39d6a7b043d8b13c62c06e07e4cec81c6028d60b3a0673c732be1853f064e",
+      "lighting": {
+        "night": 1.0,
+        "blend": 1.0,
+        "lamps": 68.0,
+        "active": 68.0,
+        "sum_intensity": 91.12,
+        "button_x": 310.0,
+        "button_y": 478.0,
+        "sun_angle_a": -17.0,
+        "sun_angle_b": -28.0,
+        "pane_y": 80.0,
+        "pane_voxel": 1.0
+      }
+    },
+    {
+      "label": "return",
+      "frame": "portrait-light-return.jpg",
+      "eye": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 91.0,
+        "pad_y": 612.0,
+        "map_x": 252.0,
+        "map_y": 580.0,
+        "reset_x": 252.0,
+        "reset_y": 516.0,
+        "actor_x": 0.0,
+        "actor_z": 19.65,
+        "actor_eye": 1.81,
+        "train_x": 0.0,
+        "train_y": 80.0,
+        "train_z": 33.200001,
+        "ride": 0.0,
+        "service": 0.0,
+        "rail_x": 0.0,
+        "button_x": 252.0,
+        "button_y": 644.0,
+        "timer": 0.0,
+        "voxel": 1.0,
+        "mesh_count": 0.0,
+        "visible": 0.0
+      },
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        107.986,
+        97.607,
+        94.568,
+        81.233
+      ],
+      "sha256": "7bce4767b86c4e01c79c0b54fe2be65b06d434cf4b83403f9499e39b8c64a1e3",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 68.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 310.0,
+        "button_y": 478.0,
+        "sun_angle_a": 36.0,
+        "sun_angle_b": 37.0,
+        "pane_y": 42.0,
+        "pane_voxel": 1.0
+      }
+    }
+  ]
+}

@@ -34,6 +34,13 @@ def test_complete_site_layer_and_registered_counts():
             f'<progress value="{group["published_requests"]}" max="{group["planned_requests"]}" '
             f'aria-label="{group["slot"].upper()} published requests"'
         ) in scheduled
+    episode = generated["phase2/results/e04/index.html"].decode()
+    lighting = episode.split('id="stage-6">', 1)[1].split("</article>", 1)[0]
+    assert "workspace credits" in lighting
+    assert "river surface" in lighting
+    for view in ("day", "night", "return", "walk"):
+        assert lighting.count(f'data-view="{view}"') == 1
+        assert lighting.count(f'data-path-{view}="') == 2
     for pair in data["pairs"]:
         slot = pair["slot"]
         assert pair["path"] in home

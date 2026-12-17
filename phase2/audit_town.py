@@ -204,7 +204,19 @@ def repeat_guest(original, plan, recast, tag):
 
 
 def recheck_square(original, plan, recast):
-    """Match the original high hits to a second walk and inspect lower surfaces."""
+    """Require the original 0.1 mm match on every high hit."""
+    observed = square_observations(original, plan, recast)
+    if any(error > 0.0001 for name, error in observed.values()):
+        raise ValueError("High hit did not recur at the same height")
+    return {key: name for key, (name, error) in observed.items()}
+
+
+def square_observations(original, plan, recast):
+    """Report vertical differences even if a resident has moved slightly on replay.
+
+    A face index alone cannot establish that the same object was present.
+    Check the paving under it and the same location earlier and later.
+    """
     queries = {k: xyz for k, *xyz in plan["queries"]}
     if not queries or len(queries) != len(plan["queries"]):
         raise ValueError("Missing or repeated square ray")
@@ -229,13 +241,9 @@ def recheck_square(original, plan, recast):
                 raise ValueError("Intersections out of depth order")
             if stage == "end":
                 first = parts[0]
-                if (
-                    not first["resident"]
-                    or first["face"] != ray["face"]
-                    or abs(heights[0] - number(ray["hit_y"])) > 0.0001
-                ):
-                    raise ValueError("High hit did not recur on a resident at the same face and height")
-                result[key] = first["resident"]
+                if not first["resident"] or first["face"] != ray["face"] or heights[0] <= floor_y + 0.3:
+                    raise ValueError("High hit did not recur on a resident with the same face index")
+                result[key] = first["resident"], abs(heights[0] - number(ray["hit_y"]))
             surface = next((p for p in parts if not p["resident"]), None)
             if surface is None or abs(number(surface["hit_y"]) - floor_y) > 0.3:
                 raise ValueError("No supporting surface at this position")
@@ -268,11 +276,21 @@ def report(folder, tag, turn=1):
     if hosted and tag == "walk":
         middle = intermediate(points, load("walk/between.csv"), load("walk/between-support.csv"))
         print(f"  {middle['within_30cm']}/{middle['observed']} intermediate locations within 30 cm.")
+        if turn == 6:
+            original = load("walk/between.csv")
+            repeat = repeat_guest(
+                original, load("between/plan.json"), load("between/replay.csv"), "between"
+            )
+            expected = {original[i]["group"] for i in middle["inspect_indices"]}
+            if set(repeat) != expected:
+                raise ValueError("Missing or unexpected intermediate rechecks")
+            for key, (good, n, names) in repeat.items():
+                print(f"  {key}    {good}/{n} repeats supported. Observed on replay: {', '.join(names)}.")
     if not hosted and tag == "circuit":
         indices = support["inspect_indices"]
         count = lower(points, indices, load("wheel/below.csv"))
         print(f"  {count}/{len(indices)} shorter probes found support. First hits retained above.")
-    if hosted and turn == 5 and (obstacles or (tag == "cross" and support["inspect_indices"])):
+    if hosted and turn in (5, 6) and (obstacles or (tag == "cross" and support["inspect_indices"])):
         repeated = repeat_guest(rays, load("clearance/plan.json"), load("clearance/replay.csv"), tag)
         expected = set(obstacles)
         if tag != "passage":
@@ -282,15 +300,19 @@ def report(folder, tag, turn=1):
         for key, (good, n, names) in repeated.items():
             detail = ", ".join(names) or "no occupied volumes"
             print(f"  {key}    {good}/{n} clear or supported. Observed on replay: {detail}.")
-    if not hosted and tag == "cross" and turn == 5:
-        high = recheck_square(
+    if not hosted and tag == "cross" and turn in (5, 6):
+        high = square_observations(
             load("cross/route-rays.csv"), load("square/plan.json"), load("square/recheck.csv")
         )
         expected = {"foot-" + probes[i]["frame"] for i in support["inspect_indices"]}
         if set(high) != expected:
             raise ValueError("Unexplained square readings")
-        print(f"  {len(high)} high hits on {', '.join(sorted(set(high.values())))}. Ground below.")
-    if hosted and turn in (3, 4, 5) and tag == "passage":
+        for key, (name, error) in high.items():
+            match = "within 0.1 mm" if error <= 0.0001 else "outside 0.1 mm"
+            print(
+                f"  {key}    {name} on replay, ground below. Height difference {error * 1000:.3f} mm, {match}."
+            )
+    if hosted and turn in (3, 4, 5, 6) and tag == "passage":
         offsets = cellar_steps(probes)
         print(
             f"  {len(offsets)} wider eye offsets on stairs or landings. "
@@ -338,7 +360,7 @@ def main():
         print("Alderbeck. Bridges, stopped approach and gallery detour.")
         for tag in ("cross", "passage", "gallery"):
             report(third / "three", tag, 3)
-    for turn in (4, 5):
+    for turn in (4, 5, 6):
         folder = HERE / "results/e04" / f"{turn:02d}"
         if all((folder / arm / "result.json").is_file() for arm in ("vm", "three")):
             print(f"Request {turn}. Repeat the road, bridge and cellar walks.")

@@ -383,6 +383,28 @@ FEATURES = {
             "In Brindle Vale the player walked up to the spring. Ida carries flowers on the left and Bram wears a baker’s hat on the right. In Alderbeck the player stayed on the bridge as Lina walked back toward the square.",
         ),
     },
+    ("e04", 6): {
+        "day": (
+            "ride/landscape-light-day.jpg",
+            "phone/landscape-light-day.jpg",
+            "Both players start on a bridge facing the town square. The browser used the same landscape phone layout for each game. The hosted player gave Brindle Vale a smaller canvas.",
+        ),
+        "night": (
+            "ride/landscape-light-night.jpg",
+            "phone/landscape-light-night.jpg",
+            "A tap on Night lit 68 lamps in Brindle Vale. In Alderbeck the sunlight dropped from 2.55 to 0.39 and the lanterns and windows glowed. Neither camera moved.",
+        ),
+        "return": (
+            "ride/landscape-light-return.jpg",
+            "phone/landscape-light-return.jpg",
+            "A second tap restored daylight. The villagers kept moving through the test, so the two daylight images differ.",
+        ),
+        "walk": (
+            "ride/portrait-dark-step.jpg",
+            "phone/portrait-dark-step.jpg",
+            "The players switched to night a second time and walked from the bridges toward the squares in portrait phone emulation. Each covered more than eight metres.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -617,6 +639,17 @@ def measurements(duo):
     def size(r, key):
         return number(r["review"]["measurements"]["source_diff"].get(key, 0))
 
+    def stop(row):
+        session = row["session"]
+        if session["timeout"]:
+            return "Time limit"
+        if row["slot"] == "e04" and row["turn"] == 6 and session.get("exit") == 1:
+            return "Workspace credit limit"
+        exit_code = session.get("exit")
+        if exit_code is None:
+            return "Unknown"
+        return "Normal return" if exit_code == 0 else f"Exit code {exit_code}"
+
     rows = [
         metric("Requirements verified", count_text),
         metric("Previously verified and retained", retention_text),
@@ -628,7 +661,11 @@ def measurements(duo):
         metric("Current unverified checks", lambda r: repeated(r, "unverified")),
         metric("Potential passes including unknowns", lambda r: repeated(r, "upper")),
         metric("Creator time", lambda r: duration(r["session"]["duration"])),
-        metric("Deadline ended session", lambda r: "Yes" if r["session"]["timeout"] else "No"),
+        metric("How the session ended", stop),
+        metric(
+            "Token data may be incomplete",
+            lambda r: "Yes" if not warm(r) or "partial" in (r["usage"].get("source") or "") else "No",
+        ),
         metric("Tool actions", lambda r: number(r["session"]["actions"])),
         metric("Tool errors or nonzero exits", lambda r: number(r["session"]["tool_failures"])),
         metric("Screenshots returned", lambda r: number(r["session"]["screenshots"])),
@@ -815,6 +852,8 @@ def section(duo, nmax, d):
             + subset(b)
             + "</p>"
         )
+    if a["slot"] == "e04" and i == 6:
+        original += '<aside class="call"><p>[[comparison.e04_lighting]]</p></aside>'
     return f'''<article data-stage data-step="{action}" id="stage-{i}">{gallery}{original}
  <p class="brief"><b>Shared request</b> &nbsp; {e(entry["brief"].split(chr(10))[0])}</p>
  <div class="proof"><details><summary>[[comparison.details]]</summary><p class="brief-text">{common}</p><p>[[comparison.intro]]</p></details>

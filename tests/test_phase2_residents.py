@@ -141,3 +141,17 @@ def test_repeat_live_probes(tag, expected):
         assert any("Vale Ida Face V4x1" in names for _, _, names in evidence.values())
     with pytest.raises(ValueError):
         town["repeat_guest"](rays, plan, rows[::-1], tag)
+
+
+def test_sixth_walk_has_one_discrepancy_above_a_tenth_of_a_millimetre():
+    checks = runpy.run_path("phase2/audit_town.py")
+    load = api["checks"]["evidence"](api["HERE"] / "results/e04/06/three", "e04", 6)
+    args = load("cross/route-rays.csv"), load("square/plan.json"), load("square/recheck.csv")
+    observations = checks["square_observations"](*args)
+    assert len(observations) == 5
+    assert {name for name, _ in observations.values()} == {"Bramble"}
+    high = {key: delta for key, (_, delta) in observations.items() if delta > 0.0001}
+    assert set(high) == {"foot-116"}
+    assert high["foot-116"] == pytest.approx(0.002116, abs=1e-6)
+    with pytest.raises(ValueError, match="height"):
+        checks["recheck_square"](*args)

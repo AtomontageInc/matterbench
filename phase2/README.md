@@ -218,6 +218,14 @@ On the Brindle Vale bridge walk, one ground probe hit high and four head probes 
 
 The original Alderbeck walk had [four high readings](results/e04/05/three/cross/floor-support.csv) near the square. A second walk [repeated the probes](results/e04/05/three/square/recheck.csv). All four hit the same faces on Bramble, the sheepdog, within 0.1 mm of the original heights. Each ray also hit paving below the dog. Before and after the crossing, the dog was clear of all four rays. The first measurements remain in the report from `python3 -I phase2/audit_town.py`. The output separates those hits from the supporting surface found on replay.
 
+[Request six](https://bench.virtualmatter.ai/phase2/results/e04/#stage-6-night) asked for a switch between day and night. In the gallery, select **Day**, **Night** and **Return** to see a fixed view from each bridge. **Walk** shows the next trip toward the square. The workspace ran out of credits during both turns. The [Virtual Matter session](results/e04/06/vm/result.json) ended after 347.04 seconds and the [Three.js session](results/e04/06/three/result.json) after 369.234 seconds. Each had ten minutes available. Neither returned final token totals. The recorded updates are lower bounds. We kept both saved submissions. Neither creator received another attempt.
+
+Run `python3 -I phase2/audit_lighting.py` to match the taps, poses, frame hashes and source intensities. It also checks the earlier E03 sequence and the E04 night walks. Both E04 players moved more than eight metres in the dark in each emulated layout. Active lamps and sunlight intensity use different units. Even the central brightness of an image can rise at night if a lamp is in the middle of the frame.
+
+Alderbeck retained [both crossings](results/e04/06/three/cross/positions.csv). All 27 channel probes hit the [river geometry](results/e04/06/three/cross/crossings.csv), but the [fragment shader](results/e04/06/three/water/diagnostic.json) used two undeclared fog parameters. The [WebGL readings](results/e04/06/three/water/gl.json) distinguish the broken river surface from the working ripple layer. The combined river and bridges requirement is partial. In the square, a [repeat walk](results/e04/06/three/square/recheck.csv) found paving beneath the dog at five positions. Four heights matched within 0.1 mm. Frame 116 differed by 2.12 mm. The route audit reports each difference separately.
+
+The evaluator ran out of disk space while recording the [first Brindle Vale keyboard check](results/e04/06/vm/keyboard-incomplete/touch.json). The [second check](results/e04/06/vm/keyboard/touch.json) used the same saved creation and a new visitor. Neither check changed the creator’s submission.
+
 ## Inspect or reproduce
 
 | Location | Purpose |

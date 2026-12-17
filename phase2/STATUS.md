@@ -2,7 +2,7 @@
 
 MatterBench compares how often the same coding agent delivers every requested feature in a hosted Virtual Matter world and a Three.js scene. Atomontage develops Virtual Matter and sponsors the study.
 
-**14 of 18 worlds have reached their final request.** Reviewers have checked 42 of 72 scheduled requests. Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
+**14 of 18 worlds have reached their final request.** Reviewers have checked 44 of 72 scheduled requests. Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
 
 ## Results for each creative brief
 
@@ -13,11 +13,15 @@ The fractions show verified functional requirements out of all applicable requir
 | [E03 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e03/#stage-10) | Original | 10/10 | [Bellwater · E03](results/e03/10/vm/result.json) 14/15 · review touch | [Val Fiora](results/e03/10/three/result.json) 15/15 |
 | [L01 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l01/#stage-1) | Original | 1/1 | [Gannet Rock](results/l01/01/vm/result.json) 10/11 · review touch | [Kestrel Head](results/l01/01/three/result.json) 11/11 |
 | [V01 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v01/#stage-1) | Original | 1/1 | [Brinewick Bay](results/v01/01/vm/result.json) 9/10 · review touch | [Brinebell](results/v01/01/three/result.json) 10/10 |
-| [E04 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e04/#stage-5) | Original | 5/10 | [Brindle Vale](results/e04/05/vm/result.json) 10/10 | [Alderbeck](results/e04/05/three/result.json) 10/10 |
+| [E04 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e04/#stage-6) | Original | 6/10 | [Brindle Vale](results/e04/06/vm/result.json) 11/11 | [Alderbeck](results/e04/06/three/result.json) 10/11 · review bridges |
 | [L02 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l02/#stage-1) | Capture control | 1/1 | [Saltwick Sound](results/l02/01/vm/result.json) 10/11 · review touch | [Gannet Rock](results/l02/01/three/result.json) 11/11 |
 | [V03 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v03/#stage-1) | Capture control | 1/1 | [Skerry](results/v03/01/vm/result.json) 9/10 · review touch | [Brinewick](results/v03/01/three/result.json) 10/10 |
 | [V02 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v02/#stage-1) | Indexed | 1/1 | [Gullhaven](results/v02/01/vm/result.json) 9/10 · review touch | [Gullhaven](results/v02/01/three/result.json) 10/10 |
 | [L03 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l03/#stage-1) | Indexed | 1/1 | [Eider Light](results/l03/01/vm/result.json) 11/11 | [Kestrel Head](results/l03/01/three/result.json) 11/11 |
+
+### Interrupted lighting request
+
+In [E04 request six](https://bench.virtualmatter.ai/phase2/results/e04/#stage-6-night) the workspace credit limit ended both turns early. Brindle Vale used 347 of 600 seconds and Alderbeck used 369. The saved builds are the original submissions. Each switched between day and night on desktop and in portrait and landscape phone emulation. In [Alderbeck](results/e04/06/three/result.json), both bridges still carried the player. A [shader error](results/e04/06/three/water/diagnostic.json) left only the ripples visible in the channel. The combined river and bridges requirement moved from verified to partial.
 
 ### What earlier work tells us
 

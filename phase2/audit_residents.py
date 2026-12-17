@@ -88,7 +88,7 @@ def report(turn):
 
 
 def main():
-    for turn in (5,):
+    for turn in (5, 6):
         report(turn)
 
 

@@ -2,7 +2,11 @@
 for(const history of document.querySelectorAll('[data-history]')){
  const stages=Array.from(history.querySelectorAll('[data-stage]'));
  const sequence=history.querySelector('[data-sequence]');
- let active=0,mode='overview',mask=false;
+ let active=0,mode='overview',selecting=false;
+ const saveView=(n,view)=>{
+   const suffix=view && view!=='overview'?'-'+view:'';
+   window.history.replaceState(null,'','#stage-'+n+suffix);
+ };
  const steps=history.querySelectorAll('[data-move]');
  const ticks=history.querySelectorAll('[data-tick]');
  const current=history.querySelector('output');
@@ -23,9 +27,13 @@ for(const history of document.querySelectorAll('[data-history]')){
      if(Number(cell.dataset.jump)===n)cell.setAttribute('data-active','');
      else cell.removeAttribute('data-active');
    }
-   const b=page.querySelector('[data-view="'+mode+'"]');
-   if(b && b.getAttribute('aria-pressed')!=='true')b.click();
-   if(save)window.history.replaceState(null,'','#stage-'+n);
+   const masked=page.querySelector('[data-mask][aria-pressed="true"]');
+   const b=!masked && (page.querySelector('[data-view="'+mode+'"]') || page.querySelector('[data-view="overview"]'));
+   if(b && b.getAttribute('aria-pressed')!=='true'){
+     selecting=true;
+     try{b.click()}finally{selecting=false}
+   }
+   if(save)saveView(n,b && b.dataset.view);
    if(anchor){history.scrollIntoView({block:'start'});if(sequence)sequence.focus({preventScroll:true})}
  };
  if(sequence){
@@ -33,9 +41,17 @@ for(const history of document.querySelectorAll('[data-history]')){
    ticks.forEach(b=>b.addEventListener('click',()=>set(b.dataset.tick,false)));
    steps.forEach(b=>b.addEventListener('click',()=>set(active+Number(b.dataset.move),false)));
  }
- history.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.view}));
+ history.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{
+   if(selecting || !stages[active-1]?.contains(b))return;
+   mode=b.dataset.view;
+   saveView(active,mode);
+ }));
  document.querySelectorAll('[data-jump]').forEach(k=>k.addEventListener('click',event=>{event.preventDefault();set(k.dataset.jump,true)}));
- const read=()=>{const found=location.hash.match(/^#stage-(\d+)$/);set(found?.[1]||history.dataset.start||1,!!found,false)};
+ const read=()=>{
+   const found=location.hash.match(/^#stage-(\d+)(?:-([a-z]+))?$/);
+   mode=found?.[2]||'overview';
+   set(found?.[1]||history.dataset.start||1,!!found,false);
+ };
  addEventListener('hashchange',()=>{if(location.hash.startsWith('#stage-'))read()});
  read();
 }

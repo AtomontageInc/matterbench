@@ -85,6 +85,6 @@
 @media(max-width:890px){.trial-end p{width:100%;margin-bottom:6px}.comparisons tbody th span{margin-left:0;display:block}.comparisons td,.comparisons th{font-size:14px}.comparisons thead th{padding-top:0}}
 
 @media(max-width:740px){
- html.ready [data-stage] .row .switch:is([data-count-views="5"],[data-count-views="6"]):not([hidden]){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
- [data-stage] .row .switch[data-count-views="5"] button:last-child{grid-column:span 2}
+ html.ready [data-stage] .row .switch:is([data-count-views="5"],[data-count-views="6"],[data-count-views="7"],[data-count-views="8"]):not([hidden]){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ [data-stage] .row .switch:is([data-count-views="5"],[data-count-views="7"]) button:last-child{grid-column:span 2}
 }

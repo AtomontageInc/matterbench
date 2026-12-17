@@ -13,9 +13,9 @@ for(const box of document.querySelectorAll('[data-gallery]')){
     for(const choice of buttons)choice.setAttribute('aria-pressed',String(choice===b));
     for(const fig of shots){
       const a=fig.querySelector('.full'),img=a.querySelector('img');
-      const phone=v==='portrait'||v==='landscape';
       const path=fig.dataset.dir+'/'+(fig.getAttribute('data-path-'+v)||v+'.jpg');
-      if(phone)a.dataset.layout=v;
+      const orientation=path.match(/\/(portrait|landscape)-[^/]+\.jpg$/)?.[1];
+      if(orientation)a.dataset.layout=orientation;
       else delete a.dataset.layout;
       if(a.getAttribute('href')!==path){a.href=path;img.src=path}
       img.alt=fig.dataset[v]||b.textContent+' in this world';
