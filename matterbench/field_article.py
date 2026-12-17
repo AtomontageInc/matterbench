@@ -226,6 +226,9 @@ def source(report):
         <figcaption>Qwen3 4B · Three.js · Seed {read["seed"]} · Original browser capture</figcaption></figure>
         <p>{h(read["text"])}</p>
         {links((f"../index.html#task/{rid}", "Inspect seed 771"), (f"../data/{rid}/main.js.txt", "Read the JavaScript"))}"""
+        if lua := read.get("lua"):
+            href = f"../data/{lua['id']}/World.lua.txt"
+            feature += f"<p>{h(lua['text'])}</p>{links((href, 'Read the paired Lua file'))}"
     for k, name in (("threejs", "Three.js · JavaScript"), ("virtualmatter", "Virtual Matter · Lua")):
         d = report["source"][k]
         rows.append((name, *(outcomes(d[c]) for c in ("syntax", "runtime", "render"))))

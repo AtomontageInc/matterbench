@@ -109,14 +109,6 @@ function studiesAvailable() {
   return Boolean(window.MB.studies?.length);
 }
 $('#sponsor').textContent = 'Sponsored by ' + setup.sponsor;
-if (setup.repository && /^https:\/\/[^ ]+$/.test(setup.repository)) {
-  $('#repo').href = setup.repository;
-  $('#repo').removeAttribute('download');
-  $('#repo').textContent = 'Repository';
-} else if (!source) {
-  $('#repo').hidden = true;
-  $('#repo').removeAttribute('href');
-}
 
 function feature() {
   const control = featured[activeImage];
@@ -1384,6 +1376,7 @@ function reproduce() {
     `<article class="paper"><h2>01 &nbsp; Install the runner</h2><p>Use Node 22, npm, uv and Python 3.12. Open a shell in the source checkout. Linux may require Chromium system libraries. See the reproduction guide for the full setup.</p>
  <div class="links">${source ? link('repository.zip', 'Source snapshot') : ''}${fileLink('REPRODUCIBILITY.md', 'Reproduction guide')}${fileLink('TASKS.md', 'Author a task')}${guideIndex()}</div>
  ${copy(commands)}
+ ${window.MB.sampling_snapshots ? '<p class="note">The original study ZIPs preserve historical dependency versions. For a new run, start in the current source checkout and prepare the chosen study with updated Python dependencies.</p>' + copy('uv run python scripts/prepare_replication.py field --out exports/field-runner') : ''}
  <h2>02 &nbsp; Inspect the evidence</h2><p>Open site/index.html. Each trial has a machine-readable record, a checklist and its own diagnostic traces. Compare results and inspect the versioned task before repeating an experiment.</p>
   ${studies.length ? `<div class="links"><a href="#findings">Experiment index and evidence</a><a href="trials.csv" download>Trial table</a><a href="checks.csv" download>Checks by turn</a><a href="calls.csv" download>Model calls</a>${fileLink('COLUMNS.md', 'Data dictionary')}</div>` : ''}
  ${fieldReport ? `<h2>Rebuild the study tables</h2><p>The public release contains the checksums, analysis code and original task catalog. Download every verified archive, rebuild the estimates and rerun the available scene checks. The final command replays each eligible snapshot in a local browser. It saves the decisions and discards temporary screenshots after each archive. Leave off <code>--summary-only</code> to keep the new captures.</p>${copy('uv run python scripts/fetch_examples.py\nuv run python scripts/field_report.py --out exports/field\nuv run python scripts/recheck_examples.py --out exports/recheck --compare-release --summary-only')}${railReview ? '<p>The recheck compares against the published audit, including the <a href="#descent">three corrected railway descents</a>. Without <code>--compare-release</code> it returns a nonzero exit code for those differences.</p>' : ''}<p>For fresh model sampling, use the original runner snapshot with the pinned model files. Local timings and generations can vary.</p><div class="links">${snapshotLink('field')}${link('#field/data', 'Published tables')}</div>` : ''}

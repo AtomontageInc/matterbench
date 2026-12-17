@@ -42,5 +42,5 @@ Open [the local gallery](http://127.0.0.1:8040/). The audit replays supported ob
 ## Extend the benchmark
 
 - **Start a change** with [AGENTS.md](AGENTS.md), the [architecture](ARCHITECTURE.md), [task example](TASKS.md), [adapter contracts](ADAPTERS.md) and [contribution guide](CONTRIBUTING.md).
-- **Check a claim** against the [evaluation protocol](METHODOLOGY.md), [data dictionary](examples/COLUMNS.md), [verification record](docs/VERIFICATION.md) and [security boundaries](SECURITY.md).
+- **Check a claim** against the [evaluation protocol](METHODOLOGY.md), [data dictionary](examples/COLUMNS.md), [verification record](docs/VERIFICATION.md), [security boundaries](SECURITY.md) and [dependency notices](THIRD_PARTY.md).
 - **Choose a research question** from the [experiment queue](docs/BACKLOG.md) or [Virtual Matter findings](FINDINGS.md). Use your own execution resources. Keep all credentials and deployment access outside contributions.

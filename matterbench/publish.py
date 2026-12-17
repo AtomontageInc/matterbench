@@ -321,7 +321,7 @@ def report(root):
     return root / "report.html"
 
 
-def build_site(out, experiments=None, reviewed=(), examples=False):
+def build_site(out, experiments=None, reviewed=(), examples=False, *, public_repository=None):
     if (
         out.resolve() == Path.cwd()
         or out.resolve() in Path.cwd().parents
@@ -448,6 +448,8 @@ def build_site(out, experiments=None, reviewed=(), examples=False):
                 runs.append(r)
         runs.sort(key=lambda r: r["started"], reverse=True)
         setup = read("benchmark.json")
+        if public_repository:
+            setup["repository"] = public_repository
         data = {
             "setup": setup,
             "tasks": tasks,
@@ -484,6 +486,8 @@ def build_site(out, experiments=None, reviewed=(), examples=False):
                 link_guides(path, data.get("supplements", []))
                 data["linked_guides"] = True
         articles.install(path, data)
+        index = path / "index.html"
+        write(index, articles.source_navigation(index.read_text(), data))
         write(path / "catalog.json", data)
         write(path / "records.js", "window.MB=" + encode(data).replace("<", "\\u003c") + ";\n")
         if out.exists():

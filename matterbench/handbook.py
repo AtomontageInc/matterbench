@@ -107,6 +107,10 @@ SECTIONS = {
         ),
     },
     "Extend the benchmark": {
+        "THIRD_PARTY.md": (
+            "Dependencies and rights",
+            "Public packages, optional tools and upstream licenses.",
+        ),
         "AGENTS.md": (
             "Coding agent guide",
             "Orient a new agent, run local controls and prepare a reproducible contribution.",

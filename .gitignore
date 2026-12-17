@@ -16,3 +16,12 @@ site-examples/
 exports/
 ballots/
 .cache/
+.wrangler/
+.npmrc
+.netrc
+*.gguf
+*.safetensors
+*.pem
+*.p12
+*.key
+*.log

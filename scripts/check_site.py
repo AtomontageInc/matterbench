@@ -382,6 +382,8 @@ def check(folder):
                     next(r["id"] for r in data["runs"] if r["configuration"]["task"] == tid) for tid in ids
                 ]
             )
+            if data.get("source") or data["setup"].get("repository"):
+                expect(p.locator("#repo")).to_be_visible()
             routes = ["home", "explore", "history", "method", "reproduce"]
             if data.get("studies"):
                 routes += ["findings"]

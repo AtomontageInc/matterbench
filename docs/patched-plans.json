@@ -1,0 +1,66 @@
+[
+  {
+    "executed_trials": 0,
+    "identical_plan": true,
+    "new_pillow": "13.0.0",
+    "new_python_lock_sha256": "db3569616c9f1180adb4cd2f6910bf96c96e4128b828b2af1a0f008e9d3db44c",
+    "original_revision": "d2b3d8c87e841a79ccb6debfcf86f4fc557f0860",
+    "plan_sha256": "554dd51d54f68235da2051c03c49d22bd70d5a014f9962f87ccc369a75f2f5d4",
+    "replaced": [
+      "pyproject.toml",
+      "uv.lock"
+    ],
+    "runner_sha256": "03bc1bf376655ebe1203e60ca94d9dca22a957434a5e9edb7ed90cbae065651c",
+    "study": "field",
+    "three": "0.187.0",
+    "virtualmatter_cli": "0.6.8"
+  },
+  {
+    "executed_trials": 0,
+    "identical_plan": true,
+    "new_pillow": "13.0.0",
+    "new_python_lock_sha256": "db3569616c9f1180adb4cd2f6910bf96c96e4128b828b2af1a0f008e9d3db44c",
+    "original_revision": "370b0cfe8547ce5243444461591cd690af2e298d",
+    "plan_sha256": "4846b2173a0afcee351ad822032104f9b72ff46d2af743064593b1e0971e4254",
+    "replaced": [
+      "pyproject.toml",
+      "uv.lock"
+    ],
+    "runner_sha256": "eed9a2020295b8157e8d4c285d56190a085a6cb2fb3891e385007f05be119cca",
+    "study": "farm",
+    "three": "0.187.0",
+    "virtualmatter_cli": "0.6.8"
+  },
+  {
+    "executed_trials": 0,
+    "identical_plan": true,
+    "new_pillow": "13.0.0",
+    "new_python_lock_sha256": "db3569616c9f1180adb4cd2f6910bf96c96e4128b828b2af1a0f008e9d3db44c",
+    "original_revision": "23ad971abf56f0c2ff298300517604bd53a24b5b",
+    "plan_sha256": "bcab29933efd6ece6aad5b4a6de8419d730788b0f50e222a54296bbc7ef4ef5d",
+    "replaced": [
+      "pyproject.toml",
+      "uv.lock"
+    ],
+    "runner_sha256": "e5932dd3a8bd7eec51ccbecbb038bd44a206d742825ab1426248abca4c67ab28",
+    "study": "axes",
+    "three": "0.187.0",
+    "virtualmatter_cli": "0.6.8"
+  },
+  {
+    "executed_trials": 0,
+    "identical_plan": true,
+    "new_pillow": "13.0.0",
+    "new_python_lock_sha256": "db3569616c9f1180adb4cd2f6910bf96c96e4128b828b2af1a0f008e9d3db44c",
+    "original_revision": "e8f4ec534ea9bdfe6ce56f367443f3fa93d1752e",
+    "plan_sha256": "bb7b0ddfff51119002b21025ca1b2345cba6761dc0fe50b1512f997299c5b9ce",
+    "replaced": [
+      "pyproject.toml",
+      "uv.lock"
+    ],
+    "runner_sha256": "f568a0ca96317a5eaa8c754cd51cefdb2afa1384e0e050068c924455ea1d896d",
+    "study": "family",
+    "three": "0.187.0",
+    "virtualmatter_cli": "0.6.8"
+  }
+]

@@ -162,7 +162,15 @@ The [recording driver](scripts/record_farm.py) advances the browser clock, sends
 
 ## Repeat a fixed design
 
-Use the current source for checking released evidence. A clone includes all four original sampling packages in `runners/` even when its Git history begins after the studies. The [package inventory](docs/sampling-packages.json) records the exact archive, runner and plan hashes. Run `pytest -q tests/test_snapshot.py` to verify the archives without executing their contents. Sampling takes hours and requires local model files. For a fresh replication, extract the appropriate sampling ZIP in its own directory, follow its setup notes and compare the output of the plan command below with its JSON file under `docs/`. Only run these commands inside the chosen extracted package. The current runner includes revised grader rules. A missing or different Virtual Matter CLI version changes the plan ID for source comparisons that include that target. The original CLI version is recorded in the package inventory. Keep your true environment in the record. To sample on your own hardware, replace `--json` with `--execute` or append `--execute` to the farm command.
+Use the current source for checking released evidence. A clone includes all four original sampling packages in `runners/` even when its Git history begins after the studies. The [package inventory](docs/sampling-packages.json) records the exact archive, runner and plan hashes. Run `pytest -q tests/test_snapshot.py` to verify the archives without executing their contents. Sampling takes hours and requires local model files. The old Python pins have since received security updates. Prepare a working copy using the current checkout. The command verifies the archive, revision and runner digest. It replaces only the Python project and dependency lock, records both hashes and keeps the original runner code, Node packages and plan. Use a new directory for each study.
+
+```sh
+python scripts/prepare_replication.py field --out exports/field-runner
+cd exports/field-runner
+cat replication-inputs.json
+```
+
+Choose `field`, `farm`, `axes` or `family`. Follow the prepared copy’s README. Compare the output of its plan command below with its JSON file under `docs/`. Include `replication-inputs.json` and your actual environment with the result. The [plan comparison](docs/patched-plans.json) checked the four plans on the updated Python pins. A matching allocation does not guarantee identical generated worlds. The current runner includes revised grader rules. A missing or different Virtual Matter CLI version changes the plan ID for source comparisons that include that target. The original CLI version is recorded in the package inventory. Keep your true environment in the record. To sample on your own hardware, replace `--json` with `--execute` or append `--execute` to the farm command.
 
 | Design | Plan script | Purpose |
 |---|---|---|
@@ -247,6 +255,8 @@ PY
 This creates a local submission folder and ZIP. Nothing is uploaded. Only controlled fixtures include media by default. After inspecting every file and image as described in [security](SECURITY.md), `matterbench export "$experiment" --reviewed` includes permitted media and text. To build a local preview with one reviewed experiment use `matterbench site --experiment "$experiment" --reviewed "$experiment"`. Repeat both flags as needed. All other experiments remain private when explicitly selecting records.
 
 ## Test a fresh checkout
+
+To repeat the full contributor acceptance test from a Git clone, run `python scripts/cleanroom.py --release --log private/cleanroom.json`. This also verifies archived hashes, regenerates the data tables, checks for unexpected changes, builds the full gallery and plays controls. The harness clones the last commit and gives the child process an empty home, fresh caches and a small set of executable paths. It excludes the Virtual Matter, model, GitHub and coding agent CLIs. Allow a few gigabytes of free space. Only the initial package and browser downloads need network access.
 
 ```sh
 ruff check matterbench scripts tests

@@ -31,6 +31,10 @@ Fork contributions must be testable with public dependencies and local fakes. Th
 
 Report a suspected secret or a security defect privately to a maintainer. On GitHub use **Security → Report a vulnerability** if available. If unavailable, request private contact without publishing sensitive details. Include a safe reproducer, affected revision and impact. Never include a live key or personal data in a public issue or PR.
 
+## Historical dependency pins
+
+Use the current `pyproject.toml`, `uv.lock` and `package-lock.json` for new work. Check `uv audit --frozen` and `npm audit --ignore-scripts` before a release. The original sampling archives preserve their old manifests for forensic comparison. The old Pillow and pytest pins have published advisories. Use `python scripts/prepare_replication.py field --out exports/field-runner` for a fresh run with updated Python dependencies. See [the reproduction guide](REPRODUCIBILITY.md#repeat-a-fixed-design). Keep any unavoidable historical execution isolated from accounts, the network and untrusted inputs.
+
 ## Before sharing
 
 1. Keep `runs/`, `private/`, `.cache/`, `ballots/`, `exports/`, mirrors, model weights, provider settings, screenshots and logs private by default. Never point a file server at the checkout root. The static server example serves only `site/` on loopback.

@@ -1921,3 +1921,7 @@ code,
 .source-reading p {
   line-height: 1.6;
 }
+.lua-reading {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--rule);
+}

@@ -524,6 +524,11 @@ function sourceStudy(picked) {
   const data = fieldReport.source;
   const inspection = data.inspection;
   const observed = inspection && run(inspection.id);
+  const lua = inspection?.lua && run(inspection.lua.id);
+  const pairedReading =
+    lua && lua.steps[0].source_sha256 === inspection.lua.sha256
+      ? `<p>${esc(inspection.lua.text)}</p>${link(path(lua) + 'World.lua.txt', 'Read the paired Lua file')}`
+      : '';
   const feature =
     observed?.captures.includes('overview') && inspection.sha256 === observed.steps[0].source_sha256
       ? `<section class="split source-reading">
@@ -531,7 +536,7 @@ function sourceStudy(picked) {
         <div><div class="eyebrow">File review · Three.js · Seed ${inspection.seed}</div>
         <h3>${esc(inspection.title)}</h3><p>${esc(inspection.text)}</p>
         <div class="links">${link(detail(observed), 'Inspect seed 771')}${link(path(observed) + 'main.js.txt', 'Read JavaScript')}</div>
-        </div></section>`
+        </div>${pairedReading ? `<div class="lua-reading">${pairedReading}</div>` : ''}</section>`
       : '';
   const { seed, html } = picker(
     'source',

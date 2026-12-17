@@ -47,6 +47,16 @@ def test_source_inspection_applies_only_to_the_file_and_frame_read():
         "render": True,
     }
     assert source_inspection(row)["id"] == row["id"]
+    lua = dict(
+        row,
+        id="exp-e8f1aafa93a5-001-t0005",
+        sha256="93e8bed62887a64c1bc8c227cbacd2a866e6e91c63835ea173cde09ce0d8067e",
+        runtime=None,
+        render=None,
+    )
+    assert source_inspection(row, lua)["lua"]["id"] == lua["id"]
+    assert "lua" not in source_inspection(row, {**lua, "seed": 772})
+    assert "lua" not in source_inspection(row, {**lua, "sha256": row["sha256"]})
     for k in row:
         assert source_inspection({**row, k: None}) is None
 

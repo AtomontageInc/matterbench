@@ -9,7 +9,7 @@ description = "Reproducible experiments in interactive 3D world creation"
 requires-python = ">=3.11"
 dependencies = [
     "playwright==1.59.0",
-    "pillow==12.2.0",
+    "pillow==13.0.0",
     "jsonschema==4.26.0",
     "websockets==17.3",
     "markdown-it-py==4.4.0",
@@ -25,7 +25,7 @@ packages = ["matterbench"]
 matterbench = ["web/*", "viewer/*", "guides/*", "farm/*"]
 
 [dependency-groups]
-dev = ["pytest==9.0.2", "ruff==0.15.7"]
+dev = ["pytest==9.2.0", "ruff==0.15.7"]
 
 [tool.ruff]
 line-length = 108

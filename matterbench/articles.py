@@ -10,6 +10,36 @@ def link(url, label):
     return f'<a href="{h(url)}">{h(label)}</a>'
 
 
+def repository_link(setup):
+    """Only show a maintainer-configured public repository, never a Git remote."""
+    url = setup.get("repository")
+    if not url:
+        return None
+    if not isinstance(url, str) or not re.fullmatch(
+        r"https://[A-Za-z0-9.-]+(?:/[\w.-]+){2,}/?", url, re.ASCII
+    ):
+        raise ValueError("Use a public HTTPS repository URL without credentials or query parameters")
+    return url, "GitHub" if url.startswith("https://github.com/") else "Repository"
+
+
+def source_navigation(markup, data):
+    repo = repository_link(data["setup"])
+    if repo:
+        url, label = repo
+        markup = markup.replace(
+            'id="repo" href="repository.zip" download>Source',
+            f'id="repo" href="{h(url)}">{label}',
+        )
+        if data.get("source"):
+            markup = markup.replace(
+                '<a href="catalog.json" download>',
+                '<a href="repository.zip" download>Source ZIP</a><a href="catalog.json" download>',
+            )
+    elif not data.get("source"):
+        markup = markup.replace('id="repo" href="repository.zip" download', 'id="repo" hidden')
+    return markup
+
+
 def article(title, label, lead, body, data):
     navigation = [
         ("../index.html", "Gallery"),
@@ -28,7 +58,9 @@ def article(title, label, lead, body, data):
     if guides:
         navigation.append(("../guides/index.html", "Handbook"))
     if data.get("source"):
-        navigation.append(("../repository.zip", "Source"))
+        navigation.append(("../repository.zip", "Source ZIP"))
+    if repository := repository_link(data["setup"]):
+        navigation.append(repository)
     nav = "".join(link(*item) for item in navigation)
     text = f"""<!doctype html>
 <html lang="en"><head>

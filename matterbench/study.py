@@ -376,8 +376,8 @@ def longitudinal(runs, task, transitions):
     }
 
 
-def source_inspection(js):
-    """Keep this qualitative reading attached to one archived file and its frame."""
+def source_inspection(js, lua=None):
+    """Keep the qualitative reading attached to the exact archived pair and frame."""
     if (
         js["id"] != "exp-e8f1aafa93a5-001-t0001"
         or js["seed"] != 771
@@ -385,7 +385,7 @@ def source_inspection(js):
         or not all(js[k] is True for k in ("syntax", "runtime", "render"))
     ):
         return None
-    return {
+    feature = {
         "id": js["id"],
         "seed": js["seed"],
         "sha256": js["sha256"],
@@ -399,6 +399,24 @@ def source_inspection(js):
             "This reading of one file adds no gameplay score."
         ),
     }
+    if (
+        lua
+        and lua["id"] == "exp-e8f1aafa93a5-001-t0005"
+        and lua["seed"] == js["seed"]
+        and lua["sha256"] == "93e8bed62887a64c1bc8c227cbacd2a866e6e91c63835ea173cde09ce0d8067e"
+        and lua["syntax"] is True
+        and lua["runtime"] is None
+    ):
+        feature["lua"] = {
+            "id": lua["id"],
+            "sha256": lua["sha256"],
+            "text": (
+                "The paired Lua file parsed. It computes a rotation matrix but never applies it to "
+                "the beacon. It sets onClient to false, then puts the E key handler behind a check "
+                "for onClient. These are source observations. We did not run this file in Virtual Matter."
+            ),
+        }
+    return feature
 
 
 def analyze(records, tasks, transitions):
@@ -449,7 +467,7 @@ def analyze(records, tasks, transitions):
     ):
         if js["seed"] != lua["seed"] or lua["runtime"] is not None or lua["render"] is not None:
             raise ValueError("Unmatched or live source diagnostic")
-        if inspection := source_inspection(js):
+        if inspection := source_inspection(js, lua):
             source["inspection"] = inspection
         source["pairs"].append(
             {
