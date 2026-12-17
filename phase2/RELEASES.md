@@ -29,6 +29,8 @@ Six successful CLI pulls returned fewer files than the first complete starter. T
 4. Prefer nine new independent Virtual Matter creations and nine concurrent Three.js controls. If only Virtual Matter is rerun, keep the historical Three.js observations clearly labelled and discuss possible time effects. Never incorporate an earlier solution into a new creator context. An evolving town requires ten successive requests in its own continuous conversation. Replaying a saved world on a new renderer tests compatibility. Only a fresh creation measures how the agent works with that release.
 5. Evaluate the generated result with the original probes and native construction rule. Review the source and running world to identify which operations the agent actually used. If a capability was available but unused, distinguish that from an attempted operation that failed. Label deliberate hints about a new feature as a separate experiment. Log changes to test timing, regional loads or services that may affect the comparison.
 
+For new creator tools, apply and test the [two-second screenshot delay](CAPTURE.md) before registration. Record the change in access to visual feedback and its clock cost. Use the same tool version on both Virtual Matter releases when isolating a change in the engine. A comparison with registration 03 also changes the camera procedure. Keep that limitation visible.
+
 Every new condition has its own `protocol.json`, registration files and `results/` tree. Use the new protocol hash obtained from the independent publication. The command below expects both arms. Supply `--vm-only` for a separately identified single-arm rerun.
 
 ```sh

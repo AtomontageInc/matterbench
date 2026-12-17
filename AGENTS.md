@@ -43,6 +43,14 @@ Open `site/index.html` and play Signal Rock. The authored positive control shoul
 
 A reproducible first contribution is to rerun a published control and report agreement or disagreement with evidence. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) before sharing anything.
 
+## Taking Virtual Matter screenshots
+
+After the world appears or the camera moves, release movement and let the view render for **at least two seconds**. Restart the wait after a turn, teleport, reset, change of view, client reconnect or world edit. Check nearby edges and distant rooflines for coarse levels of detail (LODs).
+
+- In a live guest, use `wait_ms=2000` or more after input. Keep the same player open and allow longer loading waits.
+- With `project.capture` or the editor CLI, render once at the intended pose, wait two seconds and capture the identical pose. The [capture helper and agent instructions](phase2/CAPTURE.md) do this automatically for new tools. Do not double the wait when using them.
+- Keep the first view and any failures. If detail still looks coarse, flag it and take a separate live guest view. Do not choose the most flattering frame. Preserve first-visible and timed checks as measured. Never change a frozen trial, its creator tools or its archived evidence.
+
 ## Phone controls on every request
 
 Every new creative prompt must explicitly require mobile play, including follow-up prompts. Copy the two shared paragraphs on touch and native construction from the end of the Signal Rock prompt. The active Phase 2 runner supplies it before either environment guide. Keep keyboard and mouse controls available on desktop. Check that you can walk and turn at the same time with two fingers, reset, change views and use every action without a keyboard. Check both portrait and landscape. Record a trace and what was left untested. Distinguish phone emulation from physical hardware. Never amend the source of a finished creation to fix a missed requirement.

@@ -17,6 +17,7 @@ from .browser import variation
 from .budget import Halt
 from .core import append, digest, encode, read, write
 from .privacy import redact
+from .vm_capture import capture_still
 from .world import validate
 
 GUIDES = PKG / "guides"
@@ -407,7 +408,14 @@ class VM:
             ("detail", "4,4,5", "38,0,0"),
         ]:
             path = folder.resolve() / (name + ".png")
-            self.cli("screenshot", "--at", at, "--rot", rot, "--out", str(path))
+            pose = ("screenshot", "--at", at, "--rot", rot)
+            try:
+                receipt = capture_still(
+                    path, lambda target: self.cli(*pose, "--out", str(target)), remaining=self.clock.left
+                )
+            except TimeoutError as exc:
+                raise Halt("timeout", str(exc)) from exc
+            append(self.log, tool="camera", operation="settle", view=name, **receipt)
             shots[name] = variation(path.read_bytes())
         errors = json.loads(self.cli("errors"))
         if isinstance(errors, str):
