@@ -1,0 +1,39 @@
+{
+  "search": {
+    "geometry": "Geometry|Mesh|Instanced|setAttribute",
+    "shader": "ShaderMaterial|onBeforeCompile|fragShader|vertexShader",
+    "other": "Billboard|Sprite|Impostor|PointsMaterial|loadModel|GLTFLoader|TextureLoader|createElementNS|backgroundImage|createImageBitmap"
+  },
+  "changed_files": {
+    "main.js": {
+      "sha256": "b7d7828a8e56b2f1871f492dfdf3fa777298b26e696319c7cae90387fe7c2d62",
+      "lines": {
+        "geometry": [
+          41,
+          73,
+          97,
+          98,
+          100,
+          104,
+          106,
+          109,
+          335,
+          337,
+          352,
+          377,
+          389,
+          546,
+          719,
+          820,
+          828
+        ],
+        "shader": [
+          42,
+          44,
+          331
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

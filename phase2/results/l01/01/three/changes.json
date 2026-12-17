@@ -1,0 +1,75 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 4,
+    "new_bytes_after": 54024,
+    "inserted": 1096,
+    "deleted": 0,
+    "inserted_in_new_files": 1096,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1096,
+    "current_custom_bytes": 49575
+  },
+  "group_files": {
+    "document": 1,
+    "code": 3,
+    "bundle": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4449,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 151,
+      "path": "build.sh",
+      "added": 5,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 5
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4398,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1275141,
+      "path": "dist/island.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4398,
+      "path": "index.html",
+      "added": 41,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 41
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 45026,
+      "path": "main.js",
+      "added": 1050,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 1050
+    }
+  ]
+}

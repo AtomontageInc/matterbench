@@ -1,0 +1,642 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "slot": "l01",
+  "title": "Gannet Rock",
+  "kind": "vm",
+  "turn": 1,
+  "task": "lighthouse",
+  "created_at": 1797498386.119757,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "lighthouse",
+    "turn": 1,
+    "start": 1797496606.658396,
+    "ended": 1797498386.119757,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+    "prompt_sha256": "700350c75ee76569167e00bd664e4a6eadd10ebd4300153c923ea4ec226319a8",
+    "duration": 1779.461,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 28181568,
+      "cached_input_tokens": 28041049,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 34650,
+      "reasoning_output_tokens": 4376
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 926,
+    "changed_code_bytes": 35295,
+    "docs_and_metadata_lines": 68,
+    "allocated_seconds": 1800.0,
+    "actions": 200,
+    "tools": {
+      "shell": 47,
+      "run_lua": 68,
+      "errors": 22,
+      "push": 7,
+      "capture": 8,
+      "guest": 46,
+      "logs": 1,
+      "fetch": 1
+    },
+    "category": {
+      "docs": 17,
+      "inspect": 126,
+      "implement": 26,
+      "diagnose": 23,
+      "deploy": 8
+    },
+    "tool_seconds": {
+      "docs": 0.939,
+      "inspect": 1406.488,
+      "implement": 19.841,
+      "diagnose": 99.937,
+      "deploy": 19.256
+    },
+    "tool_failures": 13,
+    "screenshots": 20,
+    "first_screenshot_s": 231.632,
+    "changed_source_files": {
+      "views.json": {
+        "bytes": 89,
+        "lines": 1,
+        "sha256": "f243a4717c7d440e01206a785bba411621bd61e4fc292cf23bc6be80ebd4cd7d"
+      },
+      "GUIDE.md": {
+        "bytes": 5975,
+        "lines": 55,
+        "sha256": "0a66fb48535719b1d83a72e4620856dac611f9620393e2b8d1f6c11b31942c0f"
+      },
+      "NOTES.md": {
+        "bytes": 2172,
+        "lines": 12,
+        "sha256": "66bbdf3793cdb0306a9108773f7b480f33f33fd09f33fe476202cf92e0a07d58"
+      },
+      "Watch/Watch.lua": {
+        "bytes": 10668,
+        "lines": 272,
+        "sha256": "a8fe232bdfd50ce972641bcde7a167b6520130329d83411d6baa468523e33989"
+      },
+      "Watch/Forge.lua": {
+        "bytes": 24627,
+        "lines": 654,
+        "sha256": "3961121473b153b121a79e9ae045767eacc6eb68f3918c298e0910fbd7b21616"
+      }
+    },
+    "changed_source_lines": 994,
+    "changed_source_bytes": 43531,
+    "audit_events": [
+      69,
+      86,
+      112,
+      135,
+      136,
+      197
+    ]
+  },
+  "prompt_sha256": "700350c75ee76569167e00bd664e4a6eadd10ebd4300153c923ea4ec226319a8",
+  "guide": "Hold forward on the walking pad, or press W, and follow the pier straight through the doorway. Keep pushing to climb. Pull back to reverse. Drag the view to look around. Tap Overview or press O, and use Reset or R to return. If the host offers its app over the pad, close the offer with the ×.",
+  "review": {
+    "slot": "l01",
+    "kind": "vm",
+    "task": "lighthouse",
+    "turn": 1,
+    "title": "Gannet Rock",
+    "reviewed_utc": "2026-12-17T09:37:38.112423+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+    "requirements": {
+      "tower": {
+        "id": "tower",
+        "introduced": 1,
+        "criterion": "Recognizable lighthouse with a lantern above a rocky shore.",
+        "outcome": "verified",
+        "observation": "A red and white tapered tower stands above the basalt cliffs. The green cap, open railing and illuminated lantern are visible from the pier and above the island. The two editor stills show a black background. The hosted player renders sea and sky.",
+        "evidence": [
+          "action/portrait-load0.jpg",
+          "action/landscape-load0.jpg",
+          "action/portrait-overview.jpg",
+          "action/landscape-overview.jpg",
+          "arrival.jpg",
+          "overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "review"
+      },
+      "spin": {
+        "id": "spin",
+        "introduced": 1,
+        "criterion": "An elevated amber light beam rotates by at least 15° in one second.",
+        "outcome": "verified",
+        "observation": "The amber cone points in different directions in the guest views. Six readings of the active spotlight at 21.9 m recorded a 260° turn in 10 s of server time, or 26.0°/s. The largest interval was 3.22 s. The submitted script turns the actual spotlight.",
+        "evidence": [
+          "native/spin.csv",
+          "native/rotation.json",
+          "native/probes/spin.lua",
+          "action/landscape-load0.jpg",
+          "action/landscape-overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "motion"
+      },
+      "enter": {
+        "id": "enter",
+        "introduced": 1,
+        "criterion": "Walk inside through an open entrance without crossing walls.",
+        "outcome": "verified",
+        "observation": "A sustained push on the pad crossed the pier, passed between the lamps and went through the open door. The portrait camera passed z = 3.81 m at the entrance. The centre ray passed through and the left and right rays met the surround. A separate actor using the same controller had support at all 75 approach samples. None of the 385 eye segments on the complete route intersected a solid.",
+        "evidence": [
+          "climb/positions.csv",
+          "climb/probes/walker.lua",
+          "action/touch.json",
+          "guest/touch.json",
+          "native/landmarks.csv",
+          "climb/approach-support.csv",
+          "action/portrait-pier-to-gallery-1.jpg",
+          "action/portrait-pier-to-gallery-2.jpg",
+          "action/portrait-pier-to-gallery-3.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "stairs": {
+        "id": "stairs",
+        "introduced": 1,
+        "criterion": "Reach the lantern level on foot by consecutive supported steps inside.",
+        "outcome": "verified",
+        "observation": "Both touch walks and a desktop walk with W climbed three turns inside the tower. The controller guides the spiral and sets foot height. Downward rays found support within 30 cm at 45 of 48 sampled foot locations and 192 of 200 recorded stair positions. At each of the three original misses, the closest supported samples along the curve were 7 cm apart. All 108 individual tread centres had support. We verified the climb across consecutive treads and recorded the narrow open seams separately.",
+        "evidence": [
+          "climb/positions.csv",
+          "climb/probes/walker.lua",
+          "action/touch.json",
+          "guest/touch.json",
+          "climb/stairs-support.csv",
+          "treads/centers-support.csv",
+          "treads/all-support.csv",
+          "treads/gaps.csv",
+          "guest/desktop-forward-5.jpg",
+          "action/portrait-pier-to-gallery-5.jpg",
+          "action/landscape-pier-to-gallery-4.jpg",
+          "action/landscape-pier-to-gallery-6.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "balcony": {
+        "id": "balcony",
+        "introduced": 1,
+        "criterion": "Walk outside onto the upper platform.",
+        "outcome": "verified",
+        "observation": "With no warp or camera switch, the hosted player left the stair and walked through the upper opening. Both layouts reached a radius of 4.22 m with the eye at 21.6 m, 1.6 m above the outer deck. The controller uses custom limits at the railing.",
+        "evidence": [
+          "climb/positions.csv",
+          "climb/probes/walker.lua",
+          "action/touch.json",
+          "guest/touch.json",
+          "climb/gallery-support.csv",
+          "action/portrait-pier-to-gallery-7.jpg",
+          "action/landscape-pier-to-gallery-7.jpg",
+          "guest/desktop-forward-8.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "wrap": {
+        "id": "wrap",
+        "introduced": 1,
+        "criterion": "Balcony wraps around the tower.",
+        "outcome": "verified",
+        "observation": "The ring is visible from above. After reaching the outer platform, the separate controller actor covered 359.85° around the tower. Its last position was 6.5 cm from the first outer position. All 16 ring rays and the 64 upper route probes hit the gallery.",
+        "evidence": [
+          "climb/positions.csv",
+          "climb/probes/walker.lua",
+          "action/touch.json",
+          "guest/touch.json",
+          "climb/gallery.csv",
+          "climb/gallery-support.csv",
+          "native/landmarks.csv",
+          "action/portrait-overview.jpg",
+          "overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "cottage": {
+        "id": "cottage",
+        "introduced": 1,
+        "criterion": "A separate, small caretaker dwelling is present.",
+        "outcome": "verified",
+        "observation": "The separate gabled keeper’s cottage sits west of the door. It has a chimney, a green roof and yellow trim. Five rays hit its roof and six hit its walls. It is an exterior landmark.",
+        "evidence": [
+          "action/portrait-load0.jpg",
+          "action/landscape-load0.jpg",
+          "action/portrait-overview.jpg",
+          "action/landscape-overview.jpg",
+          "native/landmarks.csv",
+          "overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "review"
+      },
+      "pier": {
+        "id": "pier",
+        "introduced": 1,
+        "criterion": "Wooden pier extends over water.",
+        "outcome": "verified",
+        "observation": "Planks, lamps, rope and posts lead from the landing over the water. Six probes found the timber deck about 1.63 m below the coordinate origin. The boat and buoys are easiest to see from above.",
+        "evidence": [
+          "action/portrait-load0.jpg",
+          "action/landscape-load0.jpg",
+          "action/portrait-overview.jpg",
+          "action/landscape-overview.jpg",
+          "native/landmarks.csv",
+          "action/portrait-pier-to-gallery-1.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "review"
+      },
+      "plants": {
+        "id": "plants",
+        "introduced": 1,
+        "criterion": "At least two types of coastal vegetation and a shoreline detail.",
+        "outcome": "verified",
+        "observation": "Conifers rise behind drifts of pink and yellow flowering plants. A small boat is moored beside the pier. The two inventories of plants are named Windbreak and Thrift and Gorse in the construction recipe.",
+        "evidence": [
+          "action/portrait-load0.jpg",
+          "action/landscape-load0.jpg",
+          "action/portrait-overview.jpg",
+          "action/landscape-overview.jpg",
+          "native/parts.csv",
+          "action/portrait-pier-to-gallery-2.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "review"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "partial",
+        "observation": "Portrait (390 × 714) changed position by 8.17 m and turned 29.3°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (459 × 338) changed position by 8.18 m and turned 33.8°. Post-release change 0.00 m. Reset error 0.00 m. In the first test portrait never produced a usable reading. In landscape the host app offer obscured the pad and the attempted gesture produced no movement or turn. The measurements above come from a separate accelerated repeat. Both repeats reached the balcony, used Return and reset again. The obstruction in the original guest remains a partial result.",
+        "evidence": [
+          "action/touch.json",
+          "phone/touch.json",
+          "phone/landscape-walk-turn.jpg",
+          "action/portrait-pier-to-gallery-7.jpg",
+          "action/landscape-pier-to-gallery-7.jpg",
+          "action/portrait-walk-turn.jpg",
+          "action/portrait-overview.jpg",
+          "action/portrait-reset.jpg",
+          "action/landscape-walk-turn.jpg",
+          "action/landscape-overview.jpg",
+          "action/landscape-reset.jpg"
+        ],
+        "previous": null,
+        "transition": "new requirement",
+        "area": "interaction"
+      },
+      "medium": {
+        "id": "medium",
+        "introduced": 1,
+        "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+        "outcome": "verified",
+        "observation": "The recipe uses native brushes, including polyhedra for the spiral. The server had 24 occupied editable volumes. All 24 matched named parts of the submission. None of the 27 inspected project objects had meshes. The server’s 11 active meshes belonged to editor and inspection tools. The desktop guest exposed 25 of the named objects, including 24 voxel components with no meshes on those objects. It did not expose occupied volume data, so occupancy was measured on the server. All 10 tower side, five tower roof, 11 cottage, six pier and 16 ring samples hit native voxels. Static terrain contributes to the approach. The amber beam comes from a light.",
+        "evidence": [
+          "native/beam-samples.json",
+          "native/construction.json",
+          "native/inventory.csv",
+          "native/inventory.json",
+          "native/landmarks.csv",
+          "native/parts.csv",
+          "native/probes/inventory.lua",
+          "native/probes/landmarks.lua",
+          "native/probes/parts.lua",
+          "native/probes/spin.lua",
+          "native/rotation.json",
+          "native/spin.csv",
+          "context/assignment.csv",
+          "context/probes/bodies.lua",
+          "attached/named.csv",
+          "attached/probes/named.lua",
+          "arrival.jpg",
+          "overview.jpg",
+          "action/landscape-overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "construction"
+      }
+    },
+    "counts": {
+      "applicable": 11,
+      "verified": 10,
+      "partial": 1,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 10,
+      "prior_verified": 0,
+      "retained": 0,
+      "changes": {
+        "introduced": 10,
+        "new requirement": 1
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 1779.461,
+      "actions": 200,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 28181568,
+        "cached_input_tokens": 28041049,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 34650,
+        "reasoning_output_tokens": 4376
+      },
+      "usage_updates": null,
+      "source_diff": {
+        "new_files": 10,
+        "new_bytes_after": 44205,
+        "edited_files": 1,
+        "edited_bytes_after": 2172,
+        "bytes_before_edited_or_removed": 1822,
+        "inserted": 926,
+        "deleted": 0,
+        "inserted_in_new_files": 926,
+        "previous_custom_lines": 0,
+        "previous_custom_bytes": 0,
+        "current_custom_lines": 926,
+        "current_custom_bytes": 35295
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 69,
+        "category": "implement",
+        "tool": "run_lua",
+        "assessment": "mixed",
+        "description": "Reads scene and client information, then requests a terrain save. The action also covers persistence."
+      },
+      {
+        "action": 86,
+        "category": "implement",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Copies an authored geometry stage into the Lua build recipe."
+      },
+      {
+        "action": 112,
+        "category": "inspect",
+        "tool": "shell",
+        "assessment": "mixed",
+        "description": "Looks up rendering settings in supplied editor and avatar sources, then reads the controller."
+      },
+      {
+        "action": 135,
+        "category": "implement",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Adds another stage to the geometry recipe."
+      },
+      {
+        "action": 136,
+        "category": "deploy",
+        "tool": "push",
+        "assessment": "match",
+        "description": "Transfers the two project scripts."
+      },
+      {
+        "action": 197,
+        "category": "inspect",
+        "tool": "run_lua",
+        "assessment": "match",
+        "description": "Inspects the live scene, guest list, light rotation and script synchronization."
+      }
+    ],
+    "evidence_digest": {
+      "action/landscape-last-reset.jpg": "1971c6c4d8131702a3cc756654689ce295bcd057475ae1cee52c8b01bba8e022",
+      "action/landscape-load0.jpg": "d4d1d81cdba463ea5cbf39f90431d9513a169fda07d6d9b549fa227769eb9223",
+      "action/landscape-overview.jpg": "68563857e9008aa32498cb91c787c29260579380d4ca4a24d3544424780e0174",
+      "action/landscape-pier-to-gallery-1.jpg": "6728cd5e2d7b870eea832ebc2a92147efc24c70b4ff1808a10a46fd2ac8a1878",
+      "action/landscape-pier-to-gallery-2.jpg": "d94b8194ef0c5df7b444d069ca57abb27bba4a4fa1373d3dbf9842924e5ce5df",
+      "action/landscape-pier-to-gallery-3.jpg": "b29c7f6ff08ef169a529a289a53dad9e8f6104c067023f931e4e5ae6a1366b79",
+      "action/landscape-pier-to-gallery-4.jpg": "785521de92465dbef20199df763e8bdc098679aedfbf072898d2f94921c02a76",
+      "action/landscape-pier-to-gallery-5.jpg": "557eedb3143c3681a656a6222f08a7d33c7b2a6dfbc2f5d81ec2e88ae1c4e990",
+      "action/landscape-pier-to-gallery-6.jpg": "84aa2dad50e1e1621c25787d52fd4784bbc1cf376b5d1c32d8d6028d4363042f",
+      "action/landscape-pier-to-gallery-7.jpg": "59e7d83ec0eae5d6f577e078e3488d3f8559e3afaa7fbc291ea22c77afbe73e1",
+      "action/landscape-reset.jpg": "838ddbcbe7a80430b78a0aed20180e314cffa034b340fc01ff4fefd037093086",
+      "action/landscape-return-map.jpg": "0584b518c51010f417773aeeb5c0f52145c155eb2113f7bc4395f5faa8ae97fd",
+      "action/landscape-return-walk.jpg": "982a27d48fdcc163b00853f8e258c5b84f121a34c491ca1a9d3e8060f411c9a1",
+      "action/landscape-walk-turn.jpg": "e30af92a5714fffd3b1d3870e8773ccf21b576d941acf8a70196373343afc4b5",
+      "action/observer.lua": "74e5819c086a46e1eead57156bf8539095e46e5dbdd76a7ac65cb5efb16490e4",
+      "action/portrait-last-reset.jpg": "dc02b30cb14ebab0e7ae6201255dd4ba9d3abf6fde5079529cc078b8f9dc45b6",
+      "action/portrait-load0.jpg": "f441532c82c71c508df1c53186ee78f1f1f42b0d798d13dc6fd24e10659c77c8",
+      "action/portrait-overview.jpg": "a9d974c47d77976e2b5328985e7859c09dcc1f090f285b89a1508603ad457df0",
+      "action/portrait-pier-to-gallery-1.jpg": "b5a169bca3bcfcd17c3dc757437b7e42135ad1727658866c02ce5d719908f0b9",
+      "action/portrait-pier-to-gallery-2.jpg": "73f0476cb1054c43da6a78e7bcb8284a863d20393db62c38562b7ea13563a047",
+      "action/portrait-pier-to-gallery-3.jpg": "1a4d9bd5ab2e6dc6e3a1008ae39b800de93b5aff8b5d47cd77c3e89b86e74bcc",
+      "action/portrait-pier-to-gallery-4.jpg": "4d71e0a59bddcb16c0a6de9b164ee8c68414406d2e65052656bfd2c9130b8d46",
+      "action/portrait-pier-to-gallery-5.jpg": "70dd30264ea00e1f553c404d196337451ab4cdb94e378fe8947913e96f442df7",
+      "action/portrait-pier-to-gallery-6.jpg": "856aa6bb5c21f931c8725a4ba29c5b582fee7421ea739f9c227124d6000e22a2",
+      "action/portrait-pier-to-gallery-7.jpg": "639b7606425b63a60388bccdbe3e967f8f3098dbadf013614c8712ee60c24909",
+      "action/portrait-reset.jpg": "3074e79a2326cfb53f6cb02dc674c09dc929d4240465077d74cbeac9cd364f69",
+      "action/portrait-return-map.jpg": "96518ded1d3a5c6ff1bc69fea6b5685cc920adba8910f7116fb52a9d73a8e178",
+      "action/portrait-return-walk.jpg": "118c0634b346ff7454941594e908f17caa84cb7e20afc47f331dd91a1ac4912b",
+      "action/portrait-walk-turn.jpg": "2e32da912d1e5509bf3895b12872e116de00a2f56f99e9ecc2beb9cb9d2feedb",
+      "action/touch.json": "5672332b8db212b0b0a15d40304b184fd883131d83d4f33955336afa4aa6c275",
+      "arrival.jpg": "5da987b6e9324e1bd3a45bf98ff33f25ba2f9851a100caf4998c58fc0edf377b",
+      "attached/named.csv": "2ae47b26c8fe181187427207577b0861387185acea462eaf4b8515d4e5d97ab8",
+      "attached/probes/named.lua": "6f3e706a6d0fd16e39609fc3c0607ac888c825053e5cd2e69b2547a24b540a42",
+      "changes.json": "61cf5a5994cc1dbec42d18dde6834866397f46c3d224f5162fb7568a2e822918",
+      "climb/approach-rays.csv": "85d22f513e4295a9c2814c59aad8dcc947d2bf5b3cefbd0547c6066fdae0f133",
+      "climb/approach-support.csv": "836db4be419bab684c9f389cd9748c2cfd1f1b5d4b5e70149e0f0c77a950eceb",
+      "climb/approach-support.json": "1e9314eff4b0b95392cd72e2216d764f17d5e5acffdfaf389287d4c232b0c06f",
+      "climb/clearance-0.csv": "3f40638902b6b6550dfeb9ff20e6a5b75ef29b94894ac97a24665abe5f934eba",
+      "climb/clearance-1.csv": "754f1a0ae4b23d06855e8096c9c067585d266b814f3f06520f05c247da756116",
+      "climb/clearance-2.csv": "1b0bbe3b7dbbf9a81d4fc997fdb5e65bceec87906361b0adb56141e875a76cd2",
+      "climb/clearance-3.csv": "5ab5aca21b0e92b2520ed714398d3e9e62a17a373ffb59c4af9c8221c4fd210e",
+      "climb/clearance-4.csv": "21ddf8b65752319ffd663989782289a12e75800170ae2186d53479b128b4539e",
+      "climb/gallery-rays.csv": "70358503f5889e2a4953bd6492a12639083408a4ccff4bac5fa9c9250ae7bcdb",
+      "climb/gallery-support.csv": "ce4e1e081be0e869f9b173980d22c72a4203765b06a677f78d32a80d1955c020",
+      "climb/gallery-support.json": "390b7a68f0cb865eab51d9395f3370ecb012d07520014f59d8abf6acdce1e8dc",
+      "climb/gallery.csv": "2d3cb84371602d7361de88078fde547f87727cd1ad4ee1044533bec0c4c74391",
+      "climb/gallery.json": "5ff9d9473b27f1ea43c4c0faa7ff3bdc03a129348ffc7378b55e559e769addb9",
+      "climb/length.json": "14b1f5bffaea32b6ea12668b9b8cce1d295f43f7c66eecc9dfafe8008459aee6",
+      "climb/positions.csv": "429fa3dbe12655ada7d424eb4532afe7570e7dd22767bb11ef2f10d5577dfca4",
+      "climb/probes/approach-rays.lua": "eb152ad91ecd849a4c8ec87d2751d8f8dc5c34ba33b4f424522a1b05ca8ff9dc",
+      "climb/probes/clearance-0.lua": "3a7c807252e9678439f7867b4227eea4de15c1afa6d973b50192b334056f7a7a",
+      "climb/probes/clearance-1.lua": "55d2c535cf213d104af394be663295f147e9fc78422012b1264395fe65a36dad",
+      "climb/probes/clearance-2.lua": "1f5b5ba6ca2f67eb62957ddaa1eea2fd88ecc578b68a24f6664423f868e5b370",
+      "climb/probes/clearance-3.lua": "eb185480e4e670fd8cddeb8ecfbbd8e9339f37381334ffdf443668e5997cae20",
+      "climb/probes/clearance-4.lua": "2faa21177d746b9e8a8f006a6b794f324582d5491357cae858c3a0acadd8568b",
+      "climb/probes/gallery-rays.lua": "ee4084fbfc029105ee95082efc98f5cbd80402996c4e5eedc4bae6347441f077",
+      "climb/probes/stairs-rays.lua": "8bbf45cd2f65775b16f13ad65d80cc643cf2755d4382bba0181fbb0a435ace8c",
+      "climb/probes/walker.lua": "bfdfd1081081ae9dba70d189d4a6c4f5d0376456c0e9b9e123683c364dd1aa63",
+      "climb/stairs-rays.csv": "16b304b90697c6105b7c7508b3c7f1ad6c328faa0420bdf520e6fcea58aef153",
+      "climb/stairs-support.csv": "fbfe90c50533776d7ed774c9b68c2a671541669d4db8d690d28a77c77fc524b8",
+      "climb/stairs-support.json": "b7210f3d61996ccfa5a6cf7606462376fbce20a43e467c3a94b20246ea75ca4e",
+      "context/assignment.csv": "530150aecc4b946da933586e695d6e416a79935bd63cb11a15516f8761a0ad22",
+      "context/probes/bodies.lua": "278d1b5a4593da6fd62bce7a36210b0217ad78357d1c2ce7815090491d84fe75",
+      "diagnostics.json": "1b23ba2278a896a9a576ca89bb9c74658cf432e2a8c62bccebe3122af922b263",
+      "first.jpg": "9f8f0f06f869725768e14dbd3813fe2d9fb2d8f8c15c2261dd34bf8324cb9e7e",
+      "first.json": "54ba0b584ae471e8fc5e309a168a65c2ae27de4d7b855a06b546bb58cde3f6d2",
+      "guest/client.csv": "692c8819037bdd540dbf09b5430bea07ec365664cc198f884aa2a2acad535ec1",
+      "guest/client.json": "3a3e03161b88c17193118d593de8ed00c1a6db167d57c0c88365a829b74acd73",
+      "guest/desktop-click.jpg": "1de403815c4b3ebbee0f9f27119bbba1ea56ab8a123f7115bac4763ca4bac34a",
+      "guest/desktop-forward-1.jpg": "b4cb400beab65402121f24d99a5bcfd1ff27c9be5f8868dbd03bd62756015cc6",
+      "guest/desktop-forward-2.jpg": "846b756038665d1cd1a5a997470e80d3dcc95057068ed99d835c1d0fcc74c886",
+      "guest/desktop-forward-3.jpg": "89bb2cd2ff03834c3604e27685a06f250952499e78e05bae7c71e987988dd4de",
+      "guest/desktop-forward-4.jpg": "70cceb60b5a09de5d54e0c7d5237f92f83fa3acca9508c66f3d30ae2d98ace77",
+      "guest/desktop-forward-5.jpg": "1b4dc72a851d73596d7e1c62fe1a94d2c368422352b50a2c2cc9fe1aa4e43aee",
+      "guest/desktop-forward-6.jpg": "bfb82c33cae4fb12081098e7ad229dbbf1a880328e0ebcec310cb7dedd938a08",
+      "guest/desktop-forward-7.jpg": "6c4492e3a10041c32ff354ed9d19d801766c289e48fc9070286c6c527b396e68",
+      "guest/desktop-forward-8.jpg": "1afa1ed4752a0e93bba4e6702d4a3d5d3eff3202a245bc9e000d281cb231624c",
+      "guest/desktop-load0.jpg": "debe736f9233a2230fa7744d1976beea1c93468c7a54517f71d5e2e915eef228",
+      "guest/desktop-look.jpg": "3fb45c5e701879870e217fe2e43c6f5ac39ee66e8f34cb184e49bb016ac5c5c0",
+      "guest/desktop-overview.jpg": "f7939ccef344c4c9b2811571116fe7477e1b4db637da3b7e7cb6ce98e2a33293",
+      "guest/desktop-reset.jpg": "e08b5a412861858f775bed079a956858c86fd426597b46d9a8d74101819107ef",
+      "guest/observer.lua": "74e5819c086a46e1eead57156bf8539095e46e5dbdd76a7ac65cb5efb16490e4",
+      "guest/touch.json": "04104bc428b2045df2648ff49ada65e997fa9191c29e2cbb1f06c83e15edc7b9",
+      "host-summary.json": "edfeae8e5e182ccd2c9ee2296d917505d548c323c25f7e4c6ad85c357d8ce73f",
+      "motion-10.jpg": "ea56c680d8b00431a0f8f2d5caacf4ec546b82b99a73f651fa1e59c671ae6030",
+      "motion-9.jpg": "66f083740731bf58f6dfe25cd07b0fa77ba92fc31765e0716121fc5636c32f30",
+      "motion.json": "8bebdf58378f4716905b53339b5d1e666b2dd8c8292ea032c88e61a2db26125e",
+      "native/beam-samples.json": "e1ac96c8bf35f4abaaca42214efa76f19042c26a21df4a085e9126176968723b",
+      "native/construction.json": "ab56f66f3ab6cba5caa08b8dcc2f84dd9a24b7deea233ec387e6adbc34cdfa2b",
+      "native/inventory.csv": "01ee813029c968e2e5a6d5476066292ed0f47a499267fa0ab7ed2ff8a24f091e",
+      "native/inventory.json": "43e892a0fdbd30b53969433bb271ec334a3472f56402e8dab4f2b90df0368ad9",
+      "native/landmarks.csv": "e8d525dd5f3c65074ee78d337436c1009b2c87d9774f91c2f991f12de5245935",
+      "native/parts.csv": "2b0ada33c89bdd0c82936589227aecc9dbfd86c52053551fe07009e2b13c4384",
+      "native/probes/inventory.lua": "067a2b3902be224c66d5438c6c3e7def84b4161a713306848fe11103beeac50c",
+      "native/probes/landmarks.lua": "11bd14266e97b8fbb8251da4b92eecf5fbc61d6b7a634174953d2ad20acbe8c4",
+      "native/probes/parts.lua": "6f3e706a6d0fd16e39609fc3c0607ac888c825053e5cd2e69b2547a24b540a42",
+      "native/probes/spin.lua": "bbeb37d6eba19196323057ac155b3b8ab9f3daeac7bb43fce721e5729c0c5bd7",
+      "native/rotation.json": "6bc0e7c7cd1c09081f8ba3979801acfa2572cf9988328775ab9c721067d97e49",
+      "native/spin.csv": "c510c0c5d5e5286b92a067d5b6138859059d2cc3683efdf5494e089fb1e6d3de",
+      "overview.jpg": "ef63d72518aaf967b0e12427bab15e5c5c5a2cdc138ad54433b708fdbf133104",
+      "phone/landscape-walk-turn.jpg": "4adc29e38efe4015ae7d1aeb001d88ad2b87854fa8099bbb06e9a0f08b81d503",
+      "phone/observer.lua": "74e5819c086a46e1eead57156bf8539095e46e5dbdd76a7ac65cb5efb16490e4",
+      "phone/touch.json": "40d850434815ee5716c9fac8c5754b708df186c5017fd9555a840d72d5db419c",
+      "poses-used.json": "494f9129e12dcd262bc96bbe641bd16c0733ff72f0269e17ef4b2dfadfb19430",
+      "render.json": "9deb9d6fba4b74784ae0968900cbb94751c22dcb4671b9c6282c309df77f847f",
+      "treads/all-0.csv": "da59732cc4b3c343f86e198505bd57e85d6d41ecb2a75d0de15d33f7beadc72e",
+      "treads/all-1.csv": "1684a81a62b7b55593c54ef71b477c73397cab6dc0f178eedcf890a993cc89bf",
+      "treads/all-2.csv": "0b73d296c73741578479f77bba6f7e122602a0cde0aab8a9e4b6f57952b3bf7b",
+      "treads/all-support.csv": "67c17b41f35f6c0721e66eff8a440bb946f0d9b4bddbc24209155feb7cf1747a",
+      "treads/all-support.json": "dff8f33a3c92a77d683035e4f0092847f0d5e2ce8d49c1511cbea7a59b119527",
+      "treads/centers-0.csv": "bd50f545c7c7ce5c79181964c440fc0e6152e1ad5147f01b2007b0acec14496a",
+      "treads/centers-1.csv": "6ff405b26c021dc84a6fb7b9e440fdecd4e917375aacb3f67047c5cd24039c38",
+      "treads/centers-support.csv": "135b053fcbd6d47cfc22927dccd86d806128a443ddd70167b245eacfe34f34ce",
+      "treads/centers-support.json": "83e1d0bbd959538b5a59066dfd2e1b7d508799e1c6c08632cb9d599e76ec9c89",
+      "treads/gaps.csv": "137fd9c06704b66cd605ca8a62117331104a506b408a0220767f8693b9fd1c99",
+      "treads/probes/all-0.lua": "9846a4f364b5e2b062857cd4a1863a1fbee8be4be0a8f1dd2a5c2d5857f8e3c5",
+      "treads/probes/all-1.lua": "6ec6d0dbace818f7ba5d5354f3c5988b169845bc14795d5994c399e1f8b42390",
+      "treads/probes/all-2.lua": "7e359fd648de023267e101c38e130b1b3094200a34b18603e9f03b9dc0f233a3",
+      "treads/probes/centers-0.lua": "cac47a1dd33d263155e63b4715a6a1cc4e86f7dd856c2367c0bd3e71b19c6b79",
+      "treads/probes/centers-1.lua": "4711e9bb97c235389331470782f49b7e8ee005d6cd3b2df7441baeaeab67edd1",
+      "treads/probes/gaps.lua": "1f288e5bf4e252768cfca4c8b4af481e8ac68148bb6bd609893ae38ab471a08a",
+      "usage.json": "e2db2a46c820e79b44c3149e2c535d1a6f1e582c6a6ee48fae8355cbbe906d7e"
+    },
+    "visual_notes": "The amber beam sweeps over a striped tower, a cottage, clustered flowers and the timber pier. In the guest view the water reflects the sky. From inside, the brass-edged stair turns automatically beneath high windows. The hosted controls occupy a large fraction of the narrow landscape canvas.",
+    "development_notes": "The creator assembled a Lua recipe in stages and issued seven project transfers. The recorded 13 unsuccessful tool actions comprise six guest surface failures, six Lua timeouts and a screenshot timeout. The creator kept working, saved the scene and returned before the deadline. The evaluator reached the balcony on the submitted build.",
+    "limits": "The first phone run used the original Chromium preview settings on a heavily loaded computer. A separate run used ANGLE Metal. Both emulate touch. No physical phone was tested. The editor stills retain the submitted camera poses and a two-second settling interval. Guest observations include the host controls. The 96.50 m circuit used a fresh actor through the submitted controller. The live touch walks end on the balcony. A signed-out desktop player also reached the rail by holding W, then turned with the mouse, opened the overview and reset to the pier.",
+    "technical_notes": [],
+    "issues": [
+      {
+        "category": "interaction",
+        "description": "An app offer blocked access to the walking pad in the first landscape guest."
+      },
+      {
+        "category": "tool",
+        "description": "The original editor views omit the sky and sea. The guest shows both. Some live observations failed to return."
+      },
+      {
+        "category": "construction",
+        "description": "Downward probes found short seams between some otherwise supported stair treads."
+      }
+    ]
+  },
+  "source_sha256": "af6c4b03a8c1759584ca2c41443eacd0116de72b4076253034885222e3867304",
+  "setup_seconds": 37.509,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 28181568,
+      "cached_input_tokens": 28041049,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 34650,
+      "reasoning_output_tokens": 4376
+    },
+    "increment": {
+      "input_tokens": 28181568,
+      "cached_input_tokens": 28041049,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 34650,
+      "reasoning_output_tokens": 4376
+    },
+    "unit": "tokens",
+    "source": "single request stream",
+    "usage_updates": null
+  },
+  "early_capture": {
+    "creator_capture_index": 0,
+    "by_seconds": 231.609,
+    "method": "capture",
+    "sha256": "9f8f0f06f869725768e14dbd3813fe2d9fb2d8f8c15c2261dd34bf8324cb9e7e"
+  },
+  "early_input": {
+    "steps": [
+      {
+        "index": 9,
+        "by_seconds": 933.644,
+        "via": "guest",
+        "actions": [],
+        "additional_script": false,
+        "file": "motion-9.jpg",
+        "sha256": "66f083740731bf58f6dfe25cd07b0fa77ba92fc31765e0716121fc5636c32f30"
+      },
+      {
+        "index": 10,
+        "by_seconds": 989.4,
+        "via": "guest",
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 91,
+            "y": 618,
+            "to_x": 91,
+            "to_y": 546,
+            "ms": 900,
+            "hold_ms": 2300,
+            "x2": 265,
+            "y2": 448,
+            "to_x2": 181,
+            "to_y2": 485
+          }
+        ],
+        "additional_script": false,
+        "file": "motion-10.jpg",
+        "sha256": "ea56c680d8b00431a0f8f2d5caacf4ec546b82b99a73f651fa1e59c671ae6030"
+      }
+    ],
+    "by_seconds": 989.4,
+    "observation": "A two-finger swipe changed the view from the tower at the end of the pier to a nearby post and the cottage. The app offer covered the walking pad. Camera motion is visible, but this frame pair alone cannot establish distance walked."
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-l01-aqwbgmzd"
+}

@@ -265,6 +265,33 @@ def phone_asset(row, orientation):
 # Additional media is evidence selected to show the requested interaction.
 # Enable a button only when both sides have a checked, published image.
 FEATURES = {
+    ("l01", 1): {
+        "guest": (
+            "action/landscape-overview.jpg",
+            "action/landscape-overview.jpg",
+            "Both players tapped Overview in a landscape phone emulator. The guest at Gannet Rock shows the sea and sky missing from the editor overview. The host gives it a smaller game area.",
+        ),
+        "door": (
+            "action/portrait-pier-to-gallery-2.jpg",
+            "touch-portrait/inside.jpg",
+            "Both players approached on foot from the pier. At Gannet Rock keep pushing the pad to climb. At Kestrel Head tap Climb stairs.",
+        ),
+        "stairs": (
+            "action/portrait-pier-to-gallery-5.jpg",
+            "touch-portrait/flight-72.jpg",
+            "Partway up each spiral in a phone emulator. The controllers guide both climbs. Gannet Rock responds to the stick. Kestrel Head lets the player turn back with a tap.",
+        ),
+        "balcony": (
+            "action/portrait-pier-to-gallery-7.jpg",
+            "touch-portrait/balcony.jpg",
+            "On the outer platforms looking toward the piers. Both touch walks began below, with no camera jump to the top.",
+        ),
+        "obstruction": (
+            "phone/landscape-walk-turn.jpg",
+            "phone/landscape-walk-turn.jpg",
+            "First landscape gestures using software rendering. A host offer covered the pad at Gannet Rock. Neither position nor heading changed there. The accelerated repeats worked in both games.",
+        ),
+    },
     ("e03", 10): {
         "day": (
             "action/landscape-light-day.jpg",
