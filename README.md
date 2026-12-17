@@ -21,7 +21,7 @@ matterbench run --suite smoke
 matterbench site
 ```
 
-On Linux, if missing system libraries prevent launch, install Chromium’s dependencies with `python -m playwright install-deps chromium` on a machine you administer.
+On Linux, if missing system libraries prevent launch, install Chromium’s dependencies with `python -m playwright install-deps chromium` on a machine you administer. If Chromium reports `No usable sandbox!`, use a host that supports sandboxed Chromium or a macOS runner like the one used for continuous integration. Keep the browser sandbox enabled.
 
 Expect **3/3** on the authored Signal Rock control. Open `site/index.html` and choose **Play world**. Tap W twice, press E to switch the light, then press E again. For a known failure, run `matterbench run --task signal --model fixture-static`. Only walking should pass. Both runs write a private report under `runs/`.
 
