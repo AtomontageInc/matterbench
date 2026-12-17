@@ -94,11 +94,13 @@ def has_image(arm, image):
 logo = '<a class="logo" href="/"><img src="/mark.svg" width="40" height="40" alt="">MatterBench</a>'
 nav = f'''<a href="#main" class="skip">[[navigation.skip]]</a>
 <header class="top"><div class="wrap bar">{logo}<nav aria-label="Primary">
-<a href="/#experiments">[[navigation.worlds]]</a><a href="/phase2/tasks/">[[navigation.tasks]]</a><a href="/phase2/voxel/">[[navigation.protocol]]</a><a href="/archive.html">[[navigation.archive]]</a></nav>
+<a href="/#experiments">[[navigation.worlds]]</a><a href="/phase2/showcase/">[[navigation.showcase]]</a><a href="/phase2/tasks/">[[navigation.tasks]]</a><a href="/phase2/voxel/">[[navigation.protocol]]</a><a href="/archive.html">[[navigation.archive]]</a></nav>
 <a class="mail" href="mailto:bench@atomontage.com">bench@atomontage.com</a>\n<a class="github" href="{git}"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .8a11.5 11.5 0 0 0-3.63 22.4c.58.1.79-.25.79-.55v-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.24 3.36.95.1-.74.4-1.24.74-1.53-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05a4.46 4.46 0 0 1 1.19 3.09c0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.14c0 .31.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub</a></div></header>'''
 foot = f'''<footer class="wrap foot">{logo}<p>Research by <a href="https://atomontage.com">Atomontage</a>, maker of Virtual Matter.</p><div class="links"><a href="{git}/issues">[[navigation.research]]</a><a href="/release.json">Release</a><a href="/release-sha256.txt">Checksums</a></div></footer>'''
 
 
+# PURPOSE: wrap every page in the shared header (navigation row 1), the
+# benchmark and ranking rows from benchmarks.nav, and the footer.
 def page(path, title, description, content, cover="/phase2/calibration/vm/overview.jpg"):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -224,14 +226,15 @@ def repeated(data, k):
     return data["review"]["counts"][k]
 
 
+# PURPOSE: name the unit and denominator of a review count in cards and tables.
 def count_text(r):
     c = r["review"]["counts"]
-    return f"{c['verified']} / {c['applicable']}"
+    return f"{c['verified']} of {c['applicable']} checks"
 
 
 def retention_text(r):
     c = r["review"]["counts"]
-    return f"{c['retained']} / {c['prior_verified']}" if c["prior_verified"] else "—"
+    return f"{c['retained']} of {c['prior_verified']} prior checks" if c["prior_verified"] else "—"
 
 
 def warm(r):
@@ -951,8 +954,8 @@ def project_totals(slot, directory):
     def row(label, measure):
         return [label] + [e(str(measure(r))) for r in results]
 
-    def fraction(a, b):
-        return f"{a} / {b}" if b else "—"
+    def fraction(a, b, unit="checks"):
+        return f"{a} of {b} {unit}" if b else "—"
 
     def count(k):
         return lambda r: number(r[k])
@@ -967,8 +970,8 @@ def project_totals(slot, directory):
             "Final checks including phone and construction",
             lambda r: fraction(r["verified"], r["applicable"]),
         ),
-        row("Versions passing the phone check", lambda r: fraction(r["touch_verified_states"], r["turn"])),
-        row("Versions passing construction", lambda r: fraction(r["medium_verified_states"], r["turn"])),
+        row("Versions passing the phone check", lambda r: fraction(r["touch_verified_states"], r["turn"], "versions")),
+        row("Versions passing construction", lambda r: fraction(r["medium_verified_states"], r["turn"], "versions")),
         row("Prior checks verified again", lambda r: fraction(r["retained"], r["previous"])),
         row("Regressions", count("regressions")),
         row("Gaps in verification after a pass", count("verification_gaps")),
@@ -978,8 +981,8 @@ def project_totals(slot, directory):
         row("First response to controls by", timing("response_by_s")),
         row("Total creator time", timing("creator_s")),
         row("Time with a tool running", timing("tool_wall_s")),
-        row("Sessions reaching the limit", lambda r: fraction(r["time_limits"], r["turn"])),
-        row("Failed calls or nonzero exits", lambda r: fraction(r["failure_actions"], r["actions"])),
+        row("Sessions reaching the limit", lambda r: fraction(r["time_limits"], r["turn"], "versions")),
+        row("Failed calls or nonzero exits", lambda r: fraction(r["failure_actions"], r["actions"], "actions")),
         row("Changes after inspection", count("changes_after_inspection")),
         row("Lines added or removed in prior code", count("changed_lines_in_prior_files")),
         row("Lines of custom code at the end", count("custom_lines")),
@@ -1194,14 +1197,14 @@ def overview(pairs):
 
 def side(row):
     c = row["final_counts"]
-    return f"<b>{c['verified']}/{c['applicable']}</b><span>{duration(row['agent_s'])}</span>"
+    return f"<b>{c['verified']} of {c['applicable']} checks</b><span>{duration(row['agent_s'])}</span>"
 
 
 def table(data):
     lines = []
     for item in data["pairs"]:
         slot = item["slot"]
-        progress = f" · {item['saved']}/10" if slot.startswith("e") and item["saved"] < 10 else ""
+        progress = f" · {item['saved']} of 10 requests" if slot.startswith("e") and item["saved"] < 10 else ""
         lines.append(
             f'''<tr><th scope="row"><a href="{item["path"]}">{SHORT[slot[0]]} <span>{slot.upper()}{progress} · {benchmarks["label"](benchmarks["API"]["read"](PHASE / "indexed/lock.json")["comparisons"].get(slot, "original-03"))}</span></a></th><td>{side(item["vm"])}</td><td>{side(item["three"])}</td></tr>'''
         )
@@ -1274,6 +1277,8 @@ def latest_town(pairs):
     return f'<a href="{e(path)}" data-latest-town>{label}</a>'
 
 
+# PURPOSE: render the homepage in the GUIDELINES.md order: WHY IT EXISTS,
+# 3D asset showcase, individual benchmarks, rankings, then recorded results.
 def homepage(pairs, data, progress):
     first = data["pairs"][0]
     vm = first["vm"]["final_counts"]
@@ -1284,7 +1289,7 @@ def homepage(pairs, data, progress):
         "Model · GPT-6.3 Astra",
         "Harness · Codex CLI 0.178.0",
         "Context cap · unrecorded",
-        '<a href="/phase2/benchmarks/scene/#progress">'
+        '<a href="/phase2/benchmarks/iterated-scene/#progress">'
         + words.html(
             "home.pair_count", count=progress["published_requests"], total=progress["planned_requests"]
         )
@@ -1297,7 +1302,41 @@ def homepage(pairs, data, progress):
         '<a href="#all-pairs">[[home.all_scores]]</a>',
         '<a href="/phase2/benchmarks/iterated-scene/">Filter trials and view charts</a>',
     ]
-    content = intro("MatterBench &nbsp; / &nbsp; Phase 2", "[[home.title]]", text, meta)
+    # PURPOSE: the homepage opens with WHY the site exists, then the 3D asset
+    # showcase, then the individual benchmarks and the ranking entry. This order
+    # follows website/GUIDELINES.md section 3.2.
+    intro_block = intro(
+        "[[home.why_eyebrow]]",
+        "[[home.title]]",
+        "[[home.why_exists]]",
+        [
+            "[[home.devices]]",
+            '<a href="#showcase">[[home.showcase_title]]</a>',
+            '<a href="#benchmarks">[[home.benchmarks_title]]</a>',
+            '<a href="/phase2/rankings/">[[home.ranking_title]]</a>',
+        ],
+    )
+    benchmark_links = "".join(
+        f'<li><a href="{benchmarks["family_url"](key)}">[[families.{key}_name]]</a></li>'
+        for key in benchmarks["API"]["FAMILIES"]
+    )
+    content = intro_block
+    content += benchmarks["showcase_section"](6)
+    content += (
+        '<section class="block" id="benchmarks"><h2>[[home.benchmarks_title]]</h2>'
+        '<p class="sub">[[home.benchmarks_intro]]</p>'
+        f'<ul class="benchmark-links">{benchmark_links}</ul></section>'
+    )
+    content += (
+        '<section class="block" id="rankings"><h2>[[home.ranking_title]]</h2>'
+        '<p class="sub">[[home.ranking_intro]]</p>'
+        '<p><a href="/phase2/rankings/">[[home.ranking_all]]</a></p></section>'
+    )
+    content += (
+        '<section class="block" id="findings"><h2>Current findings</h2>'
+        f'<p>{text}</p>'
+        '<div class="meta">' + "".join("<span>" + x + "</span>" for x in meta) + "</div></section>"
+    )
     pilot = benchmarks["API"]["read"](PHASE / "family-trials.json")
     pilot = [r for r in pilot if r["condition_id"] == "objects-01"]
     if pilot:
@@ -1367,6 +1406,7 @@ def render():
     yield from benchmarks["object_files"]()
     for asset in ("filters.js", "families.css"):
         yield "phase2/benchmarks/" + asset, (HERE / "static" / asset).read_bytes()
+    yield "phase2/showcase.js", (HERE / "static" / "showcase.js").read_bytes()
     for slug, cover in REFERENCE.items():
         path = f"/phase2/{slug}/"
         content = read(HERE / f"templates/{slug}.html")

@@ -1,11 +1,11 @@
 # Edit the text inside the quotes. Keep the keys and {placeholders}. Plain text only.
 # The changing results paragraph lives in findings.toml.
 
-title = "Play and compare AI-built 3D worlds"
+title = "Is AI ready for production for 3D worlds and 3D assets?"
 
-browser_title = "Test AI-built 3D worlds"
+browser_title = "MatterBench · AI production readiness for 3D worlds and assets"
 
-description = "Compare worlds built by GPT-6.3 Astra with Codex in Virtual Matter and Three.js. Play each build and inspect the feature checks."
+description = "MatterBench evaluates whether AI models are ready for production 3D worlds and 3D assets in video-game art workflows. Compare recorded builds, checks and rankings."
 
 devices = "Desktop and emulated phones"
 
@@ -84,3 +84,23 @@ prompts = "All prompts"
 lighthouse = "Both lighthouses had a working climb and a rotating beacon. Gannet Rock uses the walking pad for the stairs. Kestrel Head has a climb button."
 
 village = "The player entered five buildings in Brinewick Bay and four in Brinebell. Both villages had three fishing boats. A host prompt blocked Reset in the first Brinewick Bay portrait test."
+
+why_eyebrow = "MatterBench · AI production readiness benchmark for the video-game industry"
+
+why_exists = "MatterBench asks one question: is AI ready for production work on 3D worlds and 3D assets in game art workflows? Each benchmark gives models the same prompt, scores the submitted build against concrete checks, and publishes the raw result. A trial is one model run that answers one prompt and submits one object or world."
+
+showcase_title = "3D asset showcase"
+
+showcase_intro = "Recorded 3D builds from MatterBench runs. Filter by model, harness, task, environment and render type; sort by score, task or model. Every image comes from a recorded result; nothing is generated for the gallery."
+
+showcase_all = "Open the full 3D asset showcase"
+
+benchmarks_title = "Individual benchmarks"
+
+benchmarks_intro = "Each benchmark isolates one production workflow. Every score states the checks passed out of the checks due."
+
+ranking_title = "Model, harness and combined rankings"
+
+ranking_intro = "Compare models, harnesses and model + harness pairs on the 1,000-2,000 linear Elo scale. Values are labeled placeholder until pairwise votes are recorded."
+
+ranking_all = "Open the ranking page"

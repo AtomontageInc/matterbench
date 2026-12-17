@@ -112,7 +112,7 @@ def test_separate_pages_and_local_ballot():
         assert body.count("data-chart") == 8
         assert body.count('data-trial="') == sum(t["family"] == key for t in data["trials"])
         assert body.index("bench-controls") < body.index('class="bench-table"')
-        assert "Preference Elo" in body
+        assert "Visual preference Elo" in body
         assert "configuration_coverage" in body
         assert 'class="config-coverage"' in body
         assert 'data-elo-chart="linear"' in body
