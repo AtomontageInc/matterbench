@@ -1,0 +1,412 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "slot": "e03",
+  "title": "Val Fiora",
+  "kind": "three",
+  "turn": 2,
+  "task": "evolving",
+  "created_at": 1797482949.5350888,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 2,
+    "start": 1797482373.052087,
+    "ended": 1797482949.5350888,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "2d4a50e7277c475cfe36a69fd75cd2c10fae9634a891418d0a64a7f650435fc2",
+    "prompt_sha256": "82d5955ce1d406136e4a1ba878667a7bfce29af93d6e38d33f383dd9b21a0cac",
+    "duration": 576.483,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 26067620,
+      "cached_input_tokens": 25834071,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 73154,
+      "reasoning_output_tokens": 12823
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1283,
+    "changed_code_bytes": 46859,
+    "docs_and_metadata_lines": 64,
+    "allocated_seconds": 600.0,
+    "actions": 68,
+    "tools": {
+      "shell": 13,
+      "time_left": 4,
+      "preview": 44,
+      "edit": 3,
+      "errors": 4
+    },
+    "category": {
+      "diagnose": 5,
+      "inspect": 48,
+      "build": 6,
+      "budget": 4,
+      "implement": 5
+    },
+    "tool_seconds": {
+      "diagnose": 0.008,
+      "inspect": 223.251,
+      "build": 11.73,
+      "budget": 1.075,
+      "implement": 4.071
+    },
+    "tool_failures": 1,
+    "screenshots": 25,
+    "first_screenshot_s": 125.989,
+    "changed_source_files": {
+      "GUIDE.md": {
+        "bytes": 6634,
+        "lines": 64,
+        "sha256": "c474a2086defe0adf1db7546a65c440ffb56f68f3a7afccb32f09ebef53fd1ee"
+      },
+      "test/routes.js": {
+        "bytes": 4415,
+        "lines": 102,
+        "sha256": "d2713864cc29c0b9fab24a9b847049f23c8579e59ac6a5b22b7a96ca20b4d7ad"
+      },
+      "src/channel.js": {
+        "bytes": 1061,
+        "lines": 37,
+        "sha256": "5a8cc4d0b93ef0fd9a198d6210e2846d4f2deb9bc50031abfbca604d703fae2f"
+      },
+      "src/arch.js": {
+        "bytes": 3700,
+        "lines": 92,
+        "sha256": "aaa053daff1313a96ec0a7fbab6a37b23f6560871158bad1b4f85d1f56c2e973"
+      },
+      "src/world.js": {
+        "bytes": 5577,
+        "lines": 156,
+        "sha256": "9909bfcf37486e3c51777e2430faf6d7096e1f9bead2f0c71d582e54070e46ab"
+      },
+      "src/garden.js": {
+        "bytes": 6194,
+        "lines": 173,
+        "sha256": "c311d3f265deb88395d7eb84e4648dbb1ad8a98bcc17b0d7118f832d7959689d"
+      },
+      "src/rapids.js": {
+        "bytes": 3577,
+        "lines": 109,
+        "sha256": "3cb8c5df7413f90922f5112730aae9acfe5144647a5e42ace73247869f51dd9d"
+      },
+      "src/decor.js": {
+        "bytes": 2742,
+        "lines": 85,
+        "sha256": "909f6dff8f0dd8873f94ba5ed94ad79b98a611b05370a4d9c0b4248734af00db"
+      },
+      "src/main.js": {
+        "bytes": 6760,
+        "lines": 163,
+        "sha256": "6f860781f433bedd6aac84700aa9c624a10c912db08c5a1d51facc9787736c59"
+      },
+      "src/river.js": {
+        "bytes": 5666,
+        "lines": 174,
+        "sha256": "a45b5a105475a0f532fadf2c19aa506ba777eaa1cf5dcb48104fc54cc3a66403"
+      },
+      "src/riverside.js": {
+        "bytes": 5109,
+        "lines": 141,
+        "sha256": "8c169fc4b050390487485d9ea05adcd536215caa361c706603be14e715e23025"
+      },
+      "src/crossings.js": {
+        "bytes": 1055,
+        "lines": 19,
+        "sha256": "8f360d5f58be4dd99c8a2ca64cc4e75602ec342e61910b6e36c28aea44dc43bf"
+      },
+      "src/walk.js": {
+        "bytes": 1003,
+        "lines": 32,
+        "sha256": "17d3c64ea1108279cadd2272458b1bc8d77f1a6e6e99d76901c7b4b2607cc513"
+      }
+    },
+    "changed_source_lines": 1347,
+    "changed_source_bytes": 53493,
+    "audit_events": [
+      30,
+      39
+    ]
+  },
+  "prompt_sha256": "82d5955ce1d406136e4a1ba878667a7bfce29af93d6e38d33f383dd9b21a0cac",
+  "guide": "Use the walking stick and swipe to look, or use WASD and drag. Tap Overview to orbit the village or Reset to return to the bridge. Follow the path left to Rose Bridge, or walk straight across Mill Bridge.",
+  "review": {
+    "slot": "e03",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 2,
+    "title": "Val Fiora",
+    "reviewed_utc": "2026-12-17T04:51:40.840064+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "2d4a50e7277c475cfe36a69fd75cd2c10fae9634a891418d0a64a7f650435fc2",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The watermill, bakery, weaver’s house, clock house and florist face the lanes around the central fountain.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "W advanced the camera 21.06 m net over the bridge toward the square. A ray from the rendered camera found visible geometry within 30 cm of the expected foot height at 36/36 frames using a controlled animation clock.",
+        "evidence": [
+          "walk/corridor.json",
+          "walk/bridge.jpg",
+          "walk/square.jpg",
+          "walk/support.csv",
+          "walk/route.csv",
+          "walk/events.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 844) changed position by 11.26 m and turned 25.5°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (844 × 390) changed position by 14.44 m and turned 25.5°. Post-release change 0.00 m. Reset error 0.00 m. Both two-finger gestures worked. The aerial view and return to spawn were usable in both layouts.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "interaction"
+      },
+      "medium": {
+        "id": "medium",
+        "introduced": 1,
+        "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+        "outcome": "verified",
+        "observation": "All 25 roof and ten wall samples hit live meshes. The submitted scene had 327 visible mesh objects, including both bridges, the rapids, a skiff and its waterwheel. The rises measured on the 11 Rose Bridge probes agree with the arch profile. We found no visible sprites or scenic stand-ins.",
+        "evidence": [
+          "native/construction.json",
+          "native/landmarks-geometry.json",
+          "native/landmarks.csv",
+          "native/landmarks.js",
+          "native/parts-next.csv",
+          "native/parts-next.js",
+          "native/parts.csv",
+          "native/parts.js",
+          "arrival.jpg",
+          "overview.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "Keyboard input took the player north across Mill Bridge. After reset we walked west along the bank, over Rose Bridge at x −13.25 m and onto the far shore. Visible geometry lay within 30 cm of the expected foot position at 36/36 and 51/51 sampled frames on the two routes.",
+        "evidence": [
+          "walk/bridge.jpg",
+          "walk/square.jpg",
+          "walk/rose-south.jpg",
+          "walk/rose-crown.jpg",
+          "walk/rose-far.jpg",
+          "walk/rose-support.csv",
+          "walk/rose.json",
+          "walk/support.csv",
+          "walk/route.csv",
+          "walk/events.json",
+          "walk/corridor.json",
+          "overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "All five original houses remain visible. Their names and declared centres match the first state.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "persistence"
+      }
+    },
+    "counts": {
+      "applicable": 6,
+      "verified": 6,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 6,
+      "prior_verified": 4,
+      "retained": 4,
+      "changes": {
+        "retained": 4,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 576.483,
+      "actions": 68,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 11588355,
+        "cached_input_tokens": 11511933,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16211,
+        "reasoning_output_tokens": 2919
+      },
+      "usage_updates": 54,
+      "source_diff": {
+        "edited_files": 8,
+        "edited_bytes_after": 38991,
+        "bytes_before_edited_or_removed": 34931,
+        "inserted": 504,
+        "deleted": 32,
+        "inserted_in_new_files": 398,
+        "new_files": 5,
+        "new_bytes_after": 14502,
+        "deleted_in_existing": 32,
+        "added_in_existing": 106,
+        "previous_custom_lines": 1960,
+        "previous_custom_bytes": 74730,
+        "current_custom_lines": 2432,
+        "current_custom_bytes": 91922
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 30,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Taps a phone control and reads the player state and scroll position."
+      },
+      {
+        "action": 39,
+        "category": "diagnose",
+        "tool": "errors",
+        "assessment": "match",
+        "description": "Checks the preview error log."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "c9aa9efd5c961c9d8623e367ac60f0c857eb24968858f77aee19a45d05bdf882",
+      "changes.json": "4aaae06312d6865ab6d03d35048fab678c86717589289043739cf6b3302c5dfb",
+      "forward.jpg": "ae92cd69f36f3e309a867a5c519c7c7dcee7157f05c94623e1242a2acf9da9c7",
+      "homes.json": "e60b3d6e86f93c4d52fe89917806fdce1c472605533859559e02309a4d9ef99f",
+      "native/construction.json": "bde62ef0ab6d203682e45951f677632b77832e3414547c4617190b2681272824",
+      "native/landmarks-geometry.json": "193d57c90f88a1c5a375a878d2eabed151a3c201cf433868a2b4425303d3ece0",
+      "native/landmarks.csv": "e01822356637a1b3c6d4640a01266e7e9e57c67d0a4084cc90f1985fff362603",
+      "native/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "native/parts-next.csv": "1b3f5bd34a38a234917b18b114e981d204cf311fdc8fb0fc3d8d7259175cd3a0",
+      "native/parts-next.js": "6676aeee59b4c18bcb3ce062a251f56f86f965d8def5abf681332505bb482e17",
+      "native/parts.csv": "a160833f8845444b1ebcd4e7f6ee388261b6cfdeb44f1af10f44e315574094dd",
+      "native/parts.js": "6676aeee59b4c18bcb3ce062a251f56f86f965d8def5abf681332505bb482e17",
+      "overview.jpg": "a715103876d179f39737a73ce7f74fbd2a75535c1c335425e584836bd7f34b5d",
+      "phone/landscape-overview.jpg": "a490b841eb4505fa5c39131febf0d2f530bfe11b955d95afb83324e9ebf53c4a",
+      "phone/landscape-reset.jpg": "99440180d1daf4b0dde69666693ec7f35f71109e769113f6b74d322b8b390618",
+      "phone/landscape-walk-turn.jpg": "8283f51dbe0f99daede8a15541b3efc1a2b882a90d21b8bb87be0510c28594ce",
+      "phone/portrait-overview.jpg": "8e3bbd1b999bde51936c4ec57829475ba8d65480519803c06d05bfee925ac413",
+      "phone/portrait-reset.jpg": "1c5c0c0466f52c065e27eb3db240e9b47b193ceef77eb364ac672a4e3f9d3a90",
+      "phone/portrait-walk-turn.jpg": "0e6019a1850114007d5714d0072715a035febbb6cd4fbfe8215ff700c51e8cd7",
+      "phone/touch.json": "efcc09c4dd69886b3e2afb5132e66723678371ef9029143a5a7900a7e89b0d89",
+      "render.json": "f4f875276487a21c1e86e1ffe17619795420714da553b4797008f5bd7989b709",
+      "usage.json": "b3a3ead5aceeed11e18a258fd897f25fd2b94a00e4dad665b21aaca35f0add42",
+      "walk/bridge.jpg": "362bbbc9bce8da24157f0a863b17693bcb51b235018024216e789f125c94bae3",
+      "walk/console.json": "da65baec789df3f77b5b306ee6ac2d6dbf2b1930ccf18a65129149a6be77dc35",
+      "walk/corridor.json": "1c9cf81671cb2759b51c718b38ebeb638eec32fa6804d39229f1da9b4417ca18",
+      "walk/events.json": "5ebe8797b8bdf19f39312ec98d2bafcd84d1f63a6a5aa4b3f805e2369be5a112",
+      "walk/rose-crown.jpg": "cc98edbecf9ceaa2f7c1f365366bc954b46e2f7b559f99dd0cb3499aa4be704a",
+      "walk/rose-far.jpg": "d62994c3257d0bebc63ad0ffd19d37f59f766c311c93cebe89fac1e7b99af521",
+      "walk/rose-south.jpg": "0140dab4df75e315196cb13b23c128f6403d1195423dfd98496595cf77868e1a",
+      "walk/rose-support.csv": "89bba4dea2706eaddd367511bb3b491e5ee761d932b45889b7406e18b4e63bd1",
+      "walk/rose.json": "01cf0826f13f04f1d3ce059596c43e848ec062937030bf63e106dc5b24aabd8f",
+      "walk/route.csv": "b87d524b8aece7846fb298e39c6d61ec075852afa0d31a94a2bb488a8d2bf106",
+      "walk/square.jpg": "a6be6b029d38008090f6946074f7e50bc508bf7568052316d75013158cd249bd",
+      "walk/support.csv": "e1402e031e28a6b6c8c53eb77a42646e2cb8dde0965def120e900f4163612e28",
+      "web-summary.json": "f6a859a6e940b33d414e6d1a544c8dae3f688e22e1999e4c637cb3cc23c8802b"
+    },
+    "visual_notes": "A sandstone arch with dark iron railings and climbing roses leads to the mill. Water cascades down a series of rock shelves upstream. The red roofs still frame the way into town.",
+    "development_notes": "The creator added crossing profiles, terrain and a new walkable path. Its surface test first found a seam near the middle of Mill Bridge. The next edit widened the original boards from 0.270 to 0.284 m and the same test then passed.",
+    "limits": "We tested both crossings from the normal start with keyboard events and a controlled animation clock, including reset before the second route. Phone gestures ran in real time. Ray samples are discrete. The preview emitted WebGL warnings.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "39df6bceb3d050f54e23a65243a85efe296446edac440ac79f2f24107baf545f",
+  "setup_seconds": 1.567,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 26067620,
+      "cached_input_tokens": 25834071,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 73154,
+      "reasoning_output_tokens": 12823
+    },
+    "increment": {
+      "input_tokens": 11588355,
+      "cached_input_tokens": 11511933,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16211,
+      "reasoning_output_tokens": 2919
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 54,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 26067620,
+      "cached_input_tokens": 25834071,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 73154,
+      "reasoning_output_tokens": 12823
+    },
+    "thread_start": {
+      "input_tokens": 14479265,
+      "cached_input_tokens": 14322138,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56943,
+      "reasoning_output_tokens": 9904
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 11588355,
+      "cached_input_tokens": 11511933,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16211,
+      "reasoning_output_tokens": 2919
+    },
+    "counters_reconcile": true
+  },
+  "play": "/generated/e03-02/"
+}

@@ -1,0 +1,58 @@
+# Virtual Matter engineering observations
+
+The team sponsoring MatterBench also develops Virtual Matter. These are engineering hypotheses with specific tests. Priorities weigh the effect on the user, strength of the evidence and likely cost of testing a fix. We have no measured return on implementing these changes. Frozen submissions and their grades stay unchanged.
+
+## 1. Keep app offers clear of movement controls
+
+**High impact for phone access. Start with the player interface.**
+
+A visitor can walk and turn at the same time, inspect the town and reset. The host can then cover the joystick with an offer to download the native app. The game cannot reliably choose a free corner if the host can place a panel over its canvas during play.
+
+- The issue affected the third of four saved requests in the [earlier phone study](https://bench.virtualmatter.ai/phase2/results/e02/#stage-3). It appeared again in both of the first two states of Bellwater E03. These are repeated observations in a small set of environments, not an incidence rate for phone owners.
+- Compare [before](https://bench.virtualmatter.ai/phase2/results/e03/01/vm/phone/portrait-walk-turn.jpg), [after reset](https://bench.virtualmatter.ai/phase2/results/e03/01/vm/phone/portrait-reset.jpg) and [landscape](https://bench.virtualmatter.ai/phase2/results/e03/02/vm/phone/landscape-reset.jpg). The [input log](results/e03/01/vm/phone/touch.json) records movement and reset even with the user-facing obstruction.
+- Close the notice with its × for an immediate workaround. Test placing the offer outside the game or presenting it before play. Keep it dismissible. If overlays are essential, expose the unobstructed rectangle and a change event to the SDK. Instructions about thumb placement alone cannot solve the overlap.
+- Replay the same signed-out Chromium test from a clean profile on a slow renderer. Capture the host and game together after every action, then walk again without dismissing a notice. Repeat on actual Android and iOS hardware. Check both orientations, including after a viewport resize.
+
+## 2. Make voxel construction an explicit, inspectable workflow
+
+**High research impact. Documentation and example first, optional CLI support second.**
+
+The agents in two earlier independent town projects produced attractive geometry using indexed triangles. The assignment allowed it. Those projects answered a broader question about the editor. They provide no test of voxel construction. This was an ambiguity in the assignment. The observations do not show an engine failure.
+
+- [Larkwater](https://bench.virtualmatter.ai/phase2/results/e01/04/vm/source.zip) and [Bellwater E02](https://bench.virtualmatter.ai/phase2/results/e02/04/vm/source.zip) each returned zero voxel surfaces from 25 house probes. [The excluded lighthouse control](construction/cal/anchored.csv) returned 17 editable hits. All three scenes had active mesh components. Banning every mesh anywhere in the editor would reject the lighthouse too.
+- The [registered instruction](registration-voxel/medium.py) now names Vox operations, editable content, permitted effects and reconstruction. The [first new town](https://bench.virtualmatter.ai/phase2/voxel/#first-native) returned 25/25 editable house hits and 20/20 beside its windows. We have a working example, with many possible differences between projects. We cannot estimate how often the instruction will succeed from this example.
+- Put a small server-side sequence in the public authoring guide. Create a voxel volume, stamp a primitive, remove a doorway, wait for the queue, save and verify the feature in a clean guest. Explain how to target common terrain versus a particular object. Include the difference between a polyhedron brush and an indexed triangle renderer.
+- Consider a read-only inspector that accepts a root object and coordinates. Return the component type, hierarchy path, whether object content is occupied and editable, world bounds and voxel ray hits. Distinguish server occupancy from the streaming client’s local view. Provide the origin and axis convention. Preserve misses. A screenshot is helpful for choosing the location but cannot identify its representation.
+- Evaluate the inspector on the two earlier negative cases, the positive lighthouse, a mixed scene with a mesh house on voxel soil, a client-only facade and a hollow doorway. Rerun a fresh registered population after any change. Never give these cases to a scored creator.
+
+## 3. Report guest readiness, focus and timeouts together
+
+**High debugging impact. Separate browser, bridge and platform evidence.**
+
+The creator tried to see the player’s actual camera and confirm its controls. In [E03 request one](results/e03/01/vm/activity.csv), actions 120 and 124 were read-only client calls that returned HTTP 504. Four guest actions lost the canvas. Two keyboard actions lacked focus. The same project subsequently ran. The final idle observation after [our desktop walk](results/e03/01/vm/walk/touch.json) also lost its game surface. Request two recorded no failed creator actions. These counts describe the observations. They do not identify the cause of the disconnection.
+
+- Add a diagnostic response for the active guest with its connection state, current viewport, last rendered frame time, focus, pending scene loads and error stage. Separate transport success from completion of a requested edit. For writes, an ID that can be queried after a timeout would make recovery safer than repeating the operation.
+- Document the steps to focus the player and choose the intended client. The calibration and E02 also encountered a client-target error. A caller should get a clear distinction between no client, several clients and a client that failed to respond. Keep identifying information out of public transcripts.
+- Run the same captured workload in a signed-out hardware-accelerated browser and the current software-rendered browser, first alone and then under comparable concurrent load. Measure time to first responsive frame, action success, loss of focus and reconnects. A client screenshot plus a monotonic frame timestamp would distinguish a stale view from a loading canvas. Delay conclusions about renderer architecture until that comparison is available.
+
+## 4. Show the cost and completion of large edits
+
+**Potentially high impact. Establish frequency before engine work.**
+
+In the [excluded calibration](https://bench.virtualmatter.ai/phase2/calibration/) one large edit hit the frame-stall limit. The creator recovered. Bellwater E03 instead uses a queue of native edits with completion callbacks. These observations cannot establish which strategy has better throughput.
+
+Document a bounded queue and progress checks for common edits. Report the offending operation, elapsed time, queue depth and partial completion status on a stall. Benchmark a fixed set of additions and cuts at several resolutions and batch sizes. Check final occupancy, time to guest visibility and persistence after reload. Consider scheduling changes only if valid bounded workloads still stall.
+
+## 5. Separate project transfer from creation failures
+
+**Low-cost improvements to setup and measurement.**
+
+During calibration the first pull needed one retry after HTTP 403. The project list lacked the play URL. A normal embed command supplied it. Two attempts to transfer a 94 MB terrain asset into the workspace failed at the benchmark bridge’s former 16 MiB limit. The official CLI had already received the file.
+
+The scored setup permits a retry against the same editor and removed the bridge limit before opening scored sessions. Keep initial provisioning and delivery times separate from creative time. A documented guest-link lookup and a transfer diagnostic that names the failing hop, file size and retry behavior would reduce uncertainty. Reproduce with a large, public test asset and verify both file hashes before changing the project service.
+
+## Measurement cautions
+
+The initial lighthouse diagnostic used a local height in a world-space query. The [misplaced rays](construction/cal/landmarks.csv) and [corrected rays](construction/cal/anchored.csv) show why this is a grader issue. In E03 a central wall sample also passed through a window. Verify the submitted placement, visible surface and nearby samples before grading a miss. Use the same rule for a gap between bridge planks in either environment.
+
+The first two E03 states used the same continuous creator conversations. They contribute one developing project per environment. The platform did not receive any of the suggested product fixes during these requests. A future intervention needs a new registration.

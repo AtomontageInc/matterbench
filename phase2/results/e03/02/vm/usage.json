@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "cli_reported": {
+    "input_tokens": 42559164,
+    "cached_input_tokens": 42322506,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60846,
+    "reasoning_output_tokens": 11163
+  },
+  "increment": {
+    "input_tokens": 14372258,
+    "cached_input_tokens": 14312172,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 14931,
+    "reasoning_output_tokens": 2387
+  },
+  "unit": "tokens",
+  "source": "recorded usage updates",
+  "usage_updates": 63,
+  "raw_basis": "matches thread total",
+  "thread_end": {
+    "input_tokens": 42559164,
+    "cached_input_tokens": 42322506,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60846,
+    "reasoning_output_tokens": 11163
+  },
+  "thread_start": {
+    "input_tokens": 28186906,
+    "cached_input_tokens": 28010334,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 45915,
+    "reasoning_output_tokens": 8776
+  },
+  "sum_of_new_updates": {
+    "input_tokens": 14372258,
+    "cached_input_tokens": 14312172,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 14931,
+    "reasoning_output_tokens": 2387
+  },
+  "counters_reconcile": true
+}

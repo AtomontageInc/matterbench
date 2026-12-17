@@ -61,6 +61,8 @@ python3 -I phase2/landmarks.py e03 --results evidence-e03
 
 The tables distinguish complete creations from intermediate requests. `--partial` permits an unfinished town in the requests table and keeps it out of the creations table until all ten states exist. One missed feature still counts against a finished creation. The tool time column is the union of timed actions. Category times can overlap. A change after inspection is a sequence of edit, inspection and further change. It may be a debugging cycle or creative iteration. Unknown token counts remain empty. A missing final usage report can make the last measurement a lower bound.
 
+Read the [engineering observations](ENGINEERING.md) for user-facing failures, tools that would make them easier to diagnose and proposed follow-up comparisons.
+
 ## Inspect or reproduce
 
 | Location | Purpose |

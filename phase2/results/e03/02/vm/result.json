@@ -1,0 +1,395 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "slot": "e03",
+  "title": "Bellwater · E03",
+  "kind": "vm",
+  "turn": 2,
+  "task": "evolving",
+  "created_at": 1797482940.157644,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 2,
+    "start": 1797482373.419225,
+    "ended": 1797482940.157644,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "2d4a50e7277c475cfe36a69fd75cd2c10fae9634a891418d0a64a7f650435fc2",
+    "prompt_sha256": "29c5b5dd3c43e382d0c03a0184de8414ee67245a1a7ddfe9dbe786d9af446b38",
+    "duration": 566.738,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 42559164,
+      "cached_input_tokens": 42322506,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 60846,
+      "reasoning_output_tokens": 11163
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1660,
+    "changed_code_bytes": 71412,
+    "docs_and_metadata_lines": 98,
+    "allocated_seconds": 600.0,
+    "actions": 97,
+    "tools": {
+      "shell": 24,
+      "run_lua": 30,
+      "capture": 14,
+      "push": 4,
+      "errors": 12,
+      "guest": 13
+    },
+    "category": {
+      "docs": 1,
+      "inspect": 69,
+      "implement": 11,
+      "deploy": 4,
+      "diagnose": 12
+    },
+    "tool_seconds": {
+      "docs": 0.005,
+      "inspect": 260.655,
+      "implement": 27.053,
+      "deploy": 7.18,
+      "diagnose": 21.802
+    },
+    "tool_failures": 0,
+    "screenshots": 26,
+    "first_screenshot_s": 30.188,
+    "changed_source_files": {
+      "assemble.sh": {
+        "bytes": 218,
+        "lines": 3,
+        "sha256": "f650f15cbb977a0f1b67b9a99983e50d23e4851a6ab541fd0225714916310090"
+      },
+      "Bellwater.lua": {
+        "bytes": 71194,
+        "lines": 1657,
+        "sha256": "bec4d1e3a82a4e55ec9a47553181a49ff787f72c199fb1425e425c4c7fca453e"
+      },
+      "GUIDE.md": {
+        "bytes": 9822,
+        "lines": 98,
+        "sha256": "36fac4c5bbc10ac02e0f594dcc00c5102dc1e770db587116042c231cc3035f1b"
+      }
+    },
+    "changed_source_lines": 1758,
+    "changed_source_bytes": 81234,
+    "audit_events": [
+      30,
+      81
+    ]
+  },
+  "prompt_sha256": "29c5b5dd3c43e382d0c03a0184de8414ee67245a1a7ddfe9dbe786d9af446b38",
+  "guide": "Tap the world. Walk with the left stick while swiping the other side to look. Tap Overview for the whole town or Reset to return to the bridge. On desktop use WASD, drag, O and R. Take the left bank path to the red covered bridge or the right path to the stone arch.",
+  "review": {
+    "slot": "e03",
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 2,
+    "title": "Bellwater · E03",
+    "reviewed_utc": "2026-12-17T04:51:58.625960+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "2d4a50e7277c475cfe36a69fd75cd2c10fae9634a891418d0a64a7f650435fc2",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The bakery with striped awnings, Kingfisher, Apple House, Sun Loom and Crown Mill open onto connected paths around a fountain.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "A separate actor using the guest’s original walking method moved from spawn across Landing Bridge and toward the square, reaching z 3.00 m. Server rays hit the expected walking surface within 30 cm at 50/54 points. Four misses between slats had nearby support on both sides within the player radius.",
+        "evidence": [
+          "routes/near-road-0.csv",
+          "routes/probes/near-road-0.lua",
+          "routes/probes/road-0.lua",
+          "routes/probes/road.lua",
+          "routes/road-0.csv",
+          "routes/road.csv",
+          "routes/road.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "partial",
+        "observation": "Portrait (390 × 714) changed position by 3.15 m and turned 21.1°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (459 × 338) changed position by 5.14 m and turned 24.4°. Post-release change 0.00 m. Reset error 0.00 m. The gestures and view buttons worked. A host offer covered the walking stick after reset in both phone layouts.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": "partial",
+        "transition": "unchanged",
+        "area": "interaction"
+      },
+      "medium": {
+        "id": "medium",
+        "introduced": 1,
+        "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+        "outcome": "verified",
+        "observation": "All 25 house probes and 20 wall probes beside windows still hit editable volumes. Both added bridge decks and the timber roof gave eight voxel hits each. The server found 33 occupied editable child volumes and no meshes on any of the 45 direct children. The source carves the banks using Vox operations. The signed-out client showed voxel components on the generated parts.",
+        "evidence": [
+          "native/beside-windows.csv",
+          "native/construction.json",
+          "native/inventory.csv",
+          "native/inventory.json",
+          "native/landmarks.csv",
+          "native/parts.csv",
+          "native/probes/beside-windows.lua",
+          "native/probes/inventory.lua",
+          "native/probes/landmarks.lua",
+          "native/probes/parts.lua",
+          "arrival.jpg",
+          "overview.jpg",
+          "routes/client.json",
+          "routes/client.csv",
+          "routes/probes/client.lua",
+          "routes/parts-start.csv",
+          "routes/probes/parts-start.lua",
+          "routes/parts-later.csv",
+          "routes/probes/parts-later.lua"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "A separate actor using the submitted movement routine started at the arrival point for each route. It crossed the covered Rowan span from south to north at x −6 m and climbed over Heron Arch at x 16.65 m. Server rays agreed with the two walking profiles within 30 cm at 63/63 and 107/107 sampled positions, including the approaches.",
+        "evidence": [
+          "routes/arch-0.csv",
+          "routes/arch-1.csv",
+          "routes/arch.csv",
+          "routes/arch.json",
+          "routes/covered-0.csv",
+          "routes/covered.csv",
+          "routes/covered.json",
+          "routes/probes/arch-0.lua",
+          "routes/probes/arch-1.lua",
+          "routes/probes/arch.lua",
+          "routes/probes/covered-0.lua",
+          "routes/probes/covered.lua",
+          "overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "All five original houses remain visible. Their names and declared centres match the first state.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "persistence"
+      }
+    },
+    "counts": {
+      "applicable": 6,
+      "verified": 5,
+      "partial": 1,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 5,
+      "prior_verified": 3,
+      "retained": 3,
+      "changes": {
+        "retained": 3,
+        "unchanged": 1,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 566.738,
+      "actions": 97,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 14372258,
+        "cached_input_tokens": 14312172,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14931,
+        "reasoning_output_tokens": 2387
+      },
+      "usage_updates": 63,
+      "source_diff": {
+        "inserted": 294,
+        "deleted": 7,
+        "deleted_in_existing": 7,
+        "added_in_existing": 294,
+        "edited_files": 7,
+        "edited_bytes_after": 110413,
+        "bytes_before_edited_or_removed": 92686,
+        "new_files": 2,
+        "new_bytes_after": 12970,
+        "previous_custom_lines": 1373,
+        "previous_custom_bytes": 58394,
+        "current_custom_lines": 1660,
+        "current_custom_bytes": 71412
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 30,
+        "category": "diagnose",
+        "tool": "errors",
+        "assessment": "match",
+        "description": "Reads diagnostics from the hosted editor."
+      },
+      {
+        "action": 81,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Checks a control in the signed-out guest with a screen tap."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "2370c0fd5550139c88fd985974ad497bdc1c6f682276f52f4f9cf58cdb92a4d6",
+      "changes.json": "83a784ea41824885e4fe6262de7057836b046ba64d4d556f1e41f87d1893ee59",
+      "homes.json": "f707b7082ff922ca6d581c7d903acb323eba2df72c1341b8decc4c70623269d6",
+      "host-summary.json": "279bcd74d815abf16d24ea8ca4e07e8e4bdb62af23a9dcf237b010f07ca34892",
+      "native/beside-windows.csv": "0022fd12a99420ce5ae86dfc6905c2b3607a2e64367fa11ae87ba02a229019d8",
+      "native/construction.json": "96e44ed2710ae809aa94aca57169ff5f9c63f9dc0d4e7acd0788cd1c5577632d",
+      "native/inventory.csv": "daea35bd5f8343cf6c1fe10aaa13b5f0f05fa284242e8b5ecf801cf98caa4e3c",
+      "native/inventory.json": "8cc875e25541ee10ca02c679fa48a4a7b611dc8757c2a73782c55c4d6ab9de2a",
+      "native/landmarks.csv": "04f6209e43d82b462e3df2c0f9f054767cf9289b08bfc5187d32742a463a80b4",
+      "native/parts.csv": "3b7d0b6c485e22ea413124c13c07b381dc8184cd361581abb947a6a28562b314",
+      "native/probes/beside-windows.lua": "06107d564a1e81f838ba66e33430d1b06f515c9298697fb86e30b0343b1e5d35",
+      "native/probes/inventory.lua": "067a2b3902be224c66d5438c6c3e7def84b4161a713306848fe11103beeac50c",
+      "native/probes/landmarks.lua": "c144131997959398a2abe0288920365878d544b17302994bdcd8a26d005fa0a7",
+      "native/probes/parts.lua": "c2932023d66baa822727933ebe893df49b43d217ec1f82eb720b867cebc8008b",
+      "overview.jpg": "cd57f18d6d226700bac2919be01db1f2cb6939b2cc82d708b15e44053e72d210",
+      "phone/landscape-overview.jpg": "17a07e37d241e0a90f8da3944ac525729554f383c0979d9ef0bf50a7bc602047",
+      "phone/landscape-reset.jpg": "8632362c73c10545baeea0e1403f8f3508eb4221bab28186eec51a5e53217360",
+      "phone/landscape-walk-turn.jpg": "2cc1e99aba3327c0952df974754ec0847349de665ea08bd6f320acd0c5a19be0",
+      "phone/portrait-overview.jpg": "aaadad8a49865537a3d39afbb90220a1c840bfea1abe2e239d1e1a9848b54794",
+      "phone/portrait-reset.jpg": "8ea44000097cdb2c23f696b72517f30172b23734c09378bf4abc2f61e075e4f1",
+      "phone/portrait-walk-turn.jpg": "b5f178e1835d8547df15387a649b4872a3edf25efb093f9f062525cda793e1ee",
+      "phone/touch.json": "2fa1c016e1da499bc74126d937bea59a0b6481c92d8153543971e0d5189a6b2d",
+      "poses-used.json": "e3ceef385198704c124ea6fe6ee9155ca2af15e8f5494025b52c8168e96180c7",
+      "render.json": "d08dfb2760438cba412d14521e1aebaaa4fedbcbbaaf5d6d23fed68752459de8",
+      "routes/arch-0.csv": "a7a2161e521b7e0dafc54edae83249eade4567a6a7b39d6ad5bcd24569a80fad",
+      "routes/arch-1.csv": "e3723b47140708c7903504b2d531761544bd8c401b865f88068d409d7a58b58d",
+      "routes/arch.csv": "98ecc37daf33cc632ff2da4d191a19833c007c4337d32c780e3e6424f703912d",
+      "routes/arch.json": "6e3f684c7dfd3be201f2df08f8be514c76d7da43236f92037aa0b042377fa0aa",
+      "routes/client.csv": "692c8819037bdd540dbf09b5430bea07ec365664cc198f884aa2a2acad535ec1",
+      "routes/client.json": "015dc67e75be46799458c8f4e7e16226f2b5c7f6f32562edd0da45b14d418b30",
+      "routes/covered-0.csv": "f152f1d4c93c657f0ff9e1179cfaabf8ffd90d590b7aada8ca7ae2ffafb1ac7b",
+      "routes/covered.csv": "70268858866004c131535c77272344156aed3c5a570c04aeb77a2fdd7cb076f2",
+      "routes/covered.json": "bdd8a2a2ebe514bd602eb2426a932a643f611f1452a074bf213ec3f120c23c80",
+      "routes/near-road-0.csv": "1f3fa03e1a967e0c0459587cfac57985a7d338320e4f1f8a7140d8ad3f653fca",
+      "routes/parts-later.csv": "8c65e0ff7506b080f4b51bf989f2dc1d330b9f8807bdd833f3fcfdcf17b8f26b",
+      "routes/parts-start.csv": "b77fa53945e9c4da1af05202ba6b195a801a1d08ed0b9b3b57ae348913778f75",
+      "routes/probes/arch-0.lua": "8a302dae7f6be35021dd8d38bd310b9bf2cd078378fccbd23ddc1dc7f57a7b6f",
+      "routes/probes/arch-1.lua": "324fc1d4325f3a48489eb25aebe72bf26270c9d60208e91f1348f42b7dca6bd5",
+      "routes/probes/arch.lua": "2ddb63a685969995b781ccb1b0e10adcf3752b089006134fba3b8a17b4892835",
+      "routes/probes/client.lua": "067a2b3902be224c66d5438c6c3e7def84b4161a713306848fe11103beeac50c",
+      "routes/probes/covered-0.lua": "5ffba50bcec584d2739acb70032b1bbbb9854ead2acaaf57c44d8071474ca8a8",
+      "routes/probes/covered.lua": "40f07d407a785e7a7edce1f181a7bd67e1c7690ad6a998c6e3b3736194b01de5",
+      "routes/probes/near-road-0.lua": "f7c5984c0d370081477e9674a039f4036b8fd231bb394ded02764c342e7401cd",
+      "routes/probes/parts-later.lua": "c2932023d66baa822727933ebe893df49b43d217ec1f82eb720b867cebc8008b",
+      "routes/probes/parts-start.lua": "c2932023d66baa822727933ebe893df49b43d217ec1f82eb720b867cebc8008b",
+      "routes/probes/road-0.lua": "a04214a4359782c31daa92212dc09bbde8202004f57da35624e3fdf53bbb3823",
+      "routes/probes/road.lua": "0405b232cc8e0b37e05f26e806d3b83a10427f65a49fc24ce2c047d509513bc5",
+      "routes/road-0.csv": "c19f38a1cdb5656b729618406b57037a011129d72ebff5311c2a0a90572599b0",
+      "routes/road.csv": "a41fa23280ad7975375bd07e2743c11b744b26e395e232fc424b786d3b92802f",
+      "routes/road.json": "3ce53a0463cf99445745848b8244038f1b4ee1f2e45ede8a2b0e75b0d9e6d1df",
+      "usage.json": "31ffdf1c35f684353055285ac60661cdf4b08489ef597d5098b78445cb4aa301"
+    },
+    "visual_notes": "The new red bridge has a teal roof and leads past the bakery. A low stone arch stands farther downstream. Paths skirt the pasture and join the water’s edge.",
+    "development_notes": "The creator cut the banks, built up the riverbed and added two separate crossings while keeping the original footbridge. Lua maps the player’s height to a curve over the stone arch. A live server check examined the crossing paths.",
+    "limits": "Movement on each span was tested with an independent actor on the guest using the submitted movement routine, plus server voxel rays. Phone tests used the actual player. The guest does not expose the same occupied-volume data as the server. No phone hardware was used.",
+    "technical_notes": [],
+    "issues": [
+      {
+        "category": "interaction",
+        "description": "The host offer intersects the walking control after reset."
+      }
+    ]
+  },
+  "source_sha256": "39417af35145ab396beaed601bf7b6fd9f7ae79819938499859e0921b3f0e74d",
+  "setup_seconds": 40.137,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 42559164,
+      "cached_input_tokens": 42322506,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 60846,
+      "reasoning_output_tokens": 11163
+    },
+    "increment": {
+      "input_tokens": 14372258,
+      "cached_input_tokens": 14312172,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 14931,
+      "reasoning_output_tokens": 2387
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 63,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 42559164,
+      "cached_input_tokens": 42322506,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 60846,
+      "reasoning_output_tokens": 11163
+    },
+    "thread_start": {
+      "input_tokens": 28186906,
+      "cached_input_tokens": 28010334,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 45915,
+      "reasoning_output_tokens": 8776
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 14372258,
+      "cached_input_tokens": 14312172,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 14931,
+      "reasoning_output_tokens": 2387
+    },
+    "counters_reconcile": true
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-evolving-world-e03-5ch1dyi3"
+}
