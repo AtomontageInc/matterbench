@@ -408,7 +408,7 @@ def ranking_section(trials):
     rows = ranking_rows(trials)
     bars, cells, pairs = [], [], []
     for model, size, harness, context, elo, follow in rows:
-        label_text = f"{model} · {harness} · max context {context}"
+        label_text = f"{model} · size {size} · {harness} · max context {context}"
         pct = (elo - 1000) / 1000 * 100
         bars.append(
             f'<div class="elo-row"><b>{esc(label_text)}</b>'
@@ -419,12 +419,16 @@ def ranking_section(trials):
             f'<tr><th scope="row">{esc(model)}</th><td>{esc(size)}</td><td>{esc(harness)}</td>'
             f'<td>{esc(context)}</td><td>{elo} <small>placeholder</small></td><td>{esc(follow)}</td></tr>'
         )
-    for i, (a, *_rest) in enumerate(rows):
-        for b, *_more in rows[i + 1 :]:
+    labels = [
+        f"{model} · size {size} · {harness} · max context {context}"
+        for model, size, harness, context, _elo, _follow in rows
+    ]
+    for i, a in enumerate(labels):
+        for b in labels[i + 1 :]:
             pairs.append(f"<li>{esc(a)} vs {esc(b)} — placeholder</li>")
     return f'''<section class="block bench-elo" id="ranking" data-elo-chart="linear">
       <div class="row heading"><h2>Model Elo ranking</h2><span class="label">placeholder</span></div>
-      <p class="sub" data-elo-note>Linear Elo scale from 1,000 to 2,000. Bars show placeholder values (1,500) until pairwise votes are recorded. Model names, harnesses and max context are exact recorded values; unrecorded and placeholder fields are labeled.</p>
+      <p class="sub" data-elo-note>Linear Elo scale from 1,000 to 2,000. Bars show placeholder values (1,500) until pairwise votes are recorded. The Y label and table use exact recorded model names, harnesses and max context; the Size column shows the recorded model size when present and unrecorded/placeholder when the source data has no size field. Max context is shown separately and is planned at 32,768 / 65,536 / 131,072 and larger.</p>
       <div class="elo-axis"><span>1,000</span><span>1,250</span><span>1,500</span><span>1,750</span><span>2,000</span></div>
       {"".join(bars)}
       <div class="bench-scroll"><table class="elo-table"><thead><tr><th scope="col">Model</th><th scope="col">Size</th><th scope="col">Harness</th><th scope="col">Max context</th><th scope="col">Elo score</th><th scope="col">Instruction following</th></tr></thead><tbody>{"".join(cells)}</tbody></table></div>
