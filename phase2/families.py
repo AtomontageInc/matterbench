@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 import hashlib
 from itertools import product
 import json
+import math
 from pathlib import Path
 import re
 
@@ -92,7 +93,11 @@ def amendment(record):
     )
     for item in a["skill_reads"]:
         require(
-            type(item["received"]) is bool and item["duration_s"] >= 0 and item["elapsed_s"] >= 0,
+            type(item["received"]) is bool
+            and all(
+                type(value) in (int, float) and math.isfinite(value) and value >= 0
+                for value in (item["elapsed_s"], item["duration_s"])
+            ),
             "Invalid tool event",
         )
         topic = item["topic"]
@@ -108,6 +113,15 @@ def amendment(record):
             "Unregistered topic",
         )
     return expected
+
+
+def guide_log(record):
+    """Only public, validated receipt fields. An empty list means the tool went unused."""
+    require(amendment(record) == "indexed-v1" and record["kind"] == "vm", "Guide access")
+    events = record["amendment"]["skill_reads"]
+    require(len(events) == record["session"]["tools"].get("skill", 0), "Lookup count mismatch")
+    keys = ("topic", "received", "elapsed_s", "duration_s")
+    return [{key: event[key] for key in keys} for event in events]
 
 
 def observation(r):
@@ -138,6 +152,7 @@ def observation(r):
         "lookup_errors": sum(not x["received"] for x in a.get("skill_reads", [])),
         "started_utc_seconds": r["session"]["start"],
         "budget_seconds": r["session"]["allocated_seconds"],
+        "recording_interrupted": bool(r.get("interruption")),
         "effort": r["effort"],
         "touch": r["review"]["requirements"]["touch"]["outcome"],
         "construction": r["review"]["requirements"]["medium"]["outcome"],
@@ -169,6 +184,8 @@ def scenes(folder):
                 r = read(file)
                 require((r["slot"], r["kind"], r["turn"]) == (slot, arm, n), "Out of order")
                 row = observation(r)
+                if row["skill_available"]:
+                    row["guide_log"] = guide_log(r)
                 if "  overview.jpg" not in file.with_name("sha256.txt").read_text():
                     row["render"] = None
                 requests.append(row)
@@ -176,11 +193,12 @@ def scenes(folder):
             require(sequence, "Missing comparison")
             last = sequence[-1]
             trial = {
-                **last,
+                **{k: v for k, v in last.items() if k != "guide_log"},
                 "skill_reads": sum(x["skill_reads"] for x in sequence),
                 "started_utc_seconds": sequence[0]["started_utc_seconds"],
                 "budget_seconds": sum(x["budget_seconds"] for x in sequence),
                 "lookup_errors": sum(x["lookup_errors"] for x in sequence),
+                "recording_interrupted": any(x["recording_interrupted"] for x in sequence),
                 "earned": last["verified"],
                 "possible": last["applicable"],
             }

@@ -29,6 +29,10 @@ Run `python3 -I phase2/families.py --progress` to count the published records ag
 
 ## Indexed guides and original documentation
 
+The [guide lookup history](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#guide-use) shows each published Virtual Matter request with access to the indexed guides. The corresponding entry in `scene_requests` includes `guide_log`. Each event has a topic, seconds from the start of the request, the recorded tool duration in seconds and a flag indicating whether the tool returned the material. The raw `result.json` retains these under `amendment.skill_reads`. An empty list means no calls. When the creator lacked the tool, `guide_log` is absent. The creation totals count successful calls to the index as well as guides. Repeated calls and errors remain visible. A returned guide does not establish that the agent followed it.
+
+E05 has access to the same guides. Its continuing town has no matched control using the same capture timing. Its calls appear separately from the documentation comparison below.
+
 Run `python3 -I phase2/families.py --documentation` for the two Virtual Matter comparisons from the [registered extension](indexed/DESIGN.md). Check V02 against V03 and L03 against L02. The primary outcome for each scheduled trial is whether it verified all applicable requirements. The report lists each published outcome in `all_verified`. An unpublished result is absent from that mapping. No change in check count or start interval is calculated until both records are present.
 
 The signed difference counts verified checks with the indexed guides minus those verified with the original project documentation. Both trials use the same capture waits. Each cell has one scheduled creation, so the counts cannot separate documentation effects from variation across sessions. The earlier capture rules, Three.js trials and the E05 town stay outside this comparison. Times are Unix seconds in UTC. The per-trial budget sums the allowances of the issued requests. The [download](https://bench.virtualmatter.ai/phase2/benchmarks/data.json) keeps the per-request rows as well.

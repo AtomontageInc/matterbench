@@ -156,7 +156,55 @@ def score(record, rules, files, history):
     return counts
 
 
+def verify_interruption(folder, record):
+    """Distinguish a missing recorder tail from a normal exit or a deadline."""
+    receipt = record.get("interruption")
+    required = (record["slot"], record["turn"]) == ("e05", 1)
+    if not receipt and not required:
+        return
+    check(required and isinstance(receipt, dict), "Missing or unexpected recording interruption")
+    check(receipt == read(folder / "recovery.json"), "Recovery receipt")
+    check(
+        digest(folder / "recovery.json") == record["review"]["evidence_digest"]["recovery.json"],
+        "Recovery digest",
+    )
+    s = record["session"]
+    check(
+        (receipt["slot"], receipt["arm"], receipt["turn"]) == ("e05", folder.name, 1),
+        "Wrong recovery record",
+    )
+    check(
+        s["start"] == receipt["started"] and receipt["limit_s"] == s["allocated_seconds"] == 1800,
+        "Recovery window",
+    )
+    check(s["exit"] is None and not s["timeout"] and s["usage"] is None, "Missing final status")
+    check(
+        receipt["exit"] is None and not receipt["handoff_received"] and not receipt["usage_returned"],
+        "Invented handoff",
+    )
+    check(
+        "partial" in (record["usage"].get("source") or "") or record["usage"]["increment"] is None,
+        "Incomplete token record",
+    )
+    last = receipt["final_tool"]
+    check(abs(s["ended"] - last["started"] - last["duration_s"]) < 0.001, "Last tool time")
+    check(
+        s["duration"] == receipt["elapsed_s"]
+        and 0 < receipt["last_recorded_event_s"] <= s["duration"] < s["allocated_seconds"],
+        "Wrong interruption time",
+    )
+    check(abs(last["started"] - s["start"] - receipt["last_recorded_event_s"]) < 0.002, "Last tool start")
+    check(
+        receipt["tool_records_on_bridge"] == receipt["tool_completions_in_stream"] + 1, "Missing final tool"
+    )
+    check(
+        all(len(bytes.fromhex(receipt[k])) == 32 for k in ("stream_sha256", "tool_log_sha256")),
+        "Private stream digests",
+    )
+
+
 def verify_activity(folder, record):
+    verify_interruption(folder, record)
     session = record["session"]
     turn = record["turn"]
     actions = rows(folder / "activity.csv")

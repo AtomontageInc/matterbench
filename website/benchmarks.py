@@ -265,6 +265,61 @@ def elo(key, info, trials):
       <p class="sub">Start 1,500 · K = 24 · <a href="{GITHUB}METHODOLOGY.md">Rating method</a> · <a href="{GITHUB}phase2/family-votes.json">Reviewed votes</a>. Trial filters leave these pools intact.</p>{review}</section>'''
 
 
+GUIDES = {
+    "index": "Guide index",
+    "lua-authoring/01": "Script and file rules",
+    "lua-authoring/02": "Client and server",
+    "lua-authoring/03": "Remote procedure calls",
+    "lua-authoring/04": "Scenes and objects",
+    "lua-authoring/05": "Voxel editing API",
+    "lua-authoring/06": "Input and client prediction",
+    "lua-authoring/07": "Physics and rigid bodies",
+    "lua-authoring/08": "Timing and diagnostics",
+    "lua-authoring/09": "Windows and widgets",
+    "lua-authoring/10": "Common engine issues",
+    "lua-authoring/12": "Generated sound cleanup",
+    "run-and-debug/01": "Run a Lua check",
+    "run-and-debug/02": "Errors and logs",
+    "run-and-debug/06": "Screenshots",
+    "world-files/02": "Project push",
+    "world-files/03": "Fetch and conflicts",
+    "assets/05": "Real-world scale",
+}
+
+
+def guide_use(info, words):
+    """Show individual receipts only to the extent recorded for a published request."""
+    rows = []
+    for row in info["scene_requests"]:
+        if not row["skill_available"]:
+            continue
+        events = []
+        for event in row["guide_log"]:
+            topic = event["topic"]
+            name = GUIDES.get(topic, "Unknown topic")
+            status = "" if event["received"] else "<strong>Failed · </strong>"
+            code = f" <code>{esc(topic)}</code>" if topic and topic != "index" else ""
+            events.append(
+                f"<li><span>{event['elapsed_s']:.2f} s</span> <div>{status}{esc(name)}{code}</div></li>"
+            )
+        observations = "<ul>" + "".join(events) + "</ul>" if events else '<p class="sub">No lookup</p>'
+        title = f"{row['comparison'].upper()} · Request {row['turn']}"
+        record = row["record"]
+        activity = record.removesuffix("result.json") + "activity.csv"
+        rows.append(f"""<div class="guide-row" data-guide-id="{esc(row["trial_id"])}">
+        <div><a href="{esc(row["url"])}">{esc(title)}</a>
+        <span class="sub">{esc(row["title"])}</span></div>{observations}
+        <div class="links"><a href="{esc(record)}">Record</a><a href="{esc(activity)}">Activity CSV</a></div>
+        </div>""")
+    if not rows:
+        return ""
+    return f"""<section class="block" id="guide-use" data-guide-use>
+    <h2>{words.html("families.lookup_heading")}</h2><p>{words.html("families.lookup_intro")}</p>
+    {"".join(rows)}
+    <p class="sub">{words.html("families.lookup_limits")}</p>
+    </section>"""
+
+
 def documentation(info, words):
     groups = []
     by_id = {row["trial_id"]: row for row in info["trials"]}
@@ -427,6 +482,7 @@ def build(key, info, words, page):
     <p class="sub">One trial is one creation. A comparison matches two trials on a brief. Unrecorded limits and object counts remain unknown. Source size excludes dependency and build output.</p>{extra}</section>
     {coverage_details(key, info)}
     {documentation(info, words) if key == "scene" else ""}
+    {guide_use(info, words) if key == "scene" else ""}
     <section class="block"><h2>Scores by model, harness and task size</h2><p>Only completed trials with a recorded value enter each chart. Each bar reports the checks passed and the number of trials (n) for that task, environment and setup.</p>
     <div class="bench-duo">{axes}</div><h2 class="start-title">Coldstart and scaffold by environment</h2><div class="bench-duo">{starts}</div></section>
     {elo(key, info, trials)}'''

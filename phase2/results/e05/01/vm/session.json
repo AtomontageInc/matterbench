@@ -1,0 +1,88 @@
+{
+  "kind": "vm",
+  "task": "evolving",
+  "turn": 1,
+  "start": 1797544484.1007721,
+  "ended": 1797546066.804607,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+  "prompt_sha256": "ad7207074899e8ab0716e5d9001f72d8eef9f682fd493654518e9f0368af7c7e",
+  "duration": 1582.704,
+  "timeout": false,
+  "exit": null,
+  "usage": null,
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 1404,
+  "changed_code_bytes": 51979,
+  "docs_and_metadata_lines": 82,
+  "allocated_seconds": 1800.0,
+  "actions": 210,
+  "tools": {
+    "shell": 49,
+    "skill": 2,
+    "run_lua": 70,
+    "capture": 18,
+    "push": 15,
+    "errors": 23,
+    "guest": 30,
+    "time_left": 3
+  },
+  "category": {
+    "docs": 16,
+    "inspect": 115,
+    "implement": 38,
+    "deploy": 15,
+    "diagnose": 23,
+    "budget": 3
+  },
+  "tool_seconds": {
+    "docs": 0.095,
+    "inspect": 749.447,
+    "implement": 31.297,
+    "deploy": 40.224,
+    "diagnose": 71.193,
+    "budget": 91.588
+  },
+  "tool_failures": 7,
+  "screenshots": 37,
+  "first_screenshot_s": 58.884,
+  "changed_source_files": {
+    "views.json": {
+      "bytes": 272,
+      "lines": 26,
+      "sha256": "98515cf05902f870c19ad409c1d6178dd4f5c0820bffc968f0506931f1460d01"
+    },
+    "Ramble.lua": {
+      "bytes": 13321,
+      "lines": 327,
+      "sha256": "ce41b581d97afe4a6f4ce4e9d4a46a917be139eb570c29a5bbf1d9e18692c68f"
+    },
+    "GUIDE.md": {
+      "bytes": 5393,
+      "lines": 56,
+      "sha256": "577ef578365bf0ad125e652cb5dbf81b8585aff1d5f55901fb1614c2bbd485ca"
+    },
+    "Current.lua": {
+      "bytes": 222,
+      "lines": 8,
+      "sha256": "0d219182c4e66a08628a89a23181b672951decb22fbe71c79ca621b0c4895a56"
+    },
+    "Vale.lua": {
+      "bytes": 38436,
+      "lines": 1069,
+      "sha256": "39b3fd34c230d78a4711095a233f29727a7ae89cbdbe39ac396e328f8b119986"
+    }
+  },
+  "changed_source_lines": 1486,
+  "changed_source_bytes": 57644,
+  "audit_events": [
+    69,
+    86,
+    112,
+    135,
+    136,
+    197
+  ]
+}

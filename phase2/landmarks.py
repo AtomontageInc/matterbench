@@ -501,7 +501,7 @@ def inspect(folder: Path, slot: str, turn: int, arm: str):
                     check(source[path]["sha256"] == meta["sha256"], "Changed source")
                 else:
                     print(f"  Not in the released source archive    {path}")
-        if slot in {"e03", "e04"}:
+        if slot in {"e03", "e04", "e05"}:
             town_sample(folder, points, source)
         by_group = defaultdict(list)
         for row in points:

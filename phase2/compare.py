@@ -118,6 +118,7 @@ def request(folder):
         "started_utc_s": session["start"],
         "max_s": session["allocated_seconds"],
         "creator_s": session["duration"],
+        "creator_s_lower_bound": bool(result.get("interruption")),
         "exit": session.get("exit"),
         "deadline": session["timeout"],
         "actions": session["actions"],
@@ -188,6 +189,8 @@ def creation(series):
     result["all_if_unknown_pass"] = last["verified"] + last["unverified"] == last["applicable"]
     result["partial_usage"] = any(t["partial_usage"] for t in series)
     result["time_limits"] = sum(bool(t["deadline"]) for t in series)
+    result["recording_interruptions"] = sum(bool(t.get("creator_s_lower_bound")) for t in series)
+    result["creator_s_lower_bound"] = bool(result["recording_interruptions"])
     result["medium_verified_states"] = sum(t["medium"] == "verified" for t in series)
     result["touch_verified_states"] = sum(t["touch"] == "verified" for t in series)
     for k in (
@@ -259,9 +262,10 @@ def describe_condition(creations):
             if not rows:
                 continue
             seconds = [r["creator_s"] for r in rows]
+            qualifier = " (lower bounds)" if any(r["creator_s_lower_bound"] for r in rows) else ""
             print(
                 f"{task:11} {arm:5} complete {sum(r['complete'] for r in rows)}/{len(rows)} "
-                f"with touch and native construction. Creator seconds, median {statistics.median(seconds):.1f}, "
+                f"with touch and native construction. Creator seconds{qualifier}, median {statistics.median(seconds):.1f}, "
                 f"range {min(seconds):.1f} to {max(seconds):.1f}."
             )
 

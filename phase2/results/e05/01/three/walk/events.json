@@ -1,0 +1,129 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 2.05
+  },
+  {
+    "tag": "arrival",
+    "frame": 6,
+    "simulation_ms": 367.6667,
+    "wall_s": 2.073,
+    "file": "arrival.jpg",
+    "sha256": "e860701d116be397b6723fca8604a182be5021c7660ca9326302a72b96e7bd35"
+  },
+  {
+    "target": [
+      0,
+      19
+    ],
+    "from_frame": 6,
+    "speed": 3.48,
+    "max_step_ms": 114,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 20,
+    "simulation_ms": 1878.3563,
+    "wall_s": 2.588,
+    "file": "bridge.jpg",
+    "sha256": "cb0956efa76738322bfd0d16c0264b3610791bfc09db3201130688872afcff28"
+  },
+  {
+    "target": [
+      0,
+      13.8
+    ],
+    "from_frame": 20,
+    "speed": 3.48,
+    "max_step_ms": 114,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.58,
+      10.4
+    ],
+    "from_frame": 33,
+    "speed": 3.48,
+    "max_step_ms": 114,
+    "keys": []
+  },
+  {
+    "tag": "road",
+    "frame": 46,
+    "simulation_ms": 4776.3563,
+    "wall_s": 2.702,
+    "file": "road.jpg",
+    "sha256": "9c9d5896c72c144615a958b822245cb3387255f0e006d82b22eb7d6a5566fb94"
+  },
+  {
+    "target": [
+      0,
+      7
+    ],
+    "from_frame": 46,
+    "speed": 3.48,
+    "max_step_ms": 114,
+    "keys": []
+  },
+  {
+    "target": [
+      0.43,
+      4
+    ],
+    "from_frame": 56,
+    "speed": 3.48,
+    "max_step_ms": 114,
+    "keys": []
+  },
+  {
+    "target": [
+      0.1,
+      2.52
+    ],
+    "from_frame": 65,
+    "speed": 3.48,
+    "max_step_ms": 114,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 73,
+    "simulation_ms": 7609.442,
+    "wall_s": 2.817,
+    "file": "square.jpg",
+    "sha256": "b1c57e12d39454cecc3c1f08557f701cba0567ec92120a19154058e93e3131f1"
+  },
+  {
+    "press": "o",
+    "after": 73
+  },
+  {
+    "tag": "overview",
+    "frame": 76,
+    "simulation_ms": 7909.442,
+    "wall_s": 3.065,
+    "file": "overview.jpg",
+    "sha256": "88c651ddf04b5d64c2643d6a0ad78da2d52799d19c3bbbce065fd4dbefa28d13"
+  },
+  {
+    "press": "r",
+    "after": 76
+  },
+  {
+    "tag": "reset",
+    "frame": 79,
+    "simulation_ms": 8209.442,
+    "wall_s": 3.107,
+    "file": "reset.jpg",
+    "sha256": "b85c9701dcbb4af87f9bc445a5d01330bec85f6d9d1ea5a78f6966c59f312a2b"
+  }
+]

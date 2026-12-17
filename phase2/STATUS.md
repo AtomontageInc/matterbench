@@ -2,7 +2,7 @@
 
 MatterBench compares how often the same coding agent delivers every requested feature in a hosted Virtual Matter world and a Three.js scene. Atomontage develops Virtual Matter and sponsors the study.
 
-**16 of 18 worlds have reached their final request.** Reviewers have checked [52 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
+**16 of 18 worlds have reached their final request.** Reviewers have checked [54 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
 
 ## Results for each creative brief
 
@@ -18,6 +18,11 @@ The fractions show verified functional requirements out of all applicable requir
 | [V03 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v03/#stage-1) | Capture control | 1/1 | [Skerry](results/v03/01/vm/result.json) 9/10 · review touch | [Brinewick](results/v03/01/three/result.json) 10/10 |
 | [V02 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v02/#stage-1) | Indexed | 1/1 | [Gullhaven](results/v02/01/vm/result.json) 9/10 · review touch | [Gullhaven](results/v02/01/three/result.json) 10/10 |
 | [L03 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l03/#stage-1) | Indexed | 1/1 | [Eider Light](results/l03/01/vm/result.json) 11/11 | [Kestrel Head](results/l03/01/three/result.json) 11/11 |
+| [E05 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e05/#stage-1) | Indexed | 1/10 | [Bellwater](results/e05/01/vm/result.json) 3/4 · review touch | [Aldersee](results/e05/01/three/result.json) 4/4 |
+
+### What the indexed town creators delivered first
+
+The local disk filled before the first handoff. Both saved projects survived. [Open Guest](https://bench.virtualmatter.ai/phase2/results/e05/#stage-1-guest) to compare the bridge views. The two creators reached 3/4 and 4/4. The [first portrait gesture](https://bench.virtualmatter.ai/phase2/results/e05/#stage-1-portrait) reached the host instead of Bellwater’s walking pad. [With acceleration](https://bench.virtualmatter.ai/phase2/results/e05/#stage-1-accelerated), both games received the gesture. We kept the partial score. [Read the recovery notes](README.md#check-the-first-indexed-town) and [see the guide lookups](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#guide-use).
 
 ### Interrupted lighting request
 

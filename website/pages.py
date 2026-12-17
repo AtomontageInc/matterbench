@@ -216,6 +216,15 @@ def duration(seconds):
     return f"{s // 60}m {s % 60:02d}s"
 
 
+def recorded(seconds, interrupted=False):
+    """Stop the public timer at the last measured response if the recorder failed."""
+    return ("≥ " + duration(int(seconds))) if interrupted else duration(seconds)
+
+
+def creator_time(r):
+    return recorded(r["session"]["duration"], bool(r.get("interruption")))
+
+
 def number(v):
     return "Unknown" if v is None else f"{int(v):,}"
 
@@ -508,6 +517,28 @@ FEATURES = {
             "Both teams finished the hunt on the revised streets. Each player contributed one pickup. These are the first players’ screens in portrait mode.",
         ),
     },
+    ("e05", 1): {
+        "guest": (
+            "walk/desktop-load0.jpg",
+            "walk/arrival.jpg",
+            "Both players start on a bridge. The signed-out guest shows Bellwater’s sky and roof detail more clearly than the editor image under Arrival. Aldersee uses the submitted WebGL player.",
+        ),
+        "square": (
+            "walk/desktop-square-2.jpg",
+            "walk/square.jpg",
+            "Both players walked from the bridge to the fountain. The guest in Bellwater moved 16.05 m from the start. In Aldersee the camera moved 20.37 m.",
+        ),
+        "accelerated": (
+            "accelerated/portrait-walk-turn.jpg",
+            "accelerated/portrait-walk-turn.jpg",
+            "The same two-finger gesture with graphics acceleration moved both players. Compare Portrait, where the host’s app prompt covered Bellwater’s stick. All four views use phone emulation.",
+        ),
+        "first": (
+            "first.jpg",
+            "first.jpg",
+            "The earliest recorded construction in Bellwater was a bridge and a plaza after 159 seconds. Houses appeared by 338 seconds. Aldersee’s first recorded view at 318 seconds already showed a town. The creators chose when to take a picture.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -693,7 +724,7 @@ def figure(row, nmax, views):
     return f'''<figure {paths} data-dir="{root}" data-overview="{a}, overview, request {row["turn"]}" data-arrival="{a}, arrival, request {row["turn"]}">
  <a class="full" target="_blank" rel="noopener" href="{root}/{first}.jpg" aria-label="Open full image. {alt}"><img width="1280" height="720" src="{root}/{first}.jpg" alt="{alt}" loading="lazy"></a>
  <figcaption><h3 data-name hidden>World</h3><div data-identity><div class="row"><div><div class="label">{name}</div><h3>{a}</h3></div>{play}</div>
- <div class="signal"><span><b>{count_text(row)}</b> verified</span><span><b>{duration(row["session"]["duration"])}</b> creator</span>{retained}</div>
+ <div class="signal"><span><b>{count_text(row)}</b> verified</span><span><b>{creator_time(row)}</b> creator</span>{retained}</div>
  <p>{controls}</p><div class="links"><a download href="{root}/source.zip">Source ZIP</a><a href="{root}/prompt.txt">Prompt</a><a download href="{root}/activity.csv">Activity CSV</a><a href="{root}/result.json">Record</a></div></div></figcaption></figure>'''
 
 
@@ -744,6 +775,8 @@ def measurements(duo):
 
     def stop(row):
         session = row["session"]
+        if row.get("interruption"):
+            return "Recorder interrupted · disk full"
         if session["timeout"]:
             return "Time limit"
         if row["slot"] == "e04" and row["turn"] == 6 and session.get("exit") == 1:
@@ -763,7 +796,7 @@ def measurements(duo):
         ),
         metric("Current unverified checks", lambda r: repeated(r, "unverified")),
         metric("Potential passes including unknowns", lambda r: repeated(r, "upper")),
-        metric("Creator time", lambda r: duration(r["session"]["duration"])),
+        metric("Creator time", creator_time),
         metric("How the session ended", stop),
         metric(
             "Token data may be incomplete",
@@ -841,6 +874,10 @@ def replication(r, folder):
         ("changes.json", "File changes"),
         ("render.json", "Render data"),
         ("usage.json", "Token reconciliation"),
+        ("progress/timing.json", "First views in order"),
+        ("phone/touch-observed.json", "Touch events on the page and in the game"),
+        ("accelerated/touch.json", "Accelerated phone replay"),
+        ("accelerated/touch-observed.json", "Touch events with graphics acceleration"),
         ("walk/overhead.depth.npy.gz", "Depth buffer"),
         ("walk/overhead.depth.json", "Depth metadata"),
     ]:
@@ -981,6 +1018,11 @@ def section(duo, nmax, d):
             + subset(b)
             + "</p>"
         )
+    if a["slot"] == "e05" and i == 1 and all(r.get("interruption") for r in duo):
+        links = "".join(
+            f'<a href="{shots(r)}/recovery.json">{ARM[r["kind"]]} timing record</a>' for r in duo
+        )
+        original += f'<aside class="call"><p>[[comparison.e05_interruption]]</p><div class="links">{links}</div></aside>'
     if a["slot"] == "e04" and i == 6:
         original += '<aside class="call"><p>[[comparison.e04_lighting]]</p></aside>'
     if a["slot"] == "e04" and i == 7:
@@ -1060,7 +1102,8 @@ def project_totals(slot, directory):
     work = [
         row("First visible result by", timing("visible_by_s")),
         row("First response to controls by", timing("response_by_s")),
-        row("Total creator time", timing("creator_s")),
+        row("Total creator time", lambda r: recorded(r["creator_s"], r.get("creator_s_lower_bound"))),
+        row("Interrupted recordings", lambda r: r.get("recording_interruptions", 0)),
         row("Time with a tool running", timing("tool_wall_s")),
         row("Sessions reaching the limit", lambda r: fraction(r["time_limits"], r["turn"])),
         row("Failed calls or nonzero exits", lambda r: fraction(r["failure_actions"], r["actions"])),
@@ -1147,6 +1190,8 @@ def build_pair(slot, directory, start=1):
                 else "The project used its original documentation."
             )
             output += f'<p class="sub">Virtual Matter stills include a two-second wait. {note} <a href="{GH}/indexed">Creator tools and method</a></p>'
+            if indexed:
+                output += '<p class="sub"><a href="/phase2/benchmarks/scene/#guide-use">[[comparison.guide_use]]</a></p>'
             if task in ("lighthouse", "village"):
                 output += '<p class="sub"><a href="/phase2/benchmarks/scene/#documentation">Compare indexed and original guides on this brief</a></p>'
     if slot == "e04":
@@ -1245,6 +1290,7 @@ def compact(rows):
             regressions=sum(v["changes"].get("regression", 0) for v in by_turn),
             gaps=sum(v["changes"].get("verification gap", 0) for v in by_turn),
             agent_s=round(sum(u["session"]["duration"] for u in side), 3),
+            agent_s_lower_bound=any(u.get("interruption") for u in side),
             requests=len(side),
             tool_actions=sum(u["session"]["actions"] for u in side),
             tool_failures=sum(u["session"]["tool_failures"] for u in side),
@@ -1278,7 +1324,7 @@ def overview(pairs):
 
 def side(row):
     c = row["final_counts"]
-    return f"<b>{c['verified']}/{c['applicable']}</b><span>{duration(row['agent_s'])}</span>"
+    return f"<b>{c['verified']}/{c['applicable']}</b><span>{recorded(row['agent_s'], row.get('agent_s_lower_bound'))}</span>"
 
 
 def table(data):

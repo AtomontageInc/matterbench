@@ -113,3 +113,17 @@
 .config-coverage[open] summary{color:var(--accent)}
 .config-coverage li{margin:.5em 0}
 .config-coverage ul{padding-inline-start:1.3em}
+
+#guide-use{scroll-margin-top:1rem}
+.guide-row:not([hidden]){display:grid;grid-template-columns:minmax(170px,1fr) 2fr auto;align-items:start;gap:12px 24px;border-top:1px solid var(--edge);padding:16px 0}
+.guide-row .sub{display:block;margin:2px 0 0}
+.guide-row ul{list-style:none;padding:0;margin:0}
+.guide-row li{display:grid;grid-template-columns:5.7em 1fr;gap:8px;font-size:.94rem}
+.guide-row li+li{margin-top:5px}
+.guide-row li span{color:var(--dim);font-variant-numeric:tabular-nums}
+.guide-row li code{font-size:.84em;color:var(--dim)}
+.guide-row .links{margin:0;font-size:.89rem}
+@media(max-width:820px){
+ .guide-row:not([hidden]){grid-template-columns:1fr}
+ .guide-row .links{gap:16px}
+}
