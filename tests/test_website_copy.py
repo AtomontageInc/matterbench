@@ -76,3 +76,20 @@ def test_editorial_change_is_local_to_rendered_text(monkeypatch):
     after = dict(site())
     assert b"&lt;new&gt;" in after["index.html"]
     assert {key for key, body in before.items() if after[key] != body} == {"index.html"}
+
+
+def test_tower_probe_correction_preserves_the_archived_review():
+    path = Path("phase2/results/v03/01/three/result.json")
+    before = path.read_bytes()
+    row = json.loads(before)
+    card = pages["requirements"](row)
+    assert "9 of 11 hit" in card and "Original record" in card
+    assert "Eleven roof, wall and jamb rays met each structure" not in card
+    assert (
+        "Eleven roof, wall and jamb rays met each structure"
+        in row["review"]["requirements"]["buildings"]["observation"]
+    )
+    assert path.read_bytes() == before
+    row["review"]["requirements"]["buildings"]["outcome"] = "partial"
+    with pytest.raises(ValueError, match="Review note"):
+        pages["requirements"](row)

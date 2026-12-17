@@ -521,6 +521,28 @@ def figure(row, nmax, views):
  <p>{controls}</p><div class="links"><a download href="{root}/source.zip">Source ZIP</a><a href="{root}/prompt.txt">Prompt</a><a download href="{root}/activity.csv">Activity CSV</a><a href="{root}/result.json">Record</a></div></div></figcaption></figure>'''
 
 
+REVIEW_NOTES = record(PHASE / "REVIEW_NOTES.json")
+
+
+def observation(row, key, item):
+    """Show corrections against an exact archived observation without rewriting it."""
+    for note in REVIEW_NOTES:
+        if all(row[k] == note[k] for k in ("slot", "turn", "kind")) and key == note["requirement"]:
+            if (
+                item["observation"] != note["original"]
+                or item["outcome"] != note["outcome"]
+                or row["review"]["evidence_digest"][note["measurement"]] != note["sha256"]
+            ):
+                raise ValueError("Review note does not match the recorded observation")
+            return (
+                e(note["observation"])
+                + "</p><p><strong>Correction</strong> · "
+                + e(note["reason"])
+                + f' <a href="{shots(row)}/result.json">Original record</a>'
+            )
+    return e(item["observation"])
+
+
 def requirements(row):
     root = shots(row)
     summary = row["review"]
@@ -533,7 +555,7 @@ def requirements(row):
             for uri in lists
         )
         tidied = LABELS.get(k, k.replace("-", " ").title())
-        cards += f"""<div class="check"><div class="row"><strong>{tidied}</strong><span class="tag {cls}">{icon} {title}</span></div><p>{e(v["observation"])}</p><div class="links attachments">{proof}</div></div>"""
+        cards += f"""<div class="check"><div class="row"><strong>{tidied}</strong><span class="tag {cls}">{icon} {title}</span></div><p>{observation(row, k, v)}</p><div class="links attachments">{proof}</div></div>"""
     return f'<div><h3>{ARM[row["kind"]]}</h3><p class="caption">{e(summary["limits"])}</p><hr style="border:0;border-top:1px solid var(--edge);margin:16px 0">{cards}</div>'
 
 

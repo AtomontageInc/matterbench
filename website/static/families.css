@@ -108,3 +108,8 @@
 .schedule li div{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .schedule b{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.92rem}
 .schedule progress{display:block;width:100%;height:8px;margin-top:8px;accent-color:var(--accent,currentColor)}
+.config-coverage{max-width:84ch;overflow-wrap:anywhere;line-height:1.55}
+.config-coverage summary{cursor:pointer;font-weight:650;padding:.75em 0}
+.config-coverage[open] summary{color:var(--accent)}
+.config-coverage li{margin:.5em 0}
+.config-coverage ul{padding-inline-start:1.3em}

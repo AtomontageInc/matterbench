@@ -210,6 +210,68 @@ def matrix(models, families=FAMILIES, windows=WINDOWS):
         yield row | {"status": "planned"}
 
 
+def coverage(trials, families=FAMILIES, windows=WINDOWS):
+    """Match published configurations by exact family, model, harness, window and starting files."""
+    require(
+        families and set(families) <= set(FAMILIES) and len(families) == len(set(families)),
+        "Invalid families",
+    )
+    require(
+        windows and all(type(w) is int and w > 0 for w in windows) and len(windows) == len(set(windows)),
+        "Invalid windows",
+    )
+    groups = defaultdict(list)
+    seen = set()
+    for trial in trials:
+        valid_axes(trial)
+        require(trial["trial_id"] not in seen, "Duplicate trial ID")
+        seen.add(trial["trial_id"])
+        require(trial["family"] in FAMILIES and type(trial["complete"]) is bool, "Invalid trial status")
+        if trial["family"] in families:
+            groups[trial["family"], trial["model_id"]].append(trial)
+    fields = ("harness_id", "max_context_tokens", "scaffold_mode")
+
+    def setting(row):
+        return tuple(row[k] for k in fields)
+
+    report = []
+    for (family, model), actual in sorted(groups.items()):
+        targets = {setting(r): {k: r[k] for k in fields} for r in matrix([model], [family], windows)}
+        found = defaultdict(list)
+        other = []
+        for t in actual:
+            if setting(t) in targets:
+                found[setting(t)].append(t)
+            else:
+                other.append(t["trial_id"])
+        matches = []
+        missing = []
+        for key, config in targets.items():
+            if key not in found:
+                missing.append(config)
+                continue
+            matches.append(
+                dict(
+                    **config,
+                    trials=sorted(t["trial_id"] for t in found[key]),
+                    at_final_request=any(t["complete"] for t in found[key]),
+                )
+            )
+        report.append(
+            dict(
+                family=family,
+                model_id=model,
+                requested=len(targets),
+                observed=len(matches),
+                completed=sum(x["at_final_request"] for x in matches),
+                matches=matches,
+                missing=missing,
+                unmatched=sorted(other),
+            )
+        )
+    return report
+
+
 def pool_key(row):
     return (row["family"], row["task"], row["condition_id"], row["turn"], row["brief_sha256"])
 
@@ -459,6 +521,7 @@ def data():
         trials=trials,
         scene_requests=requests,
         scene_progress=scene_progress(requests),
+        configuration_coverage=coverage(trials),
         documentation=documentation(scene),
         ballots=possible_ballots(trials),
         votes=votes,
@@ -473,6 +536,11 @@ def main():
     mode.add_argument("--plan", nargs="+", metavar="MODEL")
     mode.add_argument(
         "--progress", action="store_true", help="Count published requests and worlds at their final request"
+    )
+    mode.add_argument(
+        "--coverage",
+        action="store_true",
+        help="Show measured settings and missing configurations by family and model",
     )
     mode.add_argument("--check-votes", type=Path, nargs="+")
     mode.add_argument(
@@ -491,6 +559,8 @@ def main():
         )
         return
     report = data()
+    if args.coverage:
+        report = coverage(report["trials"], [args.family] if args.family else FAMILIES, args.contexts)
     if args.progress:
         report = report["scene_progress"]
     if args.documentation:

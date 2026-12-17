@@ -1,0 +1,54 @@
+# What changed in the live comparison
+
+MatterBench compares how often the same coding agent delivers every requested feature in a hosted Virtual Matter world and a Three.js scene. Atomontage develops Virtual Matter and sponsors the study.
+
+**14 of 18 worlds have reached their final request.** Reviewers have checked 36 of 72 scheduled requests. Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
+
+## Results for each creative brief
+
+The fractions show verified functional requirements out of all applicable requirements at the stated request. A partial touch result counts against full completion. Visual preferences need separate votes. Each row describes two independently built worlds.
+
+| Trial IDs and playable worlds | Creator setup | Request | Virtual Matter | Three.js |
+|---|---|---:|---|---|
+| [E03 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e03/#stage-10) | Original | 10/10 | [Bellwater · E03](results/e03/10/vm/result.json) 14/15 · review touch | [Val Fiora](results/e03/10/three/result.json) 15/15 |
+| [L01 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l01/#stage-1) | Original | 1/1 | [Gannet Rock](results/l01/01/vm/result.json) 10/11 · review touch | [Kestrel Head](results/l01/01/three/result.json) 11/11 |
+| [V01 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v01/#stage-1) | Original | 1/1 | [Brinewick Bay](results/v01/01/vm/result.json) 9/10 · review touch | [Brinebell](results/v01/01/three/result.json) 10/10 |
+| [E04 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e04/#stage-2) | Original | 2/10 | [Brindle Vale](results/e04/02/vm/result.json) 6/6 | [Alderbeck](results/e04/02/three/result.json) 6/6 |
+| [L02 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l02/#stage-1) | Capture control | 1/1 | [Saltwick Sound](results/l02/01/vm/result.json) 10/11 · review touch | [Gannet Rock](results/l02/01/three/result.json) 11/11 |
+| [V03 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v03/#stage-1) | Capture control | 1/1 | [Skerry](results/v03/01/vm/result.json) 9/10 · review touch | [Brinewick](results/v03/01/three/result.json) 10/10 |
+| [V02 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v02/#stage-1) | Indexed | 1/1 | [Gullhaven](results/v02/01/vm/result.json) 9/10 · review touch | [Gullhaven](results/v02/01/three/result.json) 10/10 |
+| [L03 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l03/#stage-1) | Indexed | 1/1 | [Eider Light](results/l03/01/vm/result.json) 11/11 | [Kestrel Head](results/l03/01/three/result.json) 11/11 |
+
+### What earlier work tells us
+
+The [28 requests saved before the amendment](https://github.com/AtomontageInc/matterbench/tree/7b5602b/phase2/results) include an entire ten-request town in both environments, two short briefs in both environments and the first two requests of a second town. They establish the original setup, including where the player interfered with phone input. E04 keeps its original tools and conversations. Its later requests measure changes to the same towns.
+
+On the three completed original comparisons before the amendment, Three.js delivered every functional requirement in 3/3 worlds. Virtual Matter did so in 0/3. All three of those Virtual Matter worlds had one partial result for touch. The [last Bellwater and Val Fiora update](https://bench.virtualmatter.ai/phase2/results/e03/#stage-10) retained all 14 and 15 previously verified requirements respectively. A working feature can survive a long sequence of edits even when another check stays partial.
+
+## Does a documentation index help?
+
+The [amendment](indexed/DESIGN.md) changes the image capture timing for both new Virtual Matter variants. Both keep the same budget. The indexed version also asks the creator to open an index and voxel guide. Within each brief compare those two Virtual Matter worlds. Three.js remains the environment comparison. The index is unavailable to that creator.
+
+| Brief | Indexed checks | Control checks | First to start | Seconds between starts | First input evidence in seconds, indexed / control |
+|---|---:|---:|---|---:|---:|
+| Lighthouse | L03 11/11 | L02 10/11 | L02 | 2,683.5 | 1,127.7 / 416.5 |
+| Fishing Village | V02 9/10 | V03 9/10 | V02 | 8,289.9 | 761.9 / 505.5 |
+
+Both indexed creators opened the index and voxel guide. Both fishing villages met 9/10 checks. In V03 the creator reached the time limit. Its saved world worked for new visitors. The browser offer covered Reset in portrait. The [building count correction](README.md#recheck-skerry-and-brinewick) leaves the Three.js score unchanged. The lighthouse using the guide met all 11 checks. The host displayed an app suggestion over the walking pad in the control. This difference could arise from the player, renderer or timing. Time to input is the upper bound from the first recorded response to a creator action. It includes the creator’s choice of when to try the controls. It does not measure frame latency.
+
+The order reverses across the two briefs. There is only one build per condition on each brief. These results cannot tell us whether the guide caused a change. E05 is assigned to measure repeated use without a corresponding ten-request control under the new capture rules.
+
+## Decisions for the next tests
+
+1. Prioritize a recovery test for interrupted saves and keep host messages clear of phone controls. The [engineering notes](ENGINEERING.md) link the saved requests, observations and potential fixes.
+2. Repeat touch checks on physical phones. These trials record browser emulation in both orientations. Capture software and accelerated rendering separately, keeping first attempts and failures.
+3. Collect independent blinded votes before publishing preference rankings. Keep the [small object trials](objects/PROTOCOL.md) separate. They use a different model and a fixed viewer. The [configuration report](FAMILIES.md) distinguishes measured settings from missing combinations.
+
+Run these checks at the repository root with Python 3.12. The reports keep setups separate and show the trial identifiers, request counts and timing records.
+
+```sh
+python3 -I phase2/audit_results.py --partial
+python3 -I phase2/compare.py --partial
+python3 -I phase2/families.py --documentation
+python3 -I phase2/families.py --coverage
+```

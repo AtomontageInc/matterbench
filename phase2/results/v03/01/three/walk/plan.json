@@ -1,0 +1,110 @@
+{
+  "units": "metres, radians about Y",
+  "ground": 0,
+  "eye_height": 1.65,
+  "water": -0.83,
+  "sites": [
+    {
+      "key": "net",
+      "name": "Net Loft",
+      "x": -9,
+      "z": -0.5,
+      "yaw": 1.08,
+      "width": 7,
+      "depth": 6,
+      "open": true,
+      "door": [
+        -6.3541266,
+        0.9139851
+      ],
+      "base_y": 0
+    },
+    {
+      "key": "tea",
+      "name": "Rose Tea",
+      "x": 9,
+      "z": -0.5,
+      "yaw": -1.08,
+      "width": 7,
+      "depth": 6,
+      "open": true,
+      "door": [
+        6.3541266,
+        0.9139851
+      ],
+      "base_y": 0
+    },
+    {
+      "key": "pub",
+      "name": "The Haddock",
+      "x": -5.8,
+      "z": -11.45,
+      "yaw": 0.19,
+      "width": 7,
+      "depth": 6,
+      "open": false,
+      "door": [
+        -5.2334233,
+        -8.5039873
+      ],
+      "base_y": 0
+    },
+    {
+      "key": "glass",
+      "name": "Sea Glass",
+      "x": 4,
+      "z": -12.1,
+      "yaw": -0.15,
+      "width": 7,
+      "depth": 6,
+      "open": false,
+      "door": [
+        3.5516856,
+        -9.1336868
+      ],
+      "base_y": 0
+    },
+    {
+      "key": "light",
+      "name": "Watch light",
+      "x": 11.8,
+      "z": -11,
+      "yaw": 0,
+      "width": 3.8,
+      "depth": 3.86,
+      "open": false,
+      "door": [
+        11.8,
+        -9.07
+      ],
+      "base_y": 2.15
+    }
+  ],
+  "boats": [
+    {
+      "x": -5.84,
+      "z": 13.3,
+      "yaw": 0.46
+    },
+    {
+      "x": 5.82,
+      "z": 11.86,
+      "yaw": -0.55
+    },
+    {
+      "x": 7.44,
+      "z": 18.55,
+      "yaw": -1.14
+    }
+  ],
+  "square": [
+    0,
+    -3
+  ],
+  "pier": [
+    0,
+    21.3
+  ],
+  "source": "houses.js, coast.js, main.js and fishery.js",
+  "method": "Locations and dimensions from the submitted construction code. Door axes bound the front face. Compare them with the independent close-range rays and recorded input routes. An open door in this plan means designed as an opening and requires a separate traversal check."
+}

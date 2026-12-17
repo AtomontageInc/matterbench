@@ -1,0 +1,17 @@
+{
+  "note": "Only new lines from this submission are included. Each interval skips from_line through from_line + delete_lines - 1 in the original starter (one-based). Insert the given UTF-8 bytes at that position, processing the changes in reverse order. Verify both file hashes before using either version.",
+  "files": [
+    {
+      "path": "Ocean/Ocean.lua",
+      "before_sha256": "65d0daa3838b6b72f20461ce2d4cfae29856d4d200a55e83141154aa9f4d1856",
+      "after_sha256": "8f3c3b7768edb89d849d6551d9af228115e31c0bcc0213af064517f4d0c22bf9",
+      "changes": [
+        {
+          "from_line": 103,
+          "delete_lines": 1,
+          "insert": "    WATER_Y = 7.1 -- Skerry harbour datum\n"
+        }
+      ]
+    }
+  ]
+}

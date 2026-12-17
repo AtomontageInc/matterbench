@@ -1,6 +1,6 @@
 # MatterBench
 
-**[Play the worlds](https://bench.virtualmatter.ai/)** · [Phase 2](phase2/README.md) · [Agent guide](AGENTS.md) · [Research archive](examples/README.md) · [Contribute](CONTRIBUTING.md)
+**[Play the worlds](https://bench.virtualmatter.ai/)** · [What changed](phase2/STATUS.md) · [Phase 2](phase2/README.md) · [Agent guide](AGENTS.md) · [Research archive](examples/README.md) · [Contribute](CONTRIBUTING.md)
 
 MatterBench tests how well a coding agent builds playable 3D worlds and preserves working features through later changes. [Compare the trials](https://bench.virtualmatter.ai/phase2/benchmarks/scene/) by model, harness, starting files and environment. Atomontage develops Virtual Matter and sponsors this comparison with Three.js.
 

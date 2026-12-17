@@ -2,7 +2,7 @@
 
 MatterBench compares how many requested features work in worlds built with the same model, creative brief and time limit. Atomontage develops Virtual Matter and sponsors the comparison with Three.js.
 
-[Filter scene trials](https://bench.virtualmatter.ai/phase2/benchmarks/scene/) · [Five benchmark families and measurement fields](FAMILIES.md) · [Indexed documentation and capture controls](indexed/DESIGN.md)
+[Findings by setup](STATUS.md) · [Filter scene trials](https://bench.virtualmatter.ai/phase2/benchmarks/scene/) · [Five benchmark families and measurement fields](FAMILIES.md) · [Indexed documentation and capture controls](indexed/DESIGN.md)
 
 Registration 03 supplies the shared briefs and checks. The first four comparisons retain their original creator inputs. The five fresh comparisons have a separately recorded tooling extension. Compare documentation variants within Virtual Matter on the same brief. Differences across environments include language, libraries, hosting and starter files.
 
@@ -163,6 +163,14 @@ The two [V02 creators](https://bench.virtualmatter.ai/phase2/results/v02/) indep
 
 - **Virtual Matter** verified nine of ten requirements. The [first walk](results/v02/01/vm/guest/positions.csv) had one eye-level obstruction. A detour stopped beside the lighthouse. The [third approach](results/v02/01/vm/bend/positions.csv) reached the closed door. Both accelerated phone checks passed. In the [standard browser](results/v02/01/vm/plain/touch.json), the host’s app offer covered Reset in landscape and the overview failed to open in portrait. Touch remains partial.
 - **Three.js** verified ten of ten. Fourteen of 342 ground probes returned high first hits near the inn. A [deeper scan](results/v02/01/three/layers/layers.csv) found paving below all fourteen. The keyboard and both touch layouts activated the bell and changed its angle. We did not measure audibility.
+
+### Recheck Skerry and Brinewick
+
+The [third Fishing Village comparison](https://bench.virtualmatter.ai/phase2/results/v03/) uses the original documentation with the same two-second capture rule as V02. Run `python3 -I phase2/audit_inlet.py` from the repository root to check the boats, structures, door crossings, floor samples, pier gaps and changes of view. This uses the saved measurements and verifies their digests.
+
+- In Virtual Matter the first guest walked 112.62 m from the pier to five entrances and crossed into four rooms. Two eye segments met foliage. On the [second walk](results/v03/01/vm/orchard/positions.csv) the player passed east of the canopy to connect the fishery and pilot’s house. No eye segments hit. The [plank scans](results/v03/01/vm/planks/locations.json) find supporting samples 10–20 cm apart around first-route misses. Those separations are bounds from the probe spacing. The controller handles movement separately. The creator reached the time limit. Its saved world opened for new guests. The [Ocean change](results/v03/01/vm/starter-edits.json) records the generated replacement line and hashes for the starter script.
+- In Three.js the first walk stopped at the bench near Rose Tea. Three eye segments met geometry near the net loft. The [second route](results/v03/01/three/lane/positions.csv) reached the five entrances and entered two rooms with 366/366 low surface readings and no eye hits. The [portrait](results/v03/01/three/touch-portrait/route.csv) and [landscape](results/v03/01/three/touch-landscape/route.csv) touch walks entered both rooms independently. These are emulated layouts.
+- **Correction to the initial review.** The [archived building note](results/v03/01/three/result.json) overstated the number of hits at the Three.js tower by two. The [measurements](results/v03/01/three/walk/landmarks.csv) show 11/11 for each of the four houses and 9/11 for the tower. The two rays beside the tower door stop 3.05 mm outside the circular cross-section of the lowest tapered cylinder. All five roof and four side probes hit. The five-building decision and score stand. The [correction](REVIEW_NOTES.json) is keyed to the original text, outcome and evidence checksum.
 
 ### Inspect the earlier evidence
 

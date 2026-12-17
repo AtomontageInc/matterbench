@@ -1,0 +1,97 @@
+{
+  "kind": "vm",
+  "task": "village",
+  "turn": 1,
+  "start": 1797518744.8259509,
+  "ended": 1797520545.367457,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "0cab68145de6c93be1b1f408cdf123d577aa71ba81a66aab22d68bb4336c4c5c",
+  "prompt_sha256": "8f762a98a4daaf223bb395b0952b168faa32fa50bef2dda45d1476d31a23efca",
+  "duration": 1800.542,
+  "timeout": true,
+  "exit": 1,
+  "usage": null,
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 1907,
+  "changed_code_bytes": 76615,
+  "docs_and_metadata_lines": 69,
+  "allocated_seconds": 1800.0,
+  "actions": 182,
+  "tools": {
+    "shell": 49,
+    "run_lua": 50,
+    "push": 13,
+    "errors": 18,
+    "capture": 15,
+    "guest": 35,
+    "time_left": 2
+  },
+  "category": {
+    "docs": 16,
+    "inspect": 100,
+    "implement": 33,
+    "deploy": 13,
+    "diagnose": 18,
+    "budget": 2
+  },
+  "tool_seconds": {
+    "docs": 0.309,
+    "inspect": 664.664,
+    "implement": 43.153,
+    "deploy": 25.667,
+    "diagnose": 40.36,
+    "budget": 14.005
+  },
+  "tool_failures": 5,
+  "screenshots": 36,
+  "first_screenshot_s": 151.457,
+  "changed_source_files": {
+    "views.json": {
+      "bytes": 117,
+      "lines": 4,
+      "sha256": "59f04a1a57a5b19e408b23da5fd20c1a5b70fd95a63b7b6297dfddbde2ec3745"
+    },
+    "Install.lua": {
+      "bytes": 893,
+      "lines": 17,
+      "sha256": "e08a64aece5a2113284aa2d980302377da939810f79992884f9dde8e9a337764"
+    },
+    "Harbour.lua": {
+      "bytes": 42772,
+      "lines": 1122,
+      "sha256": "8fa31863e256dd785b6ce04fee3bdc05171a840c36e9d61acac077cd59bcc607"
+    },
+    "Walk.lua": {
+      "bytes": 9102,
+      "lines": 213,
+      "sha256": "220ade3e7820ca253eeb64cf413fd6eba7c845335717349e1c9ab286c48fbd9d"
+    },
+    "GUIDE.md": {
+      "bytes": 5266,
+      "lines": 65,
+      "sha256": "bfaa0c12e49c49dabfcdfc0f1608b72af8ea1847ea5fcfcdd1c4888dd4223de1"
+    },
+    "Routes.lua": {
+      "bytes": 4462,
+      "lines": 119,
+      "sha256": "b31cbcc1906dbbcf2cdb6fe0240c3b538d3329be023fd5e739772a30fb68c7f5"
+    },
+    "Ocean/Ocean.lua": {
+      "bytes": 19386,
+      "lines": 436,
+      "sha256": "8f3c3b7768edb89d849d6551d9af228115e31c0bcc0213af064517f4d0c22bf9"
+    }
+  },
+  "changed_source_lines": 1976,
+  "changed_source_bytes": 81998,
+  "audit_events": [
+    69,
+    86,
+    112,
+    135,
+    136,
+    178
+  ]
+}

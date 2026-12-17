@@ -1,0 +1,845 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 2.05
+  },
+  {
+    "tag": "pier",
+    "frame": 3,
+    "simulation_ms": 117.6667,
+    "wall_s": 2.067,
+    "file": "pier.jpg",
+    "sha256": "d8fe1fa0b8a51d28b0c791184e76c0c6ca39bb9bb308e9f5d9105a15823d873f"
+  },
+  {
+    "after": 3,
+    "leg": "approach"
+  },
+  {
+    "target": [
+      0,
+      5.63
+    ],
+    "from_frame": 3,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "quay",
+    "frame": 46,
+    "simulation_ms": 5035.8736,
+    "wall_s": 2.293,
+    "file": "quay.jpg",
+    "sha256": "3ecdb3fe844e4799f180f2538e14f9b2e6e15474cc9f544d7c6f991620fab4b7"
+  },
+  {
+    "target": [
+      0,
+      -0.66
+    ],
+    "from_frame": 46,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 64,
+    "simulation_ms": 7071.0568,
+    "wall_s": 2.379,
+    "file": "square.jpg",
+    "sha256": "45b759f3103baf53cfbf4d3e27c848630aa0823d7af6c0cd334d1658e543e5f1"
+  },
+  {
+    "after": 64,
+    "leg": "net"
+  },
+  {
+    "target": [
+      -2,
+      0.64
+    ],
+    "from_frame": 64,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.39,
+      1.14
+    ],
+    "from_frame": 71,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.83,
+      1.6
+    ],
+    "from_frame": 76,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 81,
+    "drag": [
+      896,
+      307,
+      661,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      -5.2516793,
+      1.5031455
+    ],
+    "from_frame": 82,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "net-outside",
+    "frame": 85,
+    "simulation_ms": 9171.4808,
+    "wall_s": 2.68,
+    "file": "net-outside.jpg",
+    "sha256": "71afb76582a77248dc016a6fee21801e536dff72cb54d2fa1681897a6f221fd2"
+  },
+  {
+    "target": [
+      -6.2306525,
+      0.9799711
+    ],
+    "from_frame": 85,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "net-door",
+    "frame": 89,
+    "simulation_ms": 9620.4808,
+    "wall_s": 2.716,
+    "file": "net-door.jpg",
+    "sha256": "7931c70ac913040c0a766e029af0a6ab33211b645dbe6bf34d1c97a852fa3ff2"
+  },
+  {
+    "target": [
+      -7.7917178,
+      0.1457199
+    ],
+    "from_frame": 89,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "net-inside",
+    "frame": 95,
+    "simulation_ms": 10268.4693,
+    "wall_s": 2.764,
+    "file": "net-inside.jpg",
+    "sha256": "0c610d536355c41723eafea735611b0ab185002ce10d44a10752a8c8e6c11b43"
+  },
+  {
+    "target": [
+      -5.2516793,
+      1.5031455
+    ],
+    "from_frame": 95,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 103,
+    "drag": [
+      384,
+      307,
+      619,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      -4.83,
+      1.6
+    ],
+    "from_frame": 104,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.39,
+      1.14
+    ],
+    "from_frame": 106,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -2,
+      0.64
+    ],
+    "from_frame": 111,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      -0.66
+    ],
+    "from_frame": 116,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "net-return",
+    "frame": 124,
+    "simulation_ms": 13243.6884,
+    "wall_s": 3.125
+  },
+  {
+    "after": 124,
+    "leg": "tea"
+  },
+  {
+    "target": [
+      2,
+      0.64
+    ],
+    "from_frame": 124,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      3.39,
+      0.92
+    ],
+    "from_frame": 131,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      4.9,
+      1.56
+    ],
+    "from_frame": 135,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 141,
+    "drag": [
+      384,
+      307,
+      619,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      5.2516793,
+      1.5031455
+    ],
+    "from_frame": 142,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "tea-outside",
+    "frame": 145,
+    "simulation_ms": 15350.5326,
+    "wall_s": 3.429,
+    "file": "tea-outside.jpg",
+    "sha256": "f4025b96530c26b8e2d563ada9f6e5862391843e6a881406b803f7f59d496ea4"
+  },
+  {
+    "target": [
+      6.2306525,
+      0.9799711
+    ],
+    "from_frame": 145,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "tea-door",
+    "frame": 149,
+    "simulation_ms": 15792.2659,
+    "wall_s": 3.476,
+    "file": "tea-door.jpg",
+    "sha256": "e0b231adad0e42558d39ecfebe8e6239891b06e246c9bbfced95329a0746feb2"
+  },
+  {
+    "target": [
+      7.7917178,
+      0.1457199
+    ],
+    "from_frame": 149,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "tea-inside",
+    "frame": 155,
+    "simulation_ms": 16439.7394,
+    "wall_s": 3.528,
+    "file": "tea-inside.jpg",
+    "sha256": "c7e39dadb6cdb8ca83578adf07083464d589c74a58ce266307b2af4c6ece04aa"
+  },
+  {
+    "target": [
+      5.2516793,
+      1.5031455
+    ],
+    "from_frame": 155,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 163,
+    "drag": [
+      896,
+      307,
+      661,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      4.9,
+      1.56
+    ],
+    "from_frame": 164,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      3.39,
+      0.92
+    ],
+    "from_frame": 165,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      2,
+      0.64
+    ],
+    "from_frame": 170,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      -0.66
+    ],
+    "from_frame": 174,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "tea-return",
+    "frame": 182,
+    "simulation_ms": 19380.2247,
+    "wall_s": 3.868
+  },
+  {
+    "after": 182,
+    "leg": "pub"
+  },
+  {
+    "target": [
+      -2,
+      -0.95
+    ],
+    "from_frame": 182,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.97,
+      -4.64
+    ],
+    "from_frame": 188,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.62,
+      -5.61
+    ],
+    "from_frame": 198,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.38,
+      -6.61
+    ],
+    "from_frame": 204,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 208,
+    "drag": [
+      896,
+      307,
+      855,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      -4.9973497,
+      -7.276482
+    ],
+    "from_frame": 209,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "pub-outside",
+    "frame": 213,
+    "simulation_ms": 22677.5525,
+    "wall_s": 4.19,
+    "file": "pub-outside.jpg",
+    "sha256": "254bf7dc310fbf76d16f4b225d059ca5f852314fcee694f0cbb04858db9b887f"
+  },
+  {
+    "target": [
+      -5.1163308,
+      -7.8951447
+    ],
+    "from_frame": 213,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "pub-door",
+    "frame": 216,
+    "simulation_ms": 22973.1502,
+    "wall_s": 4.238,
+    "file": "pub-door.jpg",
+    "sha256": "a6f1b6e63d04a3898cb6704dbd8c2cada89fe1c1b78d4b2ca91b6637c9af03ec"
+  },
+  {
+    "target": [
+      -4.9973497,
+      -7.276482
+    ],
+    "from_frame": 216,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 218,
+    "drag": [
+      384,
+      307,
+      425,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      -4.38,
+      -6.61
+    ],
+    "from_frame": 219,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.62,
+      -5.61
+    ],
+    "from_frame": 222,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.97,
+      -4.64
+    ],
+    "from_frame": 226,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -2,
+      -0.95
+    ],
+    "from_frame": 232,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      -0.66
+    ],
+    "from_frame": 242,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "pub-return",
+    "frame": 249,
+    "simulation_ms": 26427.2247,
+    "wall_s": 4.558
+  },
+  {
+    "after": 249,
+    "leg": "glass"
+  },
+  {
+    "target": [
+      2,
+      -0.95
+    ],
+    "from_frame": 249,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      2.21,
+      -4.72
+    ],
+    "from_frame": 255,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      2.65,
+      -5.7
+    ],
+    "from_frame": 266,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 270,
+    "drag": [
+      384,
+      307,
+      417,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      3.3648879,
+      -7.8977229
+    ],
+    "from_frame": 271,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "glass-outside",
+    "frame": 279,
+    "simulation_ms": 29542.3884,
+    "wall_s": 4.856,
+    "file": "glass-outside.jpg",
+    "sha256": "7d5f924a1110c9c00023885b4f1c3f203195d427ba9b6ceda16942092fbce31c"
+  },
+  {
+    "target": [
+      3.459034,
+      -8.5206487
+    ],
+    "from_frame": 279,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "glass-door",
+    "frame": 282,
+    "simulation_ms": 29841.1664,
+    "wall_s": 4.893,
+    "file": "glass-door.jpg",
+    "sha256": "6997c28726cdfdbda8827fc1c6161461c48f69ccf3a3a5ad29b492c64e060f98"
+  },
+  {
+    "target": [
+      3.3648879,
+      -7.8977229
+    ],
+    "from_frame": 282,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 284,
+    "drag": [
+      896,
+      307,
+      863,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      2.65,
+      -5.7
+    ],
+    "from_frame": 285,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      2.21,
+      -4.72
+    ],
+    "from_frame": 292,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      2,
+      -0.95
+    ],
+    "from_frame": 296,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      -0.66
+    ],
+    "from_frame": 307,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "glass-return",
+    "frame": 314,
+    "simulation_ms": 33165.0166,
+    "wall_s": 5.206
+  },
+  {
+    "after": 314,
+    "leg": "light"
+  },
+  {
+    "target": [
+      2,
+      -0.95
+    ],
+    "from_frame": 314,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      2.25,
+      -4.64
+    ],
+    "from_frame": 320,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      5.6,
+      -4.58
+    ],
+    "from_frame": 330,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      8.6,
+      -5.6
+    ],
+    "from_frame": 339,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      10.9,
+      -6.8
+    ],
+    "from_frame": 349,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      11.8,
+      -7.82
+    ],
+    "from_frame": 357,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "light-outside",
+    "frame": 363,
+    "simulation_ms": 38435.6359,
+    "wall_s": 5.392,
+    "file": "light-outside.jpg",
+    "sha256": "a26f637563b6cb249d1af85e7b6dba18730cb9e1c740c7a6bab66ca65d321d14"
+  },
+  {
+    "target": [
+      11.8,
+      -8.45
+    ],
+    "from_frame": 363,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "light-door",
+    "frame": 366,
+    "simulation_ms": 38728.4634,
+    "wall_s": 5.447,
+    "file": "light-door.jpg",
+    "sha256": "646a6ddd026c1d12e6f271f2a049727a766a4190323ad08018bbf05f2d2f1f23"
+  },
+  {
+    "press": "o",
+    "after": 366
+  },
+  {
+    "tag": "map",
+    "frame": 369,
+    "simulation_ms": 39028.4634,
+    "wall_s": 6.654,
+    "file": "map.jpg",
+    "sha256": "d28b02a8f8fc9a0a7e785d301ff1c12eda673a0874367ba890bb372b3a194f0e"
+  },
+  {
+    "after": 369,
+    "drag": [
+      384,
+      307,
+      489,
+      307
+    ],
+    "orbit": true
+  },
+  {
+    "tag": "orbit",
+    "frame": 373,
+    "simulation_ms": 39343.4634,
+    "wall_s": 6.873,
+    "file": "orbit.jpg",
+    "sha256": "22339074868ced4ef91c6bf3148c6bdaf658c5715c00b2ea24672d9f6bd991f3"
+  },
+  {
+    "press": "o",
+    "after": 373
+  },
+  {
+    "tag": "return",
+    "frame": 376,
+    "simulation_ms": 39643.4634,
+    "wall_s": 6.928,
+    "file": "return.jpg",
+    "sha256": "202bc5702c79663f0dcc1ae8650f755dcf12c09792a660f9c4900ae2f215e19e"
+  },
+  {
+    "press": "r",
+    "after": 376
+  },
+  {
+    "tag": "reset",
+    "frame": 379,
+    "simulation_ms": 39943.4634,
+    "wall_s": 6.973,
+    "file": "reset.jpg",
+    "sha256": "48be58653bd019dbef4c900b04f6ac2ca6cfb6e290728c90c1abd9b4296f0840"
+  }
+]

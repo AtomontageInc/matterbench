@@ -1,0 +1,736 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "landscape",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.205
+  },
+  {
+    "tag": "pier",
+    "frame": 3,
+    "simulation_ms": 117.6667,
+    "wall_s": 1.22,
+    "file": "pier.jpg",
+    "sha256": "0b861064a5df870251f9ce573bd80bc24c4a9405a3fe3566ad3436a61d3fa210"
+  },
+  {
+    "after": 3,
+    "leg": "approach"
+  },
+  {
+    "after": 3,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 3,
+    "stick": [
+      89.0,
+      308.0,
+      89.0,
+      259.88
+    ],
+    "held_ms": 4502.873563218392
+  },
+  {
+    "after": 43,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 43,
+    "stick": [
+      89.0,
+      308.0,
+      89.0,
+      259.88
+    ],
+    "held_ms": 297.6037125115327
+  },
+  {
+    "tag": "quay",
+    "frame": 48,
+    "simulation_ms": 5081.1439,
+    "wall_s": 1.669,
+    "file": "quay.jpg",
+    "sha256": "de06bb5ea08d36ae2c0f3d95b2c1192af6b0de5c5cb92905490183cacbb8a423"
+  },
+  {
+    "after": 48,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 48,
+    "stick": [
+      89.0,
+      308.0,
+      89.0,
+      259.88
+    ],
+    "held_ms": 1827.1404752521978
+  },
+  {
+    "after": 65,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 65,
+    "stick": [
+      89.0,
+      308.0,
+      89.0,
+      259.88
+    ],
+    "held_ms": 120.75928428390728
+  },
+  {
+    "tag": "square",
+    "frame": 69,
+    "simulation_ms": 7192.0437,
+    "wall_s": 1.999,
+    "file": "square.jpg",
+    "sha256": "57a741be70a90ef4e325e222fb25ac09cb338855dfc8686383c1e2d53caea7e5"
+  },
+  {
+    "after": 69,
+    "leg": "net"
+  },
+  {
+    "after": 69,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 69,
+    "stick": [
+      89.0,
+      308.0,
+      41.51349567815073,
+      300.21756418009176
+    ],
+    "held_ms": 582.3796215100326
+  },
+  {
+    "after": 76,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 76,
+    "stick": [
+      89.0,
+      308.0,
+      42.93567321496394,
+      321.9144600269436
+    ],
+    "held_ms": 534.9758421362246
+  },
+  {
+    "after": 82,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 82,
+    "stick": [
+      89.0,
+      308.0,
+      51.8601574334705,
+      338.5968379760622
+    ],
+    "held_ms": 427.334542922387
+  },
+  {
+    "after": 87,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 87,
+    "stick": [
+      89.0,
+      308.0,
+      63.8392576739507,
+      349.01794053340745
+    ],
+    "held_ms": 355.86780400733073
+  },
+  {
+    "tag": "net-outside",
+    "frame": 93,
+    "simulation_ms": 9317.6015,
+    "wall_s": 2.49,
+    "file": "net-outside.jpg",
+    "sha256": "f9a720f4a1e22ffff3a519740958e50c3bc4f405354fbeb88f55253ddab066f9"
+  },
+  {
+    "after": 93,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 93,
+    "stick": [
+      89.0,
+      308.0,
+      45.01597130229082,
+      288.4823254582136
+    ],
+    "held_ms": 321.2215339658953
+  },
+  {
+    "tag": "net-door",
+    "frame": 98,
+    "simulation_ms": 9770.823,
+    "wall_s": 2.613,
+    "file": "net-door.jpg",
+    "sha256": "c7fe2aee3895deefa1733da42929f6c5955cb0ba45fd4756e64daa11f0336b59"
+  },
+  {
+    "after": 98,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 98,
+    "stick": [
+      89.0,
+      308.0,
+      46.493944262243964,
+      285.44407781493345
+    ],
+    "held_ms": 529.7963322171214
+  },
+  {
+    "tag": "net-inside",
+    "frame": 105,
+    "simulation_ms": 10432.6194,
+    "wall_s": 2.758,
+    "file": "net-inside.jpg",
+    "sha256": "374d32b4adf51ba6e5e77c14fd2ae5692beecc42b03a54f44be6f5e176b31d89"
+  },
+  {
+    "after": 105,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 105,
+    "stick": [
+      89.0,
+      308.0,
+      131.43687865339618,
+      330.68580459575827
+    ],
+    "held_ms": 792.5710805925779
+  },
+  {
+    "after": 113,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 113,
+    "stick": [
+      89.0,
+      308.0,
+      131.43681226173942,
+      330.6859287899324
+    ],
+    "held_ms": 52.38257141871289
+  },
+  {
+    "after": 115,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 115,
+    "stick": [
+      89.0,
+      308.0,
+      113.44277218304343,
+      266.5502076240684
+    ],
+    "held_ms": 329.4169785138977
+  },
+  {
+    "after": 119,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 119,
+    "stick": [
+      89.0,
+      308.0,
+      124.54106280050335,
+      275.5597895350435
+    ],
+    "held_ms": 415.7044545754195
+  },
+  {
+    "after": 124,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 124,
+    "stick": [
+      89.0,
+      308.0,
+      134.2331720046554,
+      291.5837108213439
+    ],
+    "held_ms": 525.9856484634187
+  },
+  {
+    "after": 130,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 130,
+    "stick": [
+      89.0,
+      308.0,
+      136.76351393915567,
+      313.84646356219577
+    ],
+    "held_ms": 611.9238314307195
+  },
+  {
+    "after": 137,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 137,
+    "stick": [
+      89.0,
+      308.0,
+      136.7635170877099,
+      313.8464378395776
+    ],
+    "held_ms": 40.443241732496936
+  },
+  {
+    "tag": "net-return",
+    "frame": 140,
+    "simulation_ms": 13519.0472,
+    "wall_s": 3.591
+  },
+  {
+    "after": 140,
+    "leg": "tea"
+  },
+  {
+    "after": 140,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 140,
+    "stick": [
+      89.0,
+      308.0,
+      136.783501237721,
+      302.31920696867803
+    ],
+    "held_ms": 581.4317132058947
+  },
+  {
+    "after": 147,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 147,
+    "stick": [
+      89.0,
+      308.0,
+      136.7400284954381,
+      314.03523647049207
+    ],
+    "held_ms": 788.6394573108304
+  },
+  {
+    "after": 155,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 155,
+    "stick": [
+      89.0,
+      308.0,
+      136.74004674968725,
+      314.0350920736701
+    ],
+    "held_ms": 52.12272275355826
+  },
+  {
+    "after": 157,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 157,
+    "stick": [
+      89.0,
+      308.0,
+      110.69394216981169,
+      350.95238378871267
+    ],
+    "held_ms": 390.0172226441637
+  },
+  {
+    "after": 162,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 162,
+    "stick": [
+      89.0,
+      308.0,
+      94.34770302408717,
+      355.82192459914353
+    ],
+    "held_ms": 264.05406844548196
+  },
+  {
+    "tag": "tea-outside",
+    "frame": 167,
+    "simulation_ms": 15851.3124,
+    "wall_s": 4.142,
+    "file": "tea-outside.jpg",
+    "sha256": "469938ee88ff6ec7e04405499caa06e1830832f865ee646ef772db757dfb3e35"
+  },
+  {
+    "after": 167,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 167,
+    "stick": [
+      89.0,
+      308.0,
+      132.5577569162107,
+      287.5486867798594
+    ],
+    "held_ms": 312.92162356405476
+  },
+  {
+    "tag": "tea-door",
+    "frame": 172,
+    "simulation_ms": 16296.234,
+    "wall_s": 4.274,
+    "file": "tea-door.jpg",
+    "sha256": "b5d4ef8ff0470db141db72090e4e65a9d1f4ed9221ca728c4c910c76840a776c"
+  },
+  {
+    "after": 172,
+    "name": "#stick",
+    "box": {
+      "x": 29,
+      "y": 248,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 172,
+    "stick": [
+      89.0,
+      308.0,
+      131.48563639719063,
+      285.40564008594816
+    ],
+    "held_ms": 529.2755971469451
+  },
+  {
+    "tag": "tea-inside",
+    "frame": 179,
+    "simulation_ms": 16957.5096,
+    "wall_s": 4.411,
+    "file": "tea-inside.jpg",
+    "sha256": "fd8d3d3a37a5325e553d4179550c7f7c5f618c1aac1691a659b4bd066a133b58"
+  },
+  {
+    "after": 179,
+    "name": "#over",
+    "box": {
+      "x": 572.1875,
+      "y": 18,
+      "width": 134.0625,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 179,
+    "touch": [
+      639.21875,
+      45.0
+    ],
+    "control": "#over",
+    "label": "Overview"
+  },
+  {
+    "tag": "map",
+    "frame": 181,
+    "simulation_ms": 17177.5096,
+    "wall_s": 4.476,
+    "file": "map.jpg",
+    "sha256": "381c28c9607258a7dab5d8b7b270d20e1d3da1106957fef29728cb004b5852dc"
+  },
+  {
+    "after": 181,
+    "drag": [
+      253,
+      167,
+      358,
+      167
+    ],
+    "orbit": true
+  },
+  {
+    "tag": "orbit",
+    "frame": 185,
+    "simulation_ms": 17492.5096,
+    "wall_s": 4.724,
+    "file": "orbit.jpg",
+    "sha256": "6847752aedcd1152a5effdbc76dad2f7f429ff84fa0ffa0fe8aac689a3489788"
+  },
+  {
+    "after": 185,
+    "name": "#over",
+    "box": {
+      "x": 603.90625,
+      "y": 18,
+      "width": 102.34375,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 185,
+    "touch": [
+      655.078125,
+      45.0
+    ],
+    "control": "#over",
+    "label": "Back"
+  },
+  {
+    "tag": "return",
+    "frame": 187,
+    "simulation_ms": 17712.5096,
+    "wall_s": 4.771,
+    "file": "return.jpg",
+    "sha256": "36373b06006e8ab2d89711976f9b845422b33440501066d42c4227cfabcb2863"
+  },
+  {
+    "after": 187,
+    "name": "#reset",
+    "box": {
+      "x": 716.25,
+      "y": 18,
+      "width": 107.75,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 187,
+    "touch": [
+      770.125,
+      45.0
+    ],
+    "control": "#reset",
+    "label": "Reset"
+  },
+  {
+    "tag": "reset",
+    "frame": 189,
+    "simulation_ms": 17932.5096,
+    "wall_s": 4.841,
+    "file": "reset.jpg",
+    "sha256": "9936ab5becd68a042dce37070bffce1484a23be89abd0879094bc2f8d62911e6"
+  }
+]

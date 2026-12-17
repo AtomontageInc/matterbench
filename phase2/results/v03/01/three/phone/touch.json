@@ -1,0 +1,376 @@
+{
+  "arm": "three",
+  "slot": "v03",
+  "turn": 1,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "portrait"
+      },
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "3bf869669d7792eaf228ced8cbf0b1d2d6c777b96940e9a06d485b3a9c0bda9a",
+      "reading": {
+        "x": 0,
+        "y": 1.7249999999999999,
+        "z": 21.3,
+        "yaw": 0,
+        "pitch": 0.055,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "South Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": null,
+        "elevation": null
+      },
+      "elapsed": 3.482
+    },
+    {
+      "step": "portrait-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 87.0,
+            "y": 750.0,
+            "to_x": 87.0,
+            "to_y": 696.0,
+            "x2": 214.50000000000003,
+            "y2": 430.44,
+            "to_x2": 282.5,
+            "to_y2": 442.44,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-walk-turn.jpg",
+      "sha256": "4c846e1a9af7e052783d4ae0e04632c7d914d203f4dcb5a671bad42b8723e850",
+      "reading": {
+        "x": 1.417748627012087,
+        "y": 1.7249999999999999,
+        "z": 16.44770223527793,
+        "yaw": -0.31279999999999997,
+        "pitch": -0.0001999999999999988,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "South Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": null,
+        "elevation": null
+      },
+      "elapsed": 7.598
+    },
+    {
+      "step": "portrait-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "device": "portrait",
+      "reading": {
+        "x": 1.417748627012087,
+        "y": 1.7249999999999999,
+        "z": 16.44770223527793,
+        "yaw": -0.31279999999999997,
+        "pitch": -0.0001999999999999988,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "South Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": null,
+        "elevation": null
+      },
+      "elapsed": 8.329
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 309.93,
+            "y": 45.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "0d433af243ded11f36e949478df4fb9a98ccf0428dc48721fd3970ea0b3b03f4",
+      "reading": {
+        "x": -36.0160832084839,
+        "y": 83.70165947468217,
+        "z": 92.27259910361067,
+        "yaw": -0.31279999999999997,
+        "pitch": -0.0001999999999999988,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Harbor map",
+        "overview": true,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": -0.38,
+        "elevation": 0.701
+      },
+      "elapsed": 9.535
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 322.312,
+            "y": 109.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "42bb5e5367d84d45d1b37b67082c1161cd8cf175eff89b1bbcd90ada0d11a84e",
+      "reading": {
+        "x": 0,
+        "y": 1.725,
+        "z": 21.3,
+        "yaw": 0,
+        "pitch": 0.055,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "South Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": -0.38,
+        "elevation": 0.701
+      },
+      "elapsed": 10.548
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "landscape"
+      },
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "43fd5eb47f98917c9acf0dd1df9251eb394ec6805301687f8d9d410a75445936",
+      "reading": {
+        "x": 0,
+        "y": 1.7249999999999999,
+        "z": 21.3,
+        "yaw": 0,
+        "pitch": 0.055,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "South Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": null,
+        "elevation": null
+      },
+      "elapsed": 13.979
+    },
+    {
+      "step": "landscape-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 89.0,
+            "y": 308.0,
+            "to_x": 89.0,
+            "to_y": 254.0,
+            "x2": 464.20000000000005,
+            "y2": 198.9,
+            "to_x2": 532.2,
+            "to_y2": 210.9,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-walk-turn.jpg",
+      "sha256": "613512ae5646d4668293b63dc88cd1320f489ea10a9453fab38b4598cf2b7bbf",
+      "reading": {
+        "x": 1.3963788190762754,
+        "y": 1.7249999999999999,
+        "z": 16.441991018277495,
+        "yaw": -0.31279999999999997,
+        "pitch": -0.0001999999999999988,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "South Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": null,
+        "elevation": null
+      },
+      "elapsed": 18.138
+    },
+    {
+      "step": "landscape-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "device": "landscape",
+      "reading": {
+        "x": 1.3963788190762754,
+        "y": 1.7249999999999999,
+        "z": 16.441991018277495,
+        "yaw": -0.31279999999999997,
+        "pitch": -0.0001999999999999988,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "South Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": null,
+        "elevation": null
+      },
+      "elapsed": 18.87
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 639.219,
+            "y": 45.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-overview.jpg",
+      "sha256": "857fcac73fc00ef9cd16f3ba09b98597a02afd76cfc3fa520177cd2eeaa7670b",
+      "reading": {
+        "x": -14.456282917773802,
+        "y": 34.64409256662294,
+        "z": 38.29384696905986,
+        "yaw": -0.31279999999999997,
+        "pitch": -0.0001999999999999988,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Harbor map",
+        "overview": true,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": -0.38,
+        "elevation": 0.701
+      },
+      "elapsed": 20.069
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 770.125,
+            "y": 45.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "bdc0220230a9f5ea8e947a660ab4689aff80ba2eaed0dc33c2e299a53fcac12d",
+      "reading": {
+        "x": 0,
+        "y": 1.725,
+        "z": 21.3,
+        "yaw": 0,
+        "pitch": 0.055,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "South Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "angle": -0.38,
+        "elevation": 0.701
+      },
+      "elapsed": 21.082
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation",
+  "portrait": {
+    "width": 390,
+    "height": 844,
+    "net_change_m": 5.0552,
+    "turn_degrees": 17.922,
+    "post_release_m": 0.0,
+    "overview_state": true,
+    "overview_elevation_delta_m": 81.977,
+    "reset_error_m": 0.0,
+    "final_overview": false,
+    "inputs_enabled": null
+  },
+  "landscape": {
+    "width": 844,
+    "height": 390,
+    "net_change_m": 5.0547,
+    "turn_degrees": 17.922,
+    "post_release_m": 0.0,
+    "overview_state": true,
+    "overview_elevation_delta_m": 32.919,
+    "reset_error_m": 0.0,
+    "final_overview": false,
+    "inputs_enabled": null
+  }
+}

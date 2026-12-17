@@ -111,6 +111,8 @@ def test_separate_pages_and_local_ballot():
         assert body.count('data-trial="') == sum(t["family"] == key for t in data["trials"])
         assert body.index("bench-controls") < body.index('class="bench-table"')
         assert "Preference Elo" in body
+        assert "configuration_coverage" in body
+        assert 'class="config-coverage"' in body
     script = rendered[root + "filters.js"].decode()
     for symbol in ("fetch(", "localStorage", "innerHTML", "sendBeacon", "XMLHttpRequest"):
         assert symbol not in script
@@ -196,3 +198,40 @@ def test_registration_progress_counts_requests_and_finished_worlds_separately():
         api["scene_progress"](modified)
     cli = subprocess.check_output([sys.executable, "-I", "phase2/families.py", "--progress"])
     assert json.loads(cli) == report
+
+
+def test_coverage_counts_unique_configurations_and_keeps_incomplete_attempts():
+    trials = [dict(t) for t in data["trials"] if t["family"] == "photo"]
+    assert len(trials) == 2
+    coverage = api["coverage"](trials)
+    assert len(coverage) == 1
+    group = coverage[0]
+    assert group["family"] == "photo" and group["model_id"] == "claude-sonnet-5"
+    assert (group["requested"], group["observed"], group["completed"]) == (24, 0, 0)
+    assert len(group["unmatched"]) == 2 and len(group["missing"]) == 24
+    # Match the reported window exactly, without downsampling it to a smaller cap.
+    for t in trials:
+        t["complete"] = False
+    trials.append(dict(trials[0], trial_id="repeat", complete=True))
+    group = api["coverage"](trials, windows=[1000000])[0]
+    assert (group["requested"], group["observed"], group["completed"]) == (8, 2, 1)
+    assert len(group["missing"]) == 6 and len(group["unmatched"]) == 0
+    assert sum(len(c["trials"]) for c in group["matches"]) == 3
+    with pytest.raises(ValueError):
+        api["coverage"](trials + [dict(trials[0])])
+    with pytest.raises(ValueError):
+        api["coverage"](trials, windows=[32768, 32768])
+
+
+def test_coverage_never_guesses_an_unknown_context_or_credits_the_wrong_model():
+    first = next(t for t in data["trials"] if t["family"] == "scene")
+    rows = [
+        dict(first, trial_id="x", harness_id="pi"),
+        dict(first, trial_id="y", model_id="trial-b", harness_id="pi", max_context_tokens=32768),
+    ]
+    groups = {v["model_id"]: v for v in api["coverage"](rows)}
+    assert groups[first["model_id"]]["observed"] == 0
+    assert groups[first["model_id"]]["unmatched"] == ["x"]
+    assert groups["trial-b"]["observed"] == 1
+    assert api["coverage"](rows, families=["photo"]) == []
+    assert all(t["family"] in api["FAMILIES"] for t in data["configuration_coverage"])

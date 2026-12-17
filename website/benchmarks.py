@@ -332,6 +332,43 @@ def schedule(report, words):
     <p>{note}</p><ul>{"".join(cards)}</ul></details>"""
 
 
+def coverage_details(key, info):
+    """Report available settings across the family, independent of filters or scores."""
+    groups = [g for g in info["configuration_coverage"] if g["family"] == key]
+    if not groups:
+        return ""
+    records = {t["trial_id"]: t for t in info["trials"] if t["family"] == key}
+    items = []
+    for group in groups:
+        model = group["model_id"]
+        other = defaultdict(int)
+        for tid in group["unmatched"]:
+            row = records[tid]
+            other[row["harness_id"], row["max_context_tokens"]] += 1
+        recorded = []
+        for (harness, window), count in sorted(other.items(), key=lambda x: str(x[0])):
+            context = "context limit unrecorded" if window is None else f"{window:,} tokens"
+            noun = "trial" if count == 1 else "trials"
+            name = {
+                "codex": "Codex",
+                "claude-code": "Claude Code",
+                "raw-python-baseline": "the Python baseline",
+                "deepseek-harness": "DeepSeek harness",
+            }.get(harness, harness)
+            recorded.append(f"{count} {noun} with {esc(name)} ({context})")
+        note = " Outside this plan, the results include " + " and ".join(recorded) + "." if recorded else ""
+        final = ""
+        if group["observed"] > group["completed"]:
+            final = f" Trials reached the last request in {group['completed']} of those settings."
+        items.append(
+            f"<li><strong>{esc(model)}</strong> · {group['observed']} of {group['requested']} planned settings tested.{final}{note}</li>"
+        )
+    return f"""<details class="config-coverage"><summary>Which settings have been tested?</summary>
+    <p>The plan combines four harnesses (pi, Claude Code, DeepSeek harness and a Python baseline), three context limits (32,768, 65,536 and 131,072 tokens) and two starts (empty or scaffold). Counts include all trials on this tab. Each setting counts once.</p>
+    <ul>{"".join(items)}</ul>
+    <p>Find the matching trial IDs and gaps in <code>configuration_coverage</code> in the <a href="{ROOT}data.json" download>trial data</a>. Untested settings have no score.</p></details>"""
+
+
 def build(key, info, words, page):
     trials = [r for r in info["trials"] if r["family"] == key]
     name = words.plain(f"families.{key}_name")
@@ -383,6 +420,7 @@ def build(key, info, words, page):
     <section class="bench-data"><h2>{esc(name)} by model and harness</h2>
     {trial_table(key, trials)}<p data-empty class="bench-empty"{" hidden" if trials else ""}>{empty}</p>
     <p class="sub">One trial is one creation. A comparison matches two trials on a brief. Unrecorded limits and object counts remain unknown. Source size excludes dependency and build output.</p>{extra}</section>
+    {coverage_details(key, info)}
     {documentation(info, words) if key == "scene" else ""}
     <section class="block"><h2>Scores by model, harness and task size</h2><p>Only completed trials with a recorded value enter each chart. Each bar reports the checks passed and the number of trials (n) for that task, environment and setup.</p>
     <div class="bench-duo">{axes}</div><h2 class="start-title">Coldstart and scaffold by environment</h2><div class="bench-duo">{starts}</div></section>

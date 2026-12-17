@@ -37,11 +37,17 @@ The signed difference counts verified checks with the indexed guides minus those
 
 ```sh
 python3 -I phase2/families.py > /tmp/mb-family-records.json
+python3 -I phase2/families.py --coverage
+python3 -I phase2/families.py --coverage --family photo --contexts 1000000
 python3 -I phase2/families.py --plan gpt-6.3-astra --family object
 python3 -I phase2/families.py --plan gpt-6.3-astra --contexts 32768 65536 131072 262144
 ```
 
 The default plan enumerates pi, Claude Code, DeepSeek harness and a direct Python baseline at three context limits and two starting conditions. That gives 24 requested configurations per model per family. The planning command neither authenticates nor launches a model. Each cell needs a compatible endpoint, a verified enforceable context window and output allowance, and approved resources. A scheduled cell is distinct from an executed trial. The registered Codex comparison has a separate budget.
+
+The coverage report groups published trials by family and model. It matches the harness, context limit and starting condition exactly. The report lists trial IDs for each match, missing settings and trials outside the selected settings. An unfinished trial counts as observed. A completed trial can contain a failed result. Repeated trials do not fill additional configurations. Models without any trial in a given family can be enumerated separately with `--plan`.
+
+Codex has no recorded context limit for the registered scenes. The Claude Code pilot reports a context window of 1,000,000 tokens. Neither result establishes performance at 32,768, 65,536 or 131,072 tokens. Selecting 1,000,000 in the second command finds the two photo settings. It cannot establish how much of the available window the model used.
 
 ## Reading the controlled object pilot
 
