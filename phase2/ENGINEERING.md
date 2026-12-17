@@ -64,6 +64,10 @@ During calibration the first pull needed one retry after HTTP 403. The project l
 
 The scored setup permits a retry against the same editor and removed the bridge limit before opening scored sessions. Keep initial provisioning and delivery times separate from creative time. A documented guest-link lookup and a transfer diagnostic that names the failing hop, file size and retry behavior would reduce uncertainty. Reproduce with a large, public test asset and verify both file hashes before changing the project service.
 
+**Observed again during preparation for the release comparison.** Six of nine initial pulls on the same release reported success with incomplete starter sets. Two returned about 306 MiB less than the complete set. The launcher retained the same hosted projects. Repeating the pulls before the corresponding creators started recovered all 2,291 paths and the same 581 project text files on each. See the [preparation measurements](initial-conditions.json) and [version notes](RELEASES.md#starter-data). The CLI result alone could have led an evaluator to attribute missing resources to an agent.
+
+Have the service return an expected per-project file manifest and byte counts with the transfer. Verify that manifest on disk before reporting success, identify incomplete files and support resuming only those files. In the interim, document a completeness check. Screenshots cannot show whether an unused asset is missing. Test the change with fresh editor pulls and interruptions. Record first-attempt completeness, bytes repeated and time until a verified project is ready. This is a tooling fix with high potential impact on repeatability. These nine preparations do not measure service-wide incidence.
+
 ## 6. Keep the requested device when reopening a guest preview
 
 **Evaluator and agent tooling. Low cost to test.**

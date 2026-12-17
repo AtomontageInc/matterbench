@@ -104,7 +104,7 @@ def additional_samples(folder, doc, manifest, arm):
 def bellwater_walks(folder, doc, manifest, tables):
     """Join the E03 guest traces to their actual server rays in capture order."""
     reviewed = doc["review"]["evidence_digest"]
-    for file in ("road", "covered", "arch", "underground"):
+    for file in ("road", "covered", "arch", "underground", "quay"):
         base = f"routes/{file}"
         positions = base + ".csv"
         summary = base + ".json"
@@ -308,6 +308,50 @@ def moving_residents(folder, doc, manifest, arm):
             print("  An active part may be hidden. Compare the guest images to confirm visibility.")
 
 
+def new_district(folder, doc, manifest, arm):
+    """Report where the route actually went, independent of the written review."""
+    vm = arm == "vm"
+    evidence = doc["review"]["evidence_digest"]
+    file = "routes/quay.csv" if vm else "court/route.csv"
+    if file not in evidence:
+        print("  No preserved default district track in this observation")
+        return
+    check(manifest[file] == evidence[file], file)
+    track = rows(folder / file)
+    xy = [(float(v["x"]), float(v["z"])) for v in track]
+    check(len(xy) > 1, "District track length")
+    distances = [math.dist(a, b) for a, b in zip(xy, xy[1:])]
+    print(f"  District walk    {sum(distances):.2f} m horizontally, maximum step {max(distances):.2f} m")
+    if vm:
+        centers = {"sail": (33, -5.53), "smokehouse": (33, 5.53), "beacon": (41, 0)}
+        source = "native/extra-0.csv"
+    else:
+        centers = {"bells": (-28.35, -3.5), "pottery": (-23.11, -9.6), "lanterns": (-23.11, 2.55)}
+        source = "native/landmarks.csv"
+        floor = "court/district-floor.csv"
+        check(evidence[floor] == manifest[floor], floor)
+        n = 0
+        for pos, sample in zip(track, rows(folder / floor), strict=True):
+            x, y, z = point(pos)
+            origin = tuple(float(sample[k]) for k in ("x", "foot_y", "z"))
+            check(math.dist((x, y - 1.62, z), origin) < 0.00001, "Court camera and ray origins")
+            n += int(bool(sample["visible_y"]) and abs(float(sample["visible_y"]) - origin[1]) <= 0.3)
+        print(f"    {n}/{len(track)} foot-level samples supported within 30 cm")
+    check(evidence[source] == manifest[source], source)
+    roof = rows(folder / source)
+    for name, target in centers.items():
+        closest = min(math.dist(target, q) for q in xy)
+        probes = [r for r in roof if r["group"] == name + "-roof"]
+        count = sum(
+            bool(r["hit_y"])
+            and float(r["hit_y"]) > 3
+            and ((r["kind"] == "3" and r["flag_editable"] == "1") if vm else r["mesh"] == "Mesh")
+            for r in probes
+        )
+        print(f"    {name}   closest to centre {closest:.2f} m    upper hits {count}/{len(probes)}")
+    print("    Check doorway and room images. A nearby camera alone cannot establish entry.")
+
+
 def hunt_pair(folder, doc, manifest, arm):
     """Report each guest separately. Agreement is meaningful only on a common round."""
     evidence = doc["review"]["evidence_digest"]
@@ -392,6 +436,8 @@ def inspect(folder: Path, slot: str, turn: int, arm: str):
         lighting(folder, doc, manifest, arm)
     if slot == "e03" and turn >= 7:
         hunt_pair(folder, doc, manifest, arm)
+    if slot == "e03" and turn >= 8:
+        new_district(folder, doc, manifest, arm)
     print("  " + outcome["observation"])
 
 

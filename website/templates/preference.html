@@ -1,0 +1,47 @@
+<section class="review" data-preference="@@photos@@">
+  <div class="intro">
+    <div class="eyebrow">MatterBench &nbsp; / &nbsp; Independent review</div>
+    <h1>Which version has better visual quality and atmosphere?</h1>
+    <p class="lede">Compare two versions of the same town. Each column shows one version at the entrance and from above. Review both towns before we reveal the order.</p>
+    <p class="sub">Labels are hidden and order is randomized. The art or controls might offer clues. Use a large screen if possible. Judge only what you see. Technical checks are separate.</p>
+  </div>
+  <h2 tabindex="-1" data-status aria-live="polite">Checking eight photographs…</h2>
+  <noscript>Enable JavaScript to check the original images and randomize the order on this device.</noscript>
+  <div class="views pair" hidden data-photos>
+    <figure>
+      <h3>Version A</h3>
+      <img data-side="0" data-camera="arrival" width="1280" height="720" alt="A at the entrance">
+      <img data-side="0" data-camera="overview" width="1280" height="720" alt="A from above">
+    </figure>
+    <figure>
+      <h3>Version B</h3>
+      <img data-side="1" data-camera="arrival" width="1280" height="720" alt="B at the entrance">
+      <img data-side="1" data-camera="overview" width="1280" height="720" alt="B from above">
+    </figure>
+  </div>
+  <div data-choices hidden>
+    <p>Which version do you prefer? Choose once for both views.</p>
+    <div class="actions">
+      <button value="A" type="button" class="button">Version A</button>
+      <button value="B" type="button" class="button">Version B</button>
+      <button value="tie" type="button">No preference</button>
+      <button value="uncertain" type="button">Cannot judge</button>
+    </div>
+  </div>
+  <div data-reviewer hidden>
+    <label for="review-role">Have you worked on this study or seen the results before?</label><br>
+    <select id="review-role">
+      <option value="">Select one</option>
+      <option value="independent">No, this is my first look</option>
+      <option value="prior">I have seen the results</option>
+      <option value="involved">I worked on the project or for the sponsor</option>
+    </select>
+    <div><button type="button" class="button" disabled data-commit>Reveal versions</button></div>
+  </div>
+  <div data-finished hidden>
+    <ul data-key></ul>
+    <p>Keep this file and share it with a maintainer if you want to contribute. It contains your choices, your answer about prior exposure, a random review ID, the display order and the frame checksums.</p>
+    <div class="links"><a data-save class="button">Download my review</a><a href="@@pair@@">Inspect both timelines</a></div>
+  </div>
+  <p class="sub">Your choices stay on this device. The page sends no votes. See <a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/PREFERENCES.md">how to return a review</a>.</p>
+</section>

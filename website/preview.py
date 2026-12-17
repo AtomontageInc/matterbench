@@ -22,7 +22,7 @@ PROJECT = HERE.parent
 HOST = "https://bench.virtualmatter.ai"
 LIMIT = 8 * 1024**2
 CSP = (
-    "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
+    "default-src 'none'; connect-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
     "img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 )
 

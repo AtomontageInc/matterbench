@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 import re
 import tomllib
+import runpy
 from urllib.parse import quote
 
 HERE = Path(__file__).resolve().parent
@@ -689,6 +690,8 @@ def build_pair(slot, directory, start=1):
         )
     else:
         output += '<p class="sub">We require editable native voxels in Virtual Matter and editable Three.js geometry in the browser. <a href="/phase2/voxel/">How we verify construction</a>.</p>'
+    if task == "evolving" and size == 10 and slot in ORDER:
+        output += f'<p><a class="button" href="/phase2/review/{slot}/">Compare the final revision without labels</a></p>'
     output += f'<section data-history data-start="{start}" aria-label="Paired creations">'
     if size > 1:
         ticks = "".join(
@@ -902,6 +905,24 @@ def homepage(pairs, data):
     return doc.replace("</head>", '<link rel="stylesheet" href="/phase2/timeline.css"></head>')
 
 
+def preference(slot, info):
+    path = f"/phase2/review/{slot}/"
+    fragment = read(HERE / "templates/preference.html")
+    body = fragment.replace("@@photos@@", e(json.dumps(info, separators=(",", ":")))).replace(
+        "@@pair@@", f"/phase2/results/{slot}/"
+    )
+    doc = page(
+        path,
+        "Compare two revisions",
+        "Use two views of each town to assess visual quality and atmosphere.",
+        body,
+    )
+    return doc.replace(
+        "</head>",
+        '<link rel="stylesheet" href="/phase2/preference.css"><script defer src="/phase2/preference.js"></script></head>',
+    )
+
+
 def render():
     """Render the exact page files from the paired evidence in this checkout."""
     if not __debug__:
@@ -922,6 +943,16 @@ def render():
         )
     for slot in sorted(present):
         contents[f"phase2/results/{slot}/index.html"] = build_pair(slot, directory)
+    completed = [s for s, steps in pairs.items() if s.startswith("e") and len(steps) == 10]
+    if completed:
+        api = runpy.run_path(str(PHASE / "preferences.py"))
+        for slot in completed:
+            info = dict(
+                slot=slot, registration=api["PHASE"], version=api["VERSION"], frames=api["material"](slot)
+            )
+            contents[f"phase2/review/{slot}/index.html"] = preference(slot, info)
+        for asset in ["preference.js", "preference.css"]:
+            yield "phase2/" + asset, (HERE / "static" / asset).read_bytes()
     for name, value in contents.items():
         output = words.apply(value)
         validate(output.count('href="mailto:bench@atomontage.com"') == 1, name)

@@ -61,6 +61,8 @@ The [ceiling and side probes](results/e03/03/vm/routes/roof.csv) should hit the 
 
 [Request seven](https://bench.virtualmatter.ai/phase2/results/e03/#stage-7) tests a joint objective. Two signed-out guests in Bellwater and two independent browser contexts in Val Fiora reached the same three totals. Both players started at 0/2. One collected the Sun and the other collected the Moon. Each saw the score change to 1/2 and then 2/2. These measurements cover the shared hunt. Seeing the other player move is a separate check on the ninth request.
 
+[Request eight](https://bench.virtualmatter.ai/phase2/results/e03/#stage-8) adds a district. Run `python3 -I phase2/landmarks.py e03 --turn 8` to remeasure the walks. In Bellwater a separate actor using the submitted movement routine followed an 81.67 m route into the Sail Loft, Smokehouse and Gannet Light. In Val Fiora the keyboard-controlled camera travelled 69.85 m into the foundry, pottery and lantern shop. These are lengths of the routes we tried. The length of a walk is not a quality score.
+
 ### Replay both sides of the hunt
 
 Run `python3 -I phase2/landmarks.py e03 --turn 7` to inspect the paired readings for each world offline. Download the [Val Fiora snapshot](https://bench.virtualmatter.ai/phase2/results/e03/07/three/source.zip) and replay the recorded touches from the repository root with the [development environment](../AGENTS.md#first-ten-minutes) active.

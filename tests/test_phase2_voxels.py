@@ -140,3 +140,14 @@ def test_both_guests_contribute(capsys):
     for player, goal in [(1, "Sun"), (2, "Moon")]:
         web = api["read"](ROOT / f"e03/07/three/hunt/player-{player}/events.json")
         assert [e["label"] for e in web if e.get("control") == "#collect"] == ["Collect " + goal]
+
+
+def test_walk_from_original_town_to_three_new_interiors(capsys):
+    for arm in ("three", "vm"):
+        api["inspect"](ROOT / ("e03/08/" + arm), "e03", 8, arm)
+    out = capsys.readouterr().out
+    assert "quay    306/310 supported within 30 cm" in out
+    assert "135/135 foot-level samples supported within 30 cm" in out
+    assert out.count("upper hits 5/5") == 6
+    assert "81.67 m horizontally, maximum step 0.27 m" in out
+    assert "69.85 m horizontally, maximum step 0.72 m" in out
