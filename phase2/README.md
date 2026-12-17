@@ -356,6 +356,26 @@ python3 -I phase2/audit_contacts.py --turn 2
 - Three first hits on **house fronts** shifted by 24–31 cm in Aldersee. The saved players were reopened for a deeper scan. The same surfaces occur 0.587 m along those rays in [request one](results/e05/02/three/facades/turn-1.json) and [request two](results/e05/02/three/facades/turn-2.json). The first-hit comparison retains all three differences. The extra returns at road frame 157 include the path beneath a higher surface.
 - Both players moved and turned with **phone controls**. In Bellwater a host offer covered the pad [after reset](https://bench.virtualmatter.ai/phase2/results/e05/#stage-2-reset). The [marked rectangles](results/e05/02/vm/phone/covered.json) are manual observations of the image. Compare their interiors with the first stick coordinates. No second swipe was attempted after reset.
 
+### Recheck the E05 underground walk
+
+Open the [tunnel comparison](https://bench.virtualmatter.ai/phase2/results/e05/#stage-3-tunnels) to see both routes. Compare [the landing](https://bench.virtualmatter.ai/phase2/results/e05/#stage-3-landing) with [the next turn](https://bench.virtualmatter.ai/phase2/results/e05/#stage-3-turn). Both towns still had two usable crossings.
+
+```sh
+python3 -I phase2/audit_passages.py --turn 3
+python3 -I phase2/audit_roads.py --turn 3
+python3 -I phase2/audit_crossings.py --turn 3
+python3 -I phase2/audit_contacts.py --turn 3
+python3 -I phase2/audit_contacts.py --turn 3 --accelerated
+python3 -I phase2/audit_views.py
+```
+
+The [route check](audit_passages.py) counts a room visit inside the surveyed house footprint near its floor. It breaks the trace at any step over 65 cm. It measures horizontal distance while eye height stays below the original terrain plane. Opposing rays sample the space above the camera. Review the stair openings and examine the route alongside the measurements. The arithmetic alone cannot show whether signs are legible or controls are usable.
+
+- **Bellwater** connects the bakery, clockmaker and weaver. A [separate actor](results/e05/03/vm/passage/positions.csv) exercised the submitted movement routine from spawn. Two sections ran about 65 m each with eyes below grade. The actor found overhead cover at 44 of 48 points. All 559 foot probes returned a surface. Three stair samples exceeded 30 cm by less than 2.3 cm.
+- A [keyboard guest](results/e05/03/vm/gold/positions.csv) walked from the bridge down the clock tower stairs. Joining distant samples by straight lines crossed the ceiling once near the bottom and gave 32 ground exceptions in 242 interpolated samples. The denser route had no such head-height hit. At the first landing the camera faced a [trim surface](results/e05/03/vm/landing/clearance.csv) about 10 cm ahead horizontally. The guest backed up, turned and continued. The grey frame establishes the obstruction in that view. It cannot establish the rendering cause.
+- **Aldersee** connects the bakery, clockmaker and inn. A [keyboard walk](results/e05/03/three/passage/positions.csv) recorded 985 positions. The sections below grade ran 57.30 and 58.27 m and had overhead cover at 46 of 48 points. All foot probes met geometry within 30 cm.
+- In the **phone checks** the Bellwater portrait gesture turned without walking. The reviewer ran out of disk space after the landscape player loaded. Keep the [first recording](results/e05/03/vm/phone/touch.json) and [new landscape visit](results/e05/03/vm/phone-resume/touch.json) separate. The second visit moved and turned. In both layouts, five post-reset test points on the walking pad missed the player frame. The accelerated repeats worked. Aldersee worked in both layouts on both renderers. These observations use emulation.
+
 ### Did later edits move the original houses?
 
 Run `python3 -I phase2/audit_houses.py` from the repository root. Add `--town e04 --json` to see the individual changed points. The check pairs identical world-space rays within a town. It matches each submitted house plan to its source file and keeps changes to the queries separate from changes to the intersections. A ray that misses both times is still a miss. The [inspection code](audit_houses.py) flags first intersections that shift by at least 3 cm for review. These flags have no automatic effect on a score.

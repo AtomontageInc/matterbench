@@ -84,7 +84,7 @@ def survey(folder, turn, tag, sites):
     if result["walk"] != load(tag + "/length.json") or result["floor"] != load(tag + "/floor-support.json"):
         raise ValueError(f"Route summary differs at {tag}")
     result["front_doors"] = nearest(points, sites)
-    actor = arm == "vm" and tag in {"lanes", "circuit", "cross"}
+    actor = arm == "vm" and tag in {"lanes", "circuit", "cross", "passage", "passage-b", "passage-c"}
     if actor and load(tag + "/plan.json")["scope"] not in {"guest", "server"}:
         raise ValueError("Missing actor environment")
     result["method"] = "separate simulated actor" if actor else "keyboard"
@@ -103,7 +103,18 @@ def inspect(root, turn):
         sites = houses["load"](root, "e05", turn, arm)["sites"]
         data[arm] = {
             tag: survey(folder, turn, tag, sites)
-            for tag in ("walk", "circuit", "lanes", "network", "banks", "cross")
+            for tag in (
+                "walk",
+                "circuit",
+                "lanes",
+                "network",
+                "banks",
+                "gold",
+                "cross",
+                "passage",
+                "passage-b",
+                "passage-c",
+            )
             if tag + "/positions.csv" in files
         }
     return data

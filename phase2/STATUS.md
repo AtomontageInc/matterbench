@@ -2,7 +2,7 @@
 
 MatterBench compares how often the same coding agent delivers every requested feature in a hosted Virtual Matter world and a Three.js scene. Atomontage develops Virtual Matter and sponsors the study.
 
-**16 of 18 worlds have reached their final request.** Reviewers have checked [56 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
+**16 of 18 worlds have reached their final request.** Reviewers have checked [58 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
 
 ## Results for each creative brief
 
@@ -18,7 +18,7 @@ The fractions show verified functional requirements out of all applicable requir
 | [V03 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v03/#stage-1) | Capture control | 1/1 | [Skerry](results/v03/01/vm/result.json) 9/10 · review touch | [Brinewick](results/v03/01/three/result.json) 10/10 |
 | [V02 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v02/#stage-1) | Indexed | 1/1 | [Gullhaven](results/v02/01/vm/result.json) 9/10 · review touch | [Gullhaven](results/v02/01/three/result.json) 10/10 |
 | [L03 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l03/#stage-1) | Indexed | 1/1 | [Eider Light](results/l03/01/vm/result.json) 11/11 | [Kestrel Head](results/l03/01/three/result.json) 11/11 |
-| [E05 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e05/#stage-2) | Indexed | 2/10 | [Bellwater](results/e05/02/vm/result.json) 5/6 · review touch | [Aldersee](results/e05/02/three/result.json) 6/6 |
+| [E05 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e05/#stage-3) | Indexed | 3/10 | [Bellwater](results/e05/03/vm/result.json) 6/7 · review touch | [Aldersee](results/e05/03/three/result.json) 7/7 |
 
 ### What the indexed town creators delivered first
 

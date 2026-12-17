@@ -101,8 +101,31 @@ def test_second_pair_has_one_notice_tip_and_direct_view_links():
     html, _ = runpy.run_path("website/preview.py")["build"]()
     page = html["phase2/results/e05/index.html"].decode()
     stage = page.split('id="stage-2"', 1)[1].split("</article>", 1)[0]
-    assert stage.count("close the offer with its ×") == 1
-    assert "tap its × to close it" not in stage
+    # The live editor advances. Exercise this pair both as latest and as archived.
+    row = json.loads((root / "e05/02/vm/result.json").read_bytes())
+    original = runpy.run_path("website/pages.py")["figure"](row, 2, ["arrival", "overview"])
+    assert original.count("close the offer with its ×") == 1
+    assert "tap its × to close it" not in original
+    assert "The live editor serves the latest version." in stage
+    assert "close the offer with its ×" not in stage
     for view in ("bridges", "inside", "approach", "reset", "accelerated"):
         assert f'data-view="{view}"' in stage
     assert 'href="/phase2/benchmarks/scene/#guide-e05-2"' in stage
+
+
+def test_tunnel_release_includes_landing_and_interruption():
+    html, _ = runpy.run_path("website/preview.py")["build"]()
+    page = html["phase2/results/e05/index.html"].decode()
+    stage = page.split('id="stage-3"', 1)[1].split("</article>", 1)[0]
+    for view in ("tunnels", "stairs", "landing", "turn", "reset"):
+        assert f'data-view="{view}"' in stage
+    for name in (
+        "phone/touch.json",
+        "phone-resume/touch.json",
+        "phone-resume/targets.json",
+        "passage/positions.csv",
+        "passage/overhead.csv",
+    ):
+        assert f'href="/phase2/results/e05/03/vm/{name}"' in stage
+    assert 'href="/phase2/benchmarks/scene/#guide-e05-3"' in stage
+    assert 'data-path-landscape="phone-resume/landscape-walk-turn.jpg"' in stage

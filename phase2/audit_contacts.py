@@ -146,6 +146,44 @@ def reset_overlay(book, layout, annotation):
     )
 
 
+def reset_targets(book, layout, observations):
+    """Report where another touch could land after reset. Only the earlier swipe is a real gesture."""
+    rows = [r for r in observations if r["step"] == layout + "-reset"]
+    if not rows:
+        return None
+    if len(rows) != 1:
+        raise ValueError("Repeated post-reset observation")
+    row = rows[0]
+    if "unavailable" in row:
+        return None
+    (action,) = [s["args"]["actions"][0] for s in book["steps"] if s["step"] == layout + "-walk-turn"]
+    x, y = action["x"], action["y"]
+    target = "player frame" if book["arm"] == "vm" else "walking pad"
+    if (
+        action["op"] != "swipe"
+        or row["centre"] != [x, y]
+        or row["controls"] != target
+        or len(row["origin"]) != 2
+        or not all(math.isfinite(v) for v in row["origin"])
+    ):
+        raise ValueError("Unmatched touch coordinates")
+    offsets = [(0, 0), (-24, 0), (24, 0), (0, -24), (0, 24)]
+    visible = []
+    for (dx, dy), (px, py, hit) in zip(offsets, row["points"], strict=True):
+        if (px, py) != (x + dx, y + dy) or type(hit) is not bool:
+            raise ValueError("Invalid hit test")
+        if not (0 <= px < book[layout]["width"] and 0 <= py < book[layout]["height"]):
+            raise ValueError("Outside visible surface")
+        visible.append(hit)
+    return dict(
+        target=target,
+        centre_xy=[x, y],
+        centre_reachable=visible[0],
+        reachable=sum(visible),
+        sampled=len(visible),
+    )
+
+
 def inspect(folder, turn, tag="phone"):
     load = evidence(folder, "e05", turn)
     book = load(tag + "/touch.json")
@@ -159,6 +197,18 @@ def inspect(folder, turn, tag="phone"):
         annotations = load("phone/covered.json")["annotations"]
         for layout in report:
             report[layout]["reset_notice"] = reset_overlay(book, layout, annotations[layout])
+    if turn >= 3:
+        files = json.loads((folder / "result.json").read_bytes())["review"]["evidence_digest"]
+        rows = load(tag + "/targets.json") if tag + "/targets.json" in files else []
+        if any(row["step"] not in {"portrait-reset", "landscape-reset"} for row in rows):
+            raise ValueError("Invalid post-reset layout")
+        for layout in report:
+            report[layout]["after_reset"] = reset_targets(book, layout, rows)
+    if tag == "phone" and turn >= 3 and "phone-resume/touch.json" in files:
+        resumed = inspect(folder, turn, "phone-resume")
+        if "unavailable" not in report["landscape"] or "unavailable" not in resumed["portrait"]:
+            raise ValueError("Unexpected landscape replay")
+        report["landscape-resume"] = resumed["landscape"]
     return report
 
 

@@ -566,6 +566,33 @@ FEATURES = {
             "A separate replay with graphics acceleration. Both players walked and turned with two simultaneous contacts. These are emulated phones.",
         ),
     },
+    ("e05", 3): {
+        "tunnels": (
+            "gold/desktop-vault-1.jpg",
+            "passage/hall.jpg",
+            "A guest looks west from the clockmaker’s stairs along Bellwater’s Salt Road. In Aldersee, Lantern Hall sits below the fountain and marks the way to three houses.",
+        ),
+        "stairs": (
+            "gold/desktop-gold.jpg",
+            "passage/clock.jpg",
+            "The clockmakers’ stairways. A guest entered Bellwater from the street. In Aldersee a keyboard player came up from the bakery through Lantern Hall.",
+        ),
+        "landing": (
+            "gold/desktop-bottom-1.jpg",
+            "passage/gold.jpg",
+            "At the bottom of the gold stairs the Bellwater guest faced a mostly grey view. The camera stopped about 10 cm from the opposite trim. In Aldersee the stairs lead back up to daylight.",
+        ),
+        "turn": (
+            "gold/desktop-toward-west.jpg",
+            "passage/centre.jpg",
+            "After backing up and turning west in Bellwater, the passage came into view. Aldersee’s gold line leads to the clockmaker’s house.",
+        ),
+        "reset": (
+            "phone-resume/landscape-reset.jpg",
+            "phone/landscape-reset.jpg",
+            "Landscape after reset. The host offer covered Walk in Bellwater. This is a separate replay after the first landscape recording stopped at load. All five points on the Aldersee pad were reachable.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -727,7 +754,11 @@ def figure(row, nmax, views):
     controls = e(row["guide"])
     has_dismiss_tip = "×" in controls and "close" in controls.lower()
     if side == "vm" and row["slot"] != "e01" and not has_dismiss_tip:
-        controls += " If the app notice covers the stick, tap its × to close it."
+        controls += (
+            " Tap its × to close it."
+            if controls.endswith("the app prompt can cover Walk.")
+            else " If the app notice covers the stick, tap its × to close it."
+        )
     if row.get("play"):
         latest = nmax if side == "vm" else row["turn"]
         evolving_live = (
@@ -904,12 +935,19 @@ def replication(r, folder):
         ("usage.json", "Token reconciliation"),
         ("progress/timing.json", "First views in order"),
         ("phone/touch-observed.json", "Touch events on the page and in the game"),
+        ("phone/targets.json", "Walking pad after reset"),
+        ("phone-resume/touch.json", "Landscape replay after the interruption"),
+        ("phone-resume/touch-observed.json", "Landscape replay touch events"),
+        ("phone-resume/targets.json", "Landscape walking pad after reset"),
+        ("accelerated/targets.json", "Walking pad after reset with graphics acceleration"),
+        ("passage/positions.csv", "Tunnel route"),
+        ("passage/overhead.csv", "Overhead surfaces"),
         ("accelerated/touch.json", "Accelerated phone replay"),
         ("accelerated/touch-observed.json", "Touch events with graphics acceleration"),
         ("walk/overhead.depth.npy.gz", "Depth buffer"),
         ("walk/overhead.depth.json", "Depth metadata"),
     ]:
-        if k in evidence:
+        if k in evidence and (r["slot"] == "e05" or not k.startswith("passage/")):
             extra += f'<a href="{root}/{k}">{v}</a>'
     if "phone/touch.json" in evidence:
         extra += f'<a href="{root}/phone/touch.json">Phone gesture log</a>'
@@ -1430,7 +1468,7 @@ def latest_town(pairs):
     key = next(
         (
             name
-            for name in ("together", "district", "partner", "night", "people", "bridges")
+            for name in ("together", "district", "partner", "night", "people", "bridges", "tunnels")
             if name in names
         ),
         None,

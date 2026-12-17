@@ -117,3 +117,13 @@ def test_linked_final_visits(turn):
     receipt = api["guest_frames"](files, api["evidence"](folder, "e04", turn))
     assert receipt["matched"] == sum(n.endswith(".jpg") for n in files) - 2
     assert receipt["shortest_request_ms"] >= 2000 and receipt["unlinked"] == []
+
+
+def test_indexed_town_keeps_making_and_guest_frames_separate():
+    rows = list(api["guest_series"](api["HERE"] / "results", "e05"))
+    assert [r["matched"] for r in rows[:2]] == [27, 44]
+    assert [r["creator_frames"] for r in rows[:2]] == [9, 0]
+    assert [r["withheld"] for r in rows[:2]] == [1, 0]
+    for row in rows:
+        assert row["shortest_request_ms"] >= 2000 and row["below_2000"] == 0
+        assert row["unlinked"] == []

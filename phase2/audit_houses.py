@@ -238,7 +238,10 @@ def series(root, slot, arm):
         if i == 1:
             first = current
         report = compare(first, current)
-        if (slot, arm, i) == ("e05", "three", 2):
+        if (slot, arm, i) == ("e05", "three", 2) or (
+            (slot, arm) == ("e05", "three")
+            and "facades/rays.json" in read(record)["review"]["evidence_digest"]
+        ):
             report["saved_player_replay"] = facade_replay(root, i, first, current)
         yield dict(
             slot=slot,

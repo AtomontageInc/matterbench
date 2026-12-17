@@ -114,3 +114,49 @@ def test_successful_swipe_then_visible_obstruction(layout, xy):
         api["reset_overlay"](book, layout, dict(mark, interior_px=[0, 0, 500, 700]))
     edge = api["reset_overlay"](book, layout, dict(mark, interior_px=[0, 0, xy[0], xy[1]]))
     assert edge["inside_after_reset"] is False
+
+
+@pytest.mark.parametrize("arm,target", [("vm", "player frame"), ("three", "walking pad")])
+def test_supplement_does_not_confuse_a_hit_test_with_an_input(arm, target):
+    sample = api["reset_targets"]
+    book = {
+        "arm": arm,
+        "portrait": {"width": 300, "height": 450},
+        "steps": [
+            {"step": "portrait-walk-turn", "args": {"actions": [{"op": "swipe", "x": 100, "y": 400}]}}
+        ],
+    }
+    item = dict(
+        step="portrait-reset",
+        centre=[100, 400],
+        controls=target,
+        origin=[0, 0],
+        points=[[100, 400, False], [76, 400, False], [124, 400, True], [100, 376, True], [100, 424, True]],
+    )
+    reading = sample(book, "portrait", [item])
+    assert reading["reachable"] == 3 and reading["centre_reachable"] is False
+    assert sample(book, "portrait", []) is None
+    assert sample(book, "portrait", [dict(item, unavailable="No frame")]) is None
+    with pytest.raises(ValueError, match="Unmatched"):
+        sample(book, "portrait", [dict(item, centre=[111, 420])])
+    with pytest.raises(ValueError, match="Repeated"):
+        sample(book, "portrait", [item, item])
+    item["points"][1][-1] = 1
+    with pytest.raises(ValueError, match="hit test"):
+        sample(book, "portrait", [item])
+
+
+def test_first_interruption_and_resumed_landscape_are_distinct():
+    folder = api["HERE"] / "results/e05/03/vm"
+    data = api["inspect"](folder, 3)
+    assert data["portrait"]["net_change_m"] == 0
+    portrait = data["portrait"]["observations"]["portrait-walk-turn"]
+    assert portrait["host"]["two_contact_moves"] == 12 and portrait["player"]["starts"] == []
+    assert not data["portrait"]["after_reset"]["centre_reachable"]
+    assert data["landscape"]["unavailable"] == "Missing layout"
+    assert data["landscape"]["observations"] == {}
+    retry = data["landscape-resume"]
+    assert retry["net_change_m"] == pytest.approx(5.5642, abs=0.0002)
+    assert retry["observations"]["landscape-walk-turn"]["player"]["two_contact_moves"] == 7
+    assert retry["after_reset"]["reachable"] == 0
+    assert "landscape-resume" not in api["inspect"](folder.parent / "three", 3)

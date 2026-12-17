@@ -129,6 +129,37 @@ def guest_frames(expected, load):
     )
 
 
+def guest_series(root, slot):
+    """Report creator captures separately from the independently timed visitor replay."""
+    for turn, record in enumerate(sorted((root / slot).glob("[0-9][0-9]/vm/result.json")), 1):
+        if record.parent.parent.name != f"{turn:02d}":
+            raise ValueError("Missing or repeated town request")
+        expected = json.loads(record.read_bytes())["review"]["evidence_digest"]
+        load = evidence(record.parent, slot, turn)
+        guest = guest_frames(expected, load)
+        progress = {}
+        withheld = 0
+        if "progress/timing.json" in expected:
+            for i, image in enumerate(load("progress/timing.json")["views"]):
+                name = image["file"]
+                if i != image["index"]:
+                    raise ValueError("Out-of-order creator frames")
+                if name is None and image["withheld"]:
+                    withheld += 1
+                elif (
+                    not name
+                    or name not in guest["unlinked"]
+                    or name in progress
+                    or expected.get(name) != image["sha256"]
+                    or image["withheld"]
+                ):
+                    raise ValueError("Creator image is missing, duplicated or changed")
+                else:
+                    progress[name] = i
+        guest["unlinked"] = sorted(set(guest["unlinked"]) - progress.keys())
+        yield dict(turn=turn, creator_frames=len(progress), withheld=withheld, **guest)
+
+
 if __name__ == "__main__":
     for town in ("e03", "e04", "e05"):
         vm, web = report(town, "vm"), report(town, "three")
@@ -153,3 +184,5 @@ if __name__ == "__main__":
         if folder.is_dir():
             hashes = json.loads((folder / "result.json").read_bytes())["review"]["evidence_digest"]
             print(f"E04 request {turn}, guest frames", guest_frames(hashes, evidence(folder, "e04", turn)))
+    for row in guest_series(HERE / "results", "e05"):
+        print("E05", row)

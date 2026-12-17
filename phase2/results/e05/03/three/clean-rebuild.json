@@ -1,0 +1,25 @@
+{
+  "source_sha256": "6b92b8ea571e21306c8a83206354ac24569942d27209462107efeab8ecaf865b",
+  "libraries_sha256": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+  "installed_with": "npm ci --ignore-scripts --no-fund --no-audit",
+  "tool": "esbuild 0.28.2",
+  "arguments": [
+    "src/main.js",
+    "--bundle",
+    "--outfile=dist/alder.js",
+    "--minify"
+  ],
+  "html": "src/index.html",
+  "files": {
+    "dist/alder.js": {
+      "submitted": "5da7cfcc404c287828ddfee79b9c3ba21302699999b0d4d521a34da2ce8a66c6",
+      "rebuilt": "5da7cfcc404c287828ddfee79b9c3ba21302699999b0d4d521a34da2ce8a66c6"
+    },
+    "dist/index.html": {
+      "submitted": "0dfd12a2bef33289febc189f5b18ebfa81be50a44e38d4d20e2a8377fdfb58e5",
+      "rebuilt": "0dfd12a2bef33289febc189f5b18ebfa81be50a44e38d4d20e2a8377fdfb58e5"
+    }
+  },
+  "all_match": true,
+  "time": "2026-12-17T23:52:58.194004+00:00"
+}
