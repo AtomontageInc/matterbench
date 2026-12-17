@@ -1,0 +1,25 @@
+{
+  "source_sha256": "f4e8619ab8d0332f8758e9aa2ce6754d65a271ffc1181f8a03031ddc91914e10",
+  "libraries_sha256": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+  "installed_with": "npm ci --ignore-scripts --no-fund --no-audit",
+  "tool": "esbuild 0.28.2",
+  "arguments": [
+    "main.js",
+    "--bundle",
+    "--outfile=dist/port.js",
+    "--target=es2020"
+  ],
+  "html": "index.html",
+  "files": {
+    "dist/index.html": {
+      "submitted": "a2013425e8f30cbea611b5142f7a43ac5f1ca2cc307efd2ebfcbdb5cfa175b84",
+      "rebuilt": "a2013425e8f30cbea611b5142f7a43ac5f1ca2cc307efd2ebfcbdb5cfa175b84"
+    },
+    "dist/port.js": {
+      "submitted": "5c03b79db432c51fb697b3cf36cd6672587cce26550a3d66e49b5b58131974cc",
+      "rebuilt": "5c03b79db432c51fb697b3cf36cd6672587cce26550a3d66e49b5b58131974cc"
+    }
+  },
+  "all_match": true,
+  "time": "2026-12-17T10:27:46.091344+00:00"
+}

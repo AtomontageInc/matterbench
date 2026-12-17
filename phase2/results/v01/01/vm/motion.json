@@ -1,0 +1,44 @@
+{
+  "steps": [
+    {
+      "index": 4,
+      "by_seconds": 533.967,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "tap",
+          "x": 315,
+          "y": 561
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-4.jpg",
+      "sha256": "173747823744904779e7f7ff498247b9a9844a04682ef796e246d3b595c5055d"
+    },
+    {
+      "index": 5,
+      "by_seconds": 563.583,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "swipe",
+          "x": 102,
+          "y": 608,
+          "to_x": 102,
+          "to_y": 534,
+          "ms": 600,
+          "hold_ms": 860,
+          "x2": 281,
+          "y2": 394,
+          "to_x2": 352,
+          "to_y2": 372
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-5.jpg",
+      "sha256": "74e9fde5ac5979ee34f63a6b0714c0c9336781946674fb0497f9de359212e667"
+    }
+  ],
+  "by_seconds": 563.583,
+  "observation": "After the app suggestion is dismissed, the two-finger swipe moves the pier and barrels relative to the camera and turns the view toward a moored boat and the lighthouse. The next view also responds to an overview tap."
+}

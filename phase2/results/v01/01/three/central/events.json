@@ -1,0 +1,41 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 5.368
+  },
+  {
+    "target": [
+      0,
+      5.63
+    ],
+    "from_frame": 2,
+    "speed": 3.35,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      -3
+    ],
+    "from_frame": 40,
+    "speed": 3.35,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "tag": "crossroads",
+    "frame": 61,
+    "simulation_ms": 8032.7114,
+    "wall_s": 6.107,
+    "file": "crossroads.jpg",
+    "sha256": "084a2fc2875fc85b4c576a6dfd6d4ecd000e832cceac31330c91967414fc148f"
+  }
+]

@@ -265,6 +265,38 @@ def phone_asset(row, orientation):
 # Additional media is evidence selected to show the requested interaction.
 # Enable a button only when both sides have a checked, published image.
 FEATURES = {
+    ("v01", 1): {
+        "guest": (
+            "action/landscape-overview.jpg",
+            "action/landscape-overview.jpg",
+            "Both players tapped Overview in a landscape phone emulator. The guest at Brinewick Bay shows the ocean and sky that are missing in the editor still. The host leaves a smaller area for the game.",
+        ),
+        "square": (
+            "guest/desktop-square-1.jpg",
+            "walk/square.jpg",
+            "From each pier the player walked toward a compass on the paving. Five doors are reachable from each square.",
+        ),
+        "inn": (
+            "action/portrait-inn-room-1.jpg",
+            "touch-portrait/inn-inside.jpg",
+            "Inside the Lantern Inn and the Golden Cod. Both players walked in by touch from the pier in portrait orientation.",
+        ),
+        "market": (
+            "guest/desktop-fish-room-1.jpg",
+            "walk/fish-inside.jpg",
+            "The desktop walks entered Fish Hall and the Fish Market. Each has a display of the day’s catch.",
+        ),
+        "loft": (
+            "guest/desktop-loft-room-1.jpg",
+            "walk/loft-inside.jpg",
+            "Life rings hang above the work surface in Net Loft. Across the comparison, a cat sits by the spools in the Sail Loft.",
+        ),
+        "obstruction": (
+            "phone/portrait-reset.jpg",
+            "phone/portrait-reset.jpg",
+            "First portrait reset taps. The host offer covered Reset in Brinewick Bay and the camera stayed overhead. Brinebell returned to the pier. Both reset normally in a separate accelerated session.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",

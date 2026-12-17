@@ -1,0 +1,1215 @@
+{
+  "arm": "vm",
+  "slot": "v01",
+  "turn": 1,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "portrait"
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "94e4bde971577ce4a206432866d955814e4b041a95bd820640f036546205f8e8",
+      "reading": {
+        "x": 0.0,
+        "y": -0.38,
+        "z": 17.6,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 33.162
+    },
+    {
+      "step": "portrait-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 102.0,
+            "y": 608.0,
+            "to_x": 102.0,
+            "to_y": 554.0,
+            "x2": 214.50000000000003,
+            "y2": 364.14,
+            "to_x2": 282.5,
+            "to_y2": 376.14,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-walk-turn.jpg",
+      "sha256": "d84c49802c520b0a43a15cd8b84249282d0d7876e9bd5539561a6228b17e63ff",
+      "reading": {
+        "x": 1.207972,
+        "y": -0.38,
+        "z": 14.614238,
+        "yaw": -21.815945,
+        "pitch": -7.845393,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 48.371
+    },
+    {
+      "step": "portrait-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "reading": {
+        "x": 1.207972,
+        "y": -0.38,
+        "z": 14.614238,
+        "yaw": -21.815945,
+        "pitch": -7.845393,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 51.676
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 304.0,
+            "y": 535.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "5dd60cf4f91e59c510947208b90384eb912a4b9ebcec8ae4a4e7db62b8eeef23",
+      "reading": {
+        "x": -16.200001,
+        "y": 33.75,
+        "z": 43.200001,
+        "yaw": -21.815945,
+        "pitch": -7.845393,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 57.62
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 304.0,
+            "y": 599.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "138d5cd7acf8281992bd429078558ca7967cc9cd0292a8dd2837fa5a53253294",
+      "reading": {
+        "x": 0.0,
+        "y": -0.38,
+        "z": 17.6,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 62.611
+    },
+    {
+      "step": "portrait-quay-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 102.0,
+            "y": 608.0,
+            "to_x": 102.0,
+            "to_y": 552.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 3782
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-quay-1.jpg",
+      "sha256": "3e6e8b7409a087519e2078c654e5d9ea3c18b9dbad4194f785fc0c58c2eff998",
+      "reading": {
+        "x": 0.061705,
+        "y": -0.271,
+        "z": 4.84005,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 72.002
+    },
+    {
+      "step": "portrait-square-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 102.0,
+            "y": 608.0,
+            "to_x": 102.0,
+            "to_y": 552.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 1388
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-square-1.jpg",
+      "sha256": "acba2cfeefa18bdf4b2509afcce266e75ce81e842e54fcf7bc3a5b4e0a10f967",
+      "reading": {
+        "x": 0.085395,
+        "y": -0.271,
+        "z": 0.031211,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 78.394
+    },
+    {
+      "step": "portrait-inn-door-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 102.0,
+            "y": 608.0,
+            "to_x": 102.0,
+            "to_y": 552.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 2062
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-inn-door-1.jpg",
+      "sha256": "704a0fe768b3e57c2f70b03017c9e67e199dc0adeeeb1af7d012c06e0c8dbdce",
+      "reading": {
+        "x": 0.115254,
+        "y": -0.271,
+        "z": -6.061815,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 86.141
+    },
+    {
+      "step": "portrait-inn-door-2",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 102.0,
+            "y": 608.0,
+            "to_x": 102.0,
+            "to_y": 552.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 187
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-inn-door-2.jpg",
+      "sha256": "2b13ad0a658bc0dcb2fd29bb648721ea9e42111e7c5f81ac2ae70b35864e2a7f",
+      "reading": {
+        "x": 0.120967,
+        "y": -0.271,
+        "z": -6.947668,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 91.787
+    },
+    {
+      "step": "portrait-inn-room-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 102.0,
+            "y": 608.0,
+            "to_x": 102.0,
+            "to_y": 552.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 893
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-inn-room-1.jpg",
+      "sha256": "0526b1ec2aa9bc6a6e8eaae856ecb0390080d0c49f47d42d3a02ed269a8f6a3d",
+      "reading": {
+        "x": 0.139815,
+        "y": -0.271,
+        "z": -10.536768,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 97.682
+    },
+    {
+      "step": "portrait-exit-map",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 304.0,
+            "y": 535.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-exit-map.jpg",
+      "sha256": "171572e33cd9348a88623c274b2234c8318c3731fdebd9f95cc4b00174777b05",
+      "reading": {
+        "x": -16.200001,
+        "y": 33.75,
+        "z": 43.200001,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 103.684
+    },
+    {
+      "step": "portrait-exit-walk",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 304.0,
+            "y": 535.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-exit-walk.jpg",
+      "sha256": "55501e7c9a93faf39f01ed15c98147740df8a8593dd8833ff35c9e2abcf6502b",
+      "reading": {
+        "x": 0.139815,
+        "y": -0.271,
+        "z": -10.536768,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 108.488
+    },
+    {
+      "step": "portrait-last-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 304.0,
+            "y": 599.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-last-reset.jpg",
+      "sha256": "2c4a83699b7e4d530f15bd3628df71d73c0dc0e1e762a24263dabb1ce281196e",
+      "reading": {
+        "x": 0.0,
+        "y": -0.38,
+        "z": 17.6,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_w": 390.0,
+        "ui_h": 714.0,
+        "pad_x": 102.0,
+        "pad_y": 608.0,
+        "button_x": 304.0,
+        "button_y": 535.0,
+        "touch": 1.0
+      },
+      "elapsed": 113.685
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "landscape"
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "76511cbd1645365d2895b1a32154bcba8029d8e35c8ffbd6c2dc8224c310b3e1",
+      "reading": {
+        "x": 0.0,
+        "y": -0.38,
+        "z": 17.6,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 147.032
+    },
+    {
+      "step": "landscape-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 85.0,
+            "y": 250.0,
+            "to_x": 85.0,
+            "to_y": 196.0,
+            "x2": 252.45000000000002,
+            "y2": 172.38,
+            "to_x2": 320.45000000000005,
+            "to_y2": 184.38,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-walk-turn.jpg",
+      "sha256": "7a69b3f98c02c056d664cdcfc9dbccedb8edebd1ab1d564d3d8d9014de30de1d",
+      "reading": {
+        "x": 1.204077,
+        "y": -0.38,
+        "z": 14.616493,
+        "yaw": -21.807508,
+        "pitch": -7.851399,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 157.465
+    },
+    {
+      "step": "landscape-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "reading": {
+        "x": 1.204077,
+        "y": -0.38,
+        "z": 14.616493,
+        "yaw": -21.807508,
+        "pitch": -7.851399,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 162.764
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 373.0,
+            "y": 159.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-overview.jpg",
+      "sha256": "03ce856b1f6a67d1e15b9579e0d777c2d1f7183f17066a956147ebcdfb26fc5e",
+      "reading": {
+        "x": -14.04,
+        "y": 29.25,
+        "z": 37.439999,
+        "yaw": -21.807508,
+        "pitch": -7.851399,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 170.227
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 373.0,
+            "y": 223.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "879c179d044f43d0dd01a2a2b7f057cfa44d97dd71ef3595bfffa95987635fdc",
+      "reading": {
+        "x": 0.0,
+        "y": -0.38,
+        "z": 17.6,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 177.037
+    },
+    {
+      "step": "landscape-quay-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 85.0,
+            "y": 250.0,
+            "to_x": 85.0,
+            "to_y": 194.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 3782
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-quay-1.jpg",
+      "sha256": "631ff5bff4e81409da5b080982633ebe3863714c81fb46e2be907143a793bcbc",
+      "reading": {
+        "x": 0.043655,
+        "y": -0.271,
+        "z": 4.909855,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 187.602
+    },
+    {
+      "step": "landscape-square-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 85.0,
+            "y": 250.0,
+            "to_x": 85.0,
+            "to_y": 194.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 1409
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-square-1.jpg",
+      "sha256": "0f382dda3e1334f3a2063ad8cd088a2ba1e8f081efe52fd4069f3d1f49f5fe29",
+      "reading": {
+        "x": 0.062964,
+        "y": -0.271,
+        "z": -0.493439,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 196.188
+    },
+    {
+      "step": "landscape-square-2",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 85.0,
+            "y": 250.0,
+            "to_x": 85.0,
+            "to_y": 306.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 85
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-square-2.jpg",
+      "sha256": "681b51c81cdad219a0a37e14e3cd8b4d6aee0ec128f7f8ccb0bbe72bc451ae02",
+      "reading": {
+        "x": 0.065902,
+        "y": -0.271,
+        "z": 0.139857,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 203.545
+    },
+    {
+      "step": "landscape-inn-door-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 85.0,
+            "y": 250.0,
+            "to_x": 85.0,
+            "to_y": 194.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 2095
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-inn-door-1.jpg",
+      "sha256": "03a23dda6ce98db4212d5f1b6fa0af7e13f63af08146e3e6e028f8493a15470b",
+      "reading": {
+        "x": 0.090331,
+        "y": -0.271,
+        "z": -6.95008,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 212.879
+    },
+    {
+      "step": "landscape-inn-room-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 85.0,
+            "y": 250.0,
+            "to_x": 85.0,
+            "to_y": 194.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 892
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-inn-room-1.jpg",
+      "sha256": "03103286d8e8a94171684fce7af5bf80ffb75e142cadb790156a4dd8e543709d",
+      "reading": {
+        "x": 0.103736,
+        "y": -0.271,
+        "z": -10.695071,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 220.436
+    },
+    {
+      "step": "landscape-inn-room-2",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 85.0,
+            "y": 250.0,
+            "to_x": 85.0,
+            "to_y": 306.0,
+            "steps": 4,
+            "ms": 112,
+            "hold_ms": 57
+          }
+        ],
+        "wait_ms": 2090,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-inn-room-2.jpg",
+      "sha256": "b1e320a35749801986088db8605d97824c76ee15047b2bd6bbda7deb6bd5b54f",
+      "reading": {
+        "x": 0.10635,
+        "y": -0.271,
+        "z": -10.155064,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 225.981
+    },
+    {
+      "step": "landscape-exit-map",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 373.0,
+            "y": 159.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-exit-map.jpg",
+      "sha256": "02ad7b0e014160bb3318223f01af855093af52b082096ecc0bc4524406b3e0d7",
+      "reading": {
+        "x": -14.04,
+        "y": 29.25,
+        "z": 37.439999,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 232.59
+    },
+    {
+      "step": "landscape-exit-walk",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 373.0,
+            "y": 159.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-exit-walk.jpg",
+      "sha256": "aea4e555d2d83135b2cde581d8938fc814b7f82a53dc8147e676266936466940",
+      "reading": {
+        "x": 0.10635,
+        "y": -0.271,
+        "z": -10.155064,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 237.677
+    },
+    {
+      "step": "landscape-last-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 373.0,
+            "y": 223.0
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-last-reset.jpg",
+      "sha256": "589a782e3ef33f45e9a6af108fb30f913245b065a3ed34b1488a5141154e0cdd",
+      "reading": {
+        "x": 0.0,
+        "y": -0.38,
+        "z": 17.6,
+        "yaw": 0.0,
+        "pitch": -4.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0,
+        "ui_w": 459.0,
+        "ui_h": 338.0,
+        "pad_x": 85.0,
+        "pad_y": 250.0,
+        "button_x": 373.0,
+        "button_y": 159.0,
+        "touch": 1.0
+      },
+      "elapsed": 245.334
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation",
+  "portrait": {
+    "width": 390,
+    "height": 714,
+    "net_change_m": 3.2209,
+    "turn_degrees": 21.816,
+    "post_release_m": 0.0,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 34.13,
+    "reset_error_m": 0.0,
+    "final_overview": 0.0,
+    "inputs_enabled": 1.0
+  },
+  "landscape": {
+    "width": 459,
+    "height": 338,
+    "net_change_m": 3.2173,
+    "turn_degrees": 21.808,
+    "post_release_m": 0.0,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 29.63,
+    "reset_error_m": 0.0,
+    "final_overview": 0.0,
+    "inputs_enabled": 1.0
+  }
+}
