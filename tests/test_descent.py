@@ -48,5 +48,5 @@ def test_drop_and_step_boundaries():
 def test_new_mobile_plans_record_descent_rule():
     spec = plan(parser().parse_args(["run", "--task", "railway"]))
     assert spec["jobs"][0]["descent_rule"] == "supported-v2"
-    assert spec["tasks"]["railway"]["version"] == "1.1.0"
+    assert spec["tasks"]["railway"]["version"] == "1.2.0"
     assert "descent_rule" not in plan(parser().parse_args(["run", "--task", "signal"]))["jobs"][0]

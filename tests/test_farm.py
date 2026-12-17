@@ -10,7 +10,7 @@ from matterbench.plan import plan
 
 def test_farm_design_is_neutral_isolated_and_balanced():
     task = catalog()["farm"]
-    assert suite("farm")["tasks"] == {"farm": "1.1.0"}
+    assert suite("farm")["tasks"] == {"farm": "1.2.0"}
     assert "farm" not in suite("starter")["tasks"]
     assert task["assets"] == "scratch" and task["domain"] == "general"
     assert len(task["turns"]) == 1

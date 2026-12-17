@@ -1,3 +1,6 @@
-# Preserve byte-for-byte evidence and the registered source hashes on every platform.
-registration/** -text whitespace=-blank-at-eof
-calibration/** -text whitespace=cr-at-eol
+# Evidence and registrations must survive a checkout byte for byte.
+registration*/** -text
+calibration/** -text
+construction/** -text
+results/** -text
+*.csv whitespace=cr-at-eol

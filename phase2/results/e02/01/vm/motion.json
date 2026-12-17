@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "index": 7,
+      "by_seconds": 313.007,
+      "via": "guest",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-7.jpg",
+      "sha256": "c14cbda5f846de32ccd78ec2e95e1ee3742f92e70d41841ec2c05323f8ff71e9"
+    },
+    {
+      "index": 8,
+      "by_seconds": 323.596,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "swipe",
+          "x": 91,
+          "y": 580,
+          "to_x": 91,
+          "to_y": 518,
+          "x2": 278,
+          "y2": 430,
+          "to_x2": 382,
+          "to_y2": 472,
+          "ms": 650,
+          "hold_ms": 920
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-8.jpg",
+      "sha256": "7121396343ee16731259e4cd14500bc15f3fb823e209b27867af70f526402c7d"
+    }
+  ],
+  "by_seconds": 323.596,
+  "observation": "A two-finger gesture moved from the approach toward a house, bringing a wall and roof into the right-facing view. This is the first recorded touch walk. An earlier overview action alone could not demonstrate walking."
+}

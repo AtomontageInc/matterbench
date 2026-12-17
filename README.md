@@ -6,7 +6,7 @@ How much does the development environment matter when AI builds interactive 3D w
 
 Start with [the first Lighthouse comparison](https://bench.virtualmatter.ai/phase2/calibration/). Both worlds ran. One calibration pair cannot establish a winner. It is separate from the [18 registered creations](phase2/registration-voxel/PROTOCOL.md) and from the original archive, which used offline checks for its Virtual Matter model trials.
 
-Every new brief requires walking, looking and interacting by touch as well as desktop controls. Try [Eider Light](https://play.virtualmatter.ai/p/matterbench-eider-light-touch-uirkj50t) or [Vesper Light](https://bench.virtualmatter.ai/generated/vesper-touch/). These player editions add touch after calibration. The [original evidence](phase2/README.md) remains available.
+Every new brief requires touch and desktop controls. The [construction rules](phase2/registration-voxel/medium.py) require native editable voxels in Virtual Matter and editable 3D geometry in Three.js. Larkwater and Bellwater used polygon scenery under earlier rules. Their results stay separate. Try [Eider Light](https://play.virtualmatter.ai/p/matterbench-eider-light-touch-uirkj50t) or [Vesper Light](https://bench.virtualmatter.ai/generated/vesper-touch/). These player editions add touch after calibration. The [original evidence](phase2/README.md) remains available.
 
 ## Five-minute quickstart
 

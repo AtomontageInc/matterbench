@@ -17,7 +17,7 @@
   ],
   "difficulty": 5,
   "domain": "general",
-  "evaluation": "Open two clients. Attempt to solve alone first, then coordinate. Split collection, verify replicated state after each pickup, win and restart. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input.",
+  "evaluation": "Open two clients. Attempt to solve alone first, then coordinate. Split collection, verify replicated state after each pickup, win and restart. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input. Check the physical construction in the assigned medium against the source and running world. Record that check separately from gameplay.",
   "id": "treasure",
   "kind": "specified",
   "number": "004",
@@ -39,7 +39,7 @@
   "title": "Cooperative Treasure Island",
   "turns": [
     {
-      "prompt": "Create an explorable island treasure hunt for two players. Explain the goal, scatter at least ten collectible treasures, display a shared counter and add a puzzle requiring both players. Both players must see the same game state, be able to win together and restart.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Create an explorable island treasure hunt for two players. Explain the goal, scatter at least ten collectible treasures, display a shared counter and add a puzzle requiring both players. Both players must see the same game state, be able to win together and restart.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "A walkable island is surrounded by water.",
@@ -84,5 +84,5 @@
       ]
     }
   ],
-  "version": "1.1.0"
+  "version": "1.2.0"
 }

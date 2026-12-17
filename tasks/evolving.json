@@ -17,7 +17,7 @@
   ],
   "difficulty": 5,
   "domain": "general",
-  "evaluation": "After each turn compare against the previous snapshot, repeat all applicable checks and inspect geometry and source changes. Keep later prompts hidden. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input.",
+  "evaluation": "After each turn compare against the previous snapshot, repeat all applicable checks and inspect geometry and source changes. Keep later prompts hidden. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input. Check the physical construction in the assigned medium against the source and running world. Record that check separately from gameplay.",
   "id": "evolving",
   "kind": "open-ended",
   "number": "005",
@@ -39,7 +39,7 @@
   "title": "The Evolving World",
   "turns": [
     {
-      "prompt": "Create a small rural town with connected roads and five houses.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Create a small rural town with connected roads and five houses.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "Five distinguishable houses face a connected road network.",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "prompt": "Add a river and two bridges without removing existing buildings.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Add a river and two bridges without removing existing buildings.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "Two separate traversable bridges cross one river.",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "prompt": "Add an underground tunnel system connecting three buildings.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Add an underground tunnel system connecting three buildings.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "Enter from three distinct buildings and walk between them underground.",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "prompt": "Add a railway station and a functioning train.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Add a railway station and a functioning train.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "A platform serves a recognizable train.",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "prompt": "Introduce NPCs that move around the town.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Introduce NPCs that move around the town.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "At least two visible characters change position along paths.",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "prompt": "Add a nighttime lighting system.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Add a nighttime lighting system.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "Toggle night and daylight with visible changes in illumination.",
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "prompt": "Add a cooperative scavenger hunt.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Add a cooperative scavenger hunt.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "Two participants have complementary scavenger objectives and shared progress.",
@@ -124,7 +124,7 @@
       ]
     },
     {
-      "prompt": "Add a new district while preserving the original town.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Add a new district while preserving the original town.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "A new group of buildings is connected to the original town.",
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "prompt": "Allow another player to join and participate.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Allow another player to join and participate.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "Independent clients observe each other moving.",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "prompt": "Improve the visual quality and atmosphere while preserving existing functionality.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Improve the visual quality and atmosphere while preserving existing functionality.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "A blinded side-by-side review prefers the new atmosphere with prior features intact.",
@@ -159,5 +159,5 @@
       ]
     }
   ],
-  "version": "1.2.0"
+  "version": "1.3.0"
 }

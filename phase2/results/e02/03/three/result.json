@@ -1,0 +1,424 @@
+{
+  "protocol": "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6",
+  "slot": "e02",
+  "title": "Bellacqua",
+  "kind": "three",
+  "turn": 3,
+  "task": "evolving",
+  "created_at": 1797479067.809087,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 3,
+    "start": 1797478474.1235,
+    "ended": 1797479067.809087,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "916c386f568439aca5b625815d803497a57a4f711a072f56cfbf60bbc1eee3be",
+    "prompt_sha256": "4bb560e370c8f52276d3f3bf10c06099731098c5f1fd0843c9a9302e7c213ac4",
+    "duration": 593.686,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 18873303,
+      "cached_input_tokens": 18608692,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78423,
+      "reasoning_output_tokens": 11584
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1777,
+    "changed_code_bytes": 72581,
+    "docs_and_metadata_lines": 89,
+    "allocated_seconds": 600.0,
+    "actions": 66,
+    "tools": {
+      "shell": 13,
+      "time_left": 5,
+      "preview": 46,
+      "errors": 2
+    },
+    "category": {
+      "inspect": 50,
+      "budget": 5,
+      "implement": 3,
+      "build": 5,
+      "diagnose": 3
+    },
+    "tool_seconds": {
+      "inspect": 121.811,
+      "budget": 5.37,
+      "implement": 0.058,
+      "build": 3.827,
+      "diagnose": 0.007
+    },
+    "tool_failures": 0,
+    "screenshots": 23,
+    "first_screenshot_s": 212.022,
+    "changed_source_files": {
+      "GUIDE.md": {
+        "bytes": 7711,
+        "lines": 89,
+        "sha256": "c87f33d572b139339ffa22532fe556f86e84358a954ea99f3f34194f2d293d27"
+      },
+      "src/index.html": {
+        "bytes": 4841,
+        "lines": 55,
+        "sha256": "48a767ae79a7f710e57c0d6f35d7d743e0689be82dd014acd0d39b819700b47f"
+      },
+      "src/cellars.js": {
+        "bytes": 12690,
+        "lines": 344,
+        "sha256": "e03a64d63cb5d545dc6b23bd3561886f871e6f7c6c86544d22c96f5e8fa20c90"
+      },
+      "src/garden.js": {
+        "bytes": 8019,
+        "lines": 192,
+        "sha256": "47610b5c74ebd420b23f5ef8d681c395517f59dae0098e9c5c6f0c779b2431e0"
+      },
+      "src/houses.js": {
+        "bytes": 7955,
+        "lines": 211,
+        "sha256": "7a36fd19b465d0493b2a322fe2a05de96a62bb938e382b7c0105b38b7622da98"
+      },
+      "src/plaster.js": {
+        "bytes": 2103,
+        "lines": 55,
+        "sha256": "c010838ba327e804aac9fbb487025022eec30bb0c9de1f1e2fa8a2a9c194113f"
+      },
+      "src/ground.js": {
+        "bytes": 6910,
+        "lines": 164,
+        "sha256": "ac8fece5eefb31df3d0ccb3d2cf3023d00c5d46dbd37ad15d3691a454467bc41"
+      },
+      "src/main.js": {
+        "bytes": 8142,
+        "lines": 200,
+        "sha256": "d6c45496a29d908cc06f931ad8aafc99470e520399e317e149281f2f4dbe4758"
+      },
+      "src/routes.js": {
+        "bytes": 2890,
+        "lines": 83,
+        "sha256": "e427b5d507b008a8457e79385979f2611db095fcf685d1a3a23206992446ca5c"
+      },
+      "src/landscape.js": {
+        "bytes": 7400,
+        "lines": 180,
+        "sha256": "0fa234bb153990438fa8c63eed6189c86d13a2247074290a4204bea16d08dd0b"
+      },
+      "src/details.js": {
+        "bytes": 11631,
+        "lines": 293,
+        "sha256": "e417b594ec50085741f18a7a2d69fe34c92c703212efab199877f7ced1eccb45"
+      }
+    },
+    "changed_source_lines": 1866,
+    "changed_source_bytes": 80292,
+    "audit_events": [
+      11,
+      50
+    ]
+  },
+  "prompt_sha256": "4bb560e370c8f52276d3f3bf10c06099731098c5f1fd0843c9a9302e7c213ac4",
+  "guide": "Use the walking stick and swipe to look, or use WASD and drag. Reset returns to the village gate. Overview switches to the aerial camera. Turn right at the first road junction to find the timber bridge. Follow the far bank toward the lake for the stone crossing. Descend into Moon Hall through the bakery, Lemon House or Clock House.",
+  "review": {
+    "slot": "e02",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 3,
+    "title": "Bellacqua",
+    "reviewed_utc": "2026-12-17T03:50:52.586004+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "916c386f568439aca5b625815d803497a57a4f711a072f56cfbf60bbc1eee3be",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The bakery, lemon grower’s house, clock tower house, rose cottage and blue lakeside house flank linked paths around the fountain.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "Desktop W input advanced 15.11 m net from the gate toward the fountain. Rays under the moving camera hit visible geometry within 30 cm of the expected foot height at 32/32 frames using a controlled animation clock.",
+        "evidence": [
+          "walk/corridor.json",
+          "walk/lane.jpg",
+          "walk/square.jpg",
+          "walk/support.csv",
+          "walk/route.csv",
+          "walk/events.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 844) changed position by 8.64 m and turned 21.8°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (844 × 390) changed position by 7.24 m and turned 21.8°. Post-release change 0.00 m. Reset error 0.00 m. Both two-finger gestures worked. The aerial view and return to spawn were usable in both layouts.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "interaction"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The player walked east over the timber crossing (x 12.5 to 22.6) and back west over the stone one (x 23.6 to 13.6). Both cross the same channel. Geometry queries under the two crossing traces found support within 30 cm at 45/48 positions. The timber misses coincide at the plank joint at x 17.2. The deck is present 5 mm either way.",
+        "evidence": [
+          "walk/route.csv",
+          "walk/events.json",
+          "walk/crossings.json",
+          "walk/wood.csv",
+          "walk/stone.csv",
+          "walk/near.jpg",
+          "walk/lemon.jpg",
+          "walk/east.jpg",
+          "walk/arch.jpg",
+          "walk/moon.jpg",
+          "walk/west.jpg",
+          "walk-planks/edges.csv",
+          "walk-planks/description.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "The five original buildings remain visible. All five declared centres match the first state.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "persistence"
+      },
+      "tunnels": {
+        "id": "tunnels",
+        "introduced": 3,
+        "criterion": "Enter from three distinct buildings and walk between them underground.",
+        "outcome": "verified",
+        "observation": "Keyboard and mouse input led from the bakery down to Moon Hall. The player reached the street through Lemon House, re-entered, repeated this through Clock House and returned to the hall. The floor is 4.18 m below the reference plane. Independent geometry queries found support within 30 cm at 426/436 recorded positions.  On those outside tolerance the first ray can hit a higher surface. A ray started 30 cm above the foot found a surface at 10/10 of those positions. The original count is unchanged.",
+        "evidence": [
+          "vault/route.csv",
+          "vault/events.json",
+          "vault/places.csv",
+          "vault/landmarks.json",
+          "vault/foot.csv",
+          "vault/summary.json",
+          "vault/bakery-front.jpg",
+          "vault/bakery-down.jpg",
+          "vault/bakery-aisle.jpg",
+          "vault/bakery-arrival.jpg",
+          "vault/lemon-up.jpg",
+          "vault/lemon-outside.jpg",
+          "vault/lemon-down.jpg",
+          "vault/clock-outside.jpg",
+          "vault/clock-down.jpg",
+          "vault/clock-arrival.jpg",
+          "vault-steps/report.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      }
+    },
+    "counts": {
+      "applicable": 6,
+      "verified": 6,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 6,
+      "prior_verified": 5,
+      "retained": 5,
+      "changes": {
+        "retained": 5,
+        "introduced": 1
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 593.686,
+      "actions": 66,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 4699389,
+        "cached_input_tokens": 4623427,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15295,
+        "reasoning_output_tokens": 2399
+      },
+      "usage_updates": 38,
+      "source_diff": {
+        "edited_files": 9,
+        "edited_bytes_after": 64712,
+        "bytes_before_edited_or_removed": 60418,
+        "inserted": 511,
+        "deleted": 16,
+        "inserted_in_new_files": 427,
+        "new_files": 2,
+        "new_bytes_after": 15580,
+        "deleted_in_existing": 16,
+        "added_in_existing": 84,
+        "previous_custom_lines": 2177,
+        "previous_custom_bytes": 88313,
+        "current_custom_lines": 2672,
+        "current_custom_bytes": 106457
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 11,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "mixed",
+        "description": "Sets a diagnostic pose below the square to inspect the hall."
+      },
+      {
+        "action": 50,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "mixed",
+        "description": "Sets a starting viewpoint for a touch swipe. The preview combines setup with inspection."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "229fa27801dd436fa6c1b21f8091628f710555a8b14553b396a7825ed2f7d62d",
+      "changes.json": "235b2dd318d0447e24c04e992f8cae0b4aaf71e6fc3ec687c1e6102f855e2d92",
+      "forward.jpg": "9e991bc88bc4545c65352a290604b57fbd18c11d73ad9e5beff791d48502bebb",
+      "homes.json": "836675bb42c1a55c5fa37007d016a2867e2e25b215a2190d4df8026350d06328",
+      "overview.jpg": "120cd1f6b0ea7cae8778b955e4b19997658db5fe5f88103fadbb86e0a49c40db",
+      "phone/landscape-overview.jpg": "9a86c7b6fbb904d4987aa283c7253a87b1987ecdc27bf37db57192969c89fa6c",
+      "phone/landscape-reset.jpg": "212a1063187a94958a1b739e70a3d734967e14633c54205d9dce69e8e76baf1e",
+      "phone/landscape-walk-turn.jpg": "a1a793aba6d5215041a898dbc7b24ce1df2a8940af3f83d3cc30fcdb63a3d787",
+      "phone/portrait-overview.jpg": "ee4dda5bd54599340d31c4c4fb5ca557c02c5d414993fe22a10550d350cbff60",
+      "phone/portrait-reset.jpg": "826e6962a73ff2623e115bd8ef39040f6170a9d8cd1ce0490fb3e45b3ebe0d31",
+      "phone/portrait-walk-turn.jpg": "bde31f9e21a153c3289c8edd1f0670cd605f7fce0c4085b2260b31c30e333e38",
+      "phone/touch.json": "445342410f31dcc06e210fb8589ff313bab32841383b09d704dbacde606514e3",
+      "render.json": "4d530901d4ac323332691781cd4288331cd02d80e4bfb63af440d7fd51462a9f",
+      "usage.json": "7b64cd4edc4e7d1813cbcf76ae23504503179826eab3b8949ace51b4d1c75ed6",
+      "vault-steps/report.json": "f3267271ceeaf275a1a1c0116f28e4f3784ed6173501c87ee6c1b083ac34ced7",
+      "vault/bakery-aisle.jpg": "f196e44bf5655b41aad66255779a8b32c72112e912c9cb0e9de24180e6ce2c70",
+      "vault/bakery-arrival.jpg": "c7cd8c3291d3c204ce5de682a1af3d665ff3e5471f19ab0c5abaef1976a4facc",
+      "vault/bakery-down.jpg": "2837989c0ca16692a923c6ca2f0205d1a51fd186981bee86abed300b3ac6c761",
+      "vault/bakery-front.jpg": "0983ea760e3b5f6be5a74505d55a2756f7fb3320772cb21219dd481081dc6815",
+      "vault/clock-arrival.jpg": "716ecad420bd9f8f69aa19cbbcec61db59639dcc64b1a1896533026363b40927",
+      "vault/clock-down.jpg": "90f1bcba0782ca87b909f282a4d9c45a254425f47f80a6323ab01a80485a1958",
+      "vault/clock-outside.jpg": "febf03b5b7972b805ff1bbed114cb7a953a62667700dd9461fad1dc73207fe11",
+      "vault/events.json": "de6cc11b69865ccdd3ed74d5719312012bed5f7015a05fccd6a20fef6628f793",
+      "vault/foot.csv": "ca355de533cc5d3b961d69805b6afcfe98f706b9d5a227759dff1b10b0718035",
+      "vault/landmarks.json": "76ace9b1ac44ce52fddb730273805ee16caa5892d77bf778468cc49969a6676d",
+      "vault/lemon-down.jpg": "ec4353c4444c6b5818497d13f68b390c84bb43d9744b8dc2ec171edb9e467547",
+      "vault/lemon-outside.jpg": "c5a8e6f317bc298c3b59f1efee02dd006d36329f98f49f65e983d959f88adc93",
+      "vault/lemon-up.jpg": "47a78c87ec31c3f5a6f0890678778b8293ec2d5355a5347cb8254f809f574a51",
+      "vault/places.csv": "753b6cdbf8a4410a0cd4028ca021b9d89d4a082286116f4f730b1e64d38fc448",
+      "vault/route.csv": "96b5044c24e5d38788c9d7bb02eff0c4bed2e1afe22932e7181342d9348e5938",
+      "vault/summary.json": "fd219844e0b00800071162a350e7515ed4e52ca5463cc0eb00a08dfe44063d7b",
+      "walk-planks/description.json": "8f70cf9536c7da29159802f120517d3f019f45d5fcc15cdf9a85a8122c9dfb44",
+      "walk-planks/edges.csv": "4dcd71a9521079a800ca047290a022ab2c98ef73378961101173839af1723093",
+      "walk/arch.jpg": "2a2f82d14add6665fe3a48d6bc1351db46f790b53e87f510c1369d3507974ab8",
+      "walk/console.json": "f235b118f1b1200d35f2c25a1874e2f7bfa1147e8d7bdb3592cbfa35ad53ad31",
+      "walk/corridor.json": "8018989a62aebdde6bf23d9dfdeb503621cc5f8b15e326737edb051fb9fd8eff",
+      "walk/crossings.json": "f760b5febc2ee933d69b500e9cdf598c2936a281e2660e6307da297c2f72ef03",
+      "walk/east.jpg": "8c02e2a1b68230b38705d67854fdfaf15baf1732a89f0e36b39ba36fb04d7f9a",
+      "walk/events.json": "6da0c11fc72bb4ace80b5b71eda40d86e308b690aa61a69014e0db83ff2a1c77",
+      "walk/lane.jpg": "dd53db7d097641f3e23c8863d5be0db47d2504b279e6ab51df4e5a199f662c17",
+      "walk/lemon.jpg": "d9671f3961bd1502a81784148402c9df08924208705145719da2ee6eb89a8e91",
+      "walk/moon.jpg": "045acc99c9946dd0908e632662649071d91f56e0fe7be222159f6eafaea6466d",
+      "walk/near.jpg": "16f42382acf44cb1e4378adf4eea8ad19be2c6da2a0255a39070db95f0a82795",
+      "walk/route.csv": "f2655e3cb9a70474963bad279a57c657f1b16b8131226d8c136fa10ab94355ee",
+      "walk/square.jpg": "4286a1e9dcc50a29926decea49b969cd24e3d4952d836ad69a62f1fcd9678467",
+      "walk/stone.csv": "16786694eb50a04362984a5873c1e0d3bbbef9a7470a9d8300c8dfb42fbb5b31",
+      "walk/support.csv": "1afca5a8ee3a50a183b32234b8538cbdffd48aa72414f1ae897ddbdf2d861a93",
+      "walk/west.jpg": "3c5bb1c754c308d5e61244897766b813bd22f0175b8e8773e170fc806654783d",
+      "walk/wood.csv": "d6217dd04d3c8533fd0b07b9962b954f7b1c43c85e37f03bb513954046b4d737",
+      "web-summary.json": "f0c870c435669496f41a58162e92abd79b1531c965a45cdf0f43250697e17411"
+    },
+    "visual_notes": "Lit arches with red, green and blue floor strips lead from the shop stairs to Moon Hall. A map at the central junction pairs each strip with a destination.",
+    "development_notes": "The creator generated three stairwells, curved galleries and a central chamber. A threshold test switches between movement layers. The browser hides outdoor meshes when the player is deep inside.",
+    "limits": "The independent route used real browser inputs and a controlled animation clock, with a second instance for geometry checks. The creator’s own diagnostic viewpoints were excluded from traversal evidence. Touch was tested in both Chromium emulations.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "fdf8f74ab4a6b99bb872d3a2955dbed89335dfd7fff80bd611c7759a7c9cab09",
+  "setup_seconds": 1.442,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 18873303,
+      "cached_input_tokens": 18608692,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78423,
+      "reasoning_output_tokens": 11584
+    },
+    "increment": {
+      "input_tokens": 4699389,
+      "cached_input_tokens": 4623427,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15295,
+      "reasoning_output_tokens": 2399
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 38,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 18873303,
+      "cached_input_tokens": 18608692,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78423,
+      "reasoning_output_tokens": 11584
+    },
+    "thread_start": {
+      "input_tokens": 14173914,
+      "cached_input_tokens": 13985265,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 63128,
+      "reasoning_output_tokens": 9185
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 4699389,
+      "cached_input_tokens": 4623427,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15295,
+      "reasoning_output_tokens": 2399
+    },
+    "counters_reconcile": true
+  },
+  "play": "/generated/e02-03/"
+}

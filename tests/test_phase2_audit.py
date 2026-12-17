@@ -34,3 +34,16 @@ def test_published_record_path_limits():
     for value in ("../outside", "/absolute", "xx\\zz", ".git/config", "https://example.org/a", "a//b"):
         with pytest.raises(ValueError, match="Unexpected path"):
             api["member"](value)
+
+
+def test_retired_phone_pair_and_hosted_construction_records():
+    root = Path("phase2")
+    plan = api["read"](root / "registration-mobile/protocol.json")
+    records = api["verify_pair"](root / "results", plan, "e02")
+    assert len(records) == 8
+    for row in records:
+        checks = row["review"]["requirements"]
+        assert "touch" in checks and "medium" not in checks
+    with pytest.raises(ValueError):
+        api["verify_pair"](root / "results", api["read"](root / "registration-voxel/protocol.json"), "e02")
+    runpy.run_path("phase2/check_construction.py")["controls"]()

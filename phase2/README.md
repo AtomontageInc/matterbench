@@ -33,6 +33,12 @@ Start with [registration 03](registration-voxel/PROTOCOL.md). Both creators rece
 
 We made this change after inspecting two earlier towns. Larkwater and Bellwater both created buildings with triangles in the Virtual Matter editor. Neither older condition required voxels. The [desktop trial](registration/PROTOCOL.md) stopped after four E01 requests when the touch requirement arrived. The [mobile trial](registration-mobile/PROTOCOL.md) stopped at four E02 requests when we received the voxel requirement. We preserve all sixteen submissions and their original criteria separately. Fresh towns start at E03.
 
+## Check how the worlds were built
+
+Run `python3 -I phase2/check_construction.py` from the repository root. It reads the [recorded controls](construction/index.json), compares the house coordinates with their original plans and verifies the reported ray counts and volume bounds. Read the [source inspection and probe evidence](https://bench.virtualmatter.ai/phase2/voxel/#evidence) before interpreting them. Five vertical rays per house site gave 0/25 voxel hits for Larkwater and 0/25 for Bellwater in E02. Eider Light returned 17/17 editable object hits. These are three diagnostic examples, excluded from registration 03. The initial lighthouse coordinates missed a 40 m offset. Both the misplaced and corrected probes are retained.
+
+The town scripts draw indexed triangles. A ray miss by itself could just mean a bad sample. An occupied volume alone can also belong to a starter object. Check the submitted source and the actual visible layout, including all client-side content and effects. New samples need their own measured coordinates. The [E02 timeline](https://bench.virtualmatter.ai/phase2/results/e02/) includes the second town pair's phone tests and all four checkpoints.
+
 ## Inspect or reproduce
 
 | Location | Purpose |
@@ -55,7 +61,7 @@ For a new paired run, change into `phase2/registration-voxel` and follow the set
 The public [E01 timeline](https://bench.virtualmatter.ai/phase2/results/e01/) contains all four requests from the earlier registration. Each world kept five houses, two bridge crossings, a three-building underground connection and a working railway. This is the keyboard condition. We stopped it at the mobile amendment and preserved the interrupted sessions, including the third Virtual Matter request that hit the time limit. The downloader below reads the checksums in this checkout and fetches missing files only from the public site. It needs curl and a new destination directory.
 
 ```sh
-python3 -I phase2/audit_results.py e01
+python3 -I phase2/audit_results.py e01 e02
 python3 -I phase2/fetch_pair.py e01 --out evidence-e01
 python3 -I phase2/audit_results.py e01 --results evidence-e01 --full
 ```

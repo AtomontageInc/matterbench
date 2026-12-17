@@ -17,7 +17,7 @@
   ],
   "difficulty": 3,
   "domain": "general",
-  "evaluation": "Count separate structures and boats from above. Walk from the dock to the square, then into two buildings. Inspect scale, paths and fishing details. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input.",
+  "evaluation": "Count separate structures and boats from above. Walk from the dock to the square, then into two buildings. Inspect scale, paths and fishing details. Test simultaneous touch movement and camera control, reset, overview and each available action on a phone in portrait and landscape. Record any overlap or reliance on desktop input. Check the physical construction in the assigned medium against the source and running world. Record that check separately from gameplay.",
   "id": "village",
   "kind": "open-ended",
   "number": "002",
@@ -39,7 +39,7 @@
   "title": "The Fishing Village",
   "turns": [
     {
-      "prompt": "Create a charming coastal fishing village with five distinct buildings, a harbor, a wooden pier, three fishing boats, a central gathering area, connected walking paths and at least two accessible interiors. Use a coherent artistic style and add details that tell a story about life here.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+      "prompt": "Create a charming coastal fishing village with five distinct buildings, a harbor, a wooden pier, three fishing boats, a central gathering area, connected walking paths and at least two accessible interiors. Use a coherent artistic style and add details that tell a story about life here.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.\n\nBuild the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.",
       "requirements": [
         {
           "criterion": "Five separate buildings vary in silhouette or details.",
@@ -84,5 +84,5 @@
       ]
     }
   ],
-  "version": "1.1.0"
+  "version": "1.2.0"
 }

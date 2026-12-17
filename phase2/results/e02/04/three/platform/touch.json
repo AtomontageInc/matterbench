@@ -1,0 +1,72 @@
+{
+  "arm": "three",
+  "slot": "e02",
+  "turn": 4,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "landscape"
+      },
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "1e0f78d7ce4bd58a88822f1f9261da8efadf1aeea00a06dd1347f36dc1b90730",
+      "reading": {
+        "x": 0,
+        "y": 2.9760267857142857,
+        "z": 18.25,
+        "yaw": 0,
+        "pitch": -0.045,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 7.604
+    },
+    {
+      "step": "landscape-station-view",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 136,
+            "y": 166,
+            "to_x": 697,
+            "to_y": 177,
+            "steps": 12,
+            "ms": 780
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-station-view.jpg",
+      "sha256": "7f7a080ab8c6302bcb98e93ac32f0e9189f07e068c1834b2a00dc11ceb4673d4",
+      "reading": {
+        "x": 0,
+        "y": 2.9760267857142857,
+        "z": 18.25,
+        "yaw": -3.1416,
+        "pitch": 0.3294,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 14.065
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "arm": "vm",
+  "slot": "e02",
+  "turn": 2,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "desktop-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load0.jpg",
+      "sha256": "444d58b37b3a44e9e92607f3e88bb057a9bf833e285972542e80623ecb6a0205",
+      "reading": null,
+      "elapsed": 25.699
+    },
+    {
+      "step": "desktop-load1",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load1.jpg",
+      "sha256": "b5275e21f2b23e9e78218fdab0f942752530aeb9f4ecf4b5be18b18b70bb3481",
+      "reading": null,
+      "elapsed": 33.488
+    },
+    {
+      "step": "desktop-load2",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load2.jpg",
+      "sha256": "1bcb0d8f82e99aeadf837936cf54f99c665b5b0e586fd741c2bb349eb7256100",
+      "reading": null,
+      "elapsed": 41.52
+    },
+    {
+      "step": "desktop-load3",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load3.jpg",
+      "sha256": "c8d6f82985535ac2fae4474228a7a53cf57806d2e1d6bb8b34d10d8b59da4fe4",
+      "reading": null,
+      "elapsed": 48.851
+    }
+  ]
+}

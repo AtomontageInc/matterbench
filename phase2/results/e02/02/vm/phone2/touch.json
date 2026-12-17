@@ -1,0 +1,84 @@
+{
+  "arm": "vm",
+  "slot": "e02",
+  "turn": 2,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "landscape"
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "ae778a7119b85a564ae3fde047f4ac4b249d7110a7f26a90b29ca0e6384a701f",
+      "reading": null,
+      "elapsed": 24.42
+    },
+    {
+      "step": "landscape-load1",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "landscape"
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-load1.jpg",
+      "sha256": "2af3ead745238ab11440a72d9fdbffbca9dc7c80098ccfeed6c5f323ef23e725",
+      "reading": null,
+      "elapsed": 30.884
+    },
+    {
+      "step": "landscape-load2",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "landscape"
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-load2.jpg",
+      "sha256": "5a1f67e35cbe21554cc2fb4fac698153a9168332ee9bb9c7e69ec780fb042d60",
+      "reading": null,
+      "elapsed": 38.418
+    },
+    {
+      "step": "landscape-load3",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "landscape"
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-load3.jpg",
+      "sha256": "c1a6cfc641e64e94a2d9eab77e2f491898d197f77e5e665dd6286f14d5e5ecb5",
+      "reading": null,
+      "elapsed": 44.083
+    }
+  ],
+  "landscape": {
+    "error": "No initial pose available"
+  }
+}

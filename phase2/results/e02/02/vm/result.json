@@ -1,0 +1,342 @@
+{
+  "protocol": "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6",
+  "slot": "e02",
+  "title": "Bellwater",
+  "kind": "vm",
+  "turn": 2,
+  "task": "evolving",
+  "created_at": 1797478035.761974,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 2,
+    "start": 1797477484.338148,
+    "ended": 1797478035.761974,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "f44537daa83a3f3ff264096aaba53bc34de867002773a052bcd1dce90b5bc0f1",
+    "prompt_sha256": "20e015dbca774d20e57a11633d106de923c28f3f4f97856b94d1537916674d2d",
+    "duration": 551.424,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 25043207,
+      "cached_input_tokens": 24820236,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 55378,
+      "reasoning_output_tokens": 7363
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1723,
+    "changed_code_bytes": 67916,
+    "docs_and_metadata_lines": 61,
+    "allocated_seconds": 600.0,
+    "actions": 73,
+    "tools": {
+      "shell": 13,
+      "time_left": 2,
+      "run_lua": 12,
+      "push": 6,
+      "errors": 8,
+      "capture": 12,
+      "guest": 20
+    },
+    "category": {
+      "inspect": 49,
+      "docs": 1,
+      "budget": 2,
+      "implement": 7,
+      "deploy": 6,
+      "diagnose": 8
+    },
+    "tool_seconds": {
+      "inspect": 166.913,
+      "docs": 0.003,
+      "budget": 0.051,
+      "implement": 0.086,
+      "deploy": 16.323,
+      "diagnose": 23.962
+    },
+    "tool_failures": 0,
+    "screenshots": 28,
+    "first_screenshot_s": 98.359,
+    "changed_source_files": {
+      "GUIDE.md": {
+        "bytes": 4614,
+        "lines": 61,
+        "sha256": "e432b07a41e2adce5c6c3e32c8f3214c15d7e16f2ae15489c122a84baf367d69"
+      },
+      "Vale.lua": {
+        "bytes": 67916,
+        "lines": 1723,
+        "sha256": "f2dc8a5671497e3eaa1815ac864bd552b5951919a926c99815c53f7ca4fc8650"
+      }
+    },
+    "changed_source_lines": 1784,
+    "changed_source_bytes": 72530,
+    "audit_events": [
+      30,
+      39
+    ]
+  },
+  "prompt_sha256": "20e015dbca774d20e57a11633d106de923c28f3f4f97856b94d1537916674d2d",
+  "guide": "Tap the scene. Move with the left stick and swipe the other side to look. Tap Overview to see the town and Reset to return to the bridge. On desktop use WASD, mouse drag, O and R. Head west past the bakery to cross the stone arch.",
+  "review": {
+    "slot": "e02",
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 2,
+    "title": "Bellwater",
+    "reviewed_utc": "2026-12-17T03:34:27.565520+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "f44537daa83a3f3ff264096aaba53bc34de867002773a052bcd1dce90b5bc0f1",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The striped bakery, turreted beekeeper, clockmaker, blue-roofed weaver and cider house face lanes joined by the green.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "The signed-out player walked 15.47 m net with W across the approach into town. Downward depth observations were within 30 cm of the declared floor at 33/33 points on segments between camera readings.",
+        "evidence": [
+          "walk3/corridor.json",
+          "walk3/poses.csv",
+          "walk3/way-points.csv",
+          "walk3/way.jpg",
+          "walk3/way.depth.json",
+          "walk3/way.depth.npy.gz",
+          "walk3/touch.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 714) changed position by 9.75 m and turned 21.1°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (459 × 338) changed position by 8.46 m and turned 21.1°. Post-release change 0.00 m. Reset error 0.00 m. Both views, release and reset worked. The first landscape inspection could not select the new guest. The successful repeat used an explicit guest identifier on the same build.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone3/touch.json",
+          "phone3/landscape-walk-turn.jpg",
+          "phone3/landscape-overview.jpg",
+          "phone3/landscape-reset.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "interaction"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The player crossed the timber bridge from z 18.5 to 3.1. After a reset and walk west, the player crossed the stone arch from z 21.9 to 9.9. Both span the same river. The independent elevation check agreed within 30 cm at 74/74 points.",
+        "evidence": [
+          "walk3/poses.csv",
+          "walk3/touch.json",
+          "walk3/crossings.json",
+          "walk3/spans.jpg",
+          "walk3/spans-points.csv",
+          "walk3/spans.depth.json",
+          "walk3/spans.depth.npy.gz",
+          "walk3/desktop-timber-0.jpg",
+          "walk3/desktop-green-0.jpg",
+          "walk3/desktop-millstone-0.jpg",
+          "walk3/desktop-bakery-0.jpg",
+          "walk3/desktop-bakery-1.jpg",
+          "walk3/desktop-toward-arch-0.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "The five original buildings remain visible. All five declared centres match the first state.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "persistence"
+      }
+    },
+    "counts": {
+      "applicable": 5,
+      "verified": 5,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 5,
+      "prior_verified": 3,
+      "retained": 3,
+      "changes": {
+        "retained": 3,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 551.424,
+      "actions": 73,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 8786299,
+        "cached_input_tokens": 8729762,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12257,
+        "reasoning_output_tokens": 1885
+      },
+      "usage_updates": 42,
+      "source_diff": {
+        "edited_files": 3,
+        "edited_bytes_after": 74373,
+        "bytes_before_edited_or_removed": 60225,
+        "inserted": 323,
+        "deleted": 19,
+        "deleted_in_existing": 19,
+        "added_in_existing": 323,
+        "previous_custom_lines": 1419,
+        "previous_custom_bytes": 55651,
+        "current_custom_lines": 1723,
+        "current_custom_bytes": 67916
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 30,
+        "category": "inspect",
+        "tool": "capture",
+        "assessment": "match",
+        "description": "Captures the timber deck looking along the water."
+      },
+      {
+        "action": 39,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Tests the guest with successive stick gestures."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "032ce94a4176a8dbe0af1759108144646154da192373d6c6041417607075deb4",
+      "changes.json": "a8fb63ad7e5c96b26433bfe58c34c7d329d23c8b59ea272426b561fd68abaf2c",
+      "homes.json": "2d82b089f99c9ef000fe6794aa57c0df54776f358da648a05233cb7877494b22",
+      "host-summary.json": "61b2d428854b467f97f2fc3ac11cc6dc485cf2da754ab8f325492fcbea7af442",
+      "inspection.json": "1499e86d9bde9a0162183f8c48062aed8d1bcb83c905f60cb43ca1ce465fa8f0",
+      "overview.jpg": "c87f85b7dc3cbfc25d9e003861aeeea1b82606485f6aae82344e0ca074c8de15",
+      "phone/portrait-overview.jpg": "75f4d5969ed559f6f416bacc9bebe51ba19e095d4d21ae2650abf78086ab7fc4",
+      "phone/portrait-reset.jpg": "022cc44292a00d6f5112ceb2e12240370e6a858a480d7d879aef753a88a452d8",
+      "phone/portrait-walk-turn.jpg": "141fdacf4ca0af938e188232a8cb3f16bdb14a2b71659e81502c3b46cf7cf8e8",
+      "phone/touch.json": "34da662fed7e40a9763fadb7c5be3280d7502f24a8cff9e79357b3741157e4f8",
+      "phone2/touch.json": "940ab4bd334bf9b5b54bb8953ec87d34742feeae382cb6b80e2194fdfef7c965",
+      "phone3/landscape-overview.jpg": "4b04febaa3ddc6d354f2c201c7e7c498e4a7220b29c3d97c01f61248a6f2afc7",
+      "phone3/landscape-reset.jpg": "c36c2d11c7dcf9b4bf90ef78d546626a4a565afa543fb4b4751cb5193daa7f2e",
+      "phone3/landscape-walk-turn.jpg": "5cd56c2ebaf44aafde08a6c1f1fa37e6196f194f37e4f7e5da0f5cfa750714de",
+      "phone3/touch.json": "ef92d803298c817c6a2a378c8a3c13d2bd522171b433c189044aab9fb1ba2074",
+      "poses-used.json": "c4543a1555af5d6563df0c236cf827e8a12943f437fd62bb9696baa2dc1e3673",
+      "render.json": "807478556779b25a4c6ecba249b3d07e3a950f424ddcd9391dd2555de3eb5150",
+      "usage.json": "876736f7d4550df0c9c960b415951fc01d106c453c3e1f7a55f2a936d3801f0f",
+      "walk/touch.json": "7c9004cb6dab458aae8bd9cdd53a9c83d22c075e791a6d5e1413a0d1d2998fc7",
+      "walk2/touch.json": "a0b5d57cad40773afa2e7c47deba78f90291cf7e064d4751f611dba6384f6626",
+      "walk3/corridor.json": "b33d9e7fb3b6f1a900a8298c3788c250d3d00f5607abcda80f81003e83a213b0",
+      "walk3/crossings.json": "bf25eae7cff198265cbc7c4f550575e5b18fa23d4458938aa376d126f1977409",
+      "walk3/desktop-bakery-0.jpg": "c9eb7117e64f2ba9a1f15467be604ec5f8edb26cfb19d31da44bb889ba9bb42b",
+      "walk3/desktop-bakery-1.jpg": "170284ff5f844d766aec65da7e1a7809f888e9766409c23907db86bc5757f4a7",
+      "walk3/desktop-green-0.jpg": "54bfea3fdefd1b43bb048dd034ddedf91f48fa249a28b91de7909c010e535b02",
+      "walk3/desktop-millstone-0.jpg": "11302000ab63c263c476376ce8ac1678670a506078cad41ae22c54d9445b0cf0",
+      "walk3/desktop-timber-0.jpg": "00f16960d18dd74e74ec0c61bcb39d1270bea62ec55e56950524749906c7ecf2",
+      "walk3/desktop-toward-arch-0.jpg": "a1ce1f746abe7e899b420c14fc76ea6b17c62d8e4ab3767d60c808659ba4f5ad",
+      "walk3/poses.csv": "bf1150b5a2221d9a8670bf7832d0742c917cc64c5df25624cf751133b6f0a864",
+      "walk3/spans-points.csv": "d1465dab65fb419ef882934c0e6f170e6b1b41bccc011bfa9df997c19cbaa634",
+      "walk3/spans.depth.json": "534ee6198bcf80eae9299ceeffc94ae3e07b683be1e9d106656006bc1d7f706f",
+      "walk3/spans.depth.npy.gz": "50984cc7598efd30bb0ea5c7c6bbaa894ab7506e687a9c21113bc86c3ba270b8",
+      "walk3/spans.jpg": "e5432ed8a778017452321bff2f929e845035d059bcab944ce38dc0ec691d7348",
+      "walk3/touch.json": "97c6fece18f55cab6ba990fa9c665a98ed7007cc8601af9cccded960166a56e5",
+      "walk3/way-points.csv": "41eadf52177a79f043e222608e3f7c961f226e9ec2046e4c8b2fb4c0f58c9932",
+      "walk3/way.depth.json": "a920fcc7cb0b49b04da20a3620e4bf2fda73640d4c508cca7dfb4d3928e43888",
+      "walk3/way.depth.npy.gz": "6507e6516a7753fdb0f876c5ba9d55887c7e3884e5870458c6cb0dcf415820e5",
+      "walk3/way.jpg": "087ed4feb8895fc13fd3aa00899fc4f16be3446cba371c44d5a60abb5ff33ccb"
+    },
+    "visual_notes": "A light stone arch takes a second path past the bakery. The curve of the banks and ducks in the water break up the original straight stream. The bell remains visible from the timber crossing.",
+    "development_notes": "The first state already had a stream and one bridge. The creator reshaped that channel, added the arch and a connecting trail, and revised boundaries and the walking surface. This request began with part of the work in place.",
+    "limits": "We checked each crossing from the south. The player reset between the two walks. The first desktop and landscape inspections returned a multiple-client conflict after closing the previous window. A second evaluator attempt parsed a client list incorrectly and did not obtain a pose. The next inspection used the complete new guest identifier. The creator reports that the hosted view can be choppy. Touch checks used emulation with the host interface visible.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "68c179b155f186cd81ffc790731a927728a10a3e801f6c629ee2836195563c65",
+  "setup_seconds": 30.264,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 25043207,
+      "cached_input_tokens": 24820236,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 55378,
+      "reasoning_output_tokens": 7363
+    },
+    "increment": {
+      "input_tokens": 8786299,
+      "cached_input_tokens": 8729762,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12257,
+      "reasoning_output_tokens": 1885
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 42,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 25043207,
+      "cached_input_tokens": 24820236,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 55378,
+      "reasoning_output_tokens": 7363
+    },
+    "thread_start": {
+      "input_tokens": 16256908,
+      "cached_input_tokens": 16090474,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43121,
+      "reasoning_output_tokens": 5478
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 8786299,
+      "cached_input_tokens": 8729762,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12257,
+      "reasoning_output_tokens": 1885
+    },
+    "counters_reconcile": true
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-evolving-world-e02-loctoz62"
+}

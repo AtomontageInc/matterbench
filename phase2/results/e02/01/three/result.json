@@ -1,0 +1,431 @@
+{
+  "protocol": "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6",
+  "slot": "e02",
+  "title": "Bellacqua",
+  "kind": "three",
+  "turn": 1,
+  "task": "evolving",
+  "created_at": 1797477249.18402,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 1,
+    "start": 1797475475.2242591,
+    "ended": 1797477249.18402,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "4e4e256fd0669eddb761fbaffba8d27b2e353074ca0bb1ddb5c149134b6920b8",
+    "prompt_sha256": "6457ee9f0373fd11e027476063f1590d1e4372a30d992cf2a1c006e6ec59529c",
+    "duration": 1773.96,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 7728308,
+      "cached_input_tokens": 7604868,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49549,
+      "reasoning_output_tokens": 7101
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1804,
+    "changed_code_bytes": 74132,
+    "docs_and_metadata_lines": 82,
+    "allocated_seconds": 1800.0,
+    "actions": 121,
+    "tools": {
+      "shell": 29,
+      "time_left": 7,
+      "preview": 81,
+      "errors": 4
+    },
+    "category": {
+      "inspect": 87,
+      "budget": 7,
+      "docs": 1,
+      "build": 19,
+      "implement": 3,
+      "diagnose": 4
+    },
+    "tool_seconds": {
+      "inspect": 243.85,
+      "budget": 0.04,
+      "docs": 0.002,
+      "build": 9.446,
+      "implement": 0.01,
+      "diagnose": 0.02
+    },
+    "tool_failures": 0,
+    "screenshots": 47,
+    "first_screenshot_s": 357.527,
+    "changed_source_files": {
+      "build.sh": {
+        "bytes": 168,
+        "lines": 5,
+        "sha256": "b328720712971ebd15f21b8f2b755c461033487b2cf929b748a6268dca09a7a6"
+      },
+      "package.json": {
+        "bytes": 575,
+        "lines": 24,
+        "sha256": "69f14c59a5c6b84bf5d78df61881d931d5857a9d066d72dacc20db2fdc9f6637"
+      },
+      "GUIDE.md": {
+        "bytes": 4298,
+        "lines": 58,
+        "sha256": "22563aa50b0c3ab75a1c5d98e326ae1e8f8d4414fc397ae5ab6b12278c524201"
+      },
+      "src/street.js": {
+        "bytes": 8664,
+        "lines": 244,
+        "sha256": "74498979fc36c4c11d676592078251efdc16e0f6f219ab16fc24b569a3e3585d"
+      },
+      "src/index.html": {
+        "bytes": 4841,
+        "lines": 55,
+        "sha256": "9dd2452d5a30d37116b4c2ff94df7d3de7caf678917a32cce8b2d7e14cac0706"
+      },
+      "src/world.js": {
+        "bytes": 5914,
+        "lines": 126,
+        "sha256": "d620b8ac004915939441ed9671e45b0150311d14698efb00f4bb4e02a14b7d95"
+      },
+      "src/garden.js": {
+        "bytes": 7610,
+        "lines": 183,
+        "sha256": "63b729e528dcd269bceadd0e02871666be093ea36cb5ee37e7a112dbb469f9bb"
+      },
+      "src/houses.js": {
+        "bytes": 7221,
+        "lines": 184,
+        "sha256": "6e46a34a04d8b0378f18f5a177d291ca415f798c6f62f8165f910a48e4bae970"
+      },
+      "src/plaster.js": {
+        "bytes": 2033,
+        "lines": 54,
+        "sha256": "8990084474fbfd5f2149291ef0672d0632dc1603681fd179ea0dbdb95ddbd9b9"
+      },
+      "src/ground.js": {
+        "bytes": 6279,
+        "lines": 146,
+        "sha256": "d268d0fbe3221ac94f6d7ef97bf5e90bbbc8a09990d45260e146ea0396a3405a"
+      },
+      "src/main.js": {
+        "bytes": 6899,
+        "lines": 179,
+        "sha256": "0cf9425ab9c392bb20e86c60fba6545cdae7ab3e9bb00ab0bbcac2d643aa44c1"
+      },
+      "src/landscape.js": {
+        "bytes": 7322,
+        "lines": 179,
+        "sha256": "8f3ea836c640268225fcb58f0727d215fb4030c8347091be7364cceadd9f2493"
+      },
+      "src/life.js": {
+        "bytes": 4806,
+        "lines": 124,
+        "sha256": "a7735e4bbe5bcd9824416b241c7f9d2908e3bb5d19744e42100a21b76b43fc5d"
+      },
+      "src/details.js": {
+        "bytes": 10569,
+        "lines": 275,
+        "sha256": "3d40d55e8af5059cdcd4df358fa9a481d0251d694575531d0d403ab8730ad66c"
+      },
+      "src/visibility.js": {
+        "bytes": 1806,
+        "lines": 50,
+        "sha256": "942ba6595dd6c22becce2e481daba8ebafb4897006b77a1e3ea29d6a9323a0de"
+      }
+    },
+    "changed_source_lines": 1886,
+    "changed_source_bytes": 79005,
+    "audit_events": [
+      35,
+      43,
+      56,
+      68,
+      114,
+      116
+    ]
+  },
+  "prompt_sha256": "6457ee9f0373fd11e027476063f1590d1e4372a30d992cf2a1c006e6ec59529c",
+  "guide": "Use the walking stick and swipe to look, or use WASD and drag. Reset returns to the village gate. Overview switches to the aerial camera.",
+  "review": {
+    "slot": "e02",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 1,
+    "title": "Bellacqua",
+    "reviewed_utc": "2026-12-17T03:17:54.677987+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "4e4e256fd0669eddb761fbaffba8d27b2e353074ca0bb1ddb5c149134b6920b8",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The bakery, lemon grower’s house, clock tower house, rose cottage and blue lakeside house flank linked paths around the fountain.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "Desktop W input advanced 15.30 m net from the gate toward the fountain. Rays under the moving camera hit visible geometry within 30 cm of the expected foot height at 32/32 frames using a controlled animation clock. The original end-of-walk scan omitted surfaces outside the final view. Retesting the same recorded coordinates against a fresh view before software clipping gave the count above.",
+        "evidence": [
+          "walk/corridor.json",
+          "walk/lane.jpg",
+          "walk/square.jpg",
+          "walk/support.csv",
+          "walk/route.csv",
+          "walk/events.json",
+          "initial-ray/support.csv",
+          "initial-ray/corridor.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 844) changed position by 9.31 m and turned 21.8°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (844 × 390) changed position by 8.08 m and turned 21.8°. Post-release change 0.00 m. Reset error 0.00 m. Both two-finger gestures worked. The aerial view and return to spawn were usable in both layouts.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "interaction"
+      }
+    },
+    "counts": {
+      "applicable": 3,
+      "verified": 3,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 3,
+      "prior_verified": 0,
+      "retained": 0,
+      "changes": {
+        "introduced": 3
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 1773.96,
+      "actions": 121,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 7728308,
+        "cached_input_tokens": 7604868,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49549,
+        "reasoning_output_tokens": 7101
+      },
+      "usage_updates": 108,
+      "source_diff": {
+        "new_files": 14,
+        "new_bytes_after": 78430,
+        "inserted": 1804,
+        "deleted": 0,
+        "inserted_in_new_files": 1804,
+        "edited_files": 1,
+        "edited_bytes_after": 575,
+        "bytes_before_edited_or_removed": 528,
+        "previous_custom_lines": 0,
+        "previous_custom_bytes": 0,
+        "current_custom_lines": 1804,
+        "current_custom_bytes": 74132
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 35,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "mixed",
+        "description": "Closes the inspection browser. This manages the preview without measuring the output."
+      },
+      {
+        "action": 43,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Reloads the page to inspect a fresh render."
+      },
+      {
+        "action": 56,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Swipes and taps the phone preview."
+      },
+      {
+        "action": 68,
+        "category": "budget",
+        "tool": "time_left",
+        "assessment": "match",
+        "description": "Checks the remaining time."
+      },
+      {
+        "action": 114,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Examines input state, draw statistics and scrolling."
+      },
+      {
+        "action": 116,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "mixed",
+        "description": "Reloads and sets a diagnostic viewpoint to inspect a detail. This is separate from movement."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "302deb2fd7dd6ab2bfd2783ea26fa2a40b61098f17a52501e591df9c8451e30d",
+      "changes.json": "957191299e9140521d6dda067183ff519f98d821480f8af65ddc2a1746bc72af",
+      "first.jpg": "14ef7f01d17989c46e7fd511ea86dfe2805ea3e956ec41f41e65a04ec4bb0788",
+      "first.json": "b91b21aac599978a507d22309914624ac0d3728b0c2d26fe6430c7d57b2c7083",
+      "forward.jpg": "9f38392c50fab5ee315bfeb4e0306baa2d35b2f2c53346aaa08980a8ad8da467",
+      "homes.json": "527f09b7dbc7737b1a49a80bc1ca9c3287d95adb77229daf654aedac52781c37",
+      "initial-ray/corridor.json": "e8f14b6b734073c49a872d90d074634a4463edb84116b23ef13d8ea6618c98a0",
+      "initial-ray/support.csv": "fa57466abb0f0c52d4fbbd05cfea22b1d0d52d39647a9072c48450fafae7bc8f",
+      "motion-8.jpg": "0568faa91eb974040dd5f4349e84dd1489aeaa76b1825b8c1aee10f00a9216ce",
+      "motion-9.jpg": "195091977fa5e2af30525feb0e0cf417f68bb88598f1392853b227d7e5743a7b",
+      "motion.json": "0556d8fd771ce4766c176790b86504347bd9ee6de94a2174e53ff38237229bed",
+      "overview.jpg": "3e248eff60336d85a64a9b94138ce044cf7f112e6252d7f36c52c851de1b556d",
+      "phone/landscape-overview.jpg": "0765d175d763a3cd71b5f2b405159cfb04e0ea8491268d4aae2f0cd97877a1f0",
+      "phone/landscape-reset.jpg": "d5801dc88048bee4ffa9e98956dd4b9a1046f169c49b334864e4a4f42a0bee6e",
+      "phone/landscape-walk-turn.jpg": "d49c6e728e6b0667cc6569d3c4414f65a8b1636ffe45b360500715958079aff4",
+      "phone/portrait-overview.jpg": "25eed20f6ce0acd76dc617073f19aae4353854a89bda0bbf2ecb087c3148954e",
+      "phone/portrait-reset.jpg": "f731db83c44fc15bcfd6962b77fee80290923324dccb576f466e93c4e81800a2",
+      "phone/portrait-walk-turn.jpg": "396777db9209cd42a36c82b5876e6d2434347dc832054ae4ffbc03b2f3d8f727",
+      "phone/touch.json": "ecb77ec08eeeb5b5d471c6a39a62f7f5658d6badbc0e6dc314aa988e5ed0456e",
+      "render.json": "56de863af1bcbbc7d5413bcfd85f3e8c7538f17ece4fb0e337e0eec556898dc7",
+      "usage.json": "d19dab8bfedff717a16980e2ca01db29683a6522b22555c665c1534d9b48117c",
+      "walk/console.json": "dd8a122181d9eadd443a37935b7e3fb07edf1a39c925ecf9a234d39cd1c261b3",
+      "walk/corridor.json": "2695ee5fa96457a1406978f42932b061d7c0c10e95b5bea0d6625ebc39a9d11e",
+      "walk/events.json": "d543530f185c99e2711212683924c99b0700e73db9fad093612bc3730c7cdd3d",
+      "walk/lane.jpg": "afdae9d5c8e31ce15605af1eae60adc99d689d7d23e6b8725df9d2598faee353",
+      "walk/route.csv": "6b103adad28915fb813679d308a31dbf9d24f1055e740a735d3a0855e93a5911",
+      "walk/square.jpg": "ddca67c731fee3f9ed6203ce4cac857dd523c702dc4579334babd2893b6ee810",
+      "walk/support.csv": "c82a8435ff8ba889549f37e803bc15ad36682d332f61b7114a93ee9917ec8972",
+      "web-summary.json": "031e1c4245540f6f9fcd0d9c71f83c78c3a4b833da1f6a26dcbce6d9f971cd0c"
+    },
+    "visual_notes": "The path descends from a wooden gate to a small fountain. Red tile ridges, shop shutters, an overflowing lemon balcony and a lake with sails give the square a clear orientation.",
+    "development_notes": "The creator assembled a Three.js scene from procedural modules for terrain, buildings, gardens, lighting and street life. It implemented input, collisions and an orbiting overview in JavaScript and bundled those modules with esbuild.",
+    "limits": "The walking trace tests the approach, with vertical support measured beneath the camera. It does not cover every doorway. One sampled creator inspection repositions the camera. The independent route starts at the gate without repositioning. Phone checks use Chromium touch emulation.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "0a0eea442845bddeb7b4b5e36618524e7aba710c63b957688abab0779fc364bc",
+  "setup_seconds": 1.442,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 7728308,
+      "cached_input_tokens": 7604868,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49549,
+      "reasoning_output_tokens": 7101
+    },
+    "increment": {
+      "input_tokens": 7728308,
+      "cached_input_tokens": 7604868,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49549,
+      "reasoning_output_tokens": 7101
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 108,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 7728308,
+      "cached_input_tokens": 7604868,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49549,
+      "reasoning_output_tokens": 7101
+    },
+    "thread_start": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 7728308,
+      "cached_input_tokens": 7604868,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49549,
+      "reasoning_output_tokens": 7101
+    },
+    "counters_reconcile": true
+  },
+  "early_capture": {
+    "creator_capture_index": 0,
+    "by_seconds": 357.482,
+    "method": "preview",
+    "sha256": "14ef7f01d17989c46e7fd511ea86dfe2805ea3e956ec41f41e65a04ec4bb0788"
+  },
+  "early_input": {
+    "steps": [
+      {
+        "index": 8,
+        "by_seconds": 928.092,
+        "via": "preview",
+        "actions": [],
+        "additional_script": false,
+        "file": "motion-8.jpg",
+        "sha256": "0568faa91eb974040dd5f4349e84dd1489aeaa76b1825b8c1aee10f00a9216ce"
+      },
+      {
+        "index": 9,
+        "by_seconds": 943.541,
+        "via": "preview",
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 90,
+            "y": 756,
+            "to_x": 91,
+            "to_y": 698,
+            "x2": 316,
+            "y2": 739,
+            "to_x2": 241,
+            "to_y2": 749,
+            "ms": 600,
+            "hold_ms": 700
+          }
+        ],
+        "additional_script": true,
+        "file": "motion-9.jpg",
+        "sha256": "195091977fa5e2af30525feb0e0cf417f68bb88598f1392853b227d7e5743a7b"
+      }
+    ],
+    "by_seconds": 943.541,
+    "observation": "A two-finger gesture advanced from an open lane to a numbered house wall, changing the angle of view. The optional JavaScript only read state before the gesture. This bounds the first observed walk, not when it became possible."
+  },
+  "play": "/generated/e02-01/"
+}

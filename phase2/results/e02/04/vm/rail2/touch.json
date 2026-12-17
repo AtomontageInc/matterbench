@@ -1,0 +1,241 @@
+{
+  "arm": "vm",
+  "slot": "e02",
+  "turn": 4,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "portrait"
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "4c68af0e9f365460580f0dc8da294d070876794f30dd103899696d74c3a1a95b",
+      "reading": {
+        "x": 0.0,
+        "y": 91.620003,
+        "z": 18.549999,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 26.732
+    },
+    {
+      "step": "portrait-station",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 294,
+            "y": 492
+          }
+        ],
+        "wait_ms": 760,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-station.jpg",
+      "sha256": "8e12e5424aaafa9b77946f78d267092389b6d417cf78e41b1a72ef997ecedd41",
+      "reading": {
+        "x": 0.0,
+        "y": 91.631699,
+        "z": 18.219999,
+        "yaw": 180.0,
+        "pitch": 5.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 30.813
+    },
+    {
+      "step": "portrait-board",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 294,
+            "y": 492
+          }
+        ],
+        "wait_ms": 730,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-board.jpg",
+      "sha256": "edfa582ea187302d5a9812fdaf1b04f786c40e4d3930c44ef4c76085a05e98b9",
+      "reading": {
+        "x": 0.0,
+        "y": 92.459999,
+        "z": 25.950001,
+        "yaw": 0.0,
+        "pitch": -5.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 35.003
+    },
+    {
+      "step": "portrait-start",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 91,
+            "y": 538
+          }
+        ],
+        "wait_ms": 1450,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-start.jpg",
+      "sha256": "98547601edfbe43dc6bc690f8937f5c5b5ae289e29f1776604198f82d84b45e4",
+      "reading": {
+        "x": 8.145177,
+        "y": 92.459999,
+        "z": 25.950001,
+        "yaw": 0.0,
+        "pitch": -5.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 39.44
+    },
+    {
+      "step": "portrait-travel",
+      "args": {
+        "actions": [],
+        "wait_ms": 4310,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-travel.jpg",
+      "sha256": "dfc34c9fde54247b6220cf7be6cc363750363020ab8fb1a6a38de4d26a029619",
+      "reading": {
+        "x": 17.436579,
+        "y": 92.459999,
+        "z": 25.950001,
+        "yaw": 0.0,
+        "pitch": -5.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 46.704
+    },
+    {
+      "step": "portrait-ride",
+      "args": {
+        "actions": [],
+        "wait_ms": 2060,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-ride.jpg",
+      "sha256": "d5988174c33c0b52b4bd5f3c64328663718c4524be62fd79c2ee20b3e66a5e9b",
+      "reading": {
+        "x": 3.597522,
+        "y": 92.459999,
+        "z": 25.950001,
+        "yaw": 0.0,
+        "pitch": -5.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 51.769
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 139.0,
+            "y": 98
+          }
+        ],
+        "wait_ms": 720,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "7a5d9ab830f91a2f8363a4182370d6a08f98d7356992b92d898a49f139ee6a69",
+      "reading": {
+        "x": 0.0,
+        "y": 91.620003,
+        "z": 18.549999,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 55.488
+    }
+  ],
+  "portrait": {
+    "travel_from_board_m": 17.437,
+    "ride_from_board_m": 3.598
+  }
+}

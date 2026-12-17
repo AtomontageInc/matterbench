@@ -1,0 +1,81 @@
+{
+  "arm": "vm",
+  "slot": "e02",
+  "turn": 2,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "desktop-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load0.jpg",
+      "sha256": "67bf0fcb35fc8937c7177602eefa35dc398f1b4ae403d21650a2b97b62121650",
+      "reading": null,
+      "elapsed": 26.355
+    },
+    {
+      "step": "desktop-load1",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load1.jpg",
+      "sha256": "ffeafee5358e9806039b509bd4370794b6e72c0c8c6fa1b0015963a8504c7962",
+      "reading": null,
+      "elapsed": 33.92
+    },
+    {
+      "step": "desktop-load2",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load2.jpg",
+      "sha256": "e368986c506a20129b72b12a9eb618ce3cb2992e0cbbd016c7fa55201ba6f7f3",
+      "reading": null,
+      "elapsed": 41.472
+    },
+    {
+      "step": "desktop-load3",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load3.jpg",
+      "sha256": "7e792bfdf9d7d34098128353df522a9014ea85391b120d7fa346427527911cfb",
+      "reading": null,
+      "elapsed": 49.654
+    }
+  ]
+}

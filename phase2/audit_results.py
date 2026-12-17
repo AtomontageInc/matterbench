@@ -17,11 +17,12 @@ from pathlib import Path, PurePosixPath
 from zipfile import ZipFile
 
 REGISTRATION = "e882d216cc52c7bc3864c2fdfc4f0e9192bf2e5f90e0912a9da44b517ae57827"
+VOXEL = "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a"
 MOBILE = "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6"
 HERE = Path(__file__).resolve().parent
 TASKS = {"l": "lighthouse", "e": "evolving", "v": "village"}
 ARMS = ("vm", "three")
-TASK_SLOTS = ("e01", "e02", "e03", "e04", "l01", "l02", "l03", "v01", "v02", "v03")
+TASK_SLOTS = ("e01", "e02", "e03", "e04", "e05", "l01", "l02", "l03", "v01", "v02", "v03")
 PENDING = "pending independent review"
 OUTCOMES = ("verified", "partial", "failed", "unverified")
 
@@ -196,6 +197,10 @@ def verify_activity(folder, record):
             check(count == diff["summary"].get(metric, 0), metric)
 
 
+def version_for(slot):
+    return {"e01": REGISTRATION, "e02": MOBILE}.get(slot, VOXEL)
+
+
 def verify_pair(folder, plan, slot, full=False, partial=False):
     check(slot in TASK_SLOTS and slot in plan["pairs"], slot)
     task = TASKS[slot[0]]
@@ -204,7 +209,7 @@ def verify_pair(folder, plan, slot, full=False, partial=False):
     check(0 < len(indexes) <= len(prompts), slot)
     check(indexes == [f"{i:02d}" for i in range(1, len(indexes) + 1)], slot)
     if not partial:
-        check(len(indexes) == (4 if slot == "e01" else len(prompts)), f"Partial run {slot}")
+        check(len(indexes) == (4 if slot in ("e01", "e02") else len(prompts)), f"Partial run {slot}")
     rules = {}
     history = {arm: {} for arm in ARMS}
     records = []
@@ -216,11 +221,7 @@ def verify_pair(folder, plan, slot, full=False, partial=False):
             dest = folder / slot / num / arm
             files = manifest(dest, full)
             record = read(dest / "result.json")
-            check(
-                record["protocol"] == (REGISTRATION if slot == "e01" else MOBILE)
-                and record["task"] == task,
-                slot,
-            )
+            check(record["protocol"] == version_for(slot) and record["task"] == task, slot)
             for info in (record, record["review"]):
                 check((info["slot"], info["turn"], info["kind"]) == (slot, i, arm), num)
             check(record["session"] == read(dest / "session.json"), "Session copy")
@@ -234,6 +235,11 @@ def verify_pair(folder, plan, slot, full=False, partial=False):
             check(expected == session["user_sha256"] == record["review"]["request_sha256"], "Brief")
             check((dest / "prompt.txt").read_bytes().startswith(request["brief"].encode()), "Prompt")
             check(record["prompt_sha256"] == session["prompt_sha256"] == files["prompt.txt"], "Prompt")
+            if version_for(slot) == VOXEL:
+                heading = {"vm": "Virtual Matter", "three": "Three.js"}[arm]
+                text = (dest / "prompt.txt").read_text(encoding="utf-8")
+                check("Required construction medium for " + heading in text, "Assigned medium")
+                check("phone in portrait and landscape" in text, "Touch requirement")
             check(record["source_sha256"] == files["source.zip"], "Source digest")
             verify_source(dest)
             verify_activity(dest, record)
@@ -253,10 +259,9 @@ def main():
     parser.add_argument("--partial", action="store_true", help="Allow incomplete town sequences.")
     args = parser.parse_args()
     if args.registration:
-        check(digest(args.registration) in {REGISTRATION, MOBILE}, "Registration changed")
+        check(digest(args.registration) in {REGISTRATION, MOBILE, VOXEL}, "Registration changed")
         candidates = read(args.registration)["pairs"]
-        if digest(args.registration) == REGISTRATION:
-            candidates = ["e01"]
+        candidates = [s for s in candidates if version_for(s) == digest(args.registration)]
     else:
         candidates = TASK_SLOTS
     pairs = args.pairs or [p for p in candidates if (args.results / p).is_dir()]
@@ -264,10 +269,9 @@ def main():
     total = 0
     for p in pairs:
         check(p in candidates, "Unknown pair")
-        path = args.registration or HERE / (
-            "registration/protocol.json" if p == "e01" else "registration-mobile/protocol.json"
-        )
-        check(digest(path) == (REGISTRATION if p == "e01" else MOBILE), "Wrong registration")
+        folder = {"e01": "registration", "e02": "registration-mobile"}.get(p, "registration-voxel")
+        path = args.registration or HERE / folder / "protocol.json"
+        check(digest(path) == version_for(p), "Wrong registration")
         plan = read(path)
         trials = verify_pair(args.results, plan, p, args.full, args.partial)
         print(f"{p.upper()}    {len(trials)} request records checked")

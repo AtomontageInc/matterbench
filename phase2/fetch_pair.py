@@ -17,7 +17,7 @@ from urllib.parse import quote
 
 SOURCE = Path(__file__).resolve().parent / "results"
 BASE = "https://bench.virtualmatter.ai/phase2/results/"
-SLOTS = ("e01", "e02", "e03", "e04", "l01", "l02", "l03", "v01", "v02", "v03")
+SLOTS = ("e01", "e02", "e03", "e04", "e05", "l01", "l02", "l03", "v01", "v02", "v03")
 LIMIT = 25 * 1024**2
 
 

@@ -4,3 +4,5 @@ Return only a JSON object for world.json. The published player provides phone wa
 - Optional features array of toggle (E switches beam and lamps), night (N), cooperative (two simultaneous pad occupants unlock gold, walking picks it up, R resets, two tabs share progress), ride (E by train boards, again starts and again exits, requires rail=[startX,y,z,endX] and train parts).
 - Optional goal is plain text up to 260 characters, palette day, tropical or dusk, and views mapping overview, ground, detail, interior to [eyeX,eyeY,eyeZ,lookX,lookY,lookZ]. Frame all major features. Give complete replacement JSON each turn.
 - A box with role water blocks walking on its surface. Bridge floors must be higher. A pair of parts with role hatch at the same X,Z leads between floors with F. Center each hatch 0.04 m above its walkable surface.
+
+The native medium for this controlled exercise is editable 3D scene data. Use the supported shapes for physical content. The supplied Three.js player renders these parts.

@@ -1,0 +1,47 @@
+{
+  "turn": 3,
+  "summary": {
+    "edited_files": 3,
+    "edited_bytes_after": 87577,
+    "bytes_before_edited_or_removed": 74373,
+    "inserted": 302,
+    "deleted": 12,
+    "deleted_in_existing": 12,
+    "added_in_existing": 302,
+    "previous_custom_lines": 1723,
+    "previous_custom_bytes": 67916,
+    "current_custom_lines": 2013,
+    "current_custom_bytes": 78566
+  },
+  "group_files": {
+    "document": 2,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 1843,
+      "after_bytes": 2711,
+      "path": "CheckRoutes.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 4614,
+      "after_bytes": 6300,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 67916,
+      "after_bytes": 78566,
+      "path": "Vale.lua",
+      "added": 302,
+      "removed": 12,
+      "before_lines": 1723,
+      "after_lines": 2013
+    }
+  ]
+}

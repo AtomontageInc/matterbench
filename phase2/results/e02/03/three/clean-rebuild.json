@@ -1,0 +1,26 @@
+{
+  "source_sha256": "fdf8f74ab4a6b99bb872d3a2955dbed89335dfd7fff80bd611c7759a7c9cab09",
+  "libraries_sha256": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+  "installed_with": "npm ci --ignore-scripts --no-fund --no-audit",
+  "tool": "esbuild 0.28.2",
+  "arguments": [
+    "src/main.js",
+    "--bundle",
+    "--outfile=dist/bellacqua.js",
+    "--minify",
+    "--target=es2020"
+  ],
+  "html": "src/index.html",
+  "files": {
+    "dist/bellacqua.js": {
+      "submitted": "208cc7c2de5ed76615317e07bfdcdb81970a319dcd649b8613a8bbcb4cb4ef32",
+      "rebuilt": "208cc7c2de5ed76615317e07bfdcdb81970a319dcd649b8613a8bbcb4cb4ef32"
+    },
+    "dist/index.html": {
+      "submitted": "48a767ae79a7f710e57c0d6f35d7d743e0689be82dd014acd0d39b819700b47f",
+      "rebuilt": "48a767ae79a7f710e57c0d6f35d7d743e0689be82dd014acd0d39b819700b47f"
+    }
+  },
+  "all_match": true,
+  "time": "2026-12-17T03:50:57.732552+00:00"
+}

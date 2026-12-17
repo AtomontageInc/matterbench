@@ -16,11 +16,19 @@ A task is one JSON document under `tasks/`, named after its stable ID. [The sche
 
 ## Mobile controls
 
-Starter 1.2.0, farm 1.1.0 and smoke 1.1.0 require touch in every request. Evolving World is now 1.2.0 and the other tasks are 1.1.0. Include the same final paragraph as Signal Rock in each new prompt, including every update to an existing world. Give each new gameplay action an on-screen control. Test two simultaneous touches and verify release, reset, overview, readable instructions and thumb access at 390 × 844 and 844 × 390. Keep desktop input working.
+Starter 1.3.0, farm 1.2.0 and smoke 1.2.0 require touch and native construction in every request. Evolving World is now 1.3.0 and the other tasks are 1.2.0. Include the same two final paragraphs as Signal Rock in each new prompt, including every update to an existing world. Give each new gameplay action an on-screen control. Test two simultaneous touches and verify release, reset, overview, readable instructions and thumb access at 390 × 844 and 844 × 390. Keep desktop input working.
 
-The [active Phase 2 registration](https://bench.virtualmatter.ai/phase2/mobile/) adds a separate touch criterion. The controlled archive kit reports phone usability in the evaluation rubric and supplies player controls. Its existing automatic score covers the same original probes. A passing historical score is insufficient evidence of touch support. The [frozen task catalog](docs/history/keyboard/README.md) keeps archived prompts and hashes available offline.
+The [active Phase 2 registration](https://bench.virtualmatter.ai/phase2/voxel/) checks phone access and construction separately. The controlled archive kit reports phone usability in the evaluation rubric and supplies player controls. Its existing automatic score covers the same original probes. A passing historical score is insufficient evidence of touch support. The [frozen task catalog](docs/history/keyboard/README.md) keeps archived prompts and hashes available offline.
+
+## Construction in the assigned medium
+
+Pair the shared prompt with the instructions for its environment on every request. The [Phase 2 constructor rules](phase2/registration-voxel/medium.py) apply to all its tasks and follow-ups. For an independent project use the corresponding guide from `matterbench/guides`. Build physical scenery and moving objects with the native Vox API in Virtual Matter. Use editable scene geometry in Three.js. HUD elements, lighting and non-solid effects have limited exceptions. A voxel foundation with mesh houses fails the Virtual Matter assignment.
+
+Inspect source, delivery and the running result together. Sample roofs or walls above ground level. Adapt [inspection.lua](phase2/registration-voxel/inspection.lua) to the observed world coordinates. Distinguish an object hit from the terrain below it. Examine client-only shapes and moving features as well. A screenshot or component count alone cannot verify the medium. Report inconclusive readings as unverified, keep failed attempts and include diagnostic evidence. The archive kit has no automatic medium verdict. An offline Lua parse cannot establish native construction.
 
 ## Earlier versions
+
+[The touch-only catalog](https://github.com/AtomontageInc/matterbench/tree/7062afdcdbbdd942aed4d0b173e6b07bb661230b/tasks) predates the native construction requirement. Keep these records separate.
 
 The standalone farm suite 1.0.0 is a separate extension. It keeps the original starter and field study intact. Its standard source pilot uses an empty workspace on both targets.
 
