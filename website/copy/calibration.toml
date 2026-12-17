@@ -14,31 +14,31 @@ play_opens_a_separate_edition = "Play opens a separate edition with touch contro
 
 what_worked_on_the_way = "What worked on the way up"
 
-both_builds_showed_the_nine = "Both builds showed the nine requested features. The two paths took different turns and the tests used different interfaces. The observations describe this pair only."
+both_builds_showed_the_nine = "Both builds showed the nine requested features. The two paths took different turns and the tests used different interfaces. These results cover two calibration builds."
 
-we_used_the_original_task = "We used the original task’s 15° per second threshold for the light. The creative brief asked for a readable moving beam. We found warm light in both submissions. Visual preference has no score here."
+we_used_the_original_task = "The evaluator used the original task’s 15° per second threshold for the light. The creative brief asked for a readable moving beam. Both submissions showed warm light. Visual preference has no score here."
 
-we_called_the_submitted_lua = "We called the submitted Lua movement code on a new walker in the hosted editor, passing the same directional inputs as walking. The test did not write player positions or move the saved camera. Downward collision rays sampled the route. Still images came from a separate editor camera placed at observed poses."
+we_called_the_submitted_lua = "The evaluator called the submitted Lua movement code on a new walker in the hosted editor, passing the same directional inputs as walking. The test did not write player positions or move the saved camera. Downward collision rays sampled the route. Still images came from a separate editor camera placed at observed poses."
 
-a_separate_signed_out_chromium = "A separate signed-out Chromium visit loaded the game and displayed the pier and controls. We have no verified guest traversal to the top. The editor reported no server or client errors at inspection. The web client emitted startup and main-thread warnings."
+a_separate_signed_out_chromium = "A separate signed-out Chromium visit loaded the game and displayed the pier and controls. A full guest climb remains unverified. The editor reported no server or client errors at inspection. The web client emitted startup and main-thread warnings."
 
-we_first_loaded_the_original = "We first loaded the original files in Chromium. A second page used real key events, 100 ms animation steps after aligning the view, and a camera observer. A downward ray tested visible, opaque meshes beneath the feet. A clean signed-out visit to the deployed version also exercised night mode and the guided walk."
+we_first_loaded_the_original = "Chromium first loaded the original files. A second page used real key events, 100 ms animation steps after aligning the view, and a camera observer. A downward ray tested visible, opaque meshes beneath the feet. A clean signed-out visit to the deployed version also exercised night mode and the guided walk."
 
-the_first_route_missed_a = "The first route missed a bend and met the wall. The next walk reached the gallery, then a ray test failed on a billboard. We repeated the walk with the test restricted to meshes. No creator code changed."
+the_first_route_missed_a = "The first route missed a bend and met the wall. The next walk reached the gallery, then a ray test failed on a billboard. The evaluator repeated the walk with the test restricted to meshes. No creator code changed."
 
 each_ray_started_cm_above = "Each ray started 60 cm above the observed foot height and extended 60 cm below. A surface within 30 cm counted as support. Neither test establishes collision safety at every point. Both projects use guided stair movement and custom walking boundaries. Their creators reported possible overlap with small decorative objects."
 
 work_recorded_by_the_agent = "Work recorded by the agent"
 
-the_host_already_served_eider = "The host already served Eider when we joined as a guest. Vesper needed a separate review and deployment. The delivery times include evaluator delays and cannot be used to rank platform speed. We have no comparable first-playable timestamp."
+the_host_already_served_eider = "The host already served Eider at the first guest visit. Vesper needed a separate review and deployment. The delivery times include evaluator delays and cannot be used to rank platform speed. Time to first play remains unknown."
 
 both_used_existing_codex_subscription = "Both used existing Codex subscription access. There was no paid API call or additional purchase. The observed Virtual Matter account credit change was zero. Inference prices, hosting charges attributable to these runs and exact model-call counts are unknown."
 
 input_counts_include_repeated_context = "Input counts include repeated context. Tool actions can contain several commands. The line count includes generators and HTML, with lockfiles, bundles, docs and metadata excluded. It measures the size of saved work."
 
-we_assign_one_category_per = "We assign one category per completed shell action, file change or project call. Tool names identify screenshots, transfers and log checks. Shell patterns check for build steps, writes, documentation and tests in that order. General reads count as inspection."
+we_assign_one_category_per = "The runner assigns one category per completed shell action, file change or project call. Tool names identify screenshots, transfers and log checks. Shell patterns check for build steps, writes, documentation and tests in that order. General reads count as inspection."
 
-we_read_a_fixed_sample = "We read a fixed sample of 12 actions per session, selected without replacement with Python seed 15001. Twenty-two had a clear match. Web actions 132 and 150 combined an edit and a build. Build took precedence. Category counts depend on the interfaces and command grouping. Durations can overlap and omit reasoning."
+we_read_a_fixed_sample = "The evaluator checked a fixed sample of 12 actions per session, selected without replacement with Python seed 15001. Twenty-two had a clear match. Web actions 132 and 150 combined an edit and a build. Build took precedence. Category counts depend on the interfaces and command grouping. Durations can overlap and omit reasoning."
 
 a_client_side_command_returned = "A client-side command returned HTTP 409 with no browser connected. One large voxel edit hit the engine’s frame-stall limit. The creator recovered and saved the world. Two attempts to bring a 94 MB terrain asset into the workspace hit our bridge’s 16 MiB limit. The official CLI had retrieved the file successfully."
 
@@ -46,7 +46,7 @@ provisioning_also_needed_one_retry = "Provisioning also needed one retry of the 
 
 the_first_offline_lighting_bake = "The first offline lighting bake failed when a texture constructor met a mock image object. A follow-up check could not find the missing baked data. The creator changed its build support and recovered."
 
-the_first_natural_local_launch = "The first natural local launch took 7.0 seconds to two animation frames. A further 21 frame intervals took 6.87 seconds with software rendering. We observed readback warnings. The hosted renderer ran elsewhere, so we did not compare frame rates. Playback on a device with hardware acceleration can differ substantially."
+the_first_natural_local_launch = "The first natural local launch took 7.0 seconds to two animation frames. A further 21 frame intervals took 6.87 seconds with software rendering. Chromium reported readback warnings. The different renderers preclude a frame-rate comparison. Playback on a device with hardware acceleration can differ substantially."
 
 the_assignment_word_for_word = "The assignment, word for word"
 

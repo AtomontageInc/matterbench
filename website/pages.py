@@ -78,6 +78,7 @@ class Wording:
 
 
 words = Wording(HERE / "copy")
+benchmarks = runpy.run_path(str(HERE / "benchmarks.py"))
 
 
 @lru_cache(maxsize=256)
@@ -107,8 +108,8 @@ def page(path, title, description, content, cover="/phase2/calibration/vm/overvi
 <meta property="og:title" content="{e(title)} · MatterBench"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website">
 <meta property="og:image" content="{host + cover}"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/public-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/phase2/study.css"><script defer src="/phase2/study.js"></script></head>
-<body>{nav}<main id="main" class="wrap">{content}</main>{foot}</body></html>'''
+<link rel="stylesheet" href="/phase2/study.css"><link rel="stylesheet" href="/phase2/benchmarks/families.css"><script defer src="/phase2/study.js"></script></head>
+<body>{nav}{benchmarks["nav"](path)}<main id="main" class="wrap">{content}</main>{foot}</body></html>'''
 
 
 def intro(label, title, body, items):
@@ -746,7 +747,7 @@ def section(duo, nmax, d):
  <div class="proof"><details><summary>[[comparison.details]]</summary><p class="brief-text">{common}</p><p>[[comparison.intro]]</p></details>
  <details><summary>[[comparison.results]]</summary>{prior}<div class="pair">{"".join(requirements(r) for r in duo)}</div></details>
  <details><summary>[[comparison.work]]</summary><div class="split"><div>{measurements(duo)}</div><div><h3>[[comparison.numbers]]</h3>
- <p>Counts describe this request only. On resumed threads we cross-check the difference in totals against the sum of new usage records. Repeated context is included. See the <a href="https://github.com/openai/codex/blob/rust-v0.178.0/codex-rs/exec/src/event_processor_with_jsonl_output.rs#L669-L685">Codex CLI token counters</a>. A usage update is only a proxy for an inference call. Output counters can be absent on a timeout. No incremental API purchase was made. Subscription expense, equivalent API price and attributable hosting expense are unknown.</p>
+ <p>Counts describe this request only. On resumed threads the evaluator checks the difference in totals against the sum of new usage records. Repeated context is included. See the <a href="https://github.com/openai/codex/blob/rust-v0.178.0/codex-rs/exec/src/event_processor_with_jsonl_output.rs#L669-L685">Codex CLI token counters</a>. A usage update is only a proxy for an inference call. Output counters can be absent on a timeout. No incremental API purchase was made. Subscription expense, equivalent API price and attributable hosting expense are unknown.</p>
  <p>[[comparison.actions]]</p><p>[[comparison.unknown]]</p></div></div></details>
  <details><summary>[[comparison.creator]]</summary><div class="pair">{observations}</div></details>
  <details><summary>[[comparison.reproduce]]</summary><p>[[comparison.replay]]</p><div class="pair">{"".join(replication(r, d / f"{i:02d}" / r["kind"]) for r in duo)}</div></details></div></article>'''
@@ -847,7 +848,7 @@ def build_pair(slot, directory, start=1):
     assert a["slot"] == b["slot"] == slot
     for i, (r, s) in enumerate(data, 1):
         assert r["turn"] == s["turn"] == i and r["slot"] == s["slot"] == slot
-    title = f"{name} · Pair {cid}"
+    title = f"{name} · Comparison {cid}"
     description = words.plain("comparison.description")
     start = min(start, size)
     introtext = (
@@ -856,12 +857,13 @@ def build_pair(slot, directory, start=1):
         else words.html(f"comparison.{task}_intro")
     )
     output = intro(
-        f"Phase 2 &nbsp; / &nbsp; {PLANS['tasks'][task]['number']} &nbsp; / &nbsp; Pair {cid}",
+        f"Phase 2 &nbsp; / &nbsp; {PLANS['tasks'][task]['number']} &nbsp; / &nbsp; Comparison {cid}",
         name,
         introtext,
         [
-            "GPT-6.3 Astra · high reasoning",
-            "Two independent Codex sessions",
+            "Model · " + e(a["model"]) + " · high reasoning",
+            "Harness · " + e(a["cli"]),
+            "Context and output caps · unrecorded",
             f"{size} saved requests per world" if size > 1 else "One brief per world",
             "30 min initial build · 10 min per change"
             if task == "evolving"
@@ -880,8 +882,20 @@ def build_pair(slot, directory, start=1):
             + ' uses polygon scenery in Virtual Matter.</strong> The original prompts allowed mesh construction. The original checks measure play and features. <a href="/phase2/voxel/#evidence">Inspect the house probes and the revised voxel requirement</a>.</p></aside>'
         )
     else:
-        output += '<p class="sub">We require editable native voxels in Virtual Matter and editable Three.js geometry in the browser. <a href="/phase2/voxel/">How we verify construction</a>.</p>'
-    if slot == "e04" and size == 2:
+        output += '<p class="sub">The briefs require editable voxels in Virtual Matter and editable Three.js geometry in the browser. <a href="/phase2/voxel/">Construction checks</a>.</p>'
+    if slot in ORDER:
+        setup = benchmarks["API"]["amendment"](a)
+        output += f'<p class="sub">Setup · {benchmarks["label"](setup)} · <a href="/phase2/benchmarks/scene/">Compare all scene trials</a></p>'
+        if "amendment" in a:
+            indexed = a["amendment"]["skill_available"]
+            opened = sum(x["received"] for step in data for x in step[0]["amendment"]["skill_reads"])
+            note = (
+                f"{opened} successful guide requests including index lookups."
+                if indexed
+                else "The project used its original documentation."
+            )
+            output += f'<p class="sub">Virtual Matter stills include a two-second wait. {note} <a href="{GH}/indexed">Creator tools and method</a></p>'
+    if slot == "e04":
         output += '<aside class="call"><p>[[comparison.e04_pause]]</p></aside>'
     if task == "evolving" and size == 10 and slot in ORDER:
         output += f'<div class="links"><a class="button" href="/phase2/review/{slot}/">Compare the final revision without labels</a><a href="#project">Totals for all ten requests</a></div>'
@@ -904,7 +918,7 @@ def build_pair(slot, directory, start=1):
     if slot in ORDER and task == "evolving" and size == 10:
         output += project_totals(slot, directory)
     output += f'''<section class="block"><h2>[[comparison.about]]</h2><p>[[comparison.method]]</p>
- <div class="links"><a href="/phase2/protocol/">Scoring protocol</a><a href="{GH}">Run the experiment</a><a href="/phase2/calibration/">Calibration pair</a><a href="/">All results</a></div></section>'''
+ <div class="links"><a href="/phase2/protocol/">Scoring protocol</a><a href="{GH}">Run the experiment</a><a href="/phase2/calibration/">Calibration builds</a><a href="/">All results</a></div></section>'''
     root = "/phase2/results/" + slot + "/"
     cover = (
         root + "01/vm/overview.jpg"
@@ -1019,15 +1033,15 @@ def table(data):
         slot = item["slot"]
         progress = f" · {item['saved']}/10" if slot.startswith("e") and item["saved"] < 10 else ""
         lines.append(
-            f'''<tr><th scope="row"><a href="{item["path"]}">{SHORT[slot[0]]} <span>{slot.upper()}{progress}</span></a></th><td>{side(item["vm"])}</td><td>{side(item["three"])}</td></tr>'''
+            f'''<tr><th scope="row"><a href="{item["path"]}">{SHORT[slot[0]]} <span>{slot.upper()}{progress} · {benchmarks["label"](benchmarks["API"]["read"](PHASE / "indexed/lock.json")["comparisons"].get(slot, "original-03"))}</span></a></th><td>{side(item["vm"])}</td><td>{side(item["three"])}</td></tr>'''
         )
     return f"""<section id="all-pairs" class="block split comparisons">
  <div><p class="label">[[home.table_label]]</p><h2>[[home.table_title]]</h2>
  <p>[[home.table_intro]]</p>
  <p>[[home.table_note]]</p>
  <div class="links"><a href="/phase2/overview.json">[[home.download]]</a><a href="/phase2/tasks/">[[home.prompts]]</a><a href="/phase2/voxel/">Protocol</a></div></div>
- <div><table><thead><tr><th scope="col">Task and pair</th><th scope="col">Virtual Matter</th><th scope="col">Three.js</th></tr></thead><tbody>{"".join(lines)}</tbody></table>
- <p class="sub">[[home.table_legend]]</p></div></section>"""
+ <div><table><thead><tr><th scope="col">Task and setup</th><th scope="col" title="[[home.table_legend]]">Virtual Matter</th><th scope="col" title="[[home.table_legend]]">Three.js</th></tr></thead><tbody>{"".join(lines)}</tbody></table>
+ <p class="sub">Independent visual votes · pending</p></div></section>"""
 
 
 def card(slot, rows):
@@ -1076,18 +1090,21 @@ def homepage(pairs, data):
     validate(first["slot"] == "e03" and vm["applicable"] == web["applicable"], "Check E03 scope")
     text = words.html("findings.summary", vm=vm["verified"], three=web["verified"], total=vm["applicable"])
     meta = [
-        "GPT-6.3 Astra · Codex CLI 0.178.0",
+        "Model · GPT-6.3 Astra",
+        "Harness · Codex CLI 0.178.0",
+        "Context cap · unrecorded",
         words.html("home.pair_count", count=len(pairs)),
         "[[home.devices]]",
         '<a href="#all-pairs">[[home.all_scores]]</a>',
+        '<a href="/phase2/benchmarks/scene/">Filter trials and view charts</a>',
     ]
     content = intro("MatterBench &nbsp; / &nbsp; Phase 2", "[[home.title]]", text, meta)
     sample = "".join(card(slot, pairs[slot]) for slot in ORDER[:3] if slot in pairs)
     content += (
         '<div id="experiments">' + sample + '<p class="sub">[[home.selection]]</p></div>' + table(data)
     )
-    content += '<div class="block" id="calibration"><p class="label">[[home.calibration_label]]</p><p>[[home.calibration_intro]]</p></div>'
-    content += read(HERE / "templates/home-history.html")
+    content += '<details class="earlier-research"><summary>Calibration, earlier towns and the research archive</summary><div class="block" id="calibration"><p class="label">[[home.calibration_label]]</p><p>[[home.calibration_intro]]</p></div>'
+    content += read(HERE / "templates/home-history.html") + "</details>"
     first_vm = pairs["e03"][-1][0]
     cover = shots(first_vm) + "/overview.jpg"
     if not has_image(PHASE / "results" / "e03" / f"{len(pairs['e03']):02d}" / "vm", "overview.jpg"):
@@ -1126,9 +1143,19 @@ def render():
     data = overview(pairs)
     yield "phase2/overview.json", (json.dumps(data, indent=2, ensure_ascii=False) + "\n").encode()
     contents = {"index.html": homepage(pairs, data)}
+    family_pages, report = benchmarks["render"](words, page)
+    contents.update(family_pages)
+    yield "phase2/benchmarks/data.json", report
+    for asset in ("filters.js", "families.css"):
+        yield "phase2/benchmarks/" + asset, (HERE / "static" / asset).read_bytes()
     for slug, cover in REFERENCE.items():
         path = f"/phase2/{slug}/"
         content = read(HERE / f"templates/{slug}.html")
+        if slug in ("voxel", "mobile", "protocol"):
+            explanation = '<p class="sub">In the original protocol below, a pair means two independent builds of the same brief, one per environment.</p>'
+            if slug == "voxel":
+                explanation += f'<p class="sub"><a href="{GH}/indexed">Documentation extension</a> · V02, L02, E05, L03 and V03 have separately identified creator tools.</p>'
+            content = content.replace("</section>", explanation + "</section>", 1)
         contents[f"phase2/{slug}/index.html"] = page(
             path, f"[[{slug}.browser_title]]", f"[[{slug}.description]]", content, cover
         )

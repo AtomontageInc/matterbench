@@ -1,0 +1,84 @@
+.benchmark-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;align-items:stretch}
+.benchmark-tabs a{display:flex;align-items:center;justify-content:center;text-align:center;padding:15px 8px;line-height:1.26;color:#c5d0d2;border-bottom:2px solid var(--edge);text-wrap:balance;font-size:clamp(.83rem,1.18vw,1.05rem)}
+.benchmark-tabs a[aria-current],.benchmark-tabs a:hover{color:var(--accent);border-color:var(--accent);background:#152321;text-decoration:none}
+.bench-view{max-width:1390px;margin:auto}
+.bench-view .intro{padding-bottom:20px}
+.bench-view h1{font-size:clamp(2rem,4.2vw,4rem)}
+.bench-view .lede{max-width:68ch}
+.bench-intent{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0 0;gap:12px 30px}
+.bench-intent dt,.bench-controls label,.vote-form label{font-size:.84rem;font-weight:650;letter-spacing:.015em;color:var(--dim)}
+.bench-intent dd{font-size:.96rem;line-height:1.45;margin:4px 0}
+.bench-intent dt{color:var(--accent)}
+.bench-controls,.vote-form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr)) auto;gap:12px;align-items:end;padding:20px 0 14px;border-top:1px solid var(--edge)}
+.bench-view select,.bench-view input,.bench-view button{background:var(--surface);color:var(--bright);border:1px solid #536466;min-height:44px;font:inherit;font-size:.95rem;line-height:1.2;letter-spacing:normal;padding:9px 10px;border-radius:6px;max-width:100%}
+.bench-view select,.bench-view input{display:block;width:100%;margin-top:5px;font-weight:500;min-width:0}
+.bench-view button,.bench-view select{cursor:pointer}
+.bench-view button:hover{border-color:var(--accent)}
+.bench-view button:disabled{opacity:.6;cursor:default}
+.bench-view .bench-info{justify-content:flex-start;gap:10px 24px;font-size:.89rem}
+.bench-info p{margin:0 auto 0 0;color:var(--accent);font-weight:620}
+.bench-view .bench-chart{margin-top:22px;border:1px solid var(--edge);padding:clamp(14px,1.8vw,26px);border-radius:11px;background:#141a1d;min-width:0}
+.bench-chart h3{letter-spacing:-.02em;font-size:1.19rem;line-height:1.24}
+.bench-chart .scale{max-width:none;margin:15px 97px 0 calc(32% + 15px);font-size:.72rem;display:flex;justify-content:space-between;font-family:var(--mono)}
+.bench-bar{display:grid;grid-template-columns:32% minmax(0,1fr) 82px;gap:15px;align-items:center;padding:11px 0;font-size:.96rem;border-bottom:1px solid var(--edge);overflow-wrap:anywhere;line-height:1.32}
+.bench-bar:last-of-type{border-bottom:0}
+.bench-bar b{font-weight:620}
+.bench-bar small,.bench-table small{display:block;color:var(--dim);font-size:.81rem;font-weight:440;margin-top:3px}
+.bench-bar .rate{text-align:right}
+.bench-bar progress{accent-color:var(--accent);color:var(--accent);width:100%;height:14px;min-width:0;appearance:none;background:#293638;border:0;border-radius:3px;overflow:hidden}
+.bench-bar.amber progress{color:var(--amber);accent-color:var(--amber)}
+.bench-bar progress::-webkit-progress-bar{background:#293638}
+.bench-bar progress::-webkit-progress-value{background:currentColor;border-radius:3px}
+.bench-bar progress::-moz-progress-bar{background:currentColor}
+.bench-empty{font-size:.94rem;color:var(--dim);text-align:center;padding:18px 4px;margin:8px auto 0;border-top:1px dashed #425054;max-width:none}
+.bench-data{margin:38px 0}
+.bench-scroll{overflow:auto;max-width:100%;scrollbar-color:#627c7a transparent}
+.bench-view .bench-table{min-width:1060px;font-size:.86rem}
+.bench-view .bench-table th,.bench-view .bench-table td{padding:10px 9px;min-width:85px;overflow-wrap:normal;vertical-align:top}
+.bench-view .bench-table thead th{color:#c5d5d5;letter-spacing:0;font-size:.8rem;text-transform:none;text-align:left}
+.bench-view .bench-table th:first-child{min-width:200px}
+.bench-table th a{font-size:1rem}
+.bench-table th .record{font-size:.79rem}
+.bench-table img{display:block;max-width:155px;height:auto}
+.bench-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.bench-duo .bench-chart{margin-top:0}
+.bench-duo h3{font-size:1.06rem}
+.bench-duo .bench-bar{font-size:.88rem}
+.bench-duo .bench-bar small{font-size:.76rem}
+.bench-duo .bench-chart:last-child:nth-child(odd){grid-column:1/-1}
+.bench-view .start-title{font-size:1.5rem;margin-top:34px}
+.bench-view .sub{color:var(--dim);font-size:.91rem;margin:14px 0 0}
+.bench-view .block>p{max-width:86ch}
+.bench-view .block>p+.bench-duo{margin-top:20px}
+.vote-panel{margin-top:22px}
+.vote-form{grid-template-columns:repeat(2,minmax(0,1fr)) auto;max-width:820px;border:0;padding:14px 0}
+.vote-actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.vote-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.vote-shots figure{margin:0}
+.vote-shots img{display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#071012}
+.vote-shots figcaption{font-size:.96rem;padding:6px 0}
+@media(max-width:1100px){
+ .bench-controls{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .bench-duo{grid-template-columns:1fr}
+ .bench-controls button{justify-self:start}
+}
+@media(max-width:760px){
+ .bar nav{margin-left:0;width:100%;justify-content:space-between;font-size:15px}
+ .benchmark-tabs{grid-template-columns:repeat(6,1fr)}
+ .benchmark-tabs a{grid-column:span 2;font-size:.78rem;padding:9px 4px;line-height:1.25;min-height:45px}
+ .benchmark-tabs a:nth-child(n+4){grid-column:span 3}
+ .bench-controls{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bench-intent,.vote-form{grid-template-columns:1fr;gap:8px}
+ .bench-intent dd{font-size:.91rem}
+ .bench-bar{grid-template-columns:1fr 86px;gap:5px 10px}
+ .bench-bar progress{grid-row:2;grid-column:1/-1;height:11px}
+ .bench-chart .scale{margin:15px 0 0}
+ .bench-view .bench-chart{padding:13px}
+ .bench-view .bench-table{min-width:970px}
+ .bench-view .bench-table th:first-child{min-width:144px;max-width:145px;position:sticky;left:0;background:#141a1d;border-right:1px solid var(--edge);overflow-wrap:anywhere}
+ .bench-view label{min-width:0}
+ .bench-view select,.bench-view input{font-size:1rem}
+ .vote-shots{grid-template-columns:1fr}
+ .bench-view .bench-info{font-size:.85rem;gap:8px 18px}
+ .bench-info p{flex-basis:100%}
+}

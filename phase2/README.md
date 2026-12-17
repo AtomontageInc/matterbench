@@ -1,6 +1,10 @@
 # Phase 2
 
-We compare what one coding agent builds in two environments. The model, user-facing assignment and time limit stay the same. The language, tooling, libraries and runtime change together. A paired difference cannot identify which one caused the outcome. The sponsor makes Virtual Matter.
+MatterBench compares how many requested features work in worlds built with the same model, creative brief and time limit. Atomontage develops Virtual Matter and sponsors the comparison with Three.js.
+
+[Filter scene trials](https://bench.virtualmatter.ai/phase2/benchmarks/scene/) · [Five benchmark families and measurement fields](FAMILIES.md) · [Indexed documentation and capture controls](indexed/DESIGN.md)
+
+Registration 03 supplies the shared briefs and checks. The first four comparisons retain their original creator inputs. The five fresh comparisons have a separately recorded tooling extension. Compare documentation variants within Virtual Matter on the same brief. Differences across environments include language, libraries, hosting and starter files.
 
 ## Check the evidence in a minute
 

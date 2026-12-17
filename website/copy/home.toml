@@ -1,23 +1,23 @@
 # Edit the text inside the quotes. Keep the keys and {placeholders}. Plain text only.
 # The changing results paragraph lives in findings.toml.
 
-title = "Testing AI-built 3D worlds in Virtual Matter and Three.js"
+title = "Play and compare AI-built 3D worlds"
 
-browser_title = "How well can AI build playable 3D worlds?"
+browser_title = "Test AI-built 3D worlds"
 
-description = "Compare playable 3D worlds built by the same AI coding agent in Virtual Matter and Three.js. See which features work and which survive later changes."
+description = "Compare worlds built by GPT-6.3 Astra with Codex in Virtual Matter and Three.js. Play each build and inspect the feature checks."
 
 devices = "Desktop and emulated phones"
 
 all_scores = "All scores"
 
-pair_count = "{count} of 9 pairs published"
+pair_count = "{count} of 9 comparisons published"
 
-selection = "Featured worlds come from the first scheduled attempt at each task, including failures."
+selection = "Featured worlds · first scheduled attempt per task, including failures."
 
 calibration_label = "Lighthouse calibration · excluded from scoring"
 
-calibration_intro = "These two islands tested the procedure before the scored trials. The table below reports the original builds."
+calibration_intro = "The two original Lighthouse builds tested the route and rotation checks before scoring began."
 
 lighthouse_note = "Play opens editions with touch controls added later. The original source, images and measurements are available in the calibration record."
 
@@ -25,11 +25,11 @@ lighthouse_heading = "Two routes up 96 steps"
 
 climb = "Both beacons rotated. Each staircase had support at all 48 sampled positions. Virtual Matter used the submitted Lua movement controller. Three.js recorded a complete climb with keyboard input in the browser."
 
-comparison_time = "The creators finished four seconds apart, close to the 30-minute limit. These times tell us when they stopped. Neither creator recorded the earliest moment all requirements worked."
+comparison_time = "The two creators finished four seconds apart. Neither recorded the earliest moment all requirements worked."
 
 calibration_table = "Original calibration builds"
 
-selection_lighthouse = "The two toolsets group actions differently. The rotation test checks whether the light turns at least 15° per second."
+selection_lighthouse = "The beacon had to rotate at least 15° per second."
 
 history_label = "Earlier town trials · excluded from scoring"
 
@@ -43,25 +43,25 @@ keyboard = "E01 · Keyboard. Four requests took Larkwater from five houses to a 
 
 mobile = "E02 · Touch and desktop. Phone emulation confirmed that players could board and start both trains."
 
-research_title = "What the scores tell you"
+research_title = "What counts as a working world?"
 
-research_question = "The scores show which requested features worked with each set of tools. The language, libraries, hosting and runtime change together, so a score difference cannot tell us which one caused it."
+research_question = "The evaluator checks each submitted build on desktop and in portrait and landscape phone emulation. The two environments use different languages, libraries and starting files."
 
-research_method = "The plan calls for three pairs each for Lighthouse, Fishing Village and Evolving World. A full pass requires the requested features, usable phone controls and editable construction. The evaluator checks native voxels in Virtual Matter and 3D scene geometry in Three.js."
+research_method = "The study assigns three comparisons to each of three tasks. Each full pass requires the requested features, phone controls and editable construction. The evaluator checks voxels in Virtual Matter and scene geometry in Three.js."
 
 archive_title = "Earlier studies and controls"
 
-archive_summary = "The archive contains 65 records, including 19 authored controls. It covers smaller models, tests of the grading tools and failed attempts. These records are outside Phase 2."
+archive_summary = "The linked archive lists 65 records, including 19 authored controls. Earlier small-model trials and grader tests have separate scores."
 
 table_label = "Scored comparisons"
 
-table_title = "Which requirements passed?"
+table_title = "Verified features by environment"
 
-table_intro = "A pair is two independent builds of the same brief, one in each environment. Select a row to see the controls, source code and evidence for each check."
+table_intro = "Each comparison uses the same brief in Virtual Matter and Three.js. One trial is one independently built world."
 
-table_note = "Each town counts once. Its row shows the latest request and total creator time so far. The ten requests include the initial build and nine changes."
+table_note = "Each row reports the latest checks and total creator time. A complete town has one initial build and nine changes."
 
-table_legend = "Each cell shows verified checks out of all checks due, followed by creator time. Partial, failed and unverified checks earn no credit. Independent visual review is pending."
+table_legend = "Verified requirements divided by requirements due, followed by total creator time. Partial, failed and unverified checks earn no credit."
 
 evolving = "Both towns started with five houses and a connected road. Both kept every previously verified feature through nine changes."
 

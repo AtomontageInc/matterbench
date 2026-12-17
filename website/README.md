@@ -51,3 +51,7 @@ Keep the sponsor disclosure, sample sizes, negative findings, limitations and th
 A fork, preview, PR or merge does not deploy. A separate maintainer reviews the wording and verifies any changed claims. A publisher can take an approved PR or select individual edits on a trusted branch. Compare the rendered output before publishing. Keep provider accounts, deployment tools and secrets out of forks and review jobs. Never run unreviewed PR code with deployment access.
 
 `python3 -I website/preview.py --output build/research-pages` writes the same presentation files used by the publisher to a **new** directory. This is the site layer, including the HTML, styles, scripts, symbol, font and computed overview. Signed-off evidence, generated games, archive data and hosting configuration are separate. See [Phase 2](../phase2/README.md) to fetch and verify a full pair.
+
+## Benchmark pages
+
+The [five family descriptions](copy/families.toml) supply each page's purpose, test and decision. The [chart builder](benchmarks.py) consumes [trial data](../phase2/FAMILIES.md) from the recorded results. Check the same pages offline with the preview command. Change a filter, clear it and try the reverse-order review. Keep test ballots out of the public record. The original release, stage links, proofs, calibration and playable worlds remain available.

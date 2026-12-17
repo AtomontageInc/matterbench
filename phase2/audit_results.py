@@ -12,6 +12,7 @@ import hashlib
 import json
 import math
 import random
+import runpy
 from collections import Counter
 from pathlib import Path, PurePosixPath
 from zipfile import ZipFile
@@ -236,6 +237,23 @@ def verify_pair(folder, plan, slot, full=False, partial=False):
             check((dest / "prompt.txt").read_bytes().startswith(request["brief"].encode()), "Prompt")
             check(record["prompt_sha256"] == session["prompt_sha256"] == files["prompt.txt"], "Prompt")
             if version_for(slot) == VOXEL:
+                families = runpy.run_path(str(HERE / "families.py"))
+                families["observation"](record)
+                if "amendment" in record:
+                    amendment = record["amendment"]
+                    text = (dest / "prompt.txt").read_text(encoding="utf-8")
+                    check(
+                        ("Use project.skill with topic=" in text) == amendment["skill_available"],
+                        "Indexed prompt",
+                    )
+                    check(
+                        ("The guest tool waits at least two seconds" in text) == (arm == "vm"),
+                        "Camera guidance",
+                    )
+                    check(
+                        session["tools"].get("skill", 0) == len(amendment["skill_reads"]),
+                        "Documentation receipts",
+                    )
                 heading = {"vm": "Virtual Matter", "three": "Three.js"}[arm]
                 text = (dest / "prompt.txt").read_text(encoding="utf-8")
                 check("Required construction medium for " + heading in text, "Assigned medium")

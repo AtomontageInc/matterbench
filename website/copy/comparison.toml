@@ -22,9 +22,9 @@ reproduce = "Reproduce this version"
 
 replay = "Use an isolated environment. The archives contain agent-generated code. Review it before running. Timing describes when an input response was documented and can depend on what the creator tried first."
 
-never_pool = "We stopped this pair after request four when mobile controls became a requirement. Both agents had already received the fourth brief. All eight submissions remain here. The revised study starts fresh in both environments and counts these towns separately."
+never_pool = "E01 ended after request four when mobile controls became a requirement. Its eight submissions keep the original keyboard criteria."
 
-mobile_note = "The native voxel requirement arrived while this pair was working on request four. All eight submissions retain the original mobile criteria and stay outside the new study."
+mobile_note = "E02 ended after request four when editable voxels became a requirement. Its eight submissions keep the earlier mobile criteria."
 
 retained = "Which features survived?"
 
@@ -32,7 +32,7 @@ legend = "Each column is a saved request. Select a symbol to see the evidence. A
 
 about = "Inspect the experiment"
 
-method = "Each creator had access only to its own project and assigned tools. The sponsor’s evaluator checked the submitted builds separately. A single pair gives one result per environment."
+method = "Each creator could access only its assigned project and tools. The sponsor’s evaluator checked both submitted builds separately."
 
 blind = "Hide labels and shuffle the views"
 
@@ -44,19 +44,19 @@ series_title = "What did the ten requests take?"
 
 series_intro = "Each column follows one creator working on the same town for ten requests. The final feature count leaves out phone controls and construction so you can see how each affected the result. The visual preference is still open for independent review."
 
-series_retention = "Each time a feature was verified, it became eligible for another check at the next request. The same bridge can count several times. A check we could not repeat stays separate from a feature that broke."
+series_retention = "The evaluator retests every verified feature at the next request. The same bridge can count several times. Missing observations and broken features count separately."
 
-series_effort = "The clock includes time spent waiting for tools. Overlapping tool calls count once in the measured waiting time. The first visible scene and first response are the earliest documented examples. Earlier work may have gone unobserved. Token totals include the usage updates we received and may be incomplete. They cannot establish a monetary cost."
+series_effort = "The clock includes tool waits. Overlapping calls count once. The earliest recorded view and input response bound the time to first play. Token totals can be incomplete and do not establish monetary cost."
 
 series_method = "From a checkout, run python3 -I phase2/compare.py {slot} --out measurements to produce the per-request rows and project totals. Use a new directory for the output."
 
-e04_pause = "We paused after the bridge request, the second of ten planned requests. The two saved versions use the original tools and scoring rules. This pair is excluded from completed town totals."
+e04_pause = "E04 paused after the second request, which added bridges. Both projects keep the original documentation and scoring rules."
 
 evolving_intro = "Compare {vm} in Virtual Matter with {three} in Three.js. Each request changes the same town. The evaluator checks the new features and retests the earlier ones."
 
-lighthouse_intro = "The player must reach the balcony from the pier. The evaluator checks the route, samples the stairs and measures how fast each beacon turns."
+lighthouse_intro = "Compare the two climbs from the pier to the balcony. The evaluator checks stair support and measures each beacon’s rotation."
 
-village_intro = "The player must reach five doors from the square and enter at least two buildings. The evaluator also checks the harbor, boats and fishing details in both worlds."
+village_intro = "Compare routes from the square to five doors and entry into at least two buildings. The evaluator also checks the harbor, boats and fishing details."
 
 description = "Compare the same brief in Virtual Matter and Three.js. Inspect the controls, construction, source and evidence for each check."
 

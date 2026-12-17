@@ -4,11 +4,11 @@ browser_title = "Native construction protocol"
 
 description = "Read the registered voxel rules, inspect the earlier towns and reproduce the measurements."
 
-title = "How we verify what the worlds are made of"
+title = "How the evaluator checks native construction"
 
 intro = "Virtual Matter requires editable voxels. Three.js requires editable scene geometry. The evaluator compares the source with the running world and probes the buildings at their measured locations."
 
-why_we_changed_the_test = "Why we changed the test"
+why_we_changed_the_test = "Why the construction rule changed"
 
 what_is_a_house_made = "Larkwater E01 and Bellwater E02 used meshes"
 
@@ -24,7 +24,7 @@ did_the_new_rule_work = "Bellwater E03 used editable voxels"
 
 yes_in_this_example_a = "All 25 roof probes hit editable voxel objects above the meadow. The source also builds the streets and windmill with native voxel operations."
 
-eight_of_ten_side_probes = "Eight of ten side probes missed where the house plans show windows. We kept those observations and sampled beside the windows. All 20 offset probes hit editable voxels."
+eight_of_ten_side_probes = "Eight of ten side probes missed where the house plans show windows. The evaluator retained those misses and sampled beside the windows. All 20 offset probes hit editable voxels."
 
 the_server_found_occupied_editable = "The server found 25 occupied editable volumes among the town’s 35 direct children. None of those children held a mesh. The Lua script uses a polyhedron as a brush to stamp voxels into the landscape."
 

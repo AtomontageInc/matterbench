@@ -11,6 +11,7 @@ import argparse
 import csv
 import json
 import statistics
+import runpy
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -74,7 +75,23 @@ def request(folder):
     extra = activity(folder, session["duration"])
     if extra["failure_actions"] != session["tool_failures"]:
         raise ValueError(f"Activity mismatch in {folder}")
+    observation = runpy.run_path(str(HERE / "families.py"))["observation"](result)
     state = {
+        "condition_id": observation["condition_id"],
+        "skill_available": observation["skill_available"],
+        "skill_reads": observation["skill_reads"],
+        **{
+            k: observation[k]
+            for k in (
+                "model_id",
+                "harness_id",
+                "max_context_tokens",
+                "max_output_tokens",
+                "object_count",
+                "source_bytes",
+                "scaffold_mode",
+            )
+        },
         "slot": result["slot"],
         "task": result["task"],
         "arm": result["kind"],
@@ -136,6 +153,15 @@ def creation(series):
     result = {
         k: last[k]
         for k in (
+            "condition_id",
+            "skill_available",
+            "model_id",
+            "harness_id",
+            "max_context_tokens",
+            "max_output_tokens",
+            "object_count",
+            "source_bytes",
+            "scaffold_mode",
             "slot",
             "task",
             "arm",
@@ -166,6 +192,7 @@ def creation(series):
     result["touch_verified_states"] = sum(t["touch"] == "verified" for t in series)
     for k in (
         "creator_s",
+        "skill_reads",
         "max_s",
         "actions",
         "screenshots",
@@ -220,6 +247,12 @@ def compare(root, slots, *, partial=False):
 
 
 def describe(creations):
+    for condition_id in sorted({r["condition_id"] for r in creations}):
+        print(f"Setup {condition_id}")
+        describe_condition([r for r in creations if r["condition_id"] == condition_id])
+
+
+def describe_condition(creations):
     for task in ("evolving", "lighthouse", "village"):
         for arm in ARMS:
             rows = [r for r in creations if r["arm"] == arm and r["task"] == task]
