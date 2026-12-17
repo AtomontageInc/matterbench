@@ -340,7 +340,7 @@ def schedule(report, words):
         cards.append(f"""<li><div>{name}<b>{text}</b></div>
         <span class="sub">{label(group["condition_id"])}</span>
         <progress value="{saved}" max="{total}" aria-label="{s.upper()} published requests">{text}</progress></li>""")
-    return f"""<details class="schedule" data-schedule><summary>{title}</summary>
+    return f"""<details class="schedule" id="progress" data-schedule><summary>{title}</summary>
     <p>{note}</p><ul>{"".join(cards)}</ul></details>"""
 
 

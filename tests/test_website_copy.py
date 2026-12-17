@@ -31,6 +31,8 @@ def test_complete_site_layer_and_registered_counts():
     assert f"{progress['at_final_request']} of 18 worlds at their final request" in home
     scheduled = generated["phase2/benchmarks/iterated-scene/index.html"].decode()
     scheduled = scheduled.split("data-schedule>", 1)[1].split("</details>", 1)[0]
+    assert home.count('href="/phase2/benchmarks/scene/#progress"') == 1
+    assert 'id="progress" data-schedule>' in generated["phase2/benchmarks/scene/index.html"].decode()
     assert scheduled.count("<progress ") == 9
     for group in progress["comparisons"]:
         assert (
@@ -38,6 +40,10 @@ def test_complete_site_layer_and_registered_counts():
             f'aria-label="{group["slot"].upper()} published requests"'
         ) in scheduled
     episode = generated["phase2/results/e04/index.html"].decode()
+    saved = episode.count("<article data-stage")
+    assert f"{saved} of 10 requests published per world" in episode
+    assert 'data-planned="10"' in episode
+    assert f'max="{saved}" step="1"' in episode
     lighting = episode.split('id="stage-6">', 1)[1].split("</article>", 1)[0]
     assert "workspace credits" in lighting
     assert "river surface" in lighting
@@ -138,6 +144,9 @@ def test_latest_town_link_goes_to_a_paired_view():
     assert "#stage-6-night" in pages["latest_town"]({"e04": [six]})
     link = pages["latest_town"]({"e04": [six, seven]})
     assert 'href="/phase2/results/e04/#stage-7-together"' in link and "Cooperative hunt" in link
+    eight = snapshots(8)
+    latest = pages["latest_town"]({"e04": [six, seven, eight]})
+    assert 'href="/phase2/results/e04/#stage-8-district"' in latest and "New district" in latest
     photo = pages["feature_asset"](seven[0], "together")
     del seven[0]["review"]["evidence_digest"][photo]
     assert '#stage-7"' in pages["latest_town"]({"e04": [six, seven]})

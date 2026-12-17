@@ -427,6 +427,33 @@ FEATURES = {
             "Both games are back at 0/2. One player restarted Brindle Vale at the spring and the roles switched. In Alderbeck both players voted to play again and kept their roles.",
         ),
     },
+    ("e04", 8): {
+        "signs": (
+            "journey/desktop-district-turn-turn.jpg",
+            "district/sign.jpg",
+            "The road signs at the two turns. Brindle Vale’s points down the lane. In Alderbeck the camera clips through the edge of the sign as you walk past the fountain.",
+        ),
+        "district": (
+            "journey/desktop-district-gate.jpg",
+            "district/district.jpg",
+            "Windmill Fair lies west of the spring in Brindle Vale. Copper Row lies east of the fountain in Alderbeck. Both walks began on the original bridge.",
+        ),
+        "workshops": (
+            "journey/desktop-district-kite-door-turn.jpg",
+            "district/pottery-door.jpg",
+            "Open shutters frame the kites on the back wall of Kite Loft. In Ember Pottery, a fire burns in the kiln. Both views come from the approach to a doorway.",
+        ),
+        "inside": (
+            "journey/desktop-district-mill.jpg",
+            "district/observatory.jpg",
+            "Inside the windmill and the observatory. A lantern hangs by the ladder in Brindle Vale. A telescope faces a star chart in Alderbeck.",
+        ),
+        "shops": (
+            "journey/desktop-district-press.jpg",
+            "district/tea.jpg",
+            "The cider press at the south end of the fair and a shelf of cups and jars in Comet Tea Room.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -878,6 +905,8 @@ def section(duo, nmax, d):
         original += '<aside class="call"><p>[[comparison.e04_lighting]]</p></aside>'
     if a["slot"] == "e04" and i == 7:
         original += '<aside class="call"><p>[[comparison.e04_hunt]]</p></aside>'
+    if a["slot"] == "e04" and i == 8:
+        original += '<aside class="call"><p>[[comparison.e04_district]]</p></aside>'
     return f'''<article data-stage data-step="{action}" id="stage-{i}">{gallery}{original}
  <p class="brief"><b>Shared request</b> &nbsp; {e(entry["brief"].split(chr(10))[0])}</p>
  <div class="proof"><details><summary>[[comparison.details]]</summary><p class="brief-text">{common}</p><p>[[comparison.intro]]</p></details>
@@ -987,6 +1016,7 @@ def build_pair(slot, directory, start=1):
     title = f"{name} · Comparison {cid}"
     description = words.plain("comparison.description")
     start = min(start, size)
+    planned = len(STEPS) if task == "evolving" else 1
     introtext = (
         words.html("comparison.evolving_intro", vm=a["title"], three=b["title"])
         if task == "evolving"
@@ -1000,7 +1030,9 @@ def build_pair(slot, directory, start=1):
             "Model · " + e(a["model"]) + " · high reasoning",
             "Harness · " + e(a["cli"]),
             "Context and output caps · unrecorded",
-            f"{size} saved requests per world" if size > 1 else "One brief per world",
+            f"{size} of {planned} requests published per world"
+            if task == "evolving"
+            else "One brief per world",
             "30 min initial build · 10 min per change"
             if task == "evolving"
             else "Up to 30 minutes per creator",
@@ -1037,13 +1069,13 @@ def build_pair(slot, directory, start=1):
         output += '<aside class="call"><p>[[comparison.e04_pause]]</p></aside>'
     if task == "evolving" and size == 10 and slot in ORDER:
         output += f'<div class="links"><a class="button" href="/phase2/review/{slot}/">Compare the final revision without labels</a><a href="#project">Totals for all ten requests</a></div>'
-    output += f'<section data-history data-start="{start}" aria-label="Paired creations">'
+    output += f'<section data-history data-start="{start}" data-planned="{planned}" aria-label="Paired creations">'
     if size > 1:
         ticks = "".join(
             f'<button type="button" data-tick="{n}" title="{STEPS[n - 1]}" aria-label="Request {n}. {STEPS[n - 1]}">{n}</button>'
             for n in numbers
         )
-        output += f'''<div class="stages"><div class="row"><div><span class="label" data-count>Request {start} / {size}</span><output for="sequence" aria-live="polite">{STEPS[start - 1]}</output></div><div class="arrows"><button type="button" data-move="-1" aria-label="Previous request">←</button><button type="button" data-move="1" aria-label="Next request">→</button></div></div>
+        output += f'''<div class="stages"><div class="row"><div><span class="label" data-count>Request {start} / {planned}</span><output for="sequence" aria-live="polite">{STEPS[start - 1]}</output></div><div class="arrows"><button type="button" data-move="-1" aria-label="Previous request">←</button><button type="button" data-move="1" aria-label="Next request">→</button></div></div>
   <input id="sequence" aria-label="Select a saved request" data-sequence type="range" min="1" max="{size}" step="1" value="{start}"><div class="ticks">{ticks}</div></div>'''
     output += "".join(section(duo, size, d) for duo in data) + "</section>"
     if size > 1:
@@ -1252,9 +1284,11 @@ def homepage(pairs, data, progress):
         "Model · GPT-6.3 Astra",
         "Harness · Codex CLI 0.178.0",
         "Context cap · unrecorded",
-        words.html(
+        '<a href="/phase2/benchmarks/scene/#progress">'
+        + words.html(
             "home.pair_count", count=progress["published_requests"], total=progress["planned_requests"]
-        ),
+        )
+        + "</a>",
         words.html(
             "home.world_count", count=progress["at_final_request"], total=progress["planned_creations"]
         ),

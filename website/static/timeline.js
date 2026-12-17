@@ -2,6 +2,7 @@
 for(const history of document.querySelectorAll('[data-history]')){
  const stages=Array.from(history.querySelectorAll('[data-stage]'));
  const sequence=history.querySelector('[data-sequence]');
+ const planned=Number(history.dataset.planned)||stages.length;
  let active=0,mode='overview',selecting=false;
  const saveView=(n,view)=>{
    const suffix=view && view!=='overview'?'-'+view:'';
@@ -17,9 +18,9 @@ for(const history of document.querySelectorAll('[data-history]')){
    stages.forEach(k=>{k.hidden=k!==page;k.classList.toggle('active-stage',k===page)});
    if(sequence){
     sequence.value=String(n);
-    sequence.setAttribute('aria-valuetext','Request '+n+' of '+stages.length+'. '+page.dataset.step);
+    sequence.setAttribute('aria-valuetext','Request '+n+' of '+planned+'. '+stages.length+' published. '+page.dataset.step);
     current.textContent=page.dataset.step;
-    history.querySelector('[data-count]').textContent='Request '+n+' / '+stages.length;
+    history.querySelector('[data-count]').textContent='Request '+n+' / '+planned;
     steps.forEach(b=>b.disabled=Number(b.dataset.move)<0?n===1:n===stages.length);
     ticks.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.tick)===n)));
    }

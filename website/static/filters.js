@@ -2,6 +2,14 @@
 (() => {
   const box = document.querySelector("[data-benchmark]");
   if (!box) return;
+  const schedule = document.querySelector("details[data-schedule]");
+  if (schedule) {
+    const showProgress = () => {
+      if (location.hash === "#progress") schedule.open = true;
+    };
+    showProgress();
+    addEventListener("hashchange", showProgress);
+  }
   const {trials, ballots} = JSON.parse(box.dataset.report);
   const fields = [...box.querySelectorAll("[data-dimension]")];
   const count = box.querySelector("[data-count]");
