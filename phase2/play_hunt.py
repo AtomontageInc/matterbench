@@ -60,9 +60,19 @@ TYPES = {
 
 
 ALDERBECK = """() => {
- const {hunt:h, player:p, relics:r}=window.town;
+ const {hunt:h, player:p, relics:r, explorers, partner, camera}=window.town;
  const score=document.querySelector('#total');
- return {
+ const avatar=explorers?.[1-h.role]?.root;
+ const peer={};
+ if(avatar){
+   const v=avatar.position.clone(); v.y+=1.02; v.project(camera);
+   let active=0;
+   avatar.traverseVisible(o=>{if(o.isMesh)active++});
+   Object.assign(peer,{x_peer:avatar.position.x,z_peer:avatar.position.z,
+      rx:partner.x,rz:partner.z,active,visible:avatar.visible,
+      in_frame:Math.max(Math.abs(v.x),Math.abs(v.y),Math.abs(v.z))<=1});
+ }
+ return {...peer,
    role:h.role+1,count:h.progress,mask:h.bits,paired:h.paired,x:p.x,z:p.z,
    visible_count:score.getClientRects().length?parseInt(score.textContent,10):-1,
    round:h.round,vote:h.votes,crown:r.crown.visible,
@@ -86,6 +96,7 @@ RENDERED = """async () => {
 HUNTS = {("e03", i): "hunt" for i in range(7, 11)}
 HUNTS["e04", 7] = "hunt-c"
 HUNTS["e04", 8] = "hunt"
+HUNTS["e04", 9] = "hunt"
 
 
 def schedule(tracks, expected, slot="e03"):

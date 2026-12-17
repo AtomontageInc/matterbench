@@ -147,6 +147,31 @@ def test_latest_town_link_goes_to_a_paired_view():
     eight = snapshots(8)
     latest = pages["latest_town"]({"e04": [six, seven, eight]})
     assert 'href="/phase2/results/e04/#stage-8-district"' in latest and "New district" in latest
+    nine = snapshots(9)
+    visitors = pages["latest_town"]({"e04": [six, seven, eight, nine]})
+    assert 'href="/phase2/results/e04/#stage-9-partner"' in visitors and "A second player" in visitors
     photo = pages["feature_asset"](seven[0], "together")
     del seven[0]["review"]["evidence_digest"][photo]
     assert '#stage-7"' in pages["latest_town"]({"e04": [six, seven]})
+
+
+@pytest.mark.parametrize("arm", ["vm", "three"])
+@pytest.mark.parametrize("turn", [7, 8, 9])
+def test_links_point_to_the_two_player_trace_used_in_the_review(arm, turn):
+    folder = Path(f"phase2/results/e04/{turn:02d}/{arm}")
+    row = json.loads((folder / "result.json").read_bytes())
+    proof = pages["replication"](row, folder)
+    pairs = [p for p in row["review"]["requirements"]["hunt"]["evidence"] if p.endswith("/pair.json")]
+    if turn == 9 and arm == "vm":
+        assert set(pairs) == {"hunt/pair.json", "replay/pair.json"}
+        assert '/replay/pair.json">Interrupted Play again check</a>' in proof
+        assert '/replay/pair.json">Both players’ readings</a>' not in proof
+        assert '/hunt/pair.json">Both players’ readings</a>' in proof
+    else:
+        assert len(pairs) == 1
+        assert f'/{pairs[0]}">Both players’ readings</a>' in proof
+    if turn == 7:
+        assert pairs[0] == ("hunt-b/pair.json" if arm == "vm" else "hunt-c/pair.json")
+    if arm == "three":
+        anchor = "follow-a-second-player" if turn >= 9 else "replay-the-alderbeck-hunt"
+        assert f'phase2/README.md#{anchor}">Replay both players locally' in proof

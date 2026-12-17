@@ -2,7 +2,7 @@
 
 MatterBench compares how often the same coding agent delivers every requested feature in a hosted Virtual Matter world and a Three.js scene. Atomontage develops Virtual Matter and sponsors the study.
 
-**14 of 18 worlds have reached their final request.** Reviewers have checked [48 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
+**14 of 18 worlds have reached their final request.** Reviewers have checked [50 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
 
 ## Results for each creative brief
 
@@ -13,7 +13,7 @@ The fractions show verified functional requirements out of all applicable requir
 | [E03 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e03/#stage-10) | Original | 10/10 | [Bellwater · E03](results/e03/10/vm/result.json) 14/15 · review touch | [Val Fiora](results/e03/10/three/result.json) 15/15 |
 | [L01 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l01/#stage-1) | Original | 1/1 | [Gannet Rock](results/l01/01/vm/result.json) 10/11 · review touch | [Kestrel Head](results/l01/01/three/result.json) 11/11 |
 | [V01 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v01/#stage-1) | Original | 1/1 | [Brinewick Bay](results/v01/01/vm/result.json) 9/10 · review touch | [Brinebell](results/v01/01/three/result.json) 10/10 |
-| [E04 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e04/#stage-8) | Original | 8/10 | [Brindle Vale](results/e04/08/vm/result.json) 13/13 | [Alderbeck](results/e04/08/three/result.json) 13/13 |
+| [E04 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e04/#stage-9) | Original | 9/10 | [Brindle Vale](results/e04/09/vm/result.json) 15/15 | [Alderbeck](results/e04/09/three/result.json) 15/15 |
 | [L02 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l02/#stage-1) | Capture control | 1/1 | [Saltwick Sound](results/l02/01/vm/result.json) 10/11 · review touch | [Gannet Rock](results/l02/01/three/result.json) 11/11 |
 | [V03 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v03/#stage-1) | Capture control | 1/1 | [Skerry](results/v03/01/vm/result.json) 9/10 · review touch | [Brinewick](results/v03/01/three/result.json) 10/10 |
 | [V02 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v02/#stage-1) | Indexed | 1/1 | [Gullhaven](results/v02/01/vm/result.json) 9/10 · review touch | [Gullhaven](results/v02/01/three/result.json) 10/10 |
@@ -30,6 +30,10 @@ In [request seven](https://bench.virtualmatter.ai/phase2/results/e04/#stage-7-to
 ### A new district and the original houses
 
 Both creators hit the time limit in [request eight](https://bench.virtualmatter.ai/phase2/results/e04/#stage-8-district). Each saved build kept all 12 previous checks and added a connected district. The five original houses matched all 55 roof and wall samples in each town. A guest walked 86.41 m through Windmill Fair. The 87.76 m keyboard route through Copper Row clipped a [sign](https://bench.virtualmatter.ai/phase2/results/e04/#stage-8-signs). Another route passed it cleanly. The [inspection notes](ENGINEERING.md#separate-missing-data-from-empty-geometry) explain why empty guest flags in Brindle Vale were inconclusive.
+
+### Watching a second player
+
+In [request nine](https://bench.virtualmatter.ai/phase2/results/e04/#stage-9-partner) each player walked while the other stood still, then the two switched roles. At four stops in each town the other client displayed the moving character within a millimetre of the player’s reported position. The measurements describe those stops and cannot establish network latency. Both players contributed to a shared 2/2 score. In Brindle Vale the recorder ran out of local disk space after the original pickups and both scores were recorded, then again at the start of a separate check. Play again remains unverified. Reset worked in both phone layouts.
 
 ### What earlier work tells us
 

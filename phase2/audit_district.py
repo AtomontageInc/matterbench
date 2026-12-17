@@ -398,10 +398,10 @@ def repeat_row(load, tag="district", replay="street"):
     return result
 
 
-def attempts(load):
+def attempts(load, tags=("sidewalk", "sidewalk-b", "sidewalk-c")):
     """Include the shorter route that stopped before reaching Copper Row."""
     result = {}
-    for tag in ("sidewalk", "sidewalk-b", "sidewalk-c"):
+    for tag in tags:
         positions = load(tag + "/positions.csv")
         keys = load(tag + "/route.csv")
         observation = village["check_positions"](positions, keys, 1.66, False)
@@ -447,10 +447,11 @@ def report(turn, arm, tag="district", construction=None):
     print(
         f"  {floors['within_30cm']}/{floors['observed']} floor hits within 30 cm, {len(obstacles)} head hits."
     )
-    if turn == 8:
+    if turn in (8, 9):
         repeats = repeat_fair(load) if hosted else repeat_row(load)
         if not hosted:
-            for name, details in attempts(load).items():
+            approaches = attempts(load) if turn == 8 else attempts(load, ("sidewalk-c",))
+            for name, details in approaches.items():
                 print(f"  Approach {name}   {details}")
         for key, row in repeats.items():
             print(f"  Repeat {key}   {row}")
@@ -458,7 +459,7 @@ def report(turn, arm, tag="district", construction=None):
         marks = ", ".join(f"{k} {hits}/{total}" for k, (hits, total) in r["probes"].items())
         print(f"  {name}   {r['gap']:.3f} m from footprint, {marks}.")
     if hosted:
-        if turn == 8:
+        if turn in (8, 9):
             print("  Component availability by observer", availability(load))
             print("  Additional storefront hits out of two per height", counters(load))
         print(
@@ -475,3 +476,5 @@ def report(turn, arm, tag="district", construction=None):
 if __name__ == "__main__":
     report(8, "vm")
     report(8, "three")
+    report(9, "vm")
+    report(9, "three")

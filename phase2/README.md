@@ -255,6 +255,27 @@ The [87.76 m keyboard route](results/e04/08/three/district/positions.csv) in Ald
 
 Run `python3 -I phase2/audit_district.py` to recheck the movement, building samples, moving sails and phone map. To replay the hunt with the [request eight archive](https://bench.virtualmatter.ai/phase2/results/e04/08/three/source.zip), pass `--slot e04 --turn 8` to `phase2/play_hunt.py`. The [published request count](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress) opens all nine comparisons.
 
+### Follow a second player
+
+Open [request nine](https://bench.virtualmatter.ai/phase2/results/e04/#stage-9-partner) and select **Partner**. The player in landscape holds still while the player in portrait walks. Choose **Across** to see the next stop, then **Moon** and **Ahead** to switch to the other player’s view. The published Three.js player runs solo.
+
+Run `python3 -I phase2/audit_visitors.py` from the repository root to recheck the movement inputs, role assignments, distance travelled by each player and the positions the other client received and displayed. Each stop has a pair of views. The horizontal comparison uses the guest jacket in Brindle Vale and the character root in Alderbeck. Inspect the paired views for occlusion. The two cameras were read successively, so these checks cannot measure network delay. Both phone layouts ran in Chromium emulation.
+
+Use `python3 -I phase2/audit_hunt.py` to recheck who tapped each pickup and how the two scores changed. **Reproduce this version** links to the [Brindle Vale readings](results/e04/09/vm/hunt/pair.json) and [Alderbeck readings](results/e04/09/three/hunt/pair.json). The [Brindle Vale samples](results/e04/09/vm/crest-check/replay.csv) also name the moving bodies that the rays struck. The same nine rays struck the Sun nine times and the crescent Moon two to four times at each of ten additional observations.
+
+Select [Trains](https://bench.virtualmatter.ai/phase2/results/e04/#stage-9-trains). In a separate check, both players boarded at the same station. Only the first player pressed Start. In [Brindle Vale](results/e04/09/vm/trains/pair.json) that player travelled 15 m. The second player received the new position but stayed at Brindle Station until they pressed Start too. In [Alderbeck](results/e04/09/three/wave/pair.json), the first player started a 16.7 m ride for both passengers, then the second started the return. We also checked that tapping Wave on either phone changed the corresponding shoulder and elbow angles on the other screen. These supplementary tests do not add points.
+
+A local disk error stopped the Brindle Vale recorder after both players reached 2/2. All 20 images through the completed round match the first [guest log](results/e04/09/vm/hunt/guest.json). The first player’s later view at the spring is preserved too. The [separate replay check](results/e04/09/vm/replay/pair.json) used two fresh guests and the same build. The recorder ran out of space again after the starting views, before the first pickup. We could verify the original shared score. The optional Play again action remains unverified in this build. The ordinary Reset control worked in both layouts.
+
+To run the Alderbeck check, review the [archived source](https://bench.virtualmatter.ai/phase2/results/e04/09/three/source.zip) and use an isolated workspace. The replay starts two Chromium clients with a local copy of the registered room relay. The final command lets you control them.
+
+```sh
+curl -fL https://bench.virtualmatter.ai/phase2/results/e04/09/three/source.zip -o alderbeck-09.zip
+python -I phase2/play_hunt.py --slot e04 --turn 9 --archive alderbeck-09.zip --check-only
+python -I phase2/play_hunt.py --slot e04 --turn 9 --archive alderbeck-09.zip
+python -I phase2/play_hunt.py --slot e04 --turn 9 --archive alderbeck-09.zip --interactive
+```
+
 ## Inspect or reproduce
 
 | Location | Purpose |

@@ -1,0 +1,153 @@
+{
+  "turn": 9,
+  "summary": {
+    "edited_files": 9,
+    "edited_bytes_after": 103674,
+    "bytes_before_edited_or_removed": 93889,
+    "inserted": 352,
+    "deleted": 43,
+    "deleted_in_existing": 43,
+    "added_in_existing": 189,
+    "inserted_in_new_files": 163,
+    "new_files": 1,
+    "new_bytes_after": 6867,
+    "previous_custom_lines": 4727,
+    "previous_custom_bytes": 183399,
+    "current_custom_lines": 5036,
+    "current_custom_bytes": 197548
+  },
+  "group_files": {
+    "document": 1,
+    "code": 9,
+    "bundle": 3
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 19402,
+      "after_bytes": 21905,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 9705,
+      "after_bytes": 11477,
+      "path": "check.js",
+      "added": 41,
+      "removed": 3,
+      "before_lines": 219,
+      "after_lines": 257
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 664588,
+      "after_bytes": 671598,
+      "path": "dist/game.js"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 2593,
+      "after_bytes": 4216,
+      "path": "dist/hunt.css"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 8788,
+      "after_bytes": 8947,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 2593,
+      "after_bytes": 4216,
+      "path": "hunt.css",
+      "added": 28,
+      "removed": 0,
+      "before_lines": 56,
+      "after_lines": 84
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5803,
+      "after_bytes": 7626,
+      "path": "hunt.js",
+      "added": 53,
+      "removed": 15,
+      "before_lines": 148,
+      "after_lines": 186
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 8788,
+      "after_bytes": 8947,
+      "path": "index.html",
+      "added": 3,
+      "removed": 0,
+      "before_lines": 117,
+      "after_lines": 120
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 15104,
+      "after_bytes": 16099,
+      "path": "main.js",
+      "added": 37,
+      "removed": 17,
+      "before_lines": 369,
+      "after_lines": 389
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6867,
+      "path": "players.js",
+      "added": 163,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 163
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 8584,
+      "after_bytes": 9128,
+      "path": "railway.js",
+      "added": 15,
+      "removed": 2,
+      "before_lines": 219,
+      "after_lines": 232
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5811,
+      "after_bytes": 5825,
+      "path": "relics.js",
+      "added": 2,
+      "removed": 2,
+      "before_lines": 174,
+      "after_lines": 174
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 18099,
+      "after_bytes": 18451,
+      "path": "villagers.js",
+      "added": 10,
+      "removed": 4,
+      "before_lines": 464,
+      "after_lines": 470
+    }
+  ]
+}

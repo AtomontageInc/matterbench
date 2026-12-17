@@ -1,0 +1,72 @@
+{
+  "queries": [
+    [
+      "foot-207",
+      4.80209938127757,
+      0.635777744628259,
+      -3.3370598110865233,
+      0.0,
+      -1.4,
+      0.0
+    ]
+  ],
+  "steps": [
+    [
+      "bridge",
+      0,
+      8.7
+    ],
+    [
+      "north",
+      0,
+      5.35
+    ],
+    [
+      "east",
+      1.56,
+      2.52
+    ],
+    [
+      "sign",
+      1.56,
+      1.22
+    ],
+    [
+      "lane",
+      1.56,
+      -0.34
+    ],
+    [
+      "rim",
+      2.24,
+      -1.23
+    ],
+    [
+      "northwest",
+      2.36,
+      -3.48
+    ],
+    [
+      "paving",
+      6.3,
+      -3.48
+    ],
+    [
+      "beehives",
+      8,
+      -2.31
+    ],
+    [
+      "crossroads",
+      17.31,
+      -2.31
+    ],
+    [
+      "district",
+      21.4,
+      -2.31
+    ]
+  ],
+  "source": "sidewalk-c/route-rays.csv",
+  "mode": "Replay the full keyboard path. Repeat only high floor hits and occupied eye-level segments at arrival, at the relevant animation frame (the ending frame for a head segment) and after visiting all buildings. Check drawn camera coordinates and inputs."
+}

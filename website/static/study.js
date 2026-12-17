@@ -14,8 +14,8 @@ for(const box of document.querySelectorAll('[data-gallery]')){
     for(const fig of shots){
       const a=fig.querySelector('.full'),img=a.querySelector('img');
       const path=fig.dataset.dir+'/'+(fig.getAttribute('data-path-'+v)||v+'.jpg');
-      const guest=path.match(/\/e04\/07\/vm\/hunt-b\/[^/]+-([12])\.jpg$/)?.[1];
-      const local=path.match(/\/e04\/07\/three\/hunt-c\/player-([12])\/[^/]+\.jpg$/)?.[1];
+      const guest=path.match(/\/e04\/(?:0[7-9]|10)\/vm\/(?:hunt(?:-[a-z])?|trains)\/[^/]+-([12])\.jpg$/)?.[1];
+      const local=path.match(/\/e04\/(?:0[7-9]|10)\/three\/(?:hunt(?:-[a-z])?|wave)\/player-([12])\/[^/]+\.jpg$/)?.[1];
       const orientation=path.match(/\/(portrait|landscape)-[^/]+\.jpg$/)?.[1]
         || ({1:'portrait',2:'landscape'})[guest||local];
       if(orientation)a.dataset.layout=orientation;

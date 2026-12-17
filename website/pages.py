@@ -454,6 +454,38 @@ FEATURES = {
             "The cider press at the south end of the fair and a shelf of cups and jars in Comet Tea Room.",
         ),
     },
+    ("e04", 9): {
+        "partner": (
+            "hunt/peer-1-2.jpg",
+            "hunt/player-2/peer-1.jpg",
+            "The second player stands still on the bridge. In each town, the other player wears a backpack with a Sun on it. Choose Across to watch that player walk away.",
+        ),
+        "across": (
+            "hunt/peer-2-2.jpg",
+            "hunt/player-2/peer-2.jpg",
+            "The same two cameras after the Sun player walked another 1.75 m in Brindle Vale and 1.83 m in Alderbeck. The postman in blue is passing on the right in Alderbeck.",
+        ),
+        "moon": (
+            "hunt/peer-3-1.jpg",
+            "hunt/player-1/peer-3.jpg",
+            "Now the first player watches the Moon visitor. Look along the right edge. The phone controls cover part of the visitor in Brindle Vale, and part of the figure falls outside the frame in Alderbeck.",
+        ),
+        "ahead": (
+            "hunt/peer-4-1.jpg",
+            "hunt/player-1/peer-4.jpg",
+            "The Moon visitor walked another 1.87 m in Brindle Vale and 2.19 m in Alderbeck. The first player stayed in the same place. These four views use two separate phone emulations for each town.",
+        ),
+        "score": (
+            "hunt/collect-2-2.jpg",
+            "hunt/player-2/collect-2.jpg",
+            "The Moon player picked up the second piece. Both screens in each town read 2/2. These landscape views show the completed round from the second player’s side.",
+        ),
+        "trains": (
+            "trains/settled-2.jpg",
+            "wave/player-2/arrive-1.jpg",
+            "Both players boarded and only the first pressed Start train. These are the second players’ screens. One is still at Brindle Station, with Shepherd’s Halt listed as the next stop. The other has arrived at Orchard with the first player.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -802,6 +834,17 @@ def replication(r, folder):
         extra += f'<a href="{root}/recovery.json">Development incidents</a>'
     if r["kind"] == "three" and r["slot"] == "e03" and r["turn"] == 7:
         extra += '<a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/README.md#replay-both-sides-of-the-hunt">Replay both players</a>'
+    if r["slot"] == "e04" and r["turn"] >= 7:
+        captured = r["review"]["requirements"]["hunt"]["evidence"]
+        pairs = [p for p in captured if p.endswith("/pair.json") and p in evidence]
+        for paired in pairs:
+            label = "Both players’ readings"
+            if paired == "replay/pair.json" and r["turn"] == 9 and r["kind"] == "vm":
+                label = "Interrupted Play again check"
+            extra += f'<a href="{root}/{e(paired)}">{label}</a>'
+        if r["kind"] == "three":
+            anchor = "follow-a-second-player" if r["turn"] >= 9 else "replay-the-alderbeck-hunt"
+            extra += f'<a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/README.md#{anchor}">Replay both players locally</a>'
     if (folder / "handoff.md").is_file():
         extra += f'<a href="{root}/handoff.md">Creator handoff</a>'
     return (
@@ -907,6 +950,8 @@ def section(duo, nmax, d):
         original += '<aside class="call"><p>[[comparison.e04_hunt]]</p></aside>'
     if a["slot"] == "e04" and i == 8:
         original += '<aside class="call"><p>[[comparison.e04_district]]</p></aside>'
+    if a["slot"] == "e04" and i == 9:
+        original += '<aside class="call"><p>[[comparison.e04_visitors]]</p></aside>'
     return f'''<article data-stage data-step="{action}" id="stage-{i}">{gallery}{original}
  <p class="brief"><b>Shared request</b> &nbsp; {e(entry["brief"].split(chr(10))[0])}</p>
  <div class="proof"><details><summary>[[comparison.details]]</summary><p class="brief-text">{common}</p><p>[[comparison.intro]]</p></details>

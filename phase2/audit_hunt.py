@@ -270,3 +270,10 @@ if __name__ == "__main__":
     report(7, "three", "hunt-c")
     report(8, "vm", "hunt")
     report(8, "three", "hunt")
+    report(9, "vm", "hunt")
+    report(9, "three", "hunt")
+    # The second set of guests stopped before either pickup, so it has no new score.
+    vm = HERE / "results/e04/09/vm"
+    extra = checks["evidence"](vm, "e04", 9)
+    hashes = json.loads((vm / "result.json").read_bytes())["review"]["evidence_digest"]
+    print("  Saved views of the interrupted replay check", frame_links(extra, True, "replay", hashes))
