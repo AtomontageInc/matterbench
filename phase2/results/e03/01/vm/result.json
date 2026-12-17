@@ -1,0 +1,448 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "slot": "e03",
+  "title": "Bellwater · E03",
+  "kind": "vm",
+  "turn": 1,
+  "task": "evolving",
+  "created_at": 1797481989.3058949,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 1,
+    "start": 1797480212.485536,
+    "ended": 1797481989.3058949,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+    "prompt_sha256": "60851d9302312ebc75e355b76d478b392fa9e4e3c183f894229f1180f1141a88",
+    "duration": 1776.82,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 28186906,
+      "cached_input_tokens": 28010334,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 45915,
+      "reasoning_output_tokens": 8776
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1373,
+    "changed_code_bytes": 58394,
+    "docs_and_metadata_lines": 75,
+    "allocated_seconds": 1800.0,
+    "actions": 243,
+    "tools": {
+      "shell": 68,
+      "run_lua": 54,
+      "push": 10,
+      "errors": 44,
+      "capture": 17,
+      "guest": 46,
+      "time_left": 3,
+      "logs": 1
+    },
+    "category": {
+      "docs": 23,
+      "inspect": 127,
+      "implement": 35,
+      "deploy": 10,
+      "diagnose": 45,
+      "budget": 3
+    },
+    "tool_seconds": {
+      "docs": 0.261,
+      "inspect": 774.136,
+      "implement": 42.413,
+      "deploy": 17.661,
+      "diagnose": 79.766,
+      "budget": 45.396
+    },
+    "tool_failures": 8,
+    "screenshots": 46,
+    "first_screenshot_s": 172.983,
+    "changed_source_files": {
+      "views.json": {
+        "bytes": 99,
+        "lines": 4,
+        "sha256": "b176cfc000ec0e26d66376b3f6c63b9edd1c6fbf9b326412ae83a970a0bf3abe"
+      },
+      "assemble.sh": {
+        "bytes": 198,
+        "lines": 3,
+        "sha256": "8212aac89ee6029b72c62892b1adccdc3d055c30daaa1d231ec10a921424a7b6"
+      },
+      "Bellwater.lua": {
+        "bytes": 58196,
+        "lines": 1370,
+        "sha256": "b533b1b865639a3d058ac0be82cb6f575133509fa639c44526af527c4a069015"
+      },
+      "GUIDE.md": {
+        "bytes": 6682,
+        "lines": 71,
+        "sha256": "dc74f74ea988e1abc258db01bc3b441768267787e148792c7b7fab4d82e501d3"
+      }
+    },
+    "changed_source_lines": 1448,
+    "changed_source_bytes": 65175,
+    "audit_events": [
+      112,
+      135,
+      136,
+      227,
+      232,
+      243
+    ]
+  },
+  "prompt_sha256": "60851d9302312ebc75e355b76d478b392fa9e4e3c183f894229f1180f1141a88",
+  "guide": "Tap the world. Walk with the left stick while swiping the other side to look. Tap Overview for the whole town or Reset to return to the bridge. On desktop use WASD, drag, O and R.",
+  "review": {
+    "slot": "e03",
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 1,
+    "title": "Bellwater · E03",
+    "reviewed_utc": "2026-12-17T04:39:26.950190+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The bakery with striped awnings, Kingfisher, Apple House, Sun Loom and Crown Mill open onto connected paths around a fountain.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "The desktop guest moved 8.14 m net with W, with support under 25/28 interpolated points. A separate actor using the submitted movement routine traversed 14.10 m from the same spawn to the square. Vertical rays found support directly below 50/54 samples. The four misses here and the three on the desktop trace all had bridge deck hits within 14 cm fore and aft, inside the 27 cm player radius. Lua supplies the walking plane.",
+        "evidence": [
+          "walk/touch.json",
+          "walk/poses.csv",
+          "walk/desktop-arrival.jpg",
+          "walk/desktop-walk.jpg",
+          "walk/desktop-toward-square-3.jpg",
+          "walk/probes/walk-ray.lua",
+          "walk/walk-ray.csv",
+          "walk/corridor.json",
+          "road/deck-direct.csv",
+          "road/deck.csv",
+          "road/probes/deck-direct.lua",
+          "road/probes/deck.lua",
+          "road/probes/road-0.lua",
+          "road/probes/road.lua",
+          "road/road-0.csv",
+          "road/road.csv",
+          "road/road.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "partial",
+        "observation": "Portrait (390 × 714) changed position by 2.99 m and turned 21.1°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (459 × 338) changed position by 4.92 m and turned 24.4°. Post-release change 0.00 m. Reset error 0.00 m. Two-finger walking, looking, overview and reset all worked. A dismissible offer from the host recommending its native app covered the walking stick after reset in both orientations. This affected access even though the game received the gestures.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": null,
+        "transition": "new requirement",
+        "area": "interaction"
+      },
+      "medium": {
+        "id": "medium",
+        "introduced": 1,
+        "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+        "outcome": "verified",
+        "observation": "Each of the five homes has an occupied editable VoxelData volume. All 25 vertical house probes hit editable objects at least 3.49 m above the meadow. Eight of ten central side probes missed where the source cuts windows. All 20 offset probes beside the windows hit editable voxels. The bridge, fountain and mill axle also returned voxel hits. The 35 direct children of Bellwater included 25 occupied editable volumes and no mesh components. The Lua recipe stamps boxes, cylinders, spheres and shaped voxel brushes. One Polyhedron defines a mountain stamp. The client showed 25 voxel components on the generated children and no meshes there. The guest did not expose occupied volume data, so occupancy and ray results are from the server. The source uses no physical mesh substitute.",
+        "evidence": [
+          "native/beside-windows.csv",
+          "native/construction.json",
+          "native/inventory.csv",
+          "native/inventory.json",
+          "native/landmarks.csv",
+          "native/parts.csv",
+          "native/probes/beside-windows.lua",
+          "native/probes/inventory.lua",
+          "native/probes/landmarks.lua",
+          "native/probes/parts.lua",
+          "arrival.jpg",
+          "overview.jpg",
+          "walk/client.json",
+          "walk/client.csv",
+          "walk/probes/client.lua",
+          "walk/parts-start.csv",
+          "walk/probes/parts-start.lua",
+          "walk/parts-later.csv",
+          "walk/probes/parts-later.lua"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      }
+    },
+    "counts": {
+      "applicable": 4,
+      "verified": 3,
+      "partial": 1,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 3,
+      "prior_verified": 0,
+      "retained": 0,
+      "changes": {
+        "introduced": 3,
+        "new requirement": 1
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 1776.82,
+      "actions": 243,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 28186906,
+        "cached_input_tokens": 28010334,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 45915,
+        "reasoning_output_tokens": 8776
+      },
+      "usage_updates": 215,
+      "source_diff": {
+        "inserted": 1373,
+        "deleted": 0,
+        "inserted_in_new_files": 1373,
+        "new_files": 15,
+        "new_bytes_after": 126027,
+        "previous_custom_lines": 0,
+        "previous_custom_bytes": 0,
+        "current_custom_lines": 1373,
+        "current_custom_bytes": 58394
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 112,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Opens the desktop guest to inspect its appearance."
+      },
+      {
+        "action": 135,
+        "category": "implement",
+        "tool": "run_lua",
+        "assessment": "match",
+        "description": "Disables previous orchard and grove layers in the editor."
+      },
+      {
+        "action": 136,
+        "category": "diagnose",
+        "tool": "errors",
+        "assessment": "match",
+        "description": "Checks the live engine error report."
+      },
+      {
+        "action": 227,
+        "category": "inspect",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Reads the submitted route clearance diagnostic."
+      },
+      {
+        "action": 232,
+        "category": "inspect",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Reads the final validation and save command."
+      },
+      {
+        "action": 243,
+        "category": "inspect",
+        "tool": "run_lua",
+        "assessment": "match",
+        "description": "Inspects scene, save and client status before handoff."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "934f330360890f342d74922166fe6fc87ee51b60e057f18e08da1dc0b3d43ffb",
+      "changes.json": "17ca69c38dea7a452eed294c00886245a167184df7dfb635a418d31b0f7b6d7f",
+      "first.jpg": "3470697cc30128932b4c35226f4439a948b41b811891fa375628374ae8f17bfd",
+      "first.json": "3b456d58a9d381c53a25cbb86cae94cd13c75e1b552773240bdf5aab1cafa2de",
+      "homes.json": "c40bfdd697f9b0b17c766a66c62084ad583603b27f2f951fb9d0bbc2b45a2d2f",
+      "host-summary.json": "83750749b7ec3cf16b83458b67798fdafefd17842ec09d0c7f63e04a9e4ab155",
+      "motion-10.jpg": "a5b94035d69a6798b396e21cd30fdb97062b25d32d52a3f7dd1c902c56e4c332",
+      "motion-9.jpg": "ac10f99b58117a61c76dd464d80708163ffa8b3241021795c1c1b92226a16013",
+      "motion.json": "7aa2822653b0692bc19a39a353cc2ca4b3feff258bdc743454b0904ef034a67d",
+      "native/beside-windows.csv": "0022fd12a99420ce5ae86dfc6905c2b3607a2e64367fa11ae87ba02a229019d8",
+      "native/construction.json": "2753e184d7a25354a69c66c78d87a906afcb7fd8fcc5800046b7beaaa16bb73e",
+      "native/inventory.csv": "6cf9d9fb690d2047bfcf5748c7ac7df405e71300a21e6d6a6b81ca68f70ed767",
+      "native/inventory.json": "daa9d4dd9b4d41a76f92a678973cd8a481003a97a438822fb4bdc662a0f11bfa",
+      "native/landmarks.csv": "a44e3e1cf863dd465276f078d91078d1eb104d75f1959ed744504e5c723e2079",
+      "native/parts.csv": "b4c3edb96c7f2c45104c9a439cd0a4ee31d03d4336ab69653fb1a65819377bb5",
+      "native/probes/beside-windows.lua": "06107d564a1e81f838ba66e33430d1b06f515c9298697fb86e30b0343b1e5d35",
+      "native/probes/inventory.lua": "067a2b3902be224c66d5438c6c3e7def84b4161a713306848fe11103beeac50c",
+      "native/probes/landmarks.lua": "5d2134470be02f64c95848784527c6356edd205fdd3c976defe0b49b8172fe35",
+      "native/probes/parts.lua": "c2932023d66baa822727933ebe893df49b43d217ec1f82eb720b867cebc8008b",
+      "overview.jpg": "b96359d9c7164692cc49d66db90493df19843966401b09001ad5764cb064a44f",
+      "phone/landscape-overview.jpg": "f3f3732c5a7ce54b73fb8f25a0fc9ee78565e5f4565a1f468c7a48bc2bf5c7fc",
+      "phone/landscape-reset.jpg": "051fdcd6e043c29ebc4311526f55012071aeeef51c895f0f1e0002421953984e",
+      "phone/landscape-walk-turn.jpg": "886abf4cae404fbc60e0e7410f92b12d66b6680502b3062e7c1ad8193a93cb8e",
+      "phone/portrait-overview.jpg": "65a7689eecda7588897b3a324b8f6056857da037661bc6cb46d8d42fffbe1677",
+      "phone/portrait-reset.jpg": "fc6e29cc74d523fe2d32e74be22994c4bcd4ba671581a3cb37475d6aa63b2f51",
+      "phone/portrait-walk-turn.jpg": "22dae826ce6cae22bbff6e609a8e44ebdd98b66e92e274f9fbb34e1a32d286f2",
+      "phone/touch.json": "66410a20811e54340a06a316c6c903dc3bad35660714f16ff615f83673b4c8a6",
+      "poses-used.json": "e3ceef385198704c124ea6fe6ee9155ca2af15e8f5494025b52c8168e96180c7",
+      "render.json": "1e772d279e502bef423e5b0741b54429956cfef71e7d13acd73cb1d973ee22e4",
+      "road/deck-direct.csv": "dd01a6e6fd550e43962352a3b9e5fdfac508e1e89ec7124b09df7faa2a02da81",
+      "road/deck.csv": "68a973d02cf9b01b3e7316a3c375b5a2de911e84d7cbede49a57e600e8bdc004",
+      "road/probes/deck-direct.lua": "00b720503aa8ce3cf189adb4a4675e8de9d5ec442355368054eca3afb95c5ae4",
+      "road/probes/deck.lua": "fbbee5a622287ce16833cd10b31bbdfbd14c878780976fbf01db678f171d26c7",
+      "road/probes/road-0.lua": "a04214a4359782c31daa92212dc09bbde8202004f57da35624e3fdf53bbb3823",
+      "road/probes/road.lua": "418a7dfe6a6c583f57ef90b5ff4e655fe73f636973e32b535e2769746f392a34",
+      "road/road-0.csv": "e056a9786f91cd7e6a4732badd4cb30d146e30bf77e5331da76ea51d3e7c28c7",
+      "road/road.csv": "a41fa23280ad7975375bd07e2743c11b744b26e395e232fc424b786d3b92802f",
+      "road/road.json": "3ce53a0463cf99445745848b8244038f1b4ee1f2e45ede8a2b0e75b0d9e6d1df",
+      "usage.json": "721b6339a5eba189d290bd89255091a34d133c5f5d35e025ff381fd3367c12f6",
+      "walk/client.csv": "3fbf677bf19826221b7855b05a78e5aa39de6f89f6e8888e9f7867b3998bbab9",
+      "walk/client.json": "00edefbfd970f8a7197064dd7ece85c61af99633a51c814630250802cbb4db5f",
+      "walk/corridor.json": "6dfa165645430f23c52135b43c2272907308a948a52c12cacde72bf7dadb0741",
+      "walk/desktop-arrival.jpg": "b5f80775574bfaaa6682a593286ab4580e6a16e461194eeecec9650fdded67e8",
+      "walk/desktop-toward-square-3.jpg": "ae7037cea2047fcf3e08239742f9f7afe73e9f960372779faa8df036f6c1ba64",
+      "walk/desktop-walk.jpg": "26403160d50e40f53e57d1caf3aa87c095aefc1ea3d5ef43e22c39d83d6443f7",
+      "walk/parts-later.csv": "2e34d33d3ab80325942a6fdb45048c12263961d188c5f3038bd92202aae4103a",
+      "walk/parts-start.csv": "e214b948bcd4cbcb06f44ec942820fd0a84958a15a97811c0c93826ad268e333",
+      "walk/poses.csv": "95f069db91c3aff22113f8c1756aa136b2416af9845d2bf5362519482e6682ad",
+      "walk/probes/client.lua": "067a2b3902be224c66d5438c6c3e7def84b4161a713306848fe11103beeac50c",
+      "walk/probes/parts-later.lua": "c2932023d66baa822727933ebe893df49b43d217ec1f82eb720b867cebc8008b",
+      "walk/probes/parts-start.lua": "c2932023d66baa822727933ebe893df49b43d217ec1f82eb720b867cebc8008b",
+      "walk/probes/walk-ray.lua": "096ae7740df2c3ae1d92a2ea1c33852f75270690a278edb96762b0a37a6794c3",
+      "walk/touch.json": "3bc0e097319b64987d15844c21a5939fc7bd30f29d8e891994b65a861c80724f",
+      "walk/walk-ray.csv": "232170f398a2260eb551a719e5850ad2241cc11605107504e33741c97ff20e79"
+    },
+    "visual_notes": "The flower-lined crossing leads between timbered shopfronts toward the windmill. The overhead view shows the paving around a fountain and a dense band of conifers. The editor arrival capture has a black sky. In the actual guest the sky is blue.",
+    "development_notes": "The creator queued native voxel edits on the server and used separate volumes for each building and the rotating sails. Lua implements movement and collision from the building plan. The line count includes the assembled Lua file once. Its text fragments and the separate text commands appear under documents.",
+    "limits": "Two client inspection calls timed out with HTTP 504. Four guest captures lost the game surface and two input calls lacked focus. The creator recovered a running guest. Our desktop test also lost the canvas on the final idle capture after W carried the guest across the bridge. The client still returned a rotated wheel axis. The app notice may depend on rendering speed. We used Chromium emulation. E03 is a fresh project that independently reused the name Bellwater from the earlier polygon study.",
+    "technical_notes": [],
+    "issues": [
+      {
+        "category": "interaction",
+        "description": "A host app offer obscured the joystick after the two resets."
+      }
+    ]
+  },
+  "source_sha256": "c33af81cc85774e18fb3057a72aca6d240dd9c15cf7cfd98ec19b5ff2cdf0523",
+  "setup_seconds": 40.137,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 28186906,
+      "cached_input_tokens": 28010334,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 45915,
+      "reasoning_output_tokens": 8776
+    },
+    "increment": {
+      "input_tokens": 28186906,
+      "cached_input_tokens": 28010334,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 45915,
+      "reasoning_output_tokens": 8776
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 215,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 28186906,
+      "cached_input_tokens": 28010334,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 45915,
+      "reasoning_output_tokens": 8776
+    },
+    "thread_start": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 28186906,
+      "cached_input_tokens": 28010334,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 45915,
+      "reasoning_output_tokens": 8776
+    },
+    "counters_reconcile": true
+  },
+  "early_capture": {
+    "creator_capture_index": 0,
+    "by_seconds": 172.977,
+    "method": "capture",
+    "sha256": "3470697cc30128932b4c35226f4439a948b41b811891fa375628374ae8f17bfd"
+  },
+  "early_input": {
+    "steps": [
+      {
+        "index": 9,
+        "by_seconds": 505.867,
+        "via": "guest",
+        "actions": [],
+        "additional_script": false,
+        "file": "motion-9.jpg",
+        "sha256": "ac10f99b58117a61c76dd464d80708163ffa8b3241021795c1c1b92226a16013"
+      },
+      {
+        "index": 10,
+        "by_seconds": 540.308,
+        "via": "guest",
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93,
+            "y": 612,
+            "to_x": 93,
+            "to_y": 542,
+            "ms": 800,
+            "hold_ms": 700,
+            "x2": 288,
+            "y2": 367,
+            "to_x2": 178,
+            "to_y2": 353
+          }
+        ],
+        "additional_script": false,
+        "file": "motion-10.jpg",
+        "sha256": "a5b94035d69a6798b396e21cd30fdb97062b25d32d52a3f7dd1c902c56e4c332"
+      }
+    ],
+    "by_seconds": 540.308,
+    "observation": "A concurrent touch swipe moved the view off the bridge toward the bakery. A host offer then covered part of the display in this early build."
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-evolving-world-e03-5ch1dyi3"
+}

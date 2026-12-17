@@ -4,3 +4,5 @@ calibration/** -text
 construction/** -text
 results/** -text
 *.csv whitespace=cr-at-eol
+# The guest's first component export has a header and an empty final row.
+results/e03/01/vm/walk/client.csv whitespace=cr-at-eol,-blank-at-eof

@@ -1,0 +1,41 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 273.584,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "ef1c95a7fab18e33e99e16f80eff03091c7173e94c47de44d1b5c4cd42bcc089"
+    },
+    {
+      "index": 2,
+      "by_seconds": 301.771,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "r"
+        },
+        {
+          "op": "down",
+          "key": "w"
+        },
+        {
+          "op": "wait",
+          "ms": 1500
+        },
+        {
+          "op": "up",
+          "key": "w"
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-2.jpg",
+      "sha256": "8e359bcd204c699f5be44b38424979677ed382a538bf353683db345c33c0099e"
+    }
+  ],
+  "by_seconds": 301.771,
+  "observation": "The creator reset the player and held W for 1.5 seconds. The viewpoint advanced along the bridge. The additional expression only read performance and renderer statistics."
+}

@@ -37,7 +37,29 @@ We made this change after inspecting two earlier towns. Larkwater and Bellwater 
 
 Run `python3 -I phase2/check_construction.py` from the repository root. It reads the [recorded controls](construction/index.json), compares the house coordinates with their original plans and verifies the reported ray counts and volume bounds. Read the [source inspection and probe evidence](https://bench.virtualmatter.ai/phase2/voxel/#evidence) before interpreting them. Five vertical rays per house site gave 0/25 voxel hits for Larkwater and 0/25 for Bellwater in E02. Eider Light returned 17/17 editable object hits. These are three diagnostic examples, excluded from registration 03. The initial lighthouse coordinates missed a 40 m offset. Both the misplaced and corrected probes are retained.
 
-The town scripts draw indexed triangles. A ray miss by itself could just mean a bad sample. An occupied volume alone can also belong to a starter object. Check the submitted source and the actual visible layout, including all client-side content and effects. New samples need their own measured coordinates. The [E02 timeline](https://bench.virtualmatter.ai/phase2/results/e02/) includes the second town pair's phone tests and all four checkpoints.
+The two earlier town scripts draw indexed triangles. A ray miss by itself could just mean a bad sample. An occupied volume alone can also belong to a starter object. Check the submitted source and the actual visible layout, including all client-side content and effects. New samples need their own measured coordinates. The [E02 timeline](https://bench.virtualmatter.ai/phase2/results/e02/) includes the second town pair's phone tests and all four checkpoints.
+
+## Recheck Bellwater E03 and Val Fiora
+
+[Open request one](https://bench.virtualmatter.ai/phase2/results/e03/#stage-1). The new Virtual Matter agent independently chose a similar name to the earlier town. E03 used 25 occupied editable volumes under the town root. All five house sites gave five vertical voxel hits each well above ground. Eight initial side rays missed. All 20 wall samples flanking the window openings hit editable voxels. Inspect the [measurements](results/e03/01/vm/native/) and the [matching Three.js tables](results/e03/01/three/native/). Look at both the source and the visible client before interpreting a ray. A polyhedron used as a Vox brush deposits real voxels.
+
+The initial scores were 3/4 and 4/4. Both worlds passed houses, walking and native construction. The host’s app offer covered the joystick after reset on the Virtual Matter side. The two-finger movement test itself worked. Each later request receives a new check, including the medium and all previous requirements.
+
+```sh
+python3 -I phase2/audit_results.py --partial
+python3 -I phase2/landmarks.py e03 --turn 1
+python3 -I phase2/compare.py --partial --out tables
+```
+
+Run these offline from the repository root. `landmarks.py` checks source hashes, ray coordinates and hit distances. Its table reports world-space heights. Inspect `homes.json` and `native/parts.csv` for the first town’s coordinates. Restarting a world and running new queries is a separate reproduction. For the original source, images and runnable observations, fetch the complete package into a new directory.
+
+```sh
+python3 -I phase2/fetch_pair.py e03 --out evidence-e03
+python3 -I phase2/audit_results.py e03 --results evidence-e03 --full --partial
+python3 -I phase2/landmarks.py e03 --results evidence-e03
+```
+
+The tables distinguish complete creations from intermediate requests. `--partial` permits an unfinished town in the requests table and keeps it out of the creations table until all ten states exist. One missed feature still counts against a finished creation. The tool time column is the union of timed actions. Category times can overlap. A change after inspection is a sequence of edit, inspection and further change. It may be a debugging cycle or creative iteration. Unknown token counts remain empty. A missing final usage report can make the last measurement a lower bound.
 
 ## Inspect or reproduce
 

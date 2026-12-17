@@ -4,9 +4,9 @@
 
 How much does the development environment matter when AI builds interactive 3D worlds? MatterBench compares the same coding agent in a hosted Virtual Matter editor and a conventional Three.js environment. Atomontage develops Virtual Matter and sponsors this research.
 
-Start with [the first Lighthouse comparison](https://bench.virtualmatter.ai/phase2/calibration/). Both worlds ran. One calibration pair cannot establish a winner. It is separate from the [18 registered creations](phase2/registration-voxel/PROTOCOL.md) and from the original archive, which used offline checks for its Virtual Matter model trials.
+Explore the [first registered towns](https://bench.virtualmatter.ai/phase2/results/e03/#stage-1). The agent built Bellwater E03 with editable voxels and Val Fiora with Three.js meshes. Both let the player walk across a bridge. The host covered Bellwater’s joystick after reset. One pair cannot establish a winner. The [Lighthouse calibration](https://bench.virtualmatter.ai/phase2/calibration/) and [earlier studies](https://bench.virtualmatter.ai/archive.html) are separate from the [18 planned creations](phase2/registration-voxel/PROTOCOL.md).
 
-Every new brief requires touch and desktop controls. The [construction rules](phase2/registration-voxel/medium.py) require native editable voxels in Virtual Matter and editable 3D geometry in Three.js. Larkwater and Bellwater used polygon scenery under earlier rules. Their results stay separate. Try [Eider Light](https://play.virtualmatter.ai/p/matterbench-eider-light-touch-uirkj50t) or [Vesper Light](https://bench.virtualmatter.ai/generated/vesper-touch/). These player editions add touch after calibration. The [original evidence](phase2/README.md) remains available.
+Every new brief requires touch and desktop controls. The [construction rules](phase2/registration-voxel/medium.py) require native editable voxels in Virtual Matter and editable 3D geometry in Three.js. Larkwater E01 and Bellwater E02 used polygon scenery under earlier rules. Their results stay separate. Try [Eider Light](https://play.virtualmatter.ai/p/matterbench-eider-light-touch-uirkj50t) or [Vesper Light](https://bench.virtualmatter.ai/generated/vesper-touch/). These player editions add touch after calibration. The [original evidence](phase2/README.md) remains available.
 
 ## Five-minute quickstart
 
@@ -14,6 +14,8 @@ With Python 3.12 and a fresh Git clone, recheck the frozen registration, actual 
 
 ```sh
 python3 -I phase2/verify.py
+python3 -I phase2/audit_results.py --partial
+python3 -I phase2/landmarks.py e03 --turn 1
 ```
 
 To run an independent pair with your own accounts and compute, read the [Phase 2 guide](phase2/README.md).
