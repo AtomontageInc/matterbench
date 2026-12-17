@@ -6,7 +6,16 @@ This file is for a contributor or coding agent starting from a fresh clone. Ever
 
 Can a coding agent create a playable 3D world from a short brief? How much does the answer depend on the environment, starter kit, documentation, model or workflow? Can the agent add a requested behavior without breaking earlier ones?
 
-Atomontage develops Virtual Matter and sponsors this work. A result unfavorable to the sponsor is useful. Make disagreements reproducible. The [public gallery](https://bench.virtualmatter.ai/) includes failures, authored controls and model trials. A test of one brief and toolkit tells us about those conditions. No hosted Virtual Matter comparison or platform winner has been established.
+Atomontage develops Virtual Matter and sponsors this work. A result unfavorable to the sponsor is useful. Make disagreements reproducible. The [public gallery](https://bench.virtualmatter.ai/) includes failures, authored controls and model trials. A test of one brief and toolkit tells us about those conditions. The [Lighthouse calibration](https://bench.virtualmatter.ai/phase2/calibration/) ran in a real hosted editor and WebGL browser. Its two outcomes are outside the scored sample. The original, smaller-model archive used offline Virtual Matter source diagnostics.
+
+## Start with the Phase 2 comparison
+
+From the repository root, run `python3 -I phase2/verify.py` with Python 3.12. This reads the frozen hashes and independently recalculates the numerical Lighthouse checks. No account is necessary. [Phase 2](phase2/README.md) maps the files to the comparison. Read the [registered protocol](phase2/registration/PROTOCOL.md) and [launcher instructions](phase2/registration/RUNNING.md) before proposing a run.
+
+- Keep `phase2/registration/` and `phase2/calibration/` unchanged. They record the published condition. If you improve the environment, name and version the new condition. State what changed and retain the original baseline.
+- Creator sessions run outside this checkout. Only a designated project and the current request go to the creator. Never provide this repository, past submissions, scores, future prompts or reviewer notes as creation context.
+- Use your own authorized account, a fresh editor and a separate local workspace. The default tests require neither model credentials nor a deployment token. The live runner creates real projects and consumes subscription capacity. Run it only when the owner of the accounts has authorized that work.
+- Contribute a new observation as a separate review with the input version, exact commands, controls, raw measurements, failure evidence, checksums and limitations. Report uncertainty or contradictory observations. Submit through a fork and pull request. Never upload an unfiltered provider log or a synchronized editor directory.
 
 ## First ten minutes
 

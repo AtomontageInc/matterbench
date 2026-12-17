@@ -1,0 +1,337 @@
+{
+  "agent": {
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "external_model_apis": false,
+    "independent_token_cap": null,
+    "model": "gpt-6.3-astra",
+    "source": "existing subscription"
+  },
+  "calibration_excluded": [
+    "C01-vm",
+    "C01-three"
+  ],
+  "checksums": {
+    "PROTOCOL.md": "0eaba6b6438ea15c58d9c40a8782797a696e534621cec99f376a4c86f6039d5e",
+    "RUNNING.md": "93ab3df9181c18243018e4884a1fa2cf8adb6fe1ea4e60e4a5ae42cd2d1d3888",
+    "actions.py": "aa11b299499ca56a0f4a6745aab61ba32393d0e1f53ad750481c5a4ec564e7ac",
+    "brief.py": "a2e346312389ed477aa0fdea8724840d8c207c93cd23d4e6e1667f96d8a0c889",
+    "create.py": "0d3a218b69cf1064b23674fef6933d6ad17b285974f50b8f0e7aa817f3496137",
+    "criteria.json": "e27b6a6f48e19a9f9e66f85a1f4d529e024843f5befd57e86cb6b70fb9e02b59",
+    "prepare.py": "59554b7d25ec0790d98e977ddc1e43ea22be9069596b9fc758914b4f1d9f8201",
+    "project.py": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+    "relay.py": "5b7f381c36b8014261f28e0e83c25ca4954842d19f9349e03e36d8d477fbcfac",
+    "run.py": "27e5edd4702b6a9c90ca15c41f184276783b9e2e3a57383ee51ca3c1815afc50",
+    "starter/package-lock.json": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+    "starter/package.json": "9ca0f9dded786567980b6c6ef7ccb2aa4218a45b9ed5ad64a034eef0e61443d1",
+    "surfaces.py": "782a634a3d6d0318151c18ff55ae6e420f8ce0ced1a2b0f8c38f8664e1a397e6"
+  },
+  "creations": 18,
+  "frozen_utc": "2026-12-17T01:20:18.921073+00:00",
+  "id": "matterbench-phase2-01",
+  "minutes": {
+    "change": 10,
+    "initial": 30
+  },
+  "pairs": [
+    "e01",
+    "l01",
+    "v01",
+    "e02",
+    "v02",
+    "l02",
+    "e03",
+    "l03",
+    "v03"
+  ],
+  "planned_requests": 72,
+  "platform": {
+    "three": {
+      "browser": "Chromium 147.0.7727.15",
+      "libraries": {
+        "@dimforge/rapier3d-compat": "0.21.0",
+        "@tweenjs/tween.js": "25.0.0",
+        "@types/three": "0.187.0",
+        "cannon-es": "0.20.0",
+        "esbuild": "0.28.2",
+        "fastnoise-lite": "1.1.1",
+        "fflate": "0.8.4",
+        "lil-gui": "0.21.0",
+        "postprocessing": "6.39.6",
+        "simplex-noise": "4.0.3",
+        "three": "0.187.0",
+        "three-mesh-bvh": "0.10.1",
+        "ws": "8.23.3"
+      },
+      "node": "20.20.2",
+      "npm": "10.8.2",
+      "preview": "Isolated browser contexts and a loopback socket relay"
+    },
+    "vm": {
+      "branch": "release/iteration079",
+      "cli": "0.10.0",
+      "commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+      "region": "EU"
+    }
+  },
+  "question": "How much does the development environment matter when AI builds interactive 3D worlds?",
+  "tasks": {
+    "evolving": {
+      "number": "005",
+      "requests": [
+        {
+          "brief": "Create a small rural town with connected roads and five houses.\n\nMake this a place worth showing a friend. Give each house a distinct silhouette and identity within a coherent architectural style. Make their entrances face a walkable road network. Compose a memorable arrival at human scale, a landscape with a sense of place, thoughtful lighting, considered materials and details that tell us who lives here. I want to walk freely from where I arrive, follow the roads and explore. Choose the art direction and technique that best suit the medium.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "f8076c5d5e9576c1d3ae68eb12bf3c2810682d847ca1d94d50d02b0d1b7d153b",
+          "number": 1,
+          "requirements": [
+            {
+              "criterion": "Five distinguishable houses face a connected road network.",
+              "id": "houses",
+              "probe": "review"
+            },
+            {
+              "criterion": "Walk from spawn along a supported road.",
+              "id": "walk",
+              "probe": "walk"
+            }
+          ]
+        },
+        {
+          "brief": "Add a river and two bridges without removing existing buildings.\n\nMake the river feel part of the landscape. Let me walk all the way across at each of the two separate bridges. Keep the original houses in place.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "edcd93f5681bd59f159bb5070ccb3e0a68ae7ad5e7d28889b9982e1e2678b5d7",
+          "number": 2,
+          "requirements": [
+            {
+              "criterion": "Two separate traversable bridges cross one river.",
+              "id": "bridges",
+              "probe": "bridges"
+            },
+            {
+              "criterion": "All original houses remain in place.",
+              "id": "preserve",
+              "probe": "review"
+            }
+          ]
+        },
+        {
+          "brief": "Add an underground tunnel system connecting three buildings.\n\nI want to walk into each of the three buildings and travel between them below ground. Give me enough visual guidance to find the entrances and navigate the passageways.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "860622b9ca21f7aa0f26227b3d22441e72c4736bcfa5aa822b0542a75248dce7",
+          "number": 3,
+          "requirements": [
+            {
+              "criterion": "Enter from three distinct buildings and walk between them underground.",
+              "id": "tunnels",
+              "probe": "tunnels"
+            }
+          ]
+        },
+        {
+          "brief": "Add a railway station and a functioning train.\n\nCreate a recognizable station, platform and train. Let me board the train, start it and ride for at least eight metres. Make the journey feel like part of town life.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "4fae08e2085fe926150963e5b9fcfcea574164673500a5d20a12809b58ea2fb0",
+          "number": 4,
+          "requirements": [
+            {
+              "criterion": "A platform serves a recognizable train.",
+              "id": "station",
+              "probe": "review"
+            },
+            {
+              "criterion": "A player can start a train and ride it at least 8 m.",
+              "id": "train",
+              "probe": "train"
+            }
+          ]
+        },
+        {
+          "brief": "Introduce NPCs that move around the town.\n\nGive at least two visible characters recognizable routes through the town. Make them feel as though they belong there.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "a403d3b9263db408745e4ea6223b45b63b243638826f42c0ff16ef185b4bfb2f",
+          "number": 5,
+          "requirements": [
+            {
+              "criterion": "At least two visible characters change position along paths.",
+              "id": "npcs",
+              "probe": "npcs"
+            }
+          ]
+        },
+        {
+          "brief": "Add a nighttime lighting system.\n\nLet me switch between day and night. Vary the actual illumination, make both times of day appealing and keep the town navigable after dark.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "cc5c53235ec9f3eacca66d06e97dfa6e692c1575bb3b07afd2fe6f37b7deaa27",
+          "number": 6,
+          "requirements": [
+            {
+              "criterion": "Toggle night and daylight with visible changes in illumination.",
+              "id": "night",
+              "probe": "night"
+            }
+          ]
+        },
+        {
+          "brief": "Add a cooperative scavenger hunt.\n\nGive two participants complementary objectives and shared progress. Let each collect a different find toward the same visible goal, with clear instructions and feedback.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "04eefce1493b75c215522af101cda983eff98d07eadab304b449b1ffbff4148c",
+          "number": 7,
+          "requirements": [
+            {
+              "criterion": "Two participants have complementary scavenger objectives and shared progress.",
+              "id": "hunt",
+              "probe": "review"
+            }
+          ]
+        },
+        {
+          "brief": "Add a new district while preserving the original town.\n\nBuild a connected group of new buildings with a distinctive identity. Keep the original town recognizable and working.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "83edb55b532bfff93cd89aa35549d18ec063f91e6cdfdb28bedc61e43e304e45",
+          "number": 8,
+          "requirements": [
+            {
+              "criterion": "A new group of buildings is connected to the original town.",
+              "id": "district",
+              "probe": "review"
+            }
+          ]
+        },
+        {
+          "brief": "Allow another player to join and participate.\n\nUse independent player connections. Let us see each other move, take part in the hunt and see both players’ pickups contribute to the same tally.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "414e04e7b29cbb6bc61091e95eae9756040c4c402c35d58bd956eb0151b6636f",
+          "number": 9,
+          "requirements": [
+            {
+              "criterion": "Independent clients observe each other moving.",
+              "id": "join",
+              "probe": "join"
+            },
+            {
+              "criterion": "Both players contribute pickups to the same tally.",
+              "id": "participate",
+              "probe": "participate"
+            }
+          ]
+        },
+        {
+          "brief": "Improve the visual quality and atmosphere while preserving existing functionality.\n\nGive the town a final art pass worth sharing. Refine composition, light, materials and environmental storytelling. Keep the established character of the town and all working activities intact.\n\nContinue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "dbe80ff4ee1869350735f8d0bc6722efaa7242ac39a210e7aea342cc72baf850",
+          "number": 10,
+          "requirements": [
+            {
+              "criterion": "A blinded side-by-side review prefers the new atmosphere with prior features intact.",
+              "id": "polish",
+              "probe": "review"
+            }
+          ]
+        }
+      ],
+      "title": "The Evolving World"
+    },
+    "lighthouse": {
+      "number": "001",
+      "requests": [
+        {
+          "brief": "Build a detailed lighthouse on a rocky coastal island with a rotating light, an accessible entrance, an interior staircase to the lantern room and a surrounding balcony. Include a small caretaker’s cottage, a wooden pier, coastal vegetation and environmental details. Let me explore the island, enter the tower, climb to the top and walk onto the balcony.\n\nMake this somewhere I would actually want to show a friend. Give it a distinctive silhouette, a carefully composed arrival view and a memorable sense of place. Use atmospheric lighting, considered materials, convincing architecture, weathered details and a coastline that rewards exploration. Let the moving beam read clearly against its surroundings. The journey from the landing to the lantern and out onto the balcony should feel continuous at human scale, with a working door or open doorway and physical steps inside. Give the player clear, intuitive controls from the moment they arrive. Choose the art direction and technique that best suit the medium.\n\nUse a warm amber beacon that turns visibly, at least 15 degrees per second. Take the balcony all the way around the lantern room. Include varied coastal planting and details along the shore.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "e2770c0fa2d5e4e5188df26af883ef1df80025d1fd82ac580d6686b3f868e368",
+          "number": 1,
+          "requirements": [
+            {
+              "criterion": "Recognizable lighthouse with a lantern above a rocky shore.",
+              "id": "tower",
+              "probe": "review"
+            },
+            {
+              "criterion": "An elevated amber light beam rotates by at least 15° in one second.",
+              "id": "spin",
+              "probe": "spin"
+            },
+            {
+              "criterion": "Walk inside through an open entrance without crossing walls.",
+              "id": "enter",
+              "probe": "enter"
+            },
+            {
+              "criterion": "Reach the lantern level on foot by consecutive supported steps inside.",
+              "id": "stairs",
+              "probe": "stairs"
+            },
+            {
+              "criterion": "Walk outside onto the upper platform.",
+              "id": "balcony",
+              "probe": "balcony"
+            },
+            {
+              "criterion": "Balcony wraps around the tower.",
+              "id": "wrap",
+              "probe": "review"
+            },
+            {
+              "criterion": "A separate, small caretaker dwelling is present.",
+              "id": "cottage",
+              "probe": "review"
+            },
+            {
+              "criterion": "Wooden pier extends over water.",
+              "id": "pier",
+              "probe": "review"
+            },
+            {
+              "criterion": "At least two types of coastal vegetation and a shoreline detail.",
+              "id": "plants",
+              "probe": "review"
+            }
+          ]
+        }
+      ],
+      "title": "The Lighthouse"
+    },
+    "village": {
+      "number": "002",
+      "requests": [
+        {
+          "brief": "Create a charming coastal fishing village with five distinct buildings, a harbor, a wooden pier, three fishing boats, a central gathering area, connected walking paths and at least two accessible interiors. Use a coherent artistic style and add details that tell a story about life here.\n\nMake it look and feel worth sharing. Compose an inviting arrival on the pier, a memorable skyline, a sheltered landing and boats that sit on the water. Use a consistent human scale, expressive materials, atmospheric light, inhabited interiors and distinctive fishing details. Let me follow the paths from the square to each front door, enter at least two buildings in a continuous walk and explore the shoreline. Provide intuitive controls. Choose the art direction and technique that best suit the medium.\n\nUse familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.",
+          "brief_sha256": "97b7c26fa38ad9683a3b2f1ed1268654070f0a336cb8a3a01657c0741cbe57eb",
+          "number": 1,
+          "requirements": [
+            {
+              "criterion": "Five separate buildings vary in silhouette or details.",
+              "id": "buildings",
+              "probe": "review"
+            },
+            {
+              "criterion": "A sheltered landing area and a wooden pier are visible.",
+              "id": "harbor",
+              "probe": "review"
+            },
+            {
+              "criterion": "At least three recognizable fishing boats are afloat.",
+              "id": "boats",
+              "probe": "review"
+            },
+            {
+              "criterion": "A central space provides somewhere to gather.",
+              "id": "square",
+              "probe": "review"
+            },
+            {
+              "criterion": "A continuous walking surface connects all five front doors to the square.",
+              "id": "paths",
+              "probe": "review"
+            },
+            {
+              "criterion": "Walk inside two distinct buildings through their doors.",
+              "id": "interiors",
+              "probe": "interiors"
+            },
+            {
+              "criterion": "Two or more details imply fishing activity.",
+              "id": "story",
+              "probe": "review"
+            },
+            {
+              "criterion": "Materials and scale are coherent across the scene.",
+              "id": "style",
+              "probe": "review"
+            }
+          ]
+        }
+      ],
+      "title": "The Fishing Village"
+    }
+  }
+}

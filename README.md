@@ -1,12 +1,22 @@
 # MatterBench
 
-**[Play the gallery](https://bench.virtualmatter.ai/)** · [Findings](EXECUTIVE_SUMMARY.md) · [Trial records](examples/README.md) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+**[Play the worlds](https://bench.virtualmatter.ai/)** · [Phase 2](phase2/README.md) · [Agent guide](AGENTS.md) · [Research archive](examples/README.md) · [Contribute](CONTRIBUTING.md)
 
-Can a coding agent build a playable 3D world and keep it working through ten changes? MatterBench records the prompt, generated work, execution trace and evidence for each requirement. Try [Litterbox Two](https://bench.virtualmatter.ai/#farm) or inspect the [published trials](https://bench.virtualmatter.ai/#explore).
+How much does the development environment matter when AI builds interactive 3D worlds? MatterBench compares the same coding agent in a hosted Virtual Matter editor and a conventional Three.js environment. Atomontage develops Virtual Matter and sponsors this research.
 
-Atomontage, the developer of Virtual Matter, sponsors this benchmark. Three.js runs locally. The released Virtual Matter model trials check Lua source offline. Hosted gameplay and comparative platform performance remain unverified. Authored controls, model output and reviewer interventions are labeled separately.
+Start with [the first Lighthouse comparison](https://bench.virtualmatter.ai/phase2/calibration/). Both worlds ran. One calibration pair cannot establish a winner. It is separate from the [18 registered creations](phase2/registration/PROTOCOL.md) and from the original archive, which used offline checks for its Virtual Matter model trials.
 
 ## Five-minute quickstart
+
+With Python 3.12 and a fresh Git clone, recheck the frozen registration, actual creator prompts, source archives, file hashes, beam speeds and 96 recorded stair probes offline. This command uses only the standard library and executes no generated code.
+
+```sh
+python3 -I phase2/verify.py
+```
+
+To run an independent pair with your own accounts and compute, read the [Phase 2 guide](phase2/README.md).
+
+## Run an authored local control
 
 Use a fresh clone on macOS or Linux with Git, Node.js 22, npm, [uv](https://docs.astral.sh/uv/getting-started/installation/) and Python 3.12. Run from the repository root. This control uses your machine and public dependencies. No credentials, models, Docker or Atomontage software are needed.
 
