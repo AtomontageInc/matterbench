@@ -15,24 +15,24 @@
   const count = box.querySelector("[data-count]");
   const empty = box.querySelector("[data-empty]");
   const label = n => n === 1 ? "trial" : "trials";
+  const noFilter = v => !v || v === "all";
   function refresh() {
     const matches = trials.filter(t => fields.every(f =>
-      !f.value || f.value === String(t[f.dataset.dimension] ?? "unknown")));
+      noFilter(f.value) || f.value === String(t[f.dataset.dimension] ?? "unknown")));
     const ids = new Set(matches.map(t => t.trial_id));
     let message = matches.length + " of " + trials.length + " " + label(trials.length)
       + " · " + matches.filter(t => t.complete).length + " complete";
     if (box.dataset.benchmark === "object") {
       const known = matches.filter(t => t.complete && t.possible);
       const full = known.filter(t => t.earned === t.possible).length;
-      message += known.length ? " · " + full + "/" + known.length + " objects passed (" +
-        (full / known.length * 100).toFixed(1) + "%)" : " · No pass rate";
+      message += known.length ? " · " + full + " of " + known.length + " objects passed all checks" : " · No object checks recorded";
     }
     count.textContent = message;
     empty.hidden = !!matches.length;
     box.querySelectorAll("[data-trial]").forEach(r => { r.hidden = !ids.has(r.dataset.trial); });
     const panel = box.querySelector("[data-doc-panel]");
     if (panel) {
-      const filtering = fields.some(field => field.value);
+      const filtering = fields.some(field => !noFilter(field.value));
       let shown = 0;
       for (const group of panel.querySelectorAll("[data-documentation]")) {
         const entries = [...group.querySelectorAll("[data-doc-id]")];
@@ -58,7 +58,7 @@
   }
   for (const field of fields) field.addEventListener("change", refresh);
   box.querySelector("[data-clear]").addEventListener("click", () => {
-    fields.forEach(field => { field.value = ""; });
+    fields.forEach(field => { field.value = "all"; });
     refresh();
   });
   refresh();

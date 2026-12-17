@@ -399,7 +399,7 @@ def schedule(report, words):
             name = f'<a href="/phase2/results/{s}/">{name}</a>'
         total = group["planned_requests"]
         saved = group["published_requests"]
-        text = f"{saved} / {total}"
+        text = f"{saved} of {total} requests published"
         cards.append(f"""<li><div>{name}<b>{text}</b></div>
         <span class="sub">{label(group["condition_id"])}</span>
         <progress value="{saved}" max="{total}" aria-label="{s.upper()} published requests">{text}</progress></li>""")
@@ -565,7 +565,7 @@ def build(key, info, words, page):
     source = {"trials": trials, "ballots": [r for r in info["ballots"] if r["family"] == key]}
     payload = esc(json.dumps(source, ensure_ascii=False, separators=(",", ":")))
     body = f'''<div class="bench-view" data-benchmark="{key}" data-report="{payload}">
-    <section class="intro"><p class="eyebrow">Benchmark {API["FAMILIES"].index(key) + 1:02d} / 05</p>
+    <section class="intro"><p class="eyebrow">Benchmark {API["FAMILIES"].index(key) + 1:02d} of 05</p>
     <h1>{esc(name)}</h1><p class="lede">{esc(purpose)}</p><dl class="bench-intent">{desc}</dl></section>
     {ranking_section(trials)}
     {schedule(info, words) if key == "scene" else ""}
@@ -696,7 +696,13 @@ def showcase_page(words, page):
   <p class="sub" data-showcase-count>{len(records)} recorded assets</p>
   <div class="showcase-grid">{cards}</div>
   <p class="bench-empty" data-showcase-empty hidden>No recorded asset matches these filters.</p></div>'''
-    return page("/phase2/showcase/", "3D asset showcase", "Recorded 3D assets from MatterBench runs with model, harness, task, environment and render tags.", body)
+    doc = page(
+        "/phase2/showcase/",
+        "3D asset showcase",
+        "Recorded 3D assets from MatterBench runs with model, harness, task, environment and render tags.",
+        body,
+    )
+    return doc.replace("</head>", '<script defer src="/phase2/showcase.js"></script></head>')
 
 
 # PURPOSE: ranking page with the three categories (model, harness, harness and
@@ -822,7 +828,10 @@ def object_page(row, words, page):
     name = words.html(f"families.{family}_name")
     # PURPOSE: give the recorded overlap percentage its denominator on the page
     # without editing the recorded evidence file.
-    description = row["review"].replace("91.4% overlap", "91.4% overlap of the outline area")
+    description = row["review"].replace(
+        "Its orange outline is 45.2% as wide as it is high, compared with 65.7% in the photo. Normalizing the two outlines separately gives 91.4% overlap and hides much of this difference.",
+        "Its orange outline width is 45.2% of its height, compared with 65.7% in the photo. Normalizing the two outlines separately gives 91.4% of the outline area overlapping and hides much of this difference.",
+    )
     cover = None
     header = f'''<section class="intro"><p class="eyebrow"><a href="{family_url(family)}">{name}</a> / Controlled pilot</p>
         <h1>{esc(row["title"])}</h1><p class="lede">{esc(description)}</p>

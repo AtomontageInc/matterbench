@@ -1078,7 +1078,7 @@ def build_pair(slot, directory, start=1):
             f'<button type="button" data-tick="{n}" title="{STEPS[n - 1]}" aria-label="Request {n}. {STEPS[n - 1]}">{n}</button>'
             for n in numbers
         )
-        output += f'''<div class="stages"><div class="row"><div><span class="label" data-count>Request {start} / {planned}</span><output for="sequence" aria-live="polite">{STEPS[start - 1]}</output></div><div class="arrows"><button type="button" data-move="-1" aria-label="Previous request">←</button><button type="button" data-move="1" aria-label="Next request">→</button></div></div>
+        output += f'''<div class="stages"><div class="row"><div><span class="label" data-count>Request {start} of {planned} requests</span><output for="sequence" aria-live="polite">{STEPS[start - 1]}</output></div><div class="arrows"><button type="button" data-move="-1" aria-label="Previous request">←</button><button type="button" data-move="1" aria-label="Next request">→</button></div></div>
   <input id="sequence" aria-label="Select a saved request" data-sequence type="range" min="1" max="{size}" step="1" value="{start}"><div class="ticks">{ticks}</div></div>'''
     output += "".join(section(duo, size, d) for duo in data) + "</section>"
     if size > 1:
