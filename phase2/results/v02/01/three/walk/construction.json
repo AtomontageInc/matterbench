@@ -1,0 +1,55 @@
+{
+  "search": {
+    "geometry": "Geometry|Mesh|Instanced|setAttribute",
+    "shader": "ShaderMaterial|onBeforeCompile|fragShader|vertexShader",
+    "other": "Billboard|Sprite|Impostor|PointsMaterial|loadModel|GLTFLoader|TextureLoader|createElementNS|backgroundImage|createImageBitmap"
+  },
+  "changed_files": {
+    "lighting.js": {
+      "sha256": "5d2f6d73ff8cd9ee5b1b1a8a1e062b2567f8c15f28d9ad33739fa5ce30198cb6",
+      "lines": {
+        "geometry": [
+          37,
+          38
+        ],
+        "shader": [
+          59,
+          60,
+          130,
+          131,
+          166,
+          169
+        ]
+      }
+    },
+    "main.js": {
+      "sha256": "943abaacdee146042c1d833a3054901090c6c784dba38091ab11e43f05f49813",
+      "lines": {
+        "geometry": [
+          9,
+          23,
+          47,
+          48,
+          49,
+          54,
+          73,
+          1282,
+          1308
+        ],
+        "shader": [
+          9,
+          10
+        ]
+      }
+    },
+    "verify.js": {
+      "sha256": "ab1d9fe73b6352545e5fe30e925858551863481c8c20a78c3f8917419e1b17b9",
+      "lines": {
+        "geometry": [
+          8
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

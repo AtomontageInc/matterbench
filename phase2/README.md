@@ -140,6 +140,13 @@ The script checks file hashes, matches each route point to a camera reading and 
 
 Both original routes had clear eye-level segments between sampled positions. One samples a hosted guest after input, the other a browser with controlled animation time. Neither route tests all possible paths or gives a comparable frame rate. The [original portrait tap](https://bench.virtualmatter.ai/phase2/results/v01/01/vm/phone/portrait-reset.jpg) left Brinewick Bay in the aerial view. Both accelerated touch walks reached the inn and reset in each orientation. The original obstruction remains in the score.
 
+### Check Gullhaven in both environments
+
+The two [V02 creators](https://bench.virtualmatter.ai/phase2/results/v02/) independently named their fishing village Gullhaven. Run `python3 -I phase2/audit_gullhaven.py` from the repository root. Read the [indexed condition](indexed/DESIGN.md) before comparing these results with V01.
+
+- **Virtual Matter** verified nine of ten requirements. The [first walk](results/v02/01/vm/guest/positions.csv) had one eye-level obstruction. A detour stopped beside the lighthouse. The [third approach](results/v02/01/vm/bend/positions.csv) reached the closed door. Both accelerated phone checks passed. In the [standard browser](results/v02/01/vm/plain/touch.json), the host’s app offer covered Reset in landscape and the overview failed to open in portrait. Touch remains partial.
+- **Three.js** verified ten of ten. Fourteen of 342 ground probes returned high first hits near the inn. A [deeper scan](results/v02/01/three/layers/layers.csv) found paving below all fourteen. The keyboard and both touch layouts activated the bell and changed its angle. We did not measure audibility.
+
 ### Inspect the earlier evidence
 
 The [hosted engine incident](results/e03/04/vm/recovery.json) and [browser creator’s route failures](results/e03/04/three/recovery.json) both happened before handoff. Both sessions hit the time limit. Counts from the last received usage events may be incomplete. The evaluator kept the initial software-rendered readings, then used the same Chromium version with ANGLE Metal for additional checks. See [engineering observations](ENGINEERING.md) for what was retried and why.

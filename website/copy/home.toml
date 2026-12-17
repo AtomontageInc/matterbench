@@ -9,6 +9,8 @@ description = "Compare worlds built by GPT-6.3 Astra with Codex in Virtual Matte
 
 devices = "Desktop and emulated phones"
 
+pilot = "In the Claude Code pilot, Sonnet produced {loaded} readable objects in {attempts} responses. All {trials} trials used the same Three.js player. The pilot has separate scores for building, editing, photo matching and following instructions."
+
 all_scores = "All scores"
 
 pair_count = "{count} of 9 comparisons published"

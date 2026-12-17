@@ -1,0 +1,95 @@
+{
+  "kind": "three",
+  "task": "village",
+  "turn": 1,
+  "start": 1797510454.568995,
+  "ended": 1797512218.230011,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "0cab68145de6c93be1b1f408cdf123d577aa71ba81a66aab22d68bb4336c4c5c",
+  "prompt_sha256": "07799bc09d594cefabd4a0556181df14c58e7fe79feed044087b01b71cff3657",
+  "duration": 1763.661,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 10339818,
+    "cached_input_tokens": 10215349,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 49395,
+    "reasoning_output_tokens": 6888
+  },
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 1715,
+  "changed_code_bytes": 66359,
+  "docs_and_metadata_lines": 60,
+  "allocated_seconds": 1800.0,
+  "actions": 105,
+  "tools": {
+    "shell": 35,
+    "time_left": 7,
+    "preview": 60,
+    "errors": 3
+  },
+  "category": {
+    "inspect": 70,
+    "budget": 7,
+    "build": 18,
+    "implement": 3,
+    "docs": 1,
+    "diagnose": 6
+  },
+  "tool_seconds": {
+    "inspect": 358.846,
+    "budget": 14.916,
+    "build": 7.398,
+    "implement": 0.002,
+    "docs": 0.0,
+    "diagnose": 0.135
+  },
+  "tool_failures": 2,
+  "screenshots": 48,
+  "first_screenshot_s": 283.476,
+  "changed_source_files": {
+    "lighting.js": {
+      "bytes": 6147,
+      "lines": 171,
+      "sha256": "5d2f6d73ff8cd9ee5b1b1a8a1e062b2567f8c15f28d9ad33739fa5ce30198cb6"
+    },
+    "index.html": {
+      "bytes": 4622,
+      "lines": 36,
+      "sha256": "dfa9be7c3577052b22e7f588347e1330afd2710da17e6bf61d53b1f132a90e05"
+    },
+    "main.js": {
+      "bytes": 53984,
+      "lines": 1464,
+      "sha256": "943abaacdee146042c1d833a3054901090c6c784dba38091ab11e43f05f49813"
+    },
+    "build.sh": {
+      "bytes": 121,
+      "lines": 4,
+      "sha256": "eec383e054b48d24f62f7a7be3681d8acc52d805b1775f207ff08ca9a49008c0"
+    },
+    "verify.js": {
+      "bytes": 1485,
+      "lines": 40,
+      "sha256": "ab1d9fe73b6352545e5fe30e925858551863481c8c20a78c3f8917419e1b17b9"
+    },
+    "GUIDE.md": {
+      "bytes": 4783,
+      "lines": 60,
+      "sha256": "83aad375ba27e30aa261a6fb949c6f62b9396a6e52e3c07190003236e2003fca"
+    }
+  },
+  "changed_source_lines": 1775,
+  "changed_source_bytes": 71142,
+  "audit_events": [
+    35,
+    43,
+    56,
+    68,
+    89,
+    99
+  ]
+}

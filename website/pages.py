@@ -1099,6 +1099,18 @@ def homepage(pairs, data):
         '<a href="/phase2/benchmarks/scene/">Filter trials and view charts</a>',
     ]
     content = intro("MatterBench &nbsp; / &nbsp; Phase 2", "[[home.title]]", text, meta)
+    pilot = benchmarks["API"]["read"](PHASE / "family-trials.json")
+    pilot = [r for r in pilot if r["condition_id"] == "objects-01"]
+    if pilot:
+        copies = [benchmarks["API"]["read"](PROJECT / r["record"][1:]) for r in pilot]
+        attempts = [h for trial in copies for h in trial["history"]]
+        pilot_text = words.html(
+            "home.pilot",
+            trials=len(pilot),
+            loaded=sum(h["valid"] for h in attempts),
+            attempts=len(attempts),
+        )
+        content += f'<aside class="call"><p class="label"><a href="/phase2/benchmarks/object/">Controlled object trials</a></p><p>{pilot_text}</p></aside>'
     sample = "".join(card(slot, pairs[slot]) for slot in ORDER[:3] if slot in pairs)
     content += (
         '<div id="experiments">' + sample + '<p class="sub">[[home.selection]]</p></div>' + table(data)
@@ -1146,6 +1158,7 @@ def render():
     family_pages, report = benchmarks["render"](words, page)
     contents.update(family_pages)
     yield "phase2/benchmarks/data.json", report
+    yield from benchmarks["object_files"]()
     for asset in ("filters.js", "families.css"):
         yield "phase2/benchmarks/" + asset, (HERE / "static" / asset).read_bytes()
     for slug, cover in REFERENCE.items():

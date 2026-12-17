@@ -1,0 +1,22 @@
+Recreate the single foreground object in the attached reference photo. Match its shape, proportions, surface colors, base and top detail. Place it upright at the origin on the supplied gray ground with the same orientation as the photo. The object should be 1.00 m tall. Recreate just this object. The renderer supplies the ground, sunlight and shadows.
+
+Make this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.
+
+Build the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.
+
+Required construction medium for Three.js
+
+Build the actual world as an editable Three.js scene. Use conventional procedural geometry, indexed meshes, instancing, materials, transforms and scene-graph tools as appropriate. Use genuine Three.js geometry for the terrain, buildings, walls, roofs, floors, stairs, plants, props, solid characters and vehicles, including every later addition. Preserve editable scene data or the procedural source needed to reconstruct it in a fresh build.
+
+Do not replace physical scenery or game objects with a pre-rendered view, flat backdrop, sprite, impostor or external game engine. Ordinary interface text, controls, lighting, atmosphere, non-solid water effects and transient effects may use their normal APIs. These exceptions cannot stand in for physical scenery or game objects. This constraint applies on every request.
+
+Test the actual geometry after the scene loads and check it in a fresh preview. Include the construction entry point, landmark coordinates in scene world space and any non-geometric effects in your handoff.
+
+Deliver the complete editable Three.js construction as one JSON array of 1 to 64 part arrays. The scene loader creates colored MeshStandardMaterial meshes in metres. Use one of these part formats, with a unique short ASCII name for each part.
+["name","box","#rrggbb",x,y,z,width,height,depth]
+["name","cylinder","#rrggbb",x,y,z,topRadius,bottomRadius,height]
+["name","sphere","#rrggbb",x,y,z,radius]
+["name","ring","#rrggbb",x,y,z,majorRadius,tubeRadius]
+Coordinates are part centers. Y is up. Ground y=0. Rings lie flat in XZ. Cylinders stand upright. All positions must be between -3 and 3, dimensions above 0 and at most 4. Hex colors are sRGB. Use only these solid primitives. The JSON array is the construction entry point. Submit no other text, markdown or script. Do not copy the photo onto a surface.
+
+The shared player already supplies walk, drag-to-look, simultaneous touch, overview and reset, plus WASD, O and R on desktop. Keep the object clear of the starting camera at (0,1.35,3.8). There is no custom input or animation layer. This is a one-response project. The project runner will load your answer and perform a fresh geometry preview and phone tests after submission. Do not claim to have performed a test yourself.

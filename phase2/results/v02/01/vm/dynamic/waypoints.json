@@ -1,0 +1,30 @@
+{
+  "plan": [
+    {
+      "leg": "quay",
+      "axis": "z",
+      "target": 5.04,
+      "after": 4
+    },
+    {
+      "leg": "square",
+      "axis": "z",
+      "target": 0.0,
+      "after": 5
+    },
+    {
+      "leg": "inn-door",
+      "axis": "z",
+      "target": -5.22,
+      "after": 6
+    },
+    {
+      "leg": "inn-room",
+      "axis": "z",
+      "target": -8.55,
+      "after": 7
+    }
+  ],
+  "mode": "Signed-out guest. Each row points to an observed input endpoint in touch.json by zero-based index. Floor probes between observations are separate. A destination is a steering target only. The visitor is moved by the submitted controls.",
+  "renderer": "Chromium with ANGLE Metal enabled for additional observation"
+}

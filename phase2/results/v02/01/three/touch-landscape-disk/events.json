@@ -1,0 +1,248 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "landscape",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.9
+  },
+  {
+    "tag": "pier",
+    "frame": 5,
+    "simulation_ms": 526.6667,
+    "wall_s": 1.973,
+    "file": "pier.jpg",
+    "sha256": "46f7b4ac24207c42b76ca8cfb9a6823599be4cacb539d5af64ecfb1aa72bf7e4"
+  },
+  {
+    "after": 5,
+    "leg": "approach"
+  },
+  {
+    "after": 5,
+    "name": "#stick",
+    "box": {
+      "x": 34,
+      "y": 256,
+      "width": 118,
+      "height": 118
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 5,
+    "stick": [
+      93.0,
+      315.0,
+      93.0,
+      267.682
+    ],
+    "held_ms": 4568.831168831169
+  },
+  {
+    "tag": "quay",
+    "frame": 36,
+    "simulation_ms": 5636.4978,
+    "wall_s": 2.274,
+    "file": "quay.jpg",
+    "sha256": "38d76550a579b3896df77c501887849bd8cc7bc418d686349f61ee2c70d61821"
+  },
+  {
+    "after": 36,
+    "name": "#stick",
+    "box": {
+      "x": 34,
+      "y": 256,
+      "width": 118,
+      "height": 118
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 36,
+    "stick": [
+      93.0,
+      315.0,
+      93.0,
+      267.682
+    ],
+    "held_ms": 1877.9220779220889
+  },
+  {
+    "tag": "square",
+    "frame": 51,
+    "simulation_ms": 8055.4199,
+    "wall_s": 2.596,
+    "file": "square.jpg",
+    "sha256": "9d09c5d9e521f9c2987e4f75e3a62fcb37877672e2caab761615cbf620a5090f"
+  },
+  {
+    "after": 51,
+    "name": "#ring",
+    "box": {
+      "x": 697,
+      "y": 241,
+      "width": 117,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 51,
+    "touch": [
+      755.5,
+      268.0
+    ],
+    "control": "#ring",
+    "label": "Ring bell"
+  },
+  {
+    "tag": "swing-0",
+    "frame": 52,
+    "simulation_ms": 8168.4199,
+    "wall_s": 2.954,
+    "file": "swing-0.jpg",
+    "sha256": "30ab3879bdff104af4621ab208a324a21aca9a20823fb6b9f9fe9838c0fb992a"
+  },
+  {
+    "tag": "swing-1",
+    "frame": 53,
+    "simulation_ms": 8281.4199,
+    "wall_s": 3.001
+  },
+  {
+    "tag": "swing-2",
+    "frame": 54,
+    "simulation_ms": 8394.4199,
+    "wall_s": 3.023
+  },
+  {
+    "tag": "swing-3",
+    "frame": 55,
+    "simulation_ms": 8507.4199,
+    "wall_s": 3.034,
+    "file": "swing-3.jpg",
+    "sha256": "42b3e1b02ea4184a81613569990f599bb06a0dee2060fac434b853c2e4a86e46"
+  },
+  {
+    "tag": "swing-4",
+    "frame": 56,
+    "simulation_ms": 8620.4199,
+    "wall_s": 3.085
+  },
+  {
+    "after": 56,
+    "leg": "inn"
+  },
+  {
+    "after": 56,
+    "name": "#stick",
+    "box": {
+      "x": 34,
+      "y": 256,
+      "width": 118,
+      "height": 118
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 56,
+    "stick": [
+      93.0,
+      315.0,
+      93.0,
+      362.318
+    ],
+    "held_ms": 205.19480519480115
+  },
+  {
+    "after": 59,
+    "name": "#stick",
+    "box": {
+      "x": 34,
+      "y": 256,
+      "width": 118,
+      "height": 118
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 59,
+    "stick": [
+      93.0,
+      315.0,
+      45.76323821434508,
+      317.7715446966073
+    ],
+    "held_ms": 1019.9328965720571
+  },
+  {
+    "after": 66,
+    "name": "#stick",
+    "box": {
+      "x": 34,
+      "y": 256,
+      "width": 118,
+      "height": 118
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 66,
+    "stick": [
+      93.0,
+      315.0,
+      57.708972708827055,
+      346.5204142855656
+    ],
+    "held_ms": 885.8823871985775
+  },
+  {
+    "tag": "inn-outside",
+    "frame": 76,
+    "simulation_ms": 11334.43,
+    "wall_s": 3.666,
+    "file": "inn-outside.jpg",
+    "sha256": "7e67435bada43cfe3fd97231e3b8c1635e05ad5a3fc030b00705b6e83c974056"
+  },
+  {
+    "after": 76,
+    "name": "#stick",
+    "box": {
+      "x": 34,
+      "y": 256,
+      "width": 118,
+      "height": 118
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 76,
+    "stick": [
+      93.0,
+      315.0,
+      52.679953835967254,
+      290.2353679346882
+    ],
+    "held_ms": 303.8961411606903
+  },
+  {
+    "tag": "inn-door",
+    "frame": 82,
+    "simulation_ms": 12179.3261,
+    "wall_s": 3.836,
+    "file": "inn-door.jpg",
+    "sha256": "415339218621245392d515c94de721783ef1951ee1edad407472c38ee44083ea"
+  }
+]

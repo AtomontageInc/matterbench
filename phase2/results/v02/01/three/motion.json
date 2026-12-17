@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 283.44,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "7f1bfcbb437306542247fe3326eaca3b01be2c459c67b2b788aa0d6d150d3f0d"
+    },
+    {
+      "index": 1,
+      "by_seconds": 296.957,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "o"
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-1.jpg",
+      "sha256": "7e7f559eebd9568113dd52cfaa7bea12e29f893d87abc1a0483090b4acac354d"
+    }
+  ],
+  "by_seconds": 296.957,
+  "observation": "The first view looks along a wooden pier between two boats toward the buildings. Pressing O switches to an elevated view over the inlet. The extra JavaScript only logs renderer statistics. This establishes a view control. Walking and entry require separate checks."
+}

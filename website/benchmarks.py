@@ -10,7 +10,12 @@ HERE = Path(__file__).resolve().parent
 API = runpy.run_path(str(HERE.parent / "phase2/families.py"))
 ROOT = "/phase2/benchmarks/"
 GITHUB = "https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/"
-SETUP = {"original-03": "Original 03", "indexed-v1": "Indexed v1", "settled-v1": "Settled control v1"}
+SETUP = {
+    "objects-01": "Object pilot",
+    "original-03": "Original 03",
+    "indexed-v1": "Indexed v1",
+    "settled-v1": "Settled control v1",
+}
 FILTERS = [
     ("model_id", "Model"),
     ("harness_id", "Harness"),
@@ -93,7 +98,7 @@ def trial_table(key, trials):
     lines = []
     for r in trials:
         id_ = esc(r["trial_id"])
-        partial = "" if r["complete"] else " · In progress"
+        partial = progress_label(r)
         title = esc(r["title"])
         attrs = [
             f'<a href="{esc(r["url"])}">{title}</a><small>{esc(r["comparison"].upper())} · {esc(r["task"])}{partial}</small>'
@@ -148,7 +153,7 @@ def rows(trials, axis=None, measure="Checks passed"):
         if not axis:
             code = r["comparison"].upper()
             title = code + " · " + r["title"].removesuffix(" · " + code)
-            detail = r["environment"] + (" · In progress" if not r["complete"] else "")
+            detail = r["environment"] + " · " + r["scaffold_mode"] + progress_label(r)
             group = (title, detail, r["trial_id"])
         else:
             group = tuple(
@@ -200,7 +205,7 @@ def rows(trials, axis=None, measure="Checks passed"):
         bar = f'<progress aria-label="{title} · {measure}" value="{a}" max="{b}"></progress>' if b else ""
         html.append(
             f'<div class="bench-bar {tone}" data-items="{esc(ids)}"><div><b>{title}</b><small>{detail}</small></div>'
-            f'{bar}<div class="rate"><strong>{percent}{"%" if b else ""}</strong><small>{a}/{b} · n={len(items)}</small></div></div>'
+            f'{bar or "<span></span>"}<div class="rate"><strong>{percent}{"%" if b else ""}</strong><small>{str(a) + "/" + str(b) if b else "No prior pass"} · n={len(items)}</small></div></div>'
         )
     return "".join(html)
 
@@ -294,6 +299,10 @@ def build(key, info, words, page):
     extra = ""
     if key == "scene":
         extra = """<p class="sub">The Lighthouse and Fishing Village each use one request. Evolving World has an initial build and nine changes. Each world counts once. The starting files differ by environment, so their effect cannot be isolated here.</p>"""
+    elif trials:
+        extra = f"""<p class="sub">The <a href="{GITHUB}phase2/objects/PROTOCOL.md">object pilot</a> uses a common Three.js player. Each model response supplies an editable list of parts. The model reports its token limits. The experiment sets no separate token caps. These small samples cannot establish a model or scaffold advantage.</p>"""
+        if key == "iteration":
+            extra += "<p>Both sequences stopped after unreadable output. Three later requests could not run. One sequence reached an edit with one prior pass. The other had no prior pass to assess.</p>"
     source = {"trials": trials, "ballots": [r for r in info["ballots"] if r["family"] == key]}
     payload = esc(json.dumps(source, ensure_ascii=False, separators=(",", ":")))
     body = f'''<div class="bench-view" data-benchmark="{key}" data-report="{payload}">
@@ -322,4 +331,120 @@ def render(words, page):
     pages = {}
     for key in API["FAMILIES"]:
         pages[f"phase2/benchmarks/{key}/index.html"] = build(key, report, words, page)
+    for row in report["trials"]:
+        if row["condition_id"] == "objects-01":
+            doc = object_page(row, words, page)
+            pages[row["url"][1:] + "index.html"] = doc
     return pages, (json.dumps(report, indent=2, ensure_ascii=False) + "\n").encode()
+
+
+def progress_label(r):
+    if r["complete"]:
+        return "" if r.get("valid", True) else " · Unreadable output"
+    if r.get("valid") is False:
+        return " · Stopped early"
+    return " · In progress"
+
+
+def object_files():
+    import hashlib
+    import re
+
+    base = HERE.parent / "phase2/objects"
+    for line in (base / "sha256.txt").read_text().splitlines():
+        sha, path = line.split("  ", 1)
+        if not re.fullmatch(
+            r"reference\.jpg|inputs\.json|PROTOCOL\.md|results/(?:object|photo|changes|iteration)-[12]/(?:summary\.json|[123]/(?:(?:checked|receipt|controls|geometry|silhouette)\.json|(?:source|prompt)\.txt|(?:render|desktop|portrait|landscape)\.jpg))",
+            path,
+        ):
+            raise ValueError("Unregistered pilot file")
+        file = base / path
+        if file.resolve() != file or file.stat().st_size > 1000000:
+            raise ValueError(path)
+        payload = file.read_bytes()
+        if hashlib.sha256(payload).hexdigest() != sha:
+            raise ValueError(path)
+        yield "phase2/objects/" + path, payload
+    yield "phase2/objects/sha256.txt", (base / "sha256.txt").read_bytes()
+
+
+def object_page(row, words, page):
+    family = row["family"]
+    url = row["url"]
+    if url != f"/phase2/objects/results/{row['trial_id']}/" or row["record"] != url + "summary.json":
+        raise ValueError(url)
+    summary = API["read"](HERE.parent / row["record"][1:])
+    if any(summary[k] != v for k, v in row.items()):
+        raise ValueError("Trial index disagrees with evidence")
+    name = words.html(f"families.{family}_name")
+    description = row["review"]
+    cover = None
+    header = f'''<section class="intro"><p class="eyebrow"><a href="{ROOT}{family}/">{name}</a> / Controlled pilot</p>
+        <h1>{esc(row["title"])}</h1><p class="lede">{esc(description)}</p>
+        <div class="meta"><span>{label(row["model_id"])}</span><span>{label(row["harness_version"])}</span>
+        <span>{label(row["scaffold_mode"])}</span><span>{row["turn"]} of {row["planned"]} requests run</span></div></section>'''
+    body = []
+    for req in summary["history"]:
+        turn = req["turn"]
+        prefix = url + str(turn) + "/"
+
+        def link(path, caption):
+            return f'<a href="{prefix}{path}">{caption}</a>'
+
+        def frame(path, caption):
+            return f'<figure><a href="{path}"><img src="{path}" alt="{esc(caption)}" width="640"></a><figcaption>{esc(caption)}</figcaption></figure>'
+
+        links = [
+            link("prompt.txt", "Full request"),
+            link("source.txt", "Raw response"),
+            link("receipt.json", "Run record"),
+            link("checked.json", "Checks"),
+        ]
+        shots = []
+        if family == "photo":
+            shots.append(frame(row["photo"], "Input photograph · Michael Malak, public domain"))
+        if req["valid"]:
+            cover = prefix + "render.jpg"
+            shots.append(frame(cover, "Measured view in the shared player"))
+            links.extend(
+                [
+                    link("geometry.json", "Parts and rays"),
+                    link("controls.json", "Control traces"),
+                    link("desktop.jpg", "Desktop"),
+                    link("portrait.jpg", "Portrait"),
+                    link("landscape.jpg", "Landscape"),
+                ]
+            )
+            if family == "photo":
+                links.append(link("silhouette.json", "Outline measurements"))
+        checks = []
+        for k, v in req["checks"].items():
+            decision = "Pass" if v is True else "Miss" if v is False else esc(v.capitalize())
+            checks.append(f"<li><span>{esc(k.capitalize())}</span><b>{decision}</b></li>")
+        if not checks:
+            checks.append(
+                "<li>The player could not parse the part list. No render, input test or geometry observation was possible.</li>"
+            )
+        if req["previous"]:
+            checks.append(f"<li>Earlier features retained<b>{req['retained']}/{req['previous']}</b></li>")
+        prompt = HERE.parent / prefix[1:] / "prompt.txt"
+        brief = esc(prompt.read_text().split("\n\n", 1)[0])
+        body.append(f'''<section class="block shot-trial" data-request="{turn}">
+        <h2>Request {turn} · {req["verified"]}/{req["applicable"]} checks passed</h2>
+        <p>{brief}</p><div class="shot-grid">{"".join(shots)}</div>
+        <ul class="shot-list">{"".join(checks)}</ul>
+        <p class="sub">{req["source_bytes"]} bytes of source · {req["output_tokens"]} output tokens · {req["duration_s"]:.2f} seconds</p>
+        <div class="links">{"".join(links)}</div></section>''')
+    if summary["unrun"]:
+        remaining = ", ".join(str(t) for t in summary["unrun"])
+        body.append(f"<p>Requests left unrun ({remaining}) required an earlier, readable construction.</p>")
+    notes = f'''<section class="block"><h2>How to read this trial</h2>
+        <p>The model supplied the part list. The shared Three.js player supplied controls and lighting. For readable responses, the evaluator tried walking, turning, overview and reset on desktop and in two emulated phone layouts. No physical phone was used.</p>
+        <div class="links"><a href="{esc(row["record"])}">Trial record</a><a href="{GITHUB}phase2/objects/PROTOCOL.md">Pilot protocol</a><a href="/phase2/objects/sha256.txt">Checksums</a><a href="{ROOT}{family}/">All trials in this benchmark</a></div></section>'''
+    return page(
+        url,
+        row["title"],
+        description,
+        '<div class="bench-view">' + header + "".join(body) + notes + "</div>",
+        cover or row.get("photo") or "/mark.svg",
+    )

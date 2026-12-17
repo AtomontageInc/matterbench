@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspect the object · MatterBench</title>
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;font:600 16px system-ui;background:#e3e7e9;touch-action:none}
+canvas{display:block;width:100vw;height:100dvh;touch-action:none}
+#controls{position:fixed;inset:0;pointer-events:none}
+button,#walk,.help{background:#122328e8;color:white;border:1px solid #fff9;border-radius:12px;padding:12px;font:inherit;pointer-events:auto;user-select:none;touch-action:none}
+.tools{display:flex;position:absolute;top:14px;right:14px;gap:8px}button{min-height:48px;cursor:pointer}
+#walk{position:absolute;left:16px;bottom:15px;display:grid;place-items:center;min-width:94px;min-height:94px;border-radius:50%;border:2px solid #fff}
+.help{position:absolute;bottom:25px;right:14px;max-width:calc(100% - 142px);pointer-events:none;font-size:13px;font-weight:450}
+@media(min-width:641px){#walk{left:28px;bottom:25px}}
+</style></head>
+<body><main id="controls"><div id="walk">Walk</div><div class="tools"><button id="overview">Overview</button><button id="reset">Reset</button></div><div class="help">Drag to look · Move with pad or WASD</div></main>
+<script type="module" src="./player.js"></script></body></html>

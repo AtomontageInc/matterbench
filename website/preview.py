@@ -40,7 +40,11 @@ def filename(name):
 def images():
     entries = {}
     base = PROJECT / "phase2"
-    for manifest in [base / "calibration/SHA256SUMS", *sorted((base / "results").glob("*/*/*/sha256.txt"))]:
+    for manifest in [
+        base / "calibration/SHA256SUMS",
+        base / "objects/sha256.txt",
+        *sorted((base / "results").glob("*/*/*/sha256.txt")),
+    ]:
         for row in manifest.read_text(encoding="utf-8").splitlines():
             sha, name = row.split("  ", 1)
             if not name.endswith(".jpg"):

@@ -1,0 +1,396 @@
+{
+  "arm": "three",
+  "slot": "v02",
+  "turn": 1,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "portrait"
+      },
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "94fd849c2fb00232c11d70e480603a5b8f90aae9df8aab51ea4a995183242985",
+      "reading": {
+        "x": 0,
+        "y": 2.94,
+        "z": 25.7,
+        "yaw": 0,
+        "pitch": 0.014,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Long Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": -1.4822039298805615e-52,
+        "audio": null
+      },
+      "elapsed": 5.25
+    },
+    {
+      "step": "portrait-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 747.0,
+            "to_x": 93.0,
+            "to_y": 693.0,
+            "x2": 214.50000000000003,
+            "y2": 430.44,
+            "to_x2": 282.5,
+            "to_y2": 442.44,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-walk-turn.jpg",
+      "sha256": "0b354f77f6fa7ed02067b49f74caaf3ab4d9dc944d5d68c19fd3b3a7f969ea67",
+      "reading": {
+        "x": 1.7293536588171772,
+        "y": 2.94,
+        "z": 21.411593743854425,
+        "yaw": -0.3944,
+        "pitch": -0.0556,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Long Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": 5.761725914643471e-56,
+        "audio": null
+      },
+      "elapsed": 12.222
+    },
+    {
+      "step": "portrait-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "device": "portrait",
+      "reading": {
+        "x": 1.7293536588171772,
+        "y": 2.94,
+        "z": 21.411593743854425,
+        "yaw": -0.3944,
+        "pitch": -0.0556,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Long Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": 1.6673198144723754e-56,
+        "audio": null
+      },
+      "elapsed": 13.108
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 263.422,
+            "y": 47.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "72bf6d1e2eb9d47c16079cc3a1940df8ff955b322e68f196d8832579c1f118bf",
+      "reading": {
+        "x": -25.181317897823796,
+        "y": 56.98546531340637,
+        "z": 73.18657810690236,
+        "yaw": -0.3944,
+        "pitch": -0.0556,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Overview",
+        "overview": true,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": -2.758529008828858e-58,
+        "audio": null
+      },
+      "elapsed": 15.74
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 343.0,
+            "y": 47.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "b5ea27f4d3690ae92f82a8da82fa299249fb31365c3cebc8bd71d1b89605a441",
+      "reading": {
+        "x": 0,
+        "y": 2.94,
+        "z": 25.7,
+        "yaw": 0,
+        "pitch": 0.014,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Long Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": -3.211499114352831e-59,
+        "audio": null
+      },
+      "elapsed": 18.458
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "landscape"
+      },
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "b4d96a4070c233063e7a99787322bb7d98aa03db3537480424abe2074b9871b3",
+      "reading": {
+        "x": 0,
+        "y": 2.94,
+        "z": 25.7,
+        "yaw": 0,
+        "pitch": 0.014,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Long Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": -1.0725428483050125e-52,
+        "audio": null
+      },
+      "elapsed": 23.802
+    },
+    {
+      "step": "landscape-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 315.0,
+            "to_x": 93.0,
+            "to_y": 261.0,
+            "x2": 464.20000000000005,
+            "y2": 198.9,
+            "to_x2": 532.2,
+            "to_y2": 210.9,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-walk-turn.jpg",
+      "sha256": "2bbe8707cbabfc74e1bca8e5a430db9ea59d48292358203dc21770b22dafa181",
+      "reading": {
+        "x": 1.7246204194942467,
+        "y": 2.94,
+        "z": 21.439680529206786,
+        "yaw": -0.3944,
+        "pitch": -0.0556,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Long Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": 7.680959369027087e-57,
+        "audio": null
+      },
+      "elapsed": 31.614
+    },
+    {
+      "step": "landscape-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "device": "landscape",
+      "reading": {
+        "x": 1.7246204194942467,
+        "y": 2.94,
+        "z": 21.439680529206786,
+        "yaw": -0.3944,
+        "pitch": -0.0556,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Long Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": -5.880471232641344e-57,
+        "audio": null
+      },
+      "elapsed": 32.672
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 659.055,
+            "y": 37.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-overview.jpg",
+      "sha256": "682531870c6804132a6e62467a84b323f2f5a7d115941be1c4ab5f5569c11035",
+      "reading": {
+        "x": -17.144727079369392,
+        "y": 39.11776361763838,
+        "z": 50.46745743448671,
+        "yaw": -0.3944,
+        "pitch": -0.0556,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Overview",
+        "overview": true,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": -6.4243099996429575e-59,
+        "audio": null
+      },
+      "elapsed": 35.792
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 774.812,
+            "y": 37.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "0628cfef20ae09143b1c11bf9aa6caa282bbce3382e2d81f2d2d08f6bbfe2e1f",
+      "reading": {
+        "x": 0,
+        "y": 2.94,
+        "z": 25.7,
+        "yaw": 0,
+        "pitch": 0.014,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Long Pier",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "bell_visible": false,
+        "triggered": -100,
+        "angle": 5.067092077091659e-61,
+        "audio": null
+      },
+      "elapsed": 39.008
+    }
+  ],
+  "browser": "Chromium with the original preview flags",
+  "portrait": {
+    "width": 390,
+    "height": 844,
+    "net_change_m": 4.624,
+    "turn_degrees": 22.597,
+    "post_release_m": 0.0,
+    "overview_state": true,
+    "overview_elevation_delta_m": 54.045,
+    "reset_error_m": 0.0,
+    "final_overview": false,
+    "inputs_enabled": null
+  },
+  "landscape": {
+    "width": 844,
+    "height": 390,
+    "net_change_m": 4.5962,
+    "turn_degrees": 22.597,
+    "post_release_m": 0.0,
+    "overview_state": true,
+    "overview_elevation_delta_m": 36.178,
+    "reset_error_m": 0.0,
+    "final_overview": false,
+    "inputs_enabled": null
+  }
+}

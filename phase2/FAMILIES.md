@@ -17,7 +17,7 @@ The main chart includes unfinished projects with their progress marked. Axis cha
 ## Trial fields
 
 - **model_id** identifies the model. **harness_id** identifies the software driving it. Codex is recorded separately from GPT-6.3 Astra. **harness_version** retains the registered CLI version.
-- **max_context_tokens** and **max_output_tokens** refer to configured limits. Registration 03 sets a wall clock and no independent token caps. Missing limits remain null. **output_tokens** is measured usage, including only reconciled increments for continued requests.
+- **max_context_tokens** and **max_output_tokens** record configured limits when known. In the object pilot, **token_limit_source** identifies the limits reported by the model service. These are nominal maxima. Neither value was independently imposed or stress-tested. Registration 03 sets a wall clock and no independent token caps. Missing limits remain null. **output_tokens** is measured usage, including only reconciled increments for continued requests.
 - **object_count** counts requested target objects. Whole scenes have no declared fixed total. **source_bytes** is the byte size of the submitted custom source at the recorded request. It excludes dependencies and built bundles. It is distinct from the number of bytes edited.
 - **scaffold_mode** distinguishes an existing project with example code (scaffold) from an empty scene with libraries (coldstart). The Virtual Matter starter contains examples. The Three.js starter has only the dependency manifests and installed packages. The starting files are confounded with environment in these comparisons.
 - **condition_id** distinguishes the original inputs, the [indexed documentation](indexed/DESIGN.md) and its capture-matched control. Three.js has the same comparison label as its Virtual Matter counterpart. The **skill_available** flag applies to one creator only. **skill_reads** counts successful calls, including index lookups.
@@ -32,6 +32,14 @@ python3 -I phase2/families.py --plan gpt-6.3-astra --contexts 32768 65536 131072
 ```
 
 The default plan enumerates pi, Claude Code, DeepSeek harness and a direct Python baseline at three context limits and two starting conditions. That gives 24 requested configurations per model per family. The planning command neither authenticates nor launches a model. Each cell needs a compatible endpoint, a verified enforceable context window and output allowance, and approved resources. A scheduled cell is distinct from an executed trial. The registered Codex comparison has a separate budget.
+
+## Reading the controlled object pilot
+
+[Objects 01](objects/PROTOCOL.md) used the same Three.js player for eight trials, two per task. The [input hashes](objects/inputs.json) were recorded locally before collection. The protocol and results first appeared together in the public repository. This exploratory pilot used Claude Code 2.1.282 with the Sonnet selector, resolving to claude-sonnet-5. The 180-second ceiling applied to each response. These trials sit outside the context-window plan and the registered full-world comparison.
+
+The creator supplied only a part list. A scaffold provided a replaceable block or the gate to edit. Otherwise the object started empty. On an edit the next call received the previous source and the new request. The player supplies the controls. Blank or malformed responses count as attempted failures. Nine requests ran. Six loaded. Three more requests depended on missing input and did not run. We reproduced the raw text from each response before excluding private provider logs. The signed-out browser and model checks for full scenes are separate.
+
+Run `python3 -I phase2/objects/report.py` in the project environment to check prompts, outputs, coordinates, control traces, scores, image measurements, publication files and trial rows. The [evidence index](objects/sha256.txt) includes only reviewed files. No provider is needed. A single correct response cannot tell us whether the chosen harness or starter is better. The two incomplete bench sequences provide no completed-trial estimate. The first seat has visible gaps and the requested overall size, but three short boards fail the grader’s long-board filter. Read the [bench record](objects/results/iteration-1/summary.json) before interpreting those misses.
 
 ## Preference votes
 

@@ -82,3 +82,13 @@
  .bench-view .bench-info{font-size:.85rem;gap:8px 18px}
  .bench-info p{flex-basis:100%}
 }
+
+.shot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-block:1.6rem;max-width:1180px}
+.shot-grid figure{margin:0;max-width:670px;min-width:0}
+.shot-grid img{display:block;width:100%;height:auto;border-radius:8px}
+.shot-grid figcaption{color:var(--dim);margin-top:.45rem;font-size:.88rem}
+.shot-list{padding:0;list-style:none;max-width:46rem}
+.shot-list li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--edge)}
+.shot-list b{font-variant-numeric:tabular-nums}
+.shot-trial .links{flex-wrap:wrap}
+.shot-trial h2{overflow-wrap:anywhere}
