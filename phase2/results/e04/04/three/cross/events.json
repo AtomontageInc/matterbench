@@ -1,0 +1,219 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.246
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 1.334,
+    "file": "arrival.jpg",
+    "sha256": "35854b0e5ff85f3d7222609336c955648ed8d0a362fabcb98f9ee840cbe58b3b"
+  },
+  {
+    "target": [
+      0,
+      20.05
+    ],
+    "from_frame": 8,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "south",
+    "frame": 19,
+    "simulation_ms": 1231.279,
+    "wall_s": 2.083,
+    "file": "south.jpg",
+    "sha256": "af48f0d6fd8c8df02b6dad08a2c5bf1cfd5366df1a2a09022f57194c91611274"
+  },
+  {
+    "target": [
+      0,
+      13
+    ],
+    "from_frame": 19,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "stone",
+    "frame": 49,
+    "simulation_ms": 3482.5902,
+    "wall_s": 2.526,
+    "file": "stone.jpg",
+    "sha256": "c288cdef5a24bd6911ff9b654792638cf2f3041c1bacd1cdf34bc72641a61db8"
+  },
+  {
+    "target": [
+      0,
+      6.21
+    ],
+    "from_frame": 49,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 78,
+    "simulation_ms": 5685.2287,
+    "wall_s": 2.951,
+    "file": "lane.jpg",
+    "sha256": "5ee5cecdd758d97dd59ec98bdbeeaa47f10dd909d230179239f56de607241c6a"
+  },
+  {
+    "target": [
+      0,
+      1.4
+    ],
+    "from_frame": 78,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 100,
+    "simulation_ms": 7330.3761,
+    "wall_s": 3.29,
+    "file": "square.jpg",
+    "sha256": "53119cd35d7367aa117306b95393d2c3f2fe6d56c1eda3b7b49b9129649d2453"
+  },
+  {
+    "target": [
+      0,
+      6.2
+    ],
+    "from_frame": 100,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "return",
+    "frame": 122,
+    "simulation_ms": 8972.5633,
+    "wall_s": 3.624
+  },
+  {
+    "target": [
+      0,
+      20.05
+    ],
+    "from_frame": 122,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "bank",
+    "frame": 176,
+    "simulation_ms": 13160.6451,
+    "wall_s": 4.392
+  },
+  {
+    "target": [
+      -8,
+      20.05
+    ],
+    "from_frame": 176,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "path",
+    "frame": 209,
+    "simulation_ms": 15710.9007,
+    "wall_s": 4.851
+  },
+  {
+    "target": [
+      -16.7,
+      20
+    ],
+    "from_frame": 209,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "west",
+    "frame": 245,
+    "simulation_ms": 18456.797,
+    "wall_s": 5.389,
+    "file": "west.jpg",
+    "sha256": "3ae749fca38ab4e97ab4bdc203f21bc9925cb0a1975eb7290b8be44713494e79"
+  },
+  {
+    "target": [
+      -16.7,
+      13
+    ],
+    "from_frame": 245,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "orchard",
+    "frame": 274,
+    "simulation_ms": 20696.797,
+    "wall_s": 5.841,
+    "file": "orchard.jpg",
+    "sha256": "5305614a705907db5a5eae9f2ad9a8da6f16d48ce602d34db0680f01e1cd0770"
+  },
+  {
+    "target": [
+      -16.71,
+      6.35
+    ],
+    "from_frame": 274,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "end",
+    "frame": 302,
+    "simulation_ms": 22858.797,
+    "wall_s": 6.313,
+    "file": "end.jpg",
+    "sha256": "db9b92a15dfd32ddccbbeaab7ab50106a5f0402ede05fdd4c4eb3b7174010665"
+  },
+  {
+    "press": "o",
+    "after": 302
+  },
+  {
+    "tag": "map",
+    "frame": 306,
+    "simulation_ms": 23158.797,
+    "wall_s": 7.704,
+    "file": "map.jpg",
+    "sha256": "4ff77fa2078c0ae933cc5c29d386c018d0df6680606d2833e82e1bca25417c14"
+  },
+  {
+    "press": "r",
+    "after": 306
+  },
+  {
+    "tag": "reset",
+    "frame": 310,
+    "simulation_ms": 23458.797,
+    "wall_s": 7.817,
+    "file": "reset.jpg",
+    "sha256": "b7e55ac736cacab685070ed408cf126daa58c8ffdf380e7a3556b5f99f1382e3"
+  }
+]

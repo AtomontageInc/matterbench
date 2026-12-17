@@ -1,0 +1,33 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "portrait",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 2.627
+  },
+  {
+    "tag": "arrival",
+    "frame": 7,
+    "simulation_ms": 436.6667,
+    "wall_s": 2.722,
+    "file": "arrival.jpg",
+    "sha256": "8c031b12785d34204754405970396a442698eb9e762bde76e3eed8a5c1a40dd1"
+  },
+  {
+    "after": 7,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "unobscured": false,
+    "layout": "portrait"
+  }
+]

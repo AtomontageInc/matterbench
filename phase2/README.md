@@ -208,6 +208,10 @@ In Brindle Vale the reviewer used W on the bridge approach, then steered the gue
 
 In Alderbeck the first walk stopped by the bench and cart. The next walk went around them. It connected Willow Mill, the clock house and the inn, then returned to the clock house. Casting head rays at the end of the walk found two intersections at the mill. In [the doorway check](results/e04/03/three/mill/recheck.json) the same two segments cleared when the player approached and the door swung open. The [first route](results/e04/03/three/passage/positions.csv) and [second route](results/e04/03/three/gallery/positions.csv) are separate observations.
 
+[Request four](https://bench.virtualmatter.ai/phase2/results/e04/#stage-4) added two railways. Select **Station** to see the platforms and **Train ride** for a trip in landscape. Run `python3 -I phase2/audit_trains.py` to check the keyboard, portrait and landscape journeys. Each player boarded, started the train and got off at the other stop. Passenger and vehicle travelled 15 m in Brindle Vale and 16.7 m in Alderbeck in all three runs. Both phone layouts also allowed a player to summon the empty train.
+
+In Brindle Vale the guest measures the passenger and the moving voxel object at boarding, during travel and at arrival. A guest screenshot precedes the state query, so the distance on screen can lag the reading. The first path to the second stop met a fence. The [walkability map](results/e04/04/vm/platforms/walkable.json) helped the reviewer find a route around it. In Alderbeck the observer matches actor positions against the rendered train transform across 130 onboard samples per run. A local disk error interrupted the first real-time landscape control check. The separate replay retains both layouts. These are emulated phones.
+
 ## Inspect or reproduce
 
 | Location | Purpose |

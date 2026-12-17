@@ -197,7 +197,7 @@ def report(folder, tag, turn=1):
         indices = support["inspect_indices"]
         count = lower(points, indices, load("wheel/below.csv"))
         print(f"  {count}/{len(indices)} shorter probes found support. First hits retained above.")
-    if hosted and turn == 3 and tag == "passage":
+    if hosted and turn in (3, 4) and tag == "passage":
         offsets = cellar_steps(probes)
         print(
             f"  {len(offsets)} wider eye offsets on stairs or landings. "
@@ -245,6 +245,13 @@ def main():
         print("Alderbeck. Bridges, stopped approach and gallery detour.")
         for tag in ("cross", "passage", "gallery"):
             report(third / "three", tag, 3)
+    fourth = HERE / "results/e04/04"
+    if all((fourth / arm / "result.json").is_file() for arm in ("vm", "three")):
+        print("Request four. Repeat the road, bridge and cellar walks after adding the railway.")
+        for tag in ("walk", "cross", "passage"):
+            report(fourth / "vm", tag, 4)
+        for tag in ("cross", "gallery"):
+            report(fourth / "three", tag, 4)
 
 
 if __name__ == "__main__":

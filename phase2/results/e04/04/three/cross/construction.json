@@ -1,0 +1,77 @@
+{
+  "search": {
+    "geometry": "Geometry|Mesh|Instanced|setAttribute",
+    "shader": "ShaderMaterial|onBeforeCompile|fragShader|vertexShader",
+    "other": "Billboard|Sprite|Impostor|PointsMaterial|loadModel|GLTFLoader|TextureLoader|createElementNS|backgroundImage|createImageBitmap"
+  },
+  "changed_files": {
+    "check.js": {
+      "sha256": "faa37a733fe8203eb12b008add726a77bfb630b0d70e32fc91da70349168932b",
+      "lines": {
+        "geometry": [
+          56
+        ]
+      }
+    },
+    "light.js": {
+      "sha256": "14aadab1c916f6ab3236967341fcc0f23188b83f129a454c1fa141d8368c3a01",
+      "lines": {
+        "shader": [
+          48,
+          60
+        ]
+      }
+    },
+    "nature.js": {
+      "sha256": "f5e43356ea9dbce48c6ade68d17382a5fcb29df468f946e1a265f6883b9ccd7c",
+      "lines": {
+        "geometry": [
+          7
+        ],
+        "shader": [
+          7,
+          9
+        ]
+      }
+    },
+    "river.js": {
+      "sha256": "070cdccbbd70108d366f4d2c85f7db10bfe079292d8ea61ca94634e63292c07b",
+      "lines": {
+        "geometry": [
+          42,
+          43,
+          44,
+          48,
+          90,
+          106,
+          107,
+          108,
+          110
+        ],
+        "shader": [
+          49,
+          56
+        ]
+      }
+    },
+    "world.js": {
+      "sha256": "aad2d20e69db5a3a64f8a6f8556e10c85069486aa427ba59ac0d604a56c9b992",
+      "lines": {
+        "geometry": [
+          28,
+          31,
+          44,
+          52,
+          53,
+          55,
+          94,
+          97,
+          111,
+          122,
+          123
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

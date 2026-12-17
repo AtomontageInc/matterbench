@@ -1,0 +1,56 @@
+{
+  "turn": 4,
+  "summary": {
+    "edited_files": 3,
+    "edited_bytes_after": 93892,
+    "bytes_before_edited_or_removed": 74083,
+    "inserted": 398,
+    "deleted": 15,
+    "deleted_in_existing": 15,
+    "added_in_existing": 398,
+    "new_files": 1,
+    "new_bytes_after": 1357,
+    "previous_custom_lines": 1549,
+    "previous_custom_bytes": 59463,
+    "current_custom_lines": 1932,
+    "current_custom_bytes": 75455
+  },
+  "group_files": {
+    "document": 3,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 8590,
+      "after_bytes": 10771,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 59463,
+      "after_bytes": 75455,
+      "path": "Vale/Brindle Vale.lua",
+      "added": 398,
+      "removed": 15,
+      "before_lines": 1549,
+      "after_lines": 1932
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 6030,
+      "after_bytes": 7666,
+      "path": "Vale/Control checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1357,
+      "path": "Vale/Rail checks.txt"
+    }
+  ]
+}

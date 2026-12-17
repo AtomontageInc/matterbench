@@ -349,6 +349,23 @@ FEATURES = {
             "Both towns from the landscape phone view. The movement traces below record the underground routes between three of the five buildings.",
         ),
     },
+    ("e04", 4): {
+        "station": (
+            "keyboard/desktop-toward-station.jpg",
+            "ride-desktop/outside.jpg",
+            "Brindle Station from the bridge after a half turn. The Alderbeck player boarded the train and switched to the exterior view before departure.",
+        ),
+        "train": (
+            "ride/landscape-start-train.jpg",
+            "controls-landscape/journey.jpg",
+            "Two landscape touch rides. Brindle Vale shows the view from the carriage. Alderbeck follows the train from outside. The recorded player and vehicle positions below establish the distances.",
+        ),
+        "guest": (
+            "halt/portrait-call.jpg",
+            "controls-portrait/call.jpg",
+            "Players on the second platforms called the empty trains. Brindle Vale reports progress toward Shepherd’s Halt. Alderbeck shows a train approaching Orchard.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
