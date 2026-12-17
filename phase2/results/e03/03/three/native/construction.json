@@ -1,0 +1,84 @@
+{
+  "search": {
+    "geometry": "Geometry|Mesh|Instanced|setAttribute",
+    "shader": "ShaderMaterial|onBeforeCompile|fragShader|vertexShader",
+    "other": "Billboard|Sprite|Impostor|PointsMaterial|loadModel|GLTFLoader|TextureLoader|createElementNS|backgroundImage|createImageBitmap"
+  },
+  "changed_files": {
+    "src/alps.js": {
+      "sha256": "b78c138867d6588f25cbf3233b0dcf55d38f9da2f4c69a8f66a3757683ce0aaa",
+      "lines": {
+        "geometry": [
+          5,
+          59
+        ],
+        "shader": [
+          5,
+          7
+        ]
+      }
+    },
+    "src/kit.js": {
+      "sha256": "2b2f4770166fe85f9170d5fa6be0afb8596c5e94b2459c457e9af73bc7a79914",
+      "lines": {
+        "geometry": [
+          10,
+          11,
+          51,
+          52,
+          53,
+          55,
+          82,
+          83,
+          87,
+          88,
+          109
+        ],
+        "shader": [
+          139,
+          141
+        ]
+      }
+    },
+    "src/life.js": {
+      "sha256": "13f02ee203ac998e2bedad855978fc226895a066b3592ce84d759a1b7515f535",
+      "lines": {
+        "geometry": [
+          31,
+          33,
+          34
+        ]
+      }
+    },
+    "src/light.js": {
+      "sha256": "062dc04efa0b7c0fc85d64de539b944b3a344b4ba65a38594311a396633d434c",
+      "lines": {
+        "shader": [
+          25,
+          28
+        ]
+      }
+    },
+    "src/vaults.js": {
+      "sha256": "40e819caff810965c3fd5c015c83210ae71b6d79900896e7676fd1a09f72b17a",
+      "lines": {
+        "geometry": [
+          190
+        ],
+        "shader": [
+          198,
+          200
+        ]
+      }
+    },
+    "test/routes.js": {
+      "sha256": "117722347e44ac8955f9a43b359477f9b45f3d6d2bd2ca29b265df81058b3e66",
+      "lines": {
+        "geometry": [
+          10
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

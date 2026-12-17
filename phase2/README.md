@@ -45,6 +45,10 @@ The two earlier town scripts draw indexed triangles. A ray miss by itself could 
 
 The initial scores were 3/4 and 4/4. Both worlds passed houses, walking and native construction. The host’s app offer covered the joystick after reset on the Virtual Matter side. The two-finger movement test itself worked. Each later request receives a new check, including the medium and all previous requirements.
 
+[Request three](https://bench.virtualmatter.ai/phase2/results/e03/#stage-3) adds a tunnel network. Select **Tunnels** to look inside. Run `python3 -I phase2/landmarks.py e03 --turn 3` to check the ray arithmetic in both arms. For Bellwater it also joins the [movement samples](results/e03/03/vm/routes/underground.csv) to the server probes by position and segment, then recalculates support. Of 480 positions from the bridge to the cellars, 477 had direct support within 30 cm. All 309 below y = 0 m had support. The three misses were between bridge planks. The [adjacent probes](results/e03/03/vm/routes/near-underground-0.csv) found nearby support.
+
+The [ceiling and side probes](results/e03/03/vm/routes/roof.csv) should hit the gallery. The [head-height path](results/e03/03/vm/routes/clearance.csv) should be clear. In Val Fiora the underground meshes are hidden from the spawn view. See the [second clearance scan](results/e03/03/three/eyeinside/clearance.csv) made near the weaver with the underground geometry present. These scripts inspect recorded readings. For a live reproduction, use the generated source and developer tools on your own resources.
+
 ```sh
 python3 -I phase2/audit_results.py --partial
 python3 -I phase2/landmarks.py e03 --turn 1

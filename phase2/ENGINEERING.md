@@ -8,7 +8,7 @@ The team sponsoring MatterBench also develops Virtual Matter. These are engineer
 
 A visitor can walk and turn at the same time, inspect the town and reset. The host can then cover the joystick with an offer to download the native app. The game cannot reliably choose a free corner if the host can place a panel over its canvas during play.
 
-- The issue affected the third of four saved requests in the [earlier phone study](https://bench.virtualmatter.ai/phase2/results/e02/#stage-3). It appeared again in both of the first two states of Bellwater E03. These are repeated observations in a small set of environments, not an incidence rate for phone owners.
+- The issue affected the third of four saved requests in the [earlier phone study](https://bench.virtualmatter.ai/phase2/results/e02/#stage-3). It appeared again in both orientations in each of the first three states of Bellwater E03. These are repeated observations in a small set of environments, not an incidence rate for phone owners.
 - Compare [before](https://bench.virtualmatter.ai/phase2/results/e03/01/vm/phone/portrait-walk-turn.jpg), [after reset](https://bench.virtualmatter.ai/phase2/results/e03/01/vm/phone/portrait-reset.jpg) and [landscape](https://bench.virtualmatter.ai/phase2/results/e03/02/vm/phone/landscape-reset.jpg). The [input log](results/e03/01/vm/phone/touch.json) records movement and reset even with the user-facing obstruction.
 - Close the notice with its × for an immediate workaround. Test placing the offer outside the game or presenting it before play. Keep it dismissible. If overlays are essential, expose the unobstructed rectangle and a change event to the SDK. Instructions about thumb placement alone cannot solve the overlap.
 - Replay the same signed-out Chromium test from a clean profile on a slow renderer. Capture the host and game together after every action, then walk again without dismissing a notice. Repeat on actual Android and iOS hardware. Check both orientations, including after a viewport resize.
@@ -53,6 +53,8 @@ The scored setup permits a retry against the same editor and removed the bridge 
 
 ## Measurement cautions
 
+A screenshot lookup can fail even when movement worked. In the [third request’s portrait log](results/e03/03/vm/phone/touch.json), the frame after the gesture was unavailable. The release reading showed 2.95 m of displacement and 21.1° of rotation. The following views showed the host app offer, which is an actual accessibility problem. Starting with the next request, the evaluator records a failed lookup and retries the observation once without repeating input. The creator tools and criteria stay frozen.
+
 The initial lighthouse diagnostic used a local height in a world-space query. The [misplaced rays](construction/cal/landmarks.csv) and [corrected rays](construction/cal/anchored.csv) show why this is a grader issue. In E03 a central wall sample also passed through a window. Verify the submitted placement, visible surface and nearby samples before grading a miss. Use the same rule for a gap between bridge planks in either environment.
 
-The first two E03 states used the same continuous creator conversations. They contribute one developing project per environment. The platform did not receive any of the suggested product fixes during these requests. A future intervention needs a new registration.
+The first three E03 states used the same continuous creator conversations. They contribute one developing project per environment. The platform did not receive any of the suggested product fixes during these requests. A future intervention needs a new registration.

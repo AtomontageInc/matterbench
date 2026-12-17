@@ -72,6 +72,78 @@ def town_sample(folder, points, source):
         )
 
 
+def additional_samples(folder, doc, manifest, arm):
+    """Report the supplementary spatial evidence, including negative observations."""
+    results = {}
+    evidence = doc["review"]["evidence_digest"]
+    columns = {"group", "x", "y", "z", "dx", "dy", "dz", "hit_x", "hit_y", "hit_z"}
+    for name in sorted(evidence):
+        if not name.endswith(".csv") or name.endswith("/landmarks.csv"):
+            continue
+        check(manifest.get(name) == evidence[name], name)
+        file = folder / name
+        if not file.is_file():
+            print(f"  Table absent from this copy    {name}")
+            continue
+        records = rows(file)
+        if not records or not columns.issubset(records[0]):
+            continue
+        readings = [measured(rec, arm) for rec in records]
+        found = [hit for hit in readings if hit is not None]
+        if not results:
+            print("  Additional rays. A clear path should have zero hits.")
+        editable = ""
+        if arm == "vm":
+            count = sum(r["kind"] == "3" and r["flag_editable"] == "1" for r in records)
+            editable = f"    {count} editable"
+        print(f"  {name:42} {len(found)}/{len(records)}{editable}")
+        results[name] = records
+    return results
+
+
+def bellwater_walks(folder, doc, manifest, tables):
+    """Join the E03 guest traces to their actual server rays in capture order."""
+    reviewed = doc["review"]["evidence_digest"]
+    for file in ("road", "covered", "arch", "underground"):
+        base = f"routes/{file}"
+        positions = base + ".csv"
+        summary = base + ".json"
+        if summary not in reviewed or positions not in reviewed:
+            continue
+        check(manifest[summary] == reviewed[summary], summary)
+        path = rows(folder / positions)
+        totals = read(folder / summary)
+        chunks = [f"{base}-{i}.csv" for i in range((len(path) + 99) // 100)]
+        if any(c not in tables for c in chunks):
+            print(f"  {file} needs the complete ray tables")
+            continue
+        probes = [p for c in chunks for p in tables[c]]
+        check(len(probes) == len(path) == totals["samples"] > 0, file)
+        count = deep = deep_hits = 0
+        misses = defaultdict(int)
+        last = -1
+        for pose, probe in zip(path, probes, strict=True):
+            x, ground, z = point(pose)
+            check(int(pose["step"]) > last, "Non-increasing controller step")
+            last = int(pose["step"])
+            check(probe["group"] == pose["segment"], "Different walk section")
+            check(math.dist(point(probe), (x, ground + 0.75, z)) < 0.00002, "Wrong origin")
+            check(point(probe, "d") == (0.0, -1.5, 0.0), "Expected support probe")
+            ok = bool(probe["hit_y"]) and abs(float(probe["hit_y"]) - ground) <= 0.3
+            if not ok:
+                misses[pose["segment"]] += 1
+            count += ok
+            if ground < 0:
+                deep += 1
+                deep_hits += ok
+        check(count == totals["supported"], "Support total")
+        print(f"  {file}    {count}/{len(path)} supported within 30 cm")
+        if deep:
+            print(f"    Below world y = 0 m    {deep_hits}/{deep}")
+        if misses:
+            print(f"    Misses by section    {dict(misses)}")
+
+
 def inspect(folder: Path, slot: str, turn: int, arm: str):
     manifest = audit["manifest"](folder, False)
     doc = read(folder / "result.json")
@@ -117,6 +189,9 @@ def inspect(folder: Path, slot: str, turn: int, arm: str):
             errors = [r[1] for r in observations if r is not None]
             if errors and max(errors) > 0.01:
                 print(f"    Inspect coordinate discrepancy up to {max(errors):.4f} m")
+    tables = additional_samples(folder, doc, manifest, arm)
+    if slot == "e03" and arm == "vm":
+        bellwater_walks(folder, doc, manifest, tables)
     print("  " + outcome["observation"])
 
 
