@@ -1,0 +1,35 @@
+{
+  "scope": "Selected creator tool replies, without guest identifiers. The evaluator checked the route separately with a fresh walker.",
+  "events": [
+    {
+      "action": 5,
+      "tool": "capture",
+      "start_s": 32.487,
+      "end_s": 33.648,
+      "status": "completed",
+      "code": "1",
+      "term": "--at takes three numbers",
+      "note": "A camera request with a three-component position and rotation returned an argument error."
+    },
+    {
+      "action": 67,
+      "tool": "guest",
+      "start_s": 412.403,
+      "end_s": 435.505,
+      "status": "failed",
+      "code": null,
+      "term": "no game surface",
+      "note": "A guest interaction failed before it returned an image."
+    },
+    {
+      "action": 82,
+      "tool": "run_lua",
+      "start_s": 541.47,
+      "end_s": 544.425,
+      "status": "completed",
+      "code": "0",
+      "term": "31.07048",
+      "note": "A later query of the guest read a position on the new quay path."
+    }
+  ]
+}

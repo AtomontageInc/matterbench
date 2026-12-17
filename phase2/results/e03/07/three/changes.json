@@ -1,0 +1,175 @@
+{
+  "turn": 7,
+  "summary": {
+    "edited_files": 7,
+    "edited_bytes_after": 55985,
+    "bytes_before_edited_or_removed": 51347,
+    "inserted": 370,
+    "deleted": 4,
+    "deleted_in_existing": 4,
+    "added_in_existing": 55,
+    "inserted_in_new_files": 315,
+    "new_files": 5,
+    "new_bytes_after": 11819,
+    "previous_custom_lines": 4363,
+    "previous_custom_bytes": 167947,
+    "current_custom_lines": 4729,
+    "current_custom_bytes": 182125
+  },
+  "group_files": {
+    "document": 1,
+    "code": 11,
+    "bundle": 3
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 16544,
+      "after_bytes": 18823,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 155,
+      "after_bytes": 168,
+      "path": "build.sh",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 5,
+      "after_lines": 5
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2056,
+      "path": "dist/hunt.css"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 8427,
+      "after_bytes": 9247,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 655828,
+      "after_bytes": 662661,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2056,
+      "path": "src/hunt.css",
+      "added": 34,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 34
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3124,
+      "path": "src/hunt.js",
+      "added": 96,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 96
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2150,
+      "path": "src/huntUI.js",
+      "added": 47,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 47
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 8427,
+      "after_bytes": 9247,
+      "path": "src/index.html",
+      "added": 10,
+      "removed": 1,
+      "before_lines": 101,
+      "after_lines": 110
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 10847,
+      "after_bytes": 11523,
+      "path": "src/main.js",
+      "added": 19,
+      "removed": 2,
+      "before_lines": 238,
+      "after_lines": 255
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3368,
+      "path": "src/team.js",
+      "added": 101,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 101
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6223,
+      "after_bytes": 6292,
+      "path": "src/world.js",
+      "added": 3,
+      "removed": 0,
+      "before_lines": 176,
+      "after_lines": 179
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 253,
+      "after_bytes": 360,
+      "path": "test.sh",
+      "added": 2,
+      "removed": 0,
+      "before_lines": 7,
+      "after_lines": 9
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1121,
+      "path": "test/hunt.js",
+      "added": 37,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 37
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 8898,
+      "after_bytes": 9572,
+      "path": "test/routes.js",
+      "added": 20,
+      "removed": 0,
+      "before_lines": 206,
+      "after_lines": 226
+    }
+  ]
+}

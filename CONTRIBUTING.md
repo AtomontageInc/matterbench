@@ -2,6 +2,10 @@
 
 The central comparison is the same creative problem under different development conditions. Evidence that contradicts the sponsor's expectations is useful. Competing adapters, stronger tests, reproducible failures and simpler onboarding are welcome.
 
+## Edit the live website
+
+For a copy-only PR use the [website instructions](website/README.md). The pages live on the `research/phase-2-protocol` branch. Target that branch for website work and run `python3 -I website/preview.py --check`. The deployment is separate. The instructions below cover the default benchmark branch.
+
 ## Open a pull request from a fork
 
 1. Read [AGENTS.md](AGENTS.md) and [SECURITY.md](SECURITY.md). Pick a small, testable issue. Use the research proposal form for a new adapter, task, grader or comparison. A reproducibility report is useful on its own, including when you get the same answer.

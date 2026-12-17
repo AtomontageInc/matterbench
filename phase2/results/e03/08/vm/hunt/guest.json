@@ -1,0 +1,399 @@
+{
+  "issued": "2026-12-17T07:00:28.583982+00:00",
+  "steps": [
+    {
+      "name": "load-0-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 8200,
+        "image": false,
+        "device": "portrait"
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 20.64
+    },
+    {
+      "name": "load-0-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 8200,
+        "image": false,
+        "device": "landscape"
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "seconds": 43.919
+    },
+    {
+      "name": "start-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 600,
+        "image": true
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "image_sha256": "2d1fbfd2466307f3a5274df90b8545d26b96a23c77b18e0441dba7c6e0d5e9ce",
+      "seconds": 61.104
+    },
+    {
+      "name": "start-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 280,
+        "image": true
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "image_sha256": "89890f49f80e91e60480edcc687392ea89be2599f969c97ff0981883c5f7b771",
+      "seconds": 63.912
+    },
+    {
+      "name": "approach-0-0-1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 93.0,
+            "to_y": 558.0,
+            "steps": 6,
+            "ms": 342,
+            "hold_ms": 2120
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 73.66
+    },
+    {
+      "name": "approach-1-0-1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 39.23676640038372,
+            "to_y": 617.0512090545819,
+            "steps": 6,
+            "ms": 284,
+            "hold_ms": 617
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 78.621
+    },
+    {
+      "name": "reach-1-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 600,
+        "image": true
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "image_sha256": "848fe591e967eac360c9a233361087b71b4f7db8b00f73234b2d61e21073a88b",
+      "seconds": 83.806
+    },
+    {
+      "name": "reach-1-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 280,
+        "image": true
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "image_sha256": "e10021ef16d9ea5aa56f2a7f343ac40b227b8d42fe0994303e38d315cb291f45",
+      "seconds": 86.086
+    },
+    {
+      "name": "take-1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "tap",
+            "x": 195.0,
+            "y": 511.0
+          }
+        ],
+        "wait_ms": 600,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 88.589
+    },
+    {
+      "name": "collect-1-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 1950,
+        "image": true
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "image_sha256": "cea42a47693d9b4aae9237d5e9ba8f2025a3f0448cb7b770da48ace0809c256e",
+      "seconds": 92.659
+    },
+    {
+      "name": "collect-1-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 280,
+        "image": true
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "image_sha256": "c0112190fc5deeb33b476222ffa5e79de7e04452170989d6359fc202b9b209f9",
+      "seconds": 95.212
+    },
+    {
+      "name": "approach-0-0-2",
+      "request": {
+        "player": 2,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 80.6,
+            "y": 249.6,
+            "to_x": 80.6,
+            "to_y": 202.79999999999998,
+            "steps": 6,
+            "ms": 342,
+            "hold_ms": 2120
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "seconds": 104.099
+    },
+    {
+      "name": "approach-1-0-2",
+      "request": {
+        "player": 2,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 80.6,
+            "y": 249.6,
+            "to_x": 126.62208892423189,
+            "to_y": 258.0974896910847,
+            "steps": 6,
+            "ms": 280,
+            "hold_ms": 608
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "seconds": 109.437
+    },
+    {
+      "name": "reach-2-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 600,
+        "image": true
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "image_sha256": "7ca5645ddd31489a127c16fd09c2d95edbd419e1c1e55269be19d582ada4b307",
+      "seconds": 116.082
+    },
+    {
+      "name": "reach-2-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 280,
+        "image": true
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "image_sha256": "60592fd4a4004a5fd8ac5b716ac974d8f1a16e50a1a2b2c0d77d07daa59e3b49",
+      "seconds": 120.009
+    },
+    {
+      "name": "take-2",
+      "request": {
+        "player": 2,
+        "actions": [
+          {
+            "op": "tap",
+            "x": 229.5,
+            "y": 247.0
+          }
+        ],
+        "wait_ms": 600,
+        "image": false
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "seconds": 125.0
+    },
+    {
+      "name": "collect-2-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 1950,
+        "image": true
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "image_sha256": "6dff61a0617ee6e35e55373dfa03506d54dc3bc90d1b7f69eae1680198064b28",
+      "seconds": 130.325
+    },
+    {
+      "name": "collect-2-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 280,
+        "image": true
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "image_sha256": "876f9920c3beede424fc68162a7cf6f8c41196da61b730d686caf7def233ea87",
+      "seconds": 132.99
+    }
+  ],
+  "method": "Two signed-out browser contexts in Chromium with ordinary hosted player input. Each connection is associated with its newly joined guest. Session identifiers are omitted. The resulting client readings are sequential and can differ slightly in time.",
+  "observer": "Chromium with ANGLE Metal enabled for additional observation"
+}

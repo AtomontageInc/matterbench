@@ -122,3 +122,21 @@ def test_day_night_observations_in_each_layout(capsys):
     assert text.count("0 active lamps, sun elevation 39°") == 4
     assert text.count("sun intensity 0.49, sky light 0.35") == 2
     assert text.count("sun intensity 2.03, sky light 1.72") == 4
+
+
+def test_both_guests_contribute(capsys):
+    for arm in ("three", "vm"):
+        api["inspect"](ROOT / ("e03/07/" + arm), "e03", 7, arm)
+    out = capsys.readouterr().out
+    for count, occurrences in ((0, 4), (1, 4), (2, 2)):
+        assert out.count(f"counts {count} / {count}    agree True    distinct roles True") == occurrences
+    assert out.count("2 relay clients, visible counts") == 5
+    assert out.count("moon z -1.63 / -1.63 m") == 1
+
+    events = api["read"](ROOT / "e03/07/vm/hunt/guest.json")["steps"]
+    takes = [e for e in events if e["name"].startswith("take-")]
+    assert [e["request"]["player"] for e in takes] == [1, 2]
+    assert all(t["request"]["actions"][0]["op"] == "tap" for t in takes)
+    for player, goal in [(1, "Sun"), (2, "Moon")]:
+        web = api["read"](ROOT / f"e03/07/three/hunt/player-{player}/events.json")
+        assert [e["label"] for e in web if e.get("control") == "#collect"] == ["Collect " + goal]

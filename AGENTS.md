@@ -2,6 +2,10 @@
 
 This file is for a contributor or coding agent starting from a fresh clone. Everything needed for the default run is in this repository or in public package registries. No Atomontage account, private SDK, assistant extension, cloud key, editor connection or GPU is required.
 
+## Editing the live site
+
+For a wording change, follow [website/README.md](website/README.md). Start with [website/copy/home.toml](website/copy/home.toml). Use `python3 -I website/preview.py` for a local preview and `python3 -I website/preview.py --check` to verify the pages without network access. The live pages and paired results are on `research/phase-2-protocol`. Target that branch for those PRs. Keep editorial changes out of the frozen research files. No deployment access is required.
+
 ## What we are trying to learn
 
 Can a coding agent create a playable 3D world from a short brief? How much does the answer depend on the environment, starter kit, documentation, model or workflow? Can the agent add a requested behavior without breaking earlier ones?

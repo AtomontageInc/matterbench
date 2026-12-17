@@ -308,6 +308,32 @@ def moving_residents(folder, doc, manifest, arm):
             print("  An active part may be hidden. Compare the guest images to confirm visibility.")
 
 
+def hunt_pair(folder, doc, manifest, arm):
+    """Report each guest separately. Agreement is meaningful only on a common round."""
+    evidence = doc["review"]["evidence_digest"]
+    for path in sorted(evidence):
+        if not path.endswith("/pair.json") or not (folder / path).is_file():
+            continue
+        check(manifest.get(path) == evidence[path], "Missing pair record")
+        trace = read(folder / path)
+        print(f"  Two-player observations    {path}")
+        for row in trace["readings"]:
+            a, b = row["one"], row["two"]
+            fields = ("count", "mask", "round")
+            agree = all(a[k] == b[k] for k in fields)
+            team = sorted((a["role"], b["role"])) == [1, 2] and all(x["paired"] for x in (a, b))
+            if arm == "vm":
+                detail = ", ".join(
+                    f"{key} z {a[key + '_z']:.2f} / {b[key + '_z']:.2f} m" for key in ("sun", "moon")
+                )
+            else:
+                detail = f"{row['relay']['clients']} relay clients, visible counts {a['visible_count']} / {b['visible_count']}"
+            score = f"{a['count']:g} / {b['count']:g}"
+            print(
+                f"    {row['stage']:<15} counts {score}    agree {agree}    distinct roles {team}    {detail}"
+            )
+
+
 def inspect(folder: Path, slot: str, turn: int, arm: str):
     manifest = audit["manifest"](folder, False)
     doc = read(folder / "result.json")
@@ -364,6 +390,8 @@ def inspect(folder: Path, slot: str, turn: int, arm: str):
             moving_clearance(folder, doc, manifest)
     if slot == "e03" and turn >= 6:
         lighting(folder, doc, manifest, arm)
+    if slot == "e03" and turn >= 7:
+        hunt_pair(folder, doc, manifest, arm)
     print("  " + outcome["observation"])
 
 

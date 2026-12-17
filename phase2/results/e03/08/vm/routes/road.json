@@ -1,0 +1,24 @@
+{
+  "method": "Guest-side call to the original movement code with a separate actor, released desktop keys and a synthetic stick direction. Server voxel tests within 30 cm of expected support height. The real player state is unchanged.",
+  "points": [
+    {
+      "leg": "bridge",
+      "x": 0.0,
+      "z": 10.4,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "square",
+      "x": 0.0,
+      "z": 3.0,
+      "target_miss_m": 0.0
+    }
+  ],
+  "samples": 54,
+  "supported": 50,
+  "by_segment": {
+    "spawn": 1,
+    "bridge": 21,
+    "square": 28
+  }
+}

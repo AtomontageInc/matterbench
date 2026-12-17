@@ -59,6 +59,24 @@ The [ceiling and side probes](results/e03/03/vm/routes/roof.csv) should hit the 
 
 [Request six](https://bench.virtualmatter.ai/phase2/results/e03/#stage-6) tests lighting. Select Day and Night on the timeline. Run `python3 -I phase2/landmarks.py e03 --turn 6` to check the corresponding image digests, camera poses and live readings in both phone layouts. In Bellwater 63 lamps turned on, then off again. In Val Fiora the sun and sky lights dimmed and recovered. The two apps use different techniques. Comparing the counts of sources as a measure of quality would be misleading.
 
+[Request seven](https://bench.virtualmatter.ai/phase2/results/e03/#stage-7) tests a joint objective. Two signed-out guests in Bellwater and two independent browser contexts in Val Fiora reached the same three totals. Both players started at 0/2. One collected the Sun and the other collected the Moon. Each saw the score change to 1/2 and then 2/2. These measurements cover the shared hunt. Seeing the other player move is a separate check on the ninth request.
+
+### Replay both sides of the hunt
+
+Run `python3 -I phase2/landmarks.py e03 --turn 7` to inspect the paired readings for each world offline. Download the [Val Fiora snapshot](https://bench.virtualmatter.ai/phase2/results/e03/07/three/source.zip) and replay the recorded touches from the repository root with the [development environment](../AGENTS.md#first-ten-minutes) active.
+
+```sh
+curl -fL https://bench.virtualmatter.ai/phase2/results/e03/07/three/source.zip -o hunt.zip
+python -I phase2/play_hunt.py --archive hunt.zip --check-only
+python -I phase2/play_hunt.py --archive hunt.zip
+```
+
+The first command after the download verifies the checksums without running the world. The second runs the archived game in two disposable Chromium contexts with the original local relay. It uses a controlled frame clock and real messages. It compares five pairs of observations, including the score, roles, prizes and positions. The published static player has no relay. Its **Pass device** option lets one person try both parts of the hunt.
+
+If WebGL is unavailable, try `--software`. To control the players yourself, install the full browser with `python -m playwright install chromium` and use `--interactive` in a graphical session. Repeating the hosted run requires a separate authorized editor, the matching runtime and two guests. The public Virtual Matter link can advance beyond this checkpoint.
+
+### Inspect the earlier evidence
+
 The [hosted engine incident](results/e03/04/vm/recovery.json) and [browser creator’s route failures](results/e03/04/three/recovery.json) both happened before handoff. Both sessions hit the time limit. Counts from the last received usage events may be incomplete. The evaluator kept the initial software-rendered readings, then used the same Chromium version with ANGLE Metal for additional checks. See [engineering observations](ENGINEERING.md) for what was retried and why.
 
 ```sh

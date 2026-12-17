@@ -1,0 +1,60 @@
+'use strict';
+function oldLinks(){
+  if(location.pathname==='/' && /^#(?:look|axes|family|walk|descent|floor|tasks|farm|field|validation|explore|findings|controls|task|experiment|history|method|reproduce|home)(?:$|[/:?])/.test(location.hash)){
+    location.replace('/archive.html'+location.hash);
+  }
+}
+oldLinks();
+addEventListener('hashchange',oldLinks);
+for(const box of document.querySelectorAll('[data-gallery]')){
+  const shots=[...box.querySelectorAll('figure')],buttons=[...box.querySelectorAll('[data-view]')],tray=box.querySelector('.pair');
+  const pick=b=>{
+    const v=b.dataset.view;
+    for(const choice of buttons)choice.setAttribute('aria-pressed',String(choice===b));
+    for(const fig of shots){
+      const a=fig.querySelector('.full'),img=a.querySelector('img');
+      const phone=v==='portrait'||v==='landscape';
+      const path=fig.dataset.dir+'/'+(fig.getAttribute('data-path-'+v)||v+'.jpg');
+      if(phone)a.dataset.layout=v;
+      else delete a.dataset.layout;
+      if(a.getAttribute('href')!==path){a.href=path;img.src=path}
+      img.alt=fig.dataset[v]||b.textContent+' in this world';
+      a.setAttribute('aria-label','Open full image. '+img.alt);
+    }
+    const note=box.querySelector('[data-caption]');
+    note.textContent=b.dataset.note||'';
+  };
+  buttons.forEach(b=>b.onclick=()=>pick(b));
+  const mask=box.querySelector('[data-mask]');
+  if(!mask)continue;
+  const maskChange=hide=>{
+    if(hide){
+      buttons[0].click();
+      const n=crypto.getRandomValues(new Uint8Array(1))[0]%2;
+      tray.append(shots[n],shots[1-n]);
+    }
+    if(!hide)tray.append(...shots);
+    [...tray.children].forEach((f,i)=>{
+      f.querySelector('[data-identity]').hidden=hide;
+      f.querySelector('[data-name]').hidden=!hide;
+      const label='World '+(i===0?'A':'B');
+      f.querySelector('[data-name]').textContent=label;
+      const link=f.querySelector('.full'),img=link.querySelector('img');
+      if(hide){
+        img.dataset.fullAlt=img.alt;
+        img.alt=label+', overview';
+      }else if(img.dataset.fullAlt){
+        img.alt=img.dataset.fullAlt;
+        delete img.dataset.fullAlt;
+      }
+      link.setAttribute('aria-label','Open full image. '+img.alt);
+    });
+    mask.setAttribute('aria-pressed',String(hide));
+    mask.textContent=hide?'Reveal environments':'Hide labels and shuffle the views';
+    box.querySelector('[data-switch]').hidden=hide;
+    box.querySelector('[data-caption]').textContent=hide?'Choose a view you prefer before revealing the labels. Visual style can give clues to the environment. No preference data are sent or stored.':buttons.find(b=>b.getAttribute('aria-pressed')==='true').dataset.note;
+    if(hide)tray.scrollIntoView({block:'nearest'});
+  };
+  mask.onclick=()=>maskChange(mask.getAttribute('aria-pressed')!=='true');
+}
+document.documentElement.classList.add('ready');

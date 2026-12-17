@@ -1,0 +1,193 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.042
+  },
+  {
+    "target": [
+      0,
+      14.2
+    ],
+    "from_frame": 2,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 16,
+    "simulation_ms": 2922.0513,
+    "wall_s": 1.138,
+    "file": "bridge.jpg",
+    "sha256": "0a8ed82040aee146cd486822af39be6ba6f873458f2f9ff3185a9d3edb78c017"
+  },
+  {
+    "target": [
+      0,
+      1.3
+    ],
+    "from_frame": 16,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 36,
+    "simulation_ms": 7346.6667,
+    "wall_s": 1.314,
+    "file": "square.jpg",
+    "sha256": "aa5f75dc8026fd01aa446643c10070dd0bb987a6d2137f31224cf41b66fd01cc"
+  },
+  {
+    "press": "r",
+    "after": 36
+  },
+  {
+    "tag": "rose-reset",
+    "frame": 39,
+    "simulation_ms": 7856.6667,
+    "wall_s": 1.58
+  },
+  {
+    "target": [
+      0,
+      21.5
+    ],
+    "from_frame": 39,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.15,
+      21
+    ],
+    "from_frame": 41,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.4,
+      19.65
+    ],
+    "from_frame": 45,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -6,
+      19.05
+    ],
+    "from_frame": 48,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -9.55,
+      19.53
+    ],
+    "from_frame": 53,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -12.48,
+      20.33
+    ],
+    "from_frame": 59,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -13.25,
+      19.75
+    ],
+    "from_frame": 64,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -13.25,
+      19.05
+    ],
+    "from_frame": 66,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "rose-south",
+    "frame": 69,
+    "simulation_ms": 13499.9879,
+    "wall_s": 1.767,
+    "file": "rose-south.jpg",
+    "sha256": "6dc3403d5ce6f874ea639c611c175b758f7018fa64dfd23ac0c611c9d6f05632"
+  },
+  {
+    "target": [
+      -13.25,
+      14.1
+    ],
+    "from_frame": 69,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "rose-crown",
+    "frame": 78,
+    "simulation_ms": 15394.1483,
+    "wall_s": 1.901,
+    "file": "rose-crown.jpg",
+    "sha256": "7a8725ab07b593f2f9ca92247ec88acbd0722e49bef941257725fdbaa14dac51"
+  },
+  {
+    "target": [
+      -13.25,
+      9.15
+    ],
+    "from_frame": 78,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -13.25,
+      8.3
+    ],
+    "from_frame": 85,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "rose-far",
+    "frame": 89,
+    "simulation_ms": 17543.1226,
+    "wall_s": 2.017,
+    "file": "rose-far.jpg",
+    "sha256": "a142df0bf61be818fba19d9279c844b889d981b7bd387892264412760acb87c8"
+  }
+]

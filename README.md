@@ -8,6 +8,8 @@ Explore the [first registered towns](https://bench.virtualmatter.ai/phase2/resul
 
 Every new brief requires touch and desktop controls. The [construction rules](phase2/registration-voxel/medium.py) require native editable voxels in Virtual Matter and editable 3D geometry in Three.js. Larkwater E01 and Bellwater E02 used polygon scenery under earlier rules. Their results stay separate. Try [Eider Light](https://play.virtualmatter.ai/p/matterbench-eider-light-touch-uirkj50t) or [Vesper Light](https://bench.virtualmatter.ai/generated/vesper-touch/). These player editions add touch after calibration. The [original evidence](phase2/README.md) remains available.
 
+To improve the live website, [edit the wording](website/copy/home.toml) and [preview the pages](website/README.md). Run `python3 -I website/preview.py` and open [the local preview](http://127.0.0.1:8765/). Website PRs currently target `research/phase-2-protocol`.
+
 ## Five-minute quickstart
 
 With Python 3.12 and a fresh Git clone, recheck the frozen registration, actual creator prompts, source archives, file hashes, beam speeds and 96 recorded stair probes offline. This command uses only the standard library and executes no generated code.

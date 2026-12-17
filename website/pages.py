@@ -1,0 +1,934 @@
+"""The public MatterBench pages. Read experiment records without modifying them.
+
+Edit the copy/*.toml files for wording. Keep the structure, identifiers,
+measurements and registration text here independent of copy changes.
+"""
+
+from functools import lru_cache
+import hashlib
+from html import escape as e
+import json
+from pathlib import Path
+import re
+import tomllib
+from urllib.parse import quote
+
+HERE = Path(__file__).resolve().parent
+PROJECT = HERE.parent
+PHASE = PROJECT / "phase2"
+PUBLIC = "https://bench.virtualmatter.ai"
+git = "https://github.com/AtomontageInc/matterbench"
+host = PUBLIC
+
+
+def read(path):
+    return path.read_text(encoding="utf-8")
+
+
+def record(path):
+    return json.loads(read(path))
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def validate(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+class Wording:
+    """Only plain text and named placeholders. No HTML or format expressions."""
+
+    def __init__(self, path):
+        self.items = {}
+        self.used = set()
+        for file in sorted(path.glob("*.toml")):
+            for name, value in tomllib.loads(read(file)).items():
+                key = file.stem + "." + name
+                validate(re.fullmatch(r"[a-z_0-9]+\.[a-z_0-9]+", key), key)
+                validate(type(value) is str and value.strip(), f"Missing copy in {key}")
+                validate(not any(ord(c) < 32 and c != "\n" for c in value), f"Invalid character in {key}")
+                self.items[key] = value
+
+    def plain(self, key, **values):
+        if key not in self.items:
+            raise ValueError(f"Unknown text field {key}")
+        self.used.add(key)
+        template = self.items[key]
+        fields = re.findall(r"\{([a-z0-9_]+)\}", template)
+        rest = re.sub(r"\{[a-z0-9_]+\}", "", template)
+        validate(
+            "{" not in rest and "}" not in rest and set(fields) == set(values),
+            f"{key} must keep these placeholders: {sorted(values)}",
+        )
+        return re.sub(r"\{([a-z0-9_]+)\}", lambda m: str(values[m[1]]), template)
+
+    def html(self, key, **values):
+        return e(self.plain(key, **values))
+
+    def apply(self, template):
+        return re.sub(r"\[\[([a-z0-9_]+\.[a-z0-9_]+)\]\]", lambda m: self.html(m[1]), template)
+
+    def check(self):
+        missing = sorted(set(self.items) - self.used)
+        validate(not missing, f"Unused text fields {missing}")
+
+
+words = Wording(HERE / "copy")
+
+
+@lru_cache(maxsize=256)
+def manifest(arm):
+    return {line.split("  ", 1)[1] for line in read(arm / "sha256.txt").splitlines()}
+
+
+def has_image(arm, image):
+    return image in manifest(arm)
+
+
+# Shared page frame
+logo = '<a class="logo" href="/"><img src="/mark.svg" width="40" height="40" alt="">MatterBench</a>'
+nav = f'''<a href="#main" class="skip">[[navigation.skip]]</a>
+<header class="top"><div class="wrap bar">{logo}<nav aria-label="Primary">
+<a href="/#experiments">[[navigation.worlds]]</a><a href="/phase2/tasks/">[[navigation.tasks]]</a><a href="/phase2/voxel/">[[navigation.protocol]]</a><a href="/archive.html">[[navigation.archive]]</a></nav>
+<a class="mail" href="mailto:bench@atomontage.com">bench@atomontage.com</a>\n<a class="github" href="{git}"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .8a11.5 11.5 0 0 0-3.63 22.4c.58.1.79-.25.79-.55v-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.24 3.36.95.1-.74.4-1.24.74-1.53-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05a4.46 4.46 0 0 1 1.19 3.09c0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.14c0 .31.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub</a></div></header>'''
+foot = f'''<footer class="wrap foot">{logo}<p>Research by <a href="https://atomontage.com">Atomontage</a>, maker of Virtual Matter.</p><div class="links"><a href="{git}/issues">[[navigation.research]]</a><a href="/release.json">Release</a><a href="/release-sha256.txt">Checksums</a></div></footer>'''
+
+
+def page(path, title, description, content, cover="/phase2/calibration/vm/overview.jpg"):
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)} · MatterBench</title><link rel="icon" href="/mark.svg" type="image/svg+xml">
+<meta name="description" content="{e(description)}"><meta name="theme-color" content="#101416"><meta name="color-scheme" content="dark">
+<link rel="canonical" href="{host + path}"><meta property="og:url" content="{host + path}"><meta property="og:site_name" content="MatterBench by Atomontage">
+<meta property="og:title" content="{e(title)} · MatterBench"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website">
+<meta property="og:image" content="{host + cover}"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/phase2/study.css"><script defer src="/phase2/study.js"></script></head>
+<body>{nav}<main id="main" class="wrap">{content}</main>{foot}</body></html>'''
+
+
+def intro(label, title, body, items):
+    return f"""<section class="intro"><div class="eyebrow">{label}</div><h1>{title}</h1>
+ <p class="lede">{body}</p><div class="meta">{"".join("<span>" + x + "</span>" for x in items)}</div></section>"""
+
+
+def matrix(headings, rows, cls=""):
+    return (
+        f'<table class="{cls}"><thead><tr>'
+        + "".join(f'<th scope="col">{k}</th>' for k in headings)
+        + "</tr></thead><tbody>"
+        + "".join(
+            '<tr><th scope="row">' + r[0] + "</th>" + "".join(f"<td>{x}</td>" for x in r[1:]) + "</tr>"
+            for r in rows
+        )
+        + "</tbody></table>"
+    )
+
+
+# Timeline pages
+ARM = {"vm": "Virtual Matter", "three": "Three.js"}
+STATES = {
+    "verified": ("v", "✓", "Verified"),
+    "partial": ("p", "~", "Partial"),
+    "failed": ("f", "×", "Failed"),
+    "unverified": ("u", "?", "Unverified"),
+    "pending independent review": ("b", "○", "Awaiting review"),
+}
+STEPS = [
+    "Original town",
+    "River and bridges",
+    "Underground tunnels",
+    "Railway",
+    "Moving townspeople",
+    "Night lighting",
+    "Cooperative hunt",
+    "New district",
+    "A second player",
+    "Visual polish",
+]
+LABELS = {
+    "medium": "Native construction",
+    "touch": "Phone controls",
+    "houses": "Five houses",
+    "walk": "Road walk",
+    "bridges": "Crossings",
+    "preserve": "Old houses",
+    "tunnels": "Tunnels",
+    "station": "Station",
+    "train": "Train ride",
+    "npcs": "Characters",
+    "night": "Lighting",
+    "hunt": "Hunt",
+    "district": "District",
+    "join": "Join",
+    "participate": "Shared tally",
+    "polish": "Polish vote",
+    "tower": "Tower",
+    "spin": "Beacon",
+    "enter": "Entrance",
+    "stairs": "Stairs",
+    "balcony": "Balcony",
+    "wrap": "Gallery",
+    "cottage": "Cottage",
+    "pier": "Pier",
+    "plants": "Coast",
+    "buildings": "Buildings",
+    "harbor": "Harbor",
+    "boats": "Boats",
+    "square": "Square",
+    "paths": "Footpaths",
+    "interiors": "Interiors",
+    "story": "Fishing",
+    "style": "Coherence",
+}
+OLD = json.loads((PHASE / "registration/protocol.json").read_text())
+MOBILEPLAN = json.loads((PHASE / "registration-mobile/protocol.json").read_text())
+PLANS = json.loads((PHASE / "registration-voxel/protocol.json").read_text())
+
+
+def registration_for(slot):
+    return {"e01": OLD, "e02": MOBILEPLAN}.get(slot, PLANS)
+
+
+GH = "https://github.com/AtomontageInc/matterbench/tree/research/phase-2-protocol/phase2"
+
+
+def timeline_view(head, description, content, slug, cover):
+    return (
+        page(slug, head, description, content, cover)
+        .replace(
+            "</head>",
+            '<link rel="stylesheet" href="/phase2/timeline.css"><script defer src="/phase2/timeline.js"></script></head>',
+        )
+        .replace('href="/#research">Method', 'href="/phase2/protocol/">Protocol')
+    )
+
+
+def duration(seconds):
+    if seconds is None:
+        return "Unknown"
+    s = round(seconds)
+    return f"{s // 60}m {s % 60:02d}s"
+
+
+def number(v):
+    return "Unknown" if v is None else f"{int(v):,}"
+
+
+def repeated(data, k):
+    return data["review"]["counts"][k]
+
+
+def count_text(r):
+    c = r["review"]["counts"]
+    return f"{c['verified']} / {c['applicable']}"
+
+
+def retention_text(r):
+    c = r["review"]["counts"]
+    return f"{c['retained']} / {c['prior_verified']}" if c["prior_verified"] else "—"
+
+
+def warm(r):
+    return r.get("usage", {}).get("increment") or {}
+
+
+def slotpath(slot, n, side=""):
+    return f"/phase2/results/{slot}/{n:02d}" + ("/" + side if side else "")
+
+
+def shots(r):
+    root = slotpath(r["slot"], r["turn"], r["kind"])
+    return root
+
+
+def label(name):
+    return e(name[:65])
+
+
+def phone_asset(row, orientation):
+    assets = row["review"]["requirements"].get("touch", {}).get("evidence", [])
+    return next(
+        (
+            k
+            for k in reversed(assets)
+            if k.endswith("/" + orientation + "-walk-turn.jpg") and k in row["review"]["evidence_digest"]
+        ),
+        None,
+    )
+
+
+# Additional media is evidence selected to show the requested interaction.
+# Enable a button only when both sides have a checked, published image.
+FEATURES = {
+    ("e03", 8): {
+        "district": (
+            "quay/approach.jpg",
+            "court/district.jpg",
+            "Lantern Quay and Copper Court. The first is a fixed editor camera on the boardwalk, facing the tower. The second follows a walk from the original entrance to the lantern gate.",
+        ),
+        "workshops": (
+            "quay/loft.jpg",
+            "court/pottery-door.jpg",
+            "A sailmaker and a pottery workshop. Both districts have three new buildings connected by a walk from the original village. See the district check for all three interiors and the controller routes.",
+        ),
+    },
+    ("e03", 7): {
+        "sun": (
+            "hunt/reach-1-1.jpg",
+            "hunt/player-1/reach-1.jpg",
+            "Player one. Each portrait guest has walked to a Sun pickup. In Bellwater the Sun is beside the bakery. In Val Fiora the Sun is on the path to the mill. Both scores are 0/2.",
+        ),
+        "moon": (
+            "hunt/reach-2-2.jpg",
+            "hunt/player-2/reach-2.jpg",
+            "Player two. The landscape guests see 1/2 after their partners took the Sun. They can now collect the Moon. The Virtual Matter host overlaps a top control in this layout.",
+        ),
+        "finish": (
+            "hunt/collect-2-1.jpg",
+            "hunt/player-1/collect-2.jpg",
+            "Back on the first screens. Both players now see 2/2. The tests used two live guests on the hosted engine and two browsers connected by the registered local relay for Three.js.",
+        ),
+    },
+    ("e03", 6): {
+        "day": (
+            "action/landscape-light-day.jpg",
+            "action/landscape-light-day.jpg",
+            "Before the tap. Both players are at the town entrance in landscape. The hosted player has a smaller game surface.",
+        ),
+        "night": (
+            "action/landscape-light-night.jpg",
+            "action/landscape-light-night.jpg",
+            "At the same camera poses after tapping Night. In Bellwater 63 native lamps switched on. Val Fiora sampled a light field built from 151 sources. The values describe different techniques and cannot be compared as scores.",
+        ),
+    },
+    ("e03", 5): {
+        "people": (
+            "action/landscape-people-first.jpg",
+            "residents/watch.jpg",
+            "From the bridge. The baker and post carrier in Bellwater are made of eight editable voxel parts each. Ada in Val Fiora has a yellow coat and a navy cap. The images use the hosted phone player and a desktop camera.",
+        ),
+        "later": (
+            "action/landscape-people-later.jpg",
+            "residents/later.jpg",
+            "Later in the same views. The two residents pass the camera in Bellwater. In Val Fiora the baker follows the courier. The elapsed times differ. The measurements below show position changes for each resident.",
+        ),
+    },
+    ("e03", 4): {
+        "boarding": (
+            "phone3/landscape-board.jpg",
+            "ride2-landscape/board.jpg",
+            "Boarding by touch in landscape. The first player can switch between an outside view and the coach. The second player looks across the platform at the ticket clerk.",
+        ),
+        "ride": (
+            "phone3/landscape-start-train.jpg",
+            "ride2-landscape/away.jpg",
+            "During the ride. The exterior camera follows the voxel locomotive. The second view faces west from inside the coach. The measured player journeys were 15.75 m and 21 m.",
+        ),
+    },
+    ("e03", 3): {
+        "tunnels": (
+            "routes/junction.jpg",
+            "tunnels/weaver-hall.jpg",
+            "Under the town. The first is a fixed diagnostic camera in the voxel scene. The second is a player view after a keyboard walk. Review the route traces below to check how each building connects.",
+        ),
+    },
+}
+
+
+def feature_views(row):
+    return FEATURES.get((row["slot"], row["turn"]), {})
+
+
+def feature_asset(row, key):
+    return feature_views(row)[key][0 if row["kind"] == "vm" else 1]
+
+
+def figure(row, nmax, views):
+    root = shots(row)
+    title = label(row["title"])
+    side = row["kind"]
+    first = views[0]
+    alt = f"{title}, {first} view after request {row['turn']}"
+    name = ARM[side]
+    if side == "vm" and row["slot"] in ("e01", "e02"):
+        name += " · polygon scenery"
+    if row["slot"] in PLANS["pairs"]:
+        medium = row["review"]["requirements"]["medium"]["outcome"]
+        name += (" · voxels " if side == "vm" else " · geometry ") + medium
+    a = title
+    retained = f"<span><b>{retention_text(row)}</b> retained</span>" if row["turn"] > 1 else ""
+    controls = e(row["guide"])
+    if side == "vm" and row["slot"] != "e01":
+        controls += " If the app notice covers the stick, tap its × to close it."
+    if row.get("play"):
+        latest = nmax if side == "vm" else row["turn"]
+        evolving_live = (
+            side == "vm" and row["slot"].startswith("e") and row["slot"] in PLANS["pairs"] and nmax < 10
+        )
+        stamp = "Play live" if evolving_live else ("Play latest" if latest != row["turn"] else "Play")
+        play = f'<a target="_blank" rel="noopener noreferrer" href="{e(row["play"])}" class="button">{stamp} <span aria-hidden="true">↗</span><span class="sr">{a}</span></a>'
+        if latest != row["turn"]:
+            controls = "The live editor serves the latest version. This earlier snapshot is archived below."
+        elif evolving_live:
+            controls += " The live editor can show work in progress. The images and downloads preserve the scored version."
+    else:
+        play = '<span class="notice">No public player</span>'
+    paths = " ".join(
+        f'data-path-{layout}="{e(phone_asset(row, layout))}"'
+        for layout in ("landscape", "portrait")
+        if phone_asset(row, layout)
+    )
+    for key in feature_views(row):
+        if key in views:
+            paths += " data-path-" + key + '="' + e(feature_asset(row, key)) + '"'
+    return f'''<figure {paths} data-dir="{root}" data-overview="{a}, overview, request {row["turn"]}" data-arrival="{a}, arrival, request {row["turn"]}">
+ <a class="full" target="_blank" rel="noopener" href="{root}/{first}.jpg" aria-label="Open full image. {alt}"><img width="1280" height="720" src="{root}/{first}.jpg" alt="{alt}" loading="lazy"></a>
+ <figcaption><h3 data-name hidden>World</h3><div data-identity><div class="row"><div><div class="label">{name}</div><h3>{a}</h3></div>{play}</div>
+ <div class="signal"><span><b>{count_text(row)}</b> verified</span><span><b>{duration(row["session"]["duration"])}</b> creator</span>{retained}</div>
+ <p>{controls}</p><div class="links"><a download href="{root}/source.zip">Source ZIP</a><a href="{root}/prompt.txt">Prompt</a><a download href="{root}/activity.csv">Activity CSV</a><a href="{root}/result.json">Record</a></div></div></figcaption></figure>'''
+
+
+def requirements(row):
+    root = shots(row)
+    summary = row["review"]
+    cards = ""
+    for k, v in summary["requirements"].items():
+        cls, icon, title = STATES[v["outcome"]]
+        lists = v["evidence"]
+        proof = "".join(
+            f'<a href="{root}/{quote(uri)}" target="_blank" rel="noopener">{e(uri if sum(Path(t).name == Path(uri).name for t in lists) > 1 else Path(uri).name)}</a>'
+            for uri in lists
+        )
+        tidied = LABELS.get(k, k.replace("-", " ").title())
+        cards += f"""<div class="check"><div class="row"><strong>{tidied}</strong><span class="tag {cls}">{icon} {title}</span></div><p>{e(v["observation"])}</p><div class="links attachments">{proof}</div></div>"""
+    return f'<div><h3>{ARM[row["kind"]]}</h3><p class="caption">{e(summary["limits"])}</p><hr style="border:0;border-top:1px solid var(--edge);margin:16px 0">{cards}</div>'
+
+
+def measurements(duo):
+    def metric(label, f):
+        return [label] + [str(f(r)) for r in duo]
+
+    def size(r, key):
+        return number(r["review"]["measurements"]["source_diff"].get(key, 0))
+
+    rows = [
+        metric("Requirements verified", count_text),
+        metric("Previously verified and retained", retention_text),
+        metric("Lost or broken features", lambda r: r["review"]["counts"]["changes"].get("regression", 0)),
+        metric(
+            "Previously verified, now unclear",
+            lambda r: r["review"]["counts"]["changes"].get("verification gap", 0),
+        ),
+        metric("Current unverified checks", lambda r: repeated(r, "unverified")),
+        metric("Potential passes including unknowns", lambda r: repeated(r, "upper")),
+        metric("Creator time", lambda r: duration(r["session"]["duration"])),
+        metric("Deadline ended session", lambda r: "Yes" if r["session"]["timeout"] else "No"),
+        metric("Tool actions", lambda r: number(r["session"]["actions"])),
+        metric("Tool errors or nonzero exits", lambda r: number(r["session"]["tool_failures"])),
+        metric("Screenshots returned", lambda r: number(r["session"]["screenshots"])),
+        metric("Distinct usage updates", lambda r: number(r.get("usage", {}).get("usage_updates"))),
+        metric("Input tokens", lambda r: number(warm(r).get("input_tokens"))),
+        metric("Of which cached", lambda r: number(warm(r).get("cached_input_tokens"))),
+        metric("Output tokens", lambda r: number(warm(r).get("output_tokens"))),
+        metric("Lines in saved custom code", lambda r: size(r, "current_custom_lines")),
+        metric("Lines added to new files", lambda r: size(r, "inserted_in_new_files")),
+        metric("Lines added to existing code", lambda r: size(r, "added_in_existing")),
+        metric("Lines removed", lambda r: size(r, "deleted")),
+        metric("Existing files changed", lambda r: size(r, "edited_files")),
+    ]
+    if duo[0]["turn"] == 1:
+        rows[4:4] = [
+            metric("Setup time", lambda r: duration(r["setup_seconds"])),
+            metric(
+                "First observed result by", lambda r: duration(r.get("early_capture", {}).get("by_seconds"))
+            ),
+            metric(
+                "First observed control response by",
+                lambda r: duration(r.get("early_input", {}).get("by_seconds")),
+            ),
+        ]
+    return matrix(["This request", "Virtual Matter", "Three.js"], rows)
+
+
+def replication(r, folder):
+    root = shots(r)
+    name = ARM[r["kind"]]
+    sealed = folder / "verified-mirror.json"
+    fresh = folder / "clean-rebuild.json"
+    bits = []
+    if r["kind"] == "vm":
+        bits.append(
+            "Use your own fresh Virtual Matter project on the registered engine version. Start with the generated guide or construction script. The source archive omits provider assets, starter scene copies, project metadata and account state. The live link, where available, opens the latest state of this world."
+        )
+        if sealed.exists():
+            x = json.loads(sealed.read_text())
+            if x["fetch_succeeded"] and x["overlapping_paths"]:
+                bits.append(
+                    f'<a href="{root}/verified-mirror.json">After a project fetch</a>, {x["matched"]} of {x["overlapping_paths"]} overlapping generated files matched the submitted bytes. This check covers files with the same path in both snapshots.'
+                )
+    else:
+        bits.append(
+            "Extract the reviewed source archive into a new directory. Serve its dist folder with a loopback web server. The published viewer restricts storage and network traffic. For a fresh build install the locked packages with <code>npm ci --ignore-scripts</code> and follow the build instructions in the archive."
+        )
+        if fresh.exists():
+            x = json.loads(fresh.read_text())
+            match = sum(q["rebuilt"] == q["submitted"] for q in x["files"].values())
+            bits.append(
+                f'In a clean directory, <a href="{root}/clean-rebuild.json">an independent rebuild</a> reproduced {match} of {len(x["files"])} served files byte for byte.'
+            )
+    if r.get("early_input"):
+        q = r["early_input"]
+        links = " · ".join(
+            f'<a href="{root}/{e(step["file"])}">{duration(step["by_seconds"])}</a>'
+            if step["file"] in r["review"]["evidence_digest"]
+            else f"{duration(step['by_seconds'])} (frame withheld for account privacy)"
+            for step in q["steps"]
+        )
+        bits.append(
+            f"First documented control response by {duration(q['by_seconds'])}. {e(q['observation'])} {links}"
+        )
+    evidence = r["review"]["evidence_digest"]
+    extra = ""
+    for k, v in [
+        ("first.jpg", "Early frame"),
+        ("motion.json", "Input record"),
+        ("changes.json", "File changes"),
+        ("render.json", "Render data"),
+        ("usage.json", "Token reconciliation"),
+        ("walk/overhead.depth.npy.gz", "Depth buffer"),
+        ("walk/overhead.depth.json", "Depth metadata"),
+    ]:
+        if k in evidence:
+            extra += f'<a href="{root}/{k}">{v}</a>'
+    if "phone/touch.json" in evidence:
+        extra += f'<a href="{root}/phone/touch.json">Phone gesture log</a>'
+    if "initial-ray/corridor.json" in evidence:
+        extra += f'<a href="{root}/initial-ray/corridor.json">Walking measurements</a>'
+    elif "walk/corridor.json" in evidence:
+        extra += f'<a href="{root}/walk/corridor.json">Walking measurements</a>'
+    if "recovery.json" in evidence:
+        extra += f'<a href="{root}/recovery.json">Development incidents</a>'
+    if r["kind"] == "three" and r["slot"] == "e03" and r["turn"] == 7:
+        extra += '<a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/README.md#replay-both-sides-of-the-hunt">Replay both players</a>'
+    if (folder / "handoff.md").is_file():
+        extra += f'<a href="{root}/handoff.md">Creator handoff</a>'
+    return (
+        f"<div><h3>{name}</h3>"
+        + "".join("<p>" + note + "</p>" for note in bits)
+        + f'<div class="links">{extra}</div></div>'
+    )
+
+
+def section(duo, nmax, d):
+    a, b = duo
+    i = a["turn"]
+    task = a["task"]
+    shape = registration_for(a["slot"])["tasks"][task]
+    entry = shape["requests"][i - 1]
+    assert entry["brief_sha256"] == a["review"]["request_sha256"] == b["review"]["request_sha256"]
+    common = e(entry["brief"])
+    action = STEPS[i - 1] if task == "evolving" else shape["title"]
+    captions = {
+        "overview": words.plain("comparison.overview"),
+        "arrival": words.plain("comparison.arrival"),
+    }
+    views = [
+        v
+        for v in ["overview", "arrival"]
+        if all(has_image(d / f"{i:02d}" / r["kind"], (v + ".jpg")) for r in duo)
+    ]
+    if views and a["slot"] != "e01":
+        for orientation, dimensions in [("portrait", "390 × 844"), ("landscape", "844 × 390")]:
+            if all(
+                phone_asset(r, orientation)
+                and has_image(d / f"{i:02d}" / r["kind"], phone_asset(r, orientation))
+                for r in duo
+            ):
+                views.append(orientation)
+                captions[orientation] = (
+                    f"Phone test · {dimensions} browser viewport. These frames follow a two-finger walk and turn attempt. Host controls can reduce the game area. The checks below report actual movement and turning."
+                )
+    if views:
+        for key, (_, __, caption) in feature_views(a).items():
+            assert key.isalpha() and key.islower()
+            if all(
+                feature_asset(r, key) in r["review"]["evidence_digest"]
+                and has_image(d / f"{i:02d}" / r["kind"], feature_asset(r, key))
+                for r in duo
+            ):
+                views.append(key)
+                captions[key] = caption
+    buttons = "".join(
+        f'<button type="button" aria-pressed="{"true" if j == 0 else "false"}" data-view="{v}" data-note="{e(captions[v])}">{v.title()}</button>'
+        for j, v in enumerate(views)
+    )
+    if views:
+        gallery = f'''<div class="feature" data-gallery><div class="row heading"><h2>{action}</h2><div class="switch" data-switch data-count-views="{len(views)}" role="group" aria-label="Camera views, interactions and phone tests">{buttons}</div></div>
+  <div class="pair">{"".join(figure(r, nmax, views) for r in duo)}</div><p data-caption aria-live="polite" class="caption">{e(captions[views[0]])}</p>
+  <button type="button" class="blind" data-mask aria-pressed="false">[[comparison.blind]]</button></div>'''
+    else:
+        gallery = (
+            "<h2>" + action + '</h2><p>No common view was captured for this turn.</p><div class="pair">'
+        )
+        for r in duo:
+            root = shots(r)
+            paths = list(sorted((d / f"{i:02d}" / r["kind"]).glob("*.jpg")))
+            thumb = (
+                f'<a class="full" href="{root}/{paths[0].name}"><img src="{root}/{paths[0].name}" alt="Available frame from {e(r["title"])}"></a>'
+                if paths
+                else "<p>Capture missing</p>"
+            )
+            gallery += f'<figure><h3>{ARM[r["kind"]]}</h3>{thumb}<figcaption><div class="links"><a href="{root}/result.json">Review</a><a href="{root}/source.zip">Source ZIP</a></div></figcaption></figure>'
+        gallery += "</div>"
+    prior = ""
+    if i > 1:
+        prior = "<p>[[comparison.retention]]</p>"
+    observations = "".join(
+        f'<div><h3>{ARM[r["kind"]]}</h3><p>{e(r["review"]["development_notes"])}</p><p>{e(r["review"]["visual_notes"])}</p><div class="links"><a href="{shots(r)}/session.json">Session metrics</a><a href="{shots(r)}/source.json">Source manifest</a><a href="{shots(r)}/sha256.txt">Checksums</a></div></div>'
+        for r in duo
+    )
+    original = ""
+    if a["slot"] != "e01":
+
+        def subset(r):
+            reqs = [
+                v for k, v in r["review"]["requirements"].items() if k not in ("touch", "medium", "polish")
+            ]
+            touch = r["review"]["requirements"]["touch"]["outcome"]
+            geometry = r["review"]["requirements"].get("medium")
+            return (
+                f"{sum(x['outcome'] == 'verified' for x in reqs)} of {len(reqs)} world checks verified · phone controls {touch}"
+                + (" · native construction " + geometry["outcome"] if geometry else "")
+            )
+
+        original = (
+            '<p class="sub">Virtual Matter &nbsp; '
+            + subset(a)
+            + "<br>Three.js &nbsp; "
+            + subset(b)
+            + "</p>"
+        )
+    return f'''<article data-stage data-step="{action}" id="stage-{i}">{gallery}{original}
+ <p class="brief"><b>Shared request</b> &nbsp; {e(entry["brief"].split(chr(10))[0])}</p>
+ <div class="proof"><details><summary>[[comparison.details]]</summary><p class="brief-text">{common}</p><p>[[comparison.intro]]</p></details>
+ <details><summary>[[comparison.results]]</summary>{prior}<div class="pair">{"".join(requirements(r) for r in duo)}</div></details>
+ <details><summary>[[comparison.work]]</summary><div class="split"><div>{measurements(duo)}</div><div><h3>[[comparison.numbers]]</h3>
+ <p>Counts describe this request only. On resumed threads we cross-check the difference in totals against the sum of new usage records. Repeated context is included. See the <a href="https://github.com/openai/codex/blob/rust-v0.178.0/codex-rs/exec/src/event_processor_with_jsonl_output.rs#L669-L685">Codex CLI token counters</a>. A usage update is only a proxy for an inference call. Output counters can be absent on a timeout. No incremental API purchase was made. Subscription expense, equivalent API price and attributable hosting expense are unknown.</p>
+ <p>[[comparison.actions]]</p><p>[[comparison.unknown]]</p></div></div></details>
+ <details><summary>[[comparison.creator]]</summary><div class="pair">{observations}</div></details>
+ <details><summary>[[comparison.reproduce]]</summary><p>[[comparison.replay]]</p><div class="pair">{"".join(replication(r, d / f"{i:02d}" / r["kind"]) for r in duo)}</div></details></div></article>'''
+
+
+def map_figure(data, arm):
+    hist = []
+    i = 0 if arm == "vm" else 1
+    final = data[-1][i]["review"]["requirements"]
+    for key in final:
+        label = LABELS.get(key, key.replace("-", " ").title())
+        cells = ""
+        for j, duo in enumerate(data, 1):
+            mark = duo[i]["review"]["requirements"].get(key)
+            if not mark:
+                cells += '<td><span aria-label="Before introduction">·</span></td>'
+                continue
+            cls, icon, title = STATES[mark["outcome"]]
+            t = f"{ARM[arm]} · {label} · Request {j} · {title}"
+            cells += f'<td class="{cls}"><a href="#stage-{j}" data-jump="{j}" title="{t}" aria-label="{t}">{icon}</a></td>'
+        hist.append(f'<tr><th scope="row">{label}</th>{cells}</tr>')
+    head = "".join(f'<th scope="col">{n}</th>' for n in range(1, len(data) + 1))
+    return f'<div><h3>{ARM[arm]}</h3><table aria-label="Functional retention in {ARM[arm]}"><thead><tr><th scope="col">Request</th>{head}</tr></thead><tbody>{"".join(hist)}</tbody></table></div>'
+
+
+def build_pair(slot, directory, start=1):
+    d = directory / slot
+    numbers = sorted(int(p.name) for p in d.iterdir() if p.is_dir() and p.name.isdigit())
+    assert numbers == list(range(1, len(numbers) + 1))
+    data = [
+        [json.loads((d / f"{n:02d}" / arm / "result.json").read_text()) for arm in ARM] for n in numbers
+    ]
+    size = len(data)
+    a, b = data[0]
+    task = a["task"]
+    name = PLANS["tasks"][task]["title"]
+    cid = slot.upper()
+    assert a["slot"] == b["slot"] == slot
+    for i, (r, s) in enumerate(data, 1):
+        assert r["turn"] == s["turn"] == i and r["slot"] == s["slot"] == slot
+    title = f"{name} · Pair {cid}"
+    description = "The same agent received the same brief in Virtual Matter and Three.js. Explore each result, its source and the functional evidence."
+    start = min(start, size)
+    introtext = (
+        f"{e(a['title'])} and {e(b['title'])} began with the same brief. Follow the saved versions to see what the agents added, what survived and what broke."
+        if task == "evolving"
+        else description
+    )
+    output = intro(
+        f"Phase 2 &nbsp; / &nbsp; {PLANS['tasks'][task]['number']} &nbsp; / &nbsp; Pair {cid}",
+        name,
+        introtext,
+        [
+            "GPT-6.3 Astra · high reasoning",
+            "Two independent Codex sessions",
+            f"{size} saved requests per world" if size > 1 else "30 minutes per creator",
+        ],
+    )
+    if slot == "e01":
+        output += '<aside class="call"><p class="label">Earlier keyboard study · four of ten requests</p><p>[[comparison.never_pool]]</p></aside>'
+    if slot == "e02":
+        output += '<aside class="call"><p class="label">Earlier phone study · four of ten requests</p><p>[[comparison.mobile_note]]</p></aside>'
+    if slot in ("e01", "e02"):
+        output = (
+            output.removesuffix("</aside>")
+            + '<p class="sub"><strong>'
+            + e(a["title"])
+            + ' uses polygon scenery in Virtual Matter.</strong> The original prompts allowed mesh construction. The original checks measure play and features. <a href="/phase2/voxel/#evidence">Inspect the house probes and the revised voxel requirement</a>.</p></aside>'
+        )
+    else:
+        output += '<p class="sub">We require editable native voxels in Virtual Matter and editable Three.js geometry in the browser. <a href="/phase2/voxel/">How we verify construction</a>.</p>'
+    output += f'<section data-history data-start="{start}" aria-label="Paired creations">'
+    if size > 1:
+        ticks = "".join(
+            f'<button type="button" data-tick="{n}" title="{STEPS[n - 1]}" aria-label="Request {n}. {STEPS[n - 1]}">{n}</button>'
+            for n in numbers
+        )
+        output += f'''<div class="stages"><div class="row"><div><span class="label" data-count>Request {start} / {size}</span><output for="sequence" aria-live="polite">{STEPS[start - 1]}</output></div><div class="arrows"><button type="button" data-move="-1" aria-label="Previous request">←</button><button type="button" data-move="1" aria-label="Next request">→</button></div></div>
+  <input id="sequence" aria-label="Select a saved request" data-sequence type="range" min="1" max="{size}" step="1" value="{start}"><div class="ticks">{ticks}</div></div>'''
+    output += "".join(section(duo, size, d) for duo in data) + "</section>"
+    if size > 1:
+        output += (
+            """<section id="retention" class="block"><h2>[[comparison.retained]]</h2><p>[[comparison.legend]]</p><div class="key"><span class="v">✓ Verified</span><span class="p">~ Partial</span><span class="f">× Failed</span><span class="u">? Unverified</span><span class="b">○ Awaiting review</span></div>
+  <div class="pair heatmap">"""
+            + "".join(map_figure(data, k) for k in ARM)
+            + "</div></section>"
+        )
+    output += f'''<section class="block"><h2>[[comparison.about]]</h2><p>[[comparison.method]]</p>
+ <div class="links"><a href="/phase2/protocol/">Scoring protocol</a><a href="{GH}">Run the experiment</a><a href="/phase2/calibration/">Calibration pair</a><a href="/">All results</a></div></section>'''
+    root = "/phase2/results/" + slot + "/"
+    cover = (
+        root + "01/vm/overview.jpg"
+        if has_image(d / "01/vm", "overview.jpg")
+        else "/phase2/calibration/vm/overview.jpg"
+    )
+    body = timeline_view(title, description, output, root, cover)
+    if slot != "e01":
+        url = "/phase2/mobile/" if slot == "e02" else "/phase2/voxel/"
+        body = body.replace('href="/phase2/protocol/"', 'href="' + url + '"')
+    if slot in ("e01", "e02"):
+        rules = "protocol" if slot == "e01" else "mobile"
+        body = body.replace(
+            'href="/phase2/voxel/">[[navigation.protocol]]',
+            f'href="/phase2/{rules}/">[[navigation.protocol]]',
+        )
+        body = body.replace("Camera views, interactions and phone tests", "Camera position and phone tests")
+    return body
+
+
+# Homepage
+ORDER = ("e03", "l01", "v01", "e04", "v02", "l02", "e05", "l03", "v03")
+SHORT = {"e": "Evolving World", "l": "Lighthouse", "v": "Fishing Village"}
+
+
+def gather(slots):
+    phase = PHASE
+    pairs = {}
+    for slot in slots:
+        assert slot in ORDER
+        turns = []
+        for i in range(1, 11 if slot[0] == "e" else 2):
+            dirs = [phase / "results" / slot / f"{i:02d}" / a for a in ARM]
+            if not all((folder / "result.json").exists() for folder in dirs):
+                break
+            rows = [record(folder / "result.json") for folder in dirs]
+            assert all(
+                r["turn"] == i
+                and r["slot"] == slot
+                and r["protocol"] == digest(PHASE / "registration-voxel/protocol.json")
+                for r in rows
+            )
+            turns.append(rows)
+        assert len(turns) > 0
+        pairs[slot] = turns
+    return pairs
+
+
+def compact(rows):
+    def arm_totals(index):
+        side = [pair[index] for pair in rows]
+        r = side[-1]
+        c = r["review"]["counts"]
+        by_turn = [dict(turn=u["turn"], **u["review"]["counts"]) for u in side]
+        return dict(
+            title=r["title"],
+            kind=r["kind"],
+            medium=r["review"]["requirements"]["medium"]["outcome"],
+            touch=r["review"]["requirements"]["touch"]["outcome"],
+            complete=c["applicable"] == c["verified"] and (r["task"] != "evolving" or len(rows) == 10),
+            initial_complete=side[0]["review"]["counts"]["verified"]
+            == side[0]["review"]["counts"]["applicable"],
+            final_counts=c,
+            nonpasses={
+                name: item["outcome"]
+                for name, item in r["review"]["requirements"].items()
+                if item["outcome"] != "verified"
+            },
+            measurements=by_turn,
+            regressions=sum(v["changes"].get("regression", 0) for v in by_turn),
+            gaps=sum(v["changes"].get("verification gap", 0) for v in by_turn),
+            agent_s=round(sum(u["session"]["duration"] for u in side), 3),
+            requests=len(side),
+            tool_actions=sum(u["session"]["actions"] for u in side),
+            tool_failures=sum(u["session"]["tool_failures"] for u in side),
+            play=r.get("play"),
+            record=shots(r) + "/result.json",
+        )
+
+    return dict(
+        slot=rows[0][0]["slot"],
+        task=rows[0][0]["task"],
+        saved=len(rows),
+        sequence_complete=len(rows) == (10 if rows[0][0]["task"] == "evolving" else 1),
+        path="/phase2/results/" + rows[0][0]["slot"] + "/",
+        vm=arm_totals(0),
+        three=arm_totals(1),
+    )
+
+
+def overview(pairs):
+    original = record(HERE / "study.json")
+    original.update(
+        published_scored_creations=len(pairs) * 2,
+        submitted_requests=sum(len(turns) * 2 for turns in pairs.values()),
+        planned_requests=72,
+        pairs=[compact(rows) for rows in pairs.values()],
+        selection="First registered pair per task, including failures. Show the final submitted states by default on the homepage. Older experiments are separate.",
+        endpoint="Verified non-preference checks divided by applicable non-preference checks. Each creator counts once at the last request. The initial result, touch requirement, unverified checks and preference are available separately.",
+    )
+    return original
+
+
+def side(row):
+    c = row["final_counts"]
+    return f"<b>{c['verified']}/{c['applicable']}</b><span>{duration(row['agent_s'])}</span>"
+
+
+def table(data):
+    lines = []
+    for item in data["pairs"]:
+        slot = item["slot"]
+        progress = f" · {item['saved']}/10" if slot.startswith("e") and item["saved"] < 10 else ""
+        lines.append(
+            f'''<tr><th scope="row"><a href="{item["path"]}">{SHORT[slot[0]]} <span>{slot.upper()}{progress}</span></a></th><td>{side(item["vm"])}</td><td>{side(item["three"])}</td></tr>'''
+        )
+    return f"""<section id="all-pairs" class="block split comparisons">
+ <div><p class="label">[[home.table_label]]</p><h2>[[home.table_title]]</h2>
+ <p>[[home.table_intro]]</p>
+ <p>[[home.table_note]]</p>
+ <div class="links"><a href="/phase2/overview.json">[[home.download]]</a><a href="/phase2/tasks/">[[home.prompts]]</a><a href="/phase2/voxel/">Protocol</a></div></div>
+ <div><table><thead><tr><th scope="col">Task and pair</th><th scope="col">Virtual Matter</th><th scope="col">Three.js</th></tr></thead><tbody>{"".join(lines)}</tbody></table>
+ <p class="sub">[[home.table_legend]]</p></div></section>"""
+
+
+def card(slot, rows):
+    slug = "/phase2/results/" + slot + "/"
+    i = len(rows)
+    common = section(rows[-1], i, PHASE / "results" / slot)
+    gallery = common.split(">", 1)[1]
+    if '<button type="button" class="blind"' in gallery:
+        gallery = gallery[
+            : gallery.index("</button></div>", gallery.index('class="blind"')) + len("</button></div>")
+        ]
+    else:
+        gallery = gallery.split('<p class="brief">')[0]
+    name = SHORT[slot[0]]
+    caption = f"{name} · {slot.upper()}"
+    if slot[0] == "e":
+        caption += " · Request " + str(i)
+    gallery = re.sub("<h2>[^<]+</h2>", "<h2>" + caption + "</h2>", gallery, count=1)
+    gallery = re.sub(r'<div class="signal">.*?</div>', "", gallery)
+    if slot[0] == "e":
+        text = "[[home.evolving]]"
+        links = f'<a class="button" href="{slug}">[[home.inspect]] <span aria-hidden="true">→</span></a>'
+        if i > 1:
+            links += f'<a href="{slug}#retention">[[home.retention]]</a><a href="{slug}#stage-{i}">[[home.latest]]</a>'
+    else:
+        text = (
+            "Walk from the landing into the tower and up to the moving beacon."
+            if slot[0] == "l"
+            else "Explore the harbor, find the village square and walk inside two different buildings."
+        )
+        links = f'<a class="button" href="{slug}">Inspect the pair <span aria-hidden="true">→</span></a>'
+    if not all(r.get("play") for r in rows[-1]):
+        text += " At least one public player is unavailable. See the saved evidence for details."
+    return f"""<section class="spotlight" data-stage id="example-{slot}">{gallery}<div class="row trial-end"><p>{text}</p><div class="links">{links}</div></div></section>"""
+
+
+REFERENCE = {
+    "calibration": "/phase2/calibration/vm/overview.jpg",
+    "voxel": "/phase2/calibration/vm/overview.jpg",
+    "tasks": "/phase2/calibration/vm/overview.jpg",
+    "mobile": "/phase2/calibration/vm/overview.jpg",
+    "protocol": "/phase2/calibration/vm/overview.jpg",
+}
+
+
+def homepage(pairs, data):
+    first = data["pairs"][0]
+    vm = first["vm"]["final_counts"]
+    web = first["three"]["final_counts"]
+    validate(first["slot"] == "e03" and vm["applicable"] == web["applicable"], "Check E03 scope")
+    text = words.html("findings.summary", vm=vm["verified"], three=web["verified"], total=vm["applicable"])
+    meta = [
+        "GPT-6.3 Astra",
+        words.html("home.pair_count", count=len(pairs)),
+        "[[home.devices]]",
+        '<a href="#all-pairs">[[home.all_scores]]</a>',
+    ]
+    content = intro("MatterBench &nbsp; / &nbsp; Phase 2", "[[home.title]]", text, meta)
+    sample = "".join(card(slot, pairs[slot]) for slot in ORDER[:3] if slot in pairs)
+    content += (
+        '<div id="experiments">' + sample + '<p class="sub">[[home.selection]]</p></div>' + table(data)
+    )
+    content += '<div class="block" id="calibration"><p class="label">[[home.calibration_label]]</p><p>[[home.calibration_intro]]</p></div>'
+    content += read(HERE / "templates/home-history.html")
+    first_vm = pairs["e03"][-1][0]
+    cover = shots(first_vm) + "/overview.jpg"
+    if not has_image(PHASE / "results" / "e03" / f"{len(pairs['e03']):02d}" / "vm", "overview.jpg"):
+        cover = "/phase2/calibration/vm/overview.jpg"
+    doc = page("/", "[[home.browser_title]]", "[[home.description]]", content, cover)
+    return doc.replace("</head>", '<link rel="stylesheet" href="/phase2/timeline.css"></head>')
+
+
+def render():
+    """Render the exact page files from the paired evidence in this checkout."""
+    if not __debug__:
+        raise RuntimeError("Run without -O so all consistency checks are active")
+    words.used.clear()
+    directory = PHASE / "results"
+    present = {p.name for p in directory.iterdir() if p.is_dir() and not p.name.startswith(".")}
+    validate("e03" in present and present <= {"e01", "e02", *ORDER}, "Unrecognized registration")
+    pairs = gather([slot for slot in ORDER if slot in present])
+    data = overview(pairs)
+    yield "phase2/overview.json", (json.dumps(data, indent=2, ensure_ascii=False) + "\n").encode()
+    contents = {"index.html": homepage(pairs, data)}
+    for slug, cover in REFERENCE.items():
+        path = f"/phase2/{slug}/"
+        content = read(HERE / f"templates/{slug}.html")
+        contents[f"phase2/{slug}/index.html"] = page(
+            path, f"[[{slug}.browser_title]]", f"[[{slug}.description]]", content, cover
+        )
+    for slot in sorted(present):
+        contents[f"phase2/results/{slot}/index.html"] = build_pair(slot, directory)
+    for name, value in contents.items():
+        output = words.apply(value)
+        validate(output.count('href="mailto:bench@atomontage.com"') == 1, name)
+        validate("[[home." not in output and "[[comparison." not in output, name)
+        yield name, output.encode()
+    words.check()
+    for name in ("study.css", "study.js", "timeline.css", "timeline.js"):
+        yield "phase2/" + name, (HERE / "static" / name).read_bytes()
+    yield "public-sans.woff2", (HERE / "static/public-sans.woff2").read_bytes()
+    yield "mark.svg", (PROJECT / "matterbench/web/mark.svg").read_bytes()

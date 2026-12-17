@@ -1,0 +1,67 @@
+"""Public wording edits leave registered results intact. No network or browser required."""
+
+import json
+from pathlib import Path
+import runpy
+
+import pytest
+
+api = runpy.run_path("website/preview.py")
+pages = runpy.run_path("website/pages.py")
+
+
+def test_complete_site_layer_and_registered_counts():
+    generated, pictures = api["build"]()
+    data = json.loads(generated["phase2/overview.json"])
+    assert "phase2/results/e03/01/vm/overview.jpg" in pictures
+    for slug in ("calibration", "tasks", "voxel", "mobile", "protocol"):
+        assert f"phase2/{slug}/index.html" in generated
+    for name, value in generated.items():
+        if not name.endswith(".html"):
+            continue
+        header = value.decode().split("</header>", 1)[0]
+        assert header.count('href="mailto:bench@atomontage.com"') == 1
+        assert 'href="https://github.com/AtomontageInc/matterbench"' in header
+    home = generated["index.html"].decode()
+    for pair in data["pairs"]:
+        slot = pair["slot"]
+        assert pair["path"] in home
+        detail = generated[f"phase2/results/{slot}/index.html"].decode()
+        assert detail.count("<article data-stage ") == pair["saved"]
+        for arm in ("three", "vm"):
+            item = Path(f"phase2/results/{slot}/{pair['saved']:02d}/{arm}/result.json")
+            actual = json.loads(item.read_text())["review"]["counts"]
+            assert actual == pair[arm]["final_counts"]
+
+
+def test_wording_is_plain_text_and_requires_placeholders(tmp_path):
+    source = tmp_path / "home.toml"
+    source.write_text('title = "<test> & {count}"\n')
+    w = pages["Wording"](tmp_path)
+    assert w.html("home.title", count=2) == "&lt;test&gt; &amp; 2"
+    with pytest.raises(ValueError):
+        w.html("home.title")
+    with pytest.raises(ValueError):
+        w.html("home.nonexistent")
+    source.write_text('title = "{count.__class__}"\n')
+    with pytest.raises(ValueError):
+        pages["Wording"](tmp_path).plain("home.title", count=1)
+
+
+def test_preview_never_serves_arbitrary_paths_or_accepts_tampered_images(tmp_path):
+    for name in ("/", "a/../b", "//example.test/", "C:/foo", ".git/config", "private/.env", "a//b"):
+        with pytest.raises(ValueError):
+            api["filename"](name)
+    with pytest.raises(ValueError):
+        api["verified"](b"\xff\xd8jpeg", "test.jpg", "0" * 64)
+    with pytest.raises(FileExistsError):
+        api["export"](tmp_path, {"index.html": b"hi"})
+
+
+def test_editorial_change_is_local_to_rendered_text(monkeypatch):
+    site = pages["render"]
+    before = dict(site())
+    monkeypatch.setitem(pages["words"].items, "home.title", "An editor’s <new> question?")
+    after = dict(site())
+    assert b"&lt;new&gt;" in after["index.html"]
+    assert {key for key, body in before.items() if after[key] != body} == {"index.html"}
