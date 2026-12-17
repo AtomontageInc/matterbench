@@ -1,0 +1,174 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 13,
+    "new_bytes_after": 73621,
+    "inserted": 1808,
+    "deleted": 0,
+    "inserted_in_new_files": 1808,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1808,
+    "current_custom_bytes": 68797
+  },
+  "group_files": {
+    "document": 1,
+    "code": 12,
+    "bundle": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4824,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 119,
+      "path": "build.sh",
+      "added": 4,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 4
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1870,
+      "path": "check.js",
+      "added": 46,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 46
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5291,
+      "path": "country.js",
+      "added": 146,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 146
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 588896,
+      "path": "dist/game.js"
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4471,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 8118,
+      "path": "features.js",
+      "added": 232,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 232
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6937,
+      "path": "houses.js",
+      "added": 175,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 175
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4471,
+      "path": "index.html",
+      "added": 57,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 57
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 8107,
+      "path": "interiors.js",
+      "added": 242,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 242
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4027,
+      "path": "light.js",
+      "added": 104,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 104
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 8188,
+      "path": "main.js",
+      "added": 214,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 214
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6190,
+      "path": "nature.js",
+      "added": 167,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 167
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5916,
+      "path": "street.js",
+      "added": 184,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 184
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 9563,
+      "path": "world.js",
+      "added": 237,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 237
+    }
+  ]
+}

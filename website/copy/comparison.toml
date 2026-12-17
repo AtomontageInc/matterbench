@@ -50,6 +50,8 @@ series_effort = "The clock includes time spent waiting for tools. Overlapping to
 
 series_method = "From a checkout, run python3 -I phase2/compare.py {slot} --out measurements to produce the per-request rows and project totals. Use a new directory for the output."
 
+e04_pause = "We paused after the bridge request, the second of ten planned requests. The two saved versions use the original tools and scoring rules. This pair is excluded from completed town totals."
+
 evolving_intro = "Compare {vm} in Virtual Matter with {three} in Three.js. Each request changes the same town. The evaluator checks the new features and retests the earlier ones."
 
 lighthouse_intro = "The player must reach the balcony from the pier. The evaluator checks the route, samples the stairs and measures how fast each beacon turns."

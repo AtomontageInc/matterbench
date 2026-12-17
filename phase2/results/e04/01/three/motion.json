@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 248.953,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "aab9c5e4fabc484fb4dbda89bd54a10bead872fb021d86188f76493229f29a84"
+    },
+    {
+      "index": 1,
+      "by_seconds": 255.472,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "o"
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-1.jpg",
+      "sha256": "05bc32c6a8130226b12daf472d8e0b476848c31081c2590588230c6aac192cb4"
+    }
+  ],
+  "by_seconds": 255.472,
+  "observation": "The creator pressed O to change from the bridge view to an aerial view of the five buildings. The extra expression read renderer counts."
+}

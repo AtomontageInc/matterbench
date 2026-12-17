@@ -1,0 +1,25 @@
+{
+  "source_sha256": "e6e24b3761d2e6521c07da6bdd1a37dfedc2c8c1e8eb6e2d19f09716bd72fd2f",
+  "libraries_sha256": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+  "installed_with": "npm ci --ignore-scripts --no-fund --no-audit",
+  "tool": "esbuild 0.28.2",
+  "arguments": [
+    "main.js",
+    "--bundle",
+    "--outfile=dist/game.js",
+    "--minify"
+  ],
+  "html": "index.html",
+  "files": {
+    "dist/game.js": {
+      "submitted": "c8bb1f239ef3b18fba311a139f0ad695578fce78b2ae53043be0cf857a31a20e",
+      "rebuilt": "c8bb1f239ef3b18fba311a139f0ad695578fce78b2ae53043be0cf857a31a20e"
+    },
+    "dist/index.html": {
+      "submitted": "08d50804f20f6b512a2e841ba557383ed2754d1d756f29918704b46825cc3dad",
+      "rebuilt": "08d50804f20f6b512a2e841ba557383ed2754d1d756f29918704b46825cc3dad"
+    }
+  },
+  "all_match": true,
+  "time": "2026-12-17T11:07:35.705912+00:00"
+}

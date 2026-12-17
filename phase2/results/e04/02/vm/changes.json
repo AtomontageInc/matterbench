@@ -1,0 +1,63 @@
+{
+  "turn": 2,
+  "summary": {
+    "edited_files": 4,
+    "edited_bytes_after": 63289,
+    "bytes_before_edited_or_removed": 55913,
+    "inserted": 175,
+    "deleted": 38,
+    "deleted_in_existing": 38,
+    "added_in_existing": 175,
+    "new_files": 1,
+    "new_bytes_after": 1256,
+    "previous_custom_lines": 1203,
+    "previous_custom_bytes": 45361,
+    "current_custom_lines": 1340,
+    "current_custom_bytes": 51205
+  },
+  "group_files": {
+    "document": 4,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 5936,
+      "after_bytes": 6602,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 45361,
+      "after_bytes": 51205,
+      "path": "Vale/Brindle Vale.lua",
+      "added": 175,
+      "removed": 38,
+      "before_lines": 1203,
+      "after_lines": 1340
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 3942,
+      "after_bytes": 4568,
+      "path": "Vale/Control checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1256,
+      "path": "Vale/River checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 674,
+      "after_bytes": 914,
+      "path": "Vale/Walkthrough.txt"
+    }
+  ]
+}

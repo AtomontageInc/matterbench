@@ -1,0 +1,73 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 7,
+    "new_bytes_after": 56916,
+    "inserted": 1203,
+    "deleted": 0,
+    "inserted_in_new_files": 1203,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1203,
+    "current_custom_bytes": 45361
+  },
+  "group_files": {
+    "document": 6,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5936,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 45361,
+      "path": "Vale/Brindle Vale.lua",
+      "added": 1203,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 1203
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 190,
+      "path": "Vale/Brindle Vale.lua.zma"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3942,
+      "path": "Vale/Control checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 705,
+      "path": "Vale/Install.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 674,
+      "path": "Vale/Walkthrough.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 108,
+      "path": "views.json"
+    }
+  ]
+}

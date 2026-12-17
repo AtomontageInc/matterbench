@@ -1,0 +1,35 @@
+{
+  "scope": "Bounded diagnostics matched to the recorded actions. A server timeout leaves the command outcome unknown.",
+  "events": [
+    {
+      "action": 65,
+      "tool": "errors",
+      "start_s": 551.67,
+      "end_s": 555.531,
+      "status": "completed",
+      "code": "1",
+      "term": "no defined new_index operation",
+      "note": "A client reported a property assignment error in the interface code during development."
+    },
+    {
+      "action": 102,
+      "tool": "run_lua",
+      "start_s": 965.839,
+      "end_s": 985.387,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "The engine did not answer the Lua command within the request window."
+    },
+    {
+      "action": 153,
+      "tool": "run_lua",
+      "start_s": 1418.616,
+      "end_s": 1431.924,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "The engine did not answer the Lua command within the request window."
+    }
+  ]
+}

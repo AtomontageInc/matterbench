@@ -1,0 +1,91 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 3.486
+  },
+  {
+    "tag": "arrival",
+    "frame": 6,
+    "simulation_ms": 351.6667,
+    "wall_s": 3.569,
+    "file": "arrival.jpg",
+    "sha256": "648d505747252471f920503bb2f1fb3bfdd1e0b2ca82e2aae958f7aeba49ee75"
+  },
+  {
+    "target": [
+      0,
+      13
+    ],
+    "from_frame": 6,
+    "speed": 3.65,
+    "max_step_ms": 102,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 23,
+    "simulation_ms": 2064.8741,
+    "wall_s": 3.965,
+    "file": "bridge.jpg",
+    "sha256": "623981392f114652fafbb720f8a1305a9909885295ade90e84583e9e3e532798"
+  },
+  {
+    "target": [
+      0,
+      5
+    ],
+    "from_frame": 23,
+    "speed": 3.65,
+    "max_step_ms": 102,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      0.5
+    ],
+    "from_frame": 46,
+    "speed": 3.65,
+    "max_step_ms": 102,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 62,
+    "simulation_ms": 5874.6548,
+    "wall_s": 4.686,
+    "file": "square.jpg",
+    "sha256": "422585381bb72ea1c77362944fed8004e2974707e8111b0036a8cacdc95dac3e"
+  },
+  {
+    "press": "o",
+    "after": 62
+  },
+  {
+    "tag": "overview",
+    "frame": 65,
+    "simulation_ms": 6174.6548,
+    "wall_s": 5.245,
+    "file": "overview.jpg",
+    "sha256": "6889d4bf19f7676b88aa0024d1f2995c542e819af661b2f267998b1e90fc0f86"
+  },
+  {
+    "press": "r",
+    "after": 65
+  },
+  {
+    "tag": "reset",
+    "frame": 68,
+    "simulation_ms": 6474.6548,
+    "wall_s": 5.328,
+    "file": "reset.jpg",
+    "sha256": "f33c6593499d90439bafcb4b6f626b1166f2184ae39c4800f3b48f023b416b5a"
+  }
+]

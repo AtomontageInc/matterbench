@@ -1,0 +1,299 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 2.441
+  },
+  {
+    "target": [
+      0,
+      3.23
+    ],
+    "from_frame": 2,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "landing",
+    "frame": 77,
+    "simulation_ms": 4472.2017,
+    "wall_s": 3.659,
+    "file": "landing.jpg",
+    "sha256": "34dd1e67e94eedefce69e6a41f6597dc64e7bb45c084789b93a1222a4bb4694a"
+  },
+  {
+    "target": [
+      -4.24,
+      3.24
+    ],
+    "from_frame": 77,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "cart",
+    "frame": 102,
+    "simulation_ms": 5927.4307,
+    "wall_s": 4.137
+  },
+  {
+    "target": [
+      -5.31,
+      4.26
+    ],
+    "from_frame": 102,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "mill",
+    "frame": 114,
+    "simulation_ms": 6616.1381,
+    "wall_s": 4.379,
+    "file": "mill.jpg",
+    "sha256": "5df5c13949c2cb6d7509b6f4bb83b071c8a5002b3632ef6799436de2fa432bae"
+  },
+  {
+    "target": [
+      -4.24,
+      3.24
+    ],
+    "from_frame": 114,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "market",
+    "frame": 126,
+    "simulation_ms": 7304.8455,
+    "wall_s": 4.677
+  },
+  {
+    "target": [
+      -3.51,
+      3.07
+    ],
+    "from_frame": 126,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "return",
+    "frame": 135,
+    "simulation_ms": 7787.2701,
+    "wall_s": 4.841
+  },
+  {
+    "target": [
+      -3.13,
+      -2.81
+    ],
+    "from_frame": 135,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "west",
+    "frame": 168,
+    "simulation_ms": 9737.2701,
+    "wall_s": 5.36
+  },
+  {
+    "target": [
+      -7.22,
+      -5.48
+    ],
+    "from_frame": 168,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "bakery",
+    "frame": 196,
+    "simulation_ms": 11387.2701,
+    "wall_s": 5.895,
+    "file": "bakery.jpg",
+    "sha256": "64840c0f1f7c332667f9727e6c76f15f1ebeb04012deb10cbc142bdd08b20c5b"
+  },
+  {
+    "target": [
+      -4.58,
+      -4.47
+    ],
+    "from_frame": 196,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "stall",
+    "frame": 215,
+    "simulation_ms": 12476.7147,
+    "wall_s": 6.225
+  },
+  {
+    "target": [
+      -3.52,
+      -6.69
+    ],
+    "from_frame": 215,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "nw",
+    "frame": 232,
+    "simulation_ms": 13459.4887,
+    "wall_s": 6.49
+  },
+  {
+    "target": [
+      -1.6,
+      -9.41
+    ],
+    "from_frame": 232,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "clock",
+    "frame": 253,
+    "simulation_ms": 14670.2794,
+    "wall_s": 6.827,
+    "file": "clock.jpg",
+    "sha256": "970ab465a82db01682a5db2ef973e2638fe072e54929d2ab38d3245aa1996d03"
+  },
+  {
+    "target": [
+      2.93,
+      -8.78
+    ],
+    "from_frame": 253,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "ne",
+    "frame": 280,
+    "simulation_ms": 16260.2794,
+    "wall_s": 7.217
+  },
+  {
+    "target": [
+      3.81,
+      -4.78
+    ],
+    "from_frame": 280,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 305,
+    "simulation_ms": 17718.1609,
+    "wall_s": 7.587
+  },
+  {
+    "target": [
+      7.05,
+      -5.91
+    ],
+    "from_frame": 305,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "honey",
+    "frame": 327,
+    "simulation_ms": 18990.6916,
+    "wall_s": 7.923,
+    "file": "honey.jpg",
+    "sha256": "ddcb80e408f99af562456ffeee89207994d6d47ce98b77f4ebe9cf2ca9fc32be"
+  },
+  {
+    "target": [
+      3.69,
+      -4.74
+    ],
+    "from_frame": 327,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "east",
+    "frame": 350,
+    "simulation_ms": 20300.3339,
+    "wall_s": 8.307
+  },
+  {
+    "target": [
+      3.65,
+      2.52
+    ],
+    "from_frame": 350,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "lower",
+    "frame": 389,
+    "simulation_ms": 22596.5605,
+    "wall_s": 8.848
+  },
+  {
+    "target": [
+      5.93,
+      3.31
+    ],
+    "from_frame": 389,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "inn",
+    "frame": 406,
+    "simulation_ms": 23570.0319,
+    "wall_s": 9.144,
+    "file": "inn.jpg",
+    "sha256": "9d6436af816767dfe70221f5f880e8bcf005cc9324bbb2e2cd4cc34fff5afb61"
+  },
+  {
+    "target": [
+      0,
+      3.23
+    ],
+    "from_frame": 406,
+    "speed": 3.65,
+    "max_step_ms": 60,
+    "keys": []
+  },
+  {
+    "tag": "complete",
+    "frame": 439,
+    "simulation_ms": 25483.1006,
+    "wall_s": 9.612,
+    "file": "complete.jpg",
+    "sha256": "43e722ea590a1b56161f0464bf144e15001d39d879a6b325a36cda6db40507e0"
+  }
+]

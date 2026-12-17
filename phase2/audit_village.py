@@ -20,9 +20,9 @@ ROUTES = runpy.run_path(str(HERE / "routes.py"))
 number = ROUTES["finite"]
 
 
-def evidence(folder, slot):
+def evidence(folder, slot, turn=1):
     data = json.loads((folder / "result.json").read_text(encoding="utf-8"))
-    if (data["slot"], data["kind"], data["turn"]) != (slot, folder.name, 1):
+    if (data["slot"], data["kind"], data["turn"]) != (slot, folder.name, turn):
         raise ValueError("Unexpected checkpoint")
     files = data["review"]["evidence_digest"]
 

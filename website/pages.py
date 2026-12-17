@@ -297,6 +297,40 @@ FEATURES = {
             "First portrait reset taps. The host offer covered Reset in Brinewick Bay and the camera stayed overhead. Brinebell returned to the pier. Both reset normally in a separate accelerated session.",
         ),
     },
+    ("e04", 1): {
+        "bridge": (
+            "walk/desktop-click.jpg",
+            "approach/arrival.jpg",
+            "A signed-out guest and a desktop browser at the starting bridges. The guest sees a blue sky above Brindle Vale. The editor captured a black sky from the same approach.",
+        ),
+        "square": (
+            "walk/desktop-square-1.jpg",
+            "approach/square.jpg",
+            "Both players walked from the bridge to a fountain. Brindle Vale used a live guest. Alderbeck used keyboard events with a controlled animation clock.",
+        ),
+        "guest": (
+            "phone/landscape-overview.jpg",
+            "phone/landscape-overview.jpg",
+            "Both players tapped Overview in a landscape phone emulator. The hosted player left a smaller area for the town.",
+        ),
+    },
+    ("e04", 2): {
+        "bridges": (
+            "crossing-view/honeystone.jpg",
+            "cross/west.jpg",
+            "The new western crossings. The editor camera faces Honeystone from the south approach. In Alderbeck the player reached Orchard Bridge by keyboard. The movement traces below test each crossing separately.",
+        ),
+        "original": (
+            "walk/desktop-bridge-1.jpg",
+            "cross/stone.jpg",
+            "Both towns began with one bridge. Keyboard views from the original approach show the wooden crossing in Brindle Vale and the stone crossing in Alderbeck.",
+        ),
+        "guest": (
+            "phone/landscape-overview.jpg",
+            "phone/landscape-overview.jpg",
+            "Landscape phone views after tapping Overview. Look west of the original crossing for the new route to the opposite bank.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -847,6 +881,8 @@ def build_pair(slot, directory, start=1):
         )
     else:
         output += '<p class="sub">We require editable native voxels in Virtual Matter and editable Three.js geometry in the browser. <a href="/phase2/voxel/">How we verify construction</a>.</p>'
+    if slot == "e04" and size == 2:
+        output += '<aside class="call"><p>[[comparison.e04_pause]]</p></aside>'
     if task == "evolving" and size == 10 and slot in ORDER:
         output += f'<div class="links"><a class="button" href="/phase2/review/{slot}/">Compare the final revision without labels</a><a href="#project">Totals for all ten requests</a></div>'
     output += f'<section data-history data-start="{start}" aria-label="Paired creations">'

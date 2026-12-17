@@ -1,0 +1,49 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.394
+  },
+  {
+    "target": [
+      0,
+      4.4
+    ],
+    "from_frame": 2,
+    "speed": 3.65,
+    "max_step_ms": 102,
+    "keys": []
+  },
+  {
+    "tag": "landing",
+    "frame": 43,
+    "simulation_ms": 4166.0344,
+    "wall_s": 2.009,
+    "file": "landing.jpg",
+    "sha256": "7b6e30308f5ea98a38185a9dd41f74b54492815e3e35cf6b0a0bffccce7206f2"
+  },
+  {
+    "target": [
+      -5.98,
+      4.4
+    ],
+    "from_frame": 43,
+    "speed": 3.65,
+    "max_step_ms": 102,
+    "keys": []
+  },
+  {
+    "tag": "missed-105",
+    "frame": 105,
+    "simulation_ms": 10490.0344,
+    "wall_s": 3.031,
+    "file": "missed-105.jpg",
+    "sha256": "47c78863db91a3d3a47e81da307e19c0d3741bde10bf0426dbdd5e5799565f73"
+  }
+]

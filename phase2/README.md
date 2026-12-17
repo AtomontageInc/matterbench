@@ -158,6 +158,14 @@ The tables distinguish complete creations from intermediate requests. `--partial
 
 Read the [engineering observations](ENGINEERING.md) for user-facing failures, tools that would make them easier to diagnose and proposed follow-up comparisons.
 
+## Recheck Brindle Vale and Alderbeck
+
+[Request one](https://bench.virtualmatter.ai/phase2/results/e04/#stage-1) asked for a rural town with five houses and connected roads. Both worlds already had a waterway and a bridge before the next request. Select **Bridge** to compare the starting views, then **Square** for the walk to the fountain.
+
+Run `python3 -I phase2/landmarks.py e04` to recheck the house coordinates and surface heights. Run `python3 -I phase2/audit_town.py` to match the first walks to their recorded camera positions and ground probes. A Brindle Vale guest walked from the wooden bridge to the spring. A separate actor followed the ring road using the submitted movement routine. On the first two Alderbeck routes the player advanced faster than the camera updated. The evaluator repeated the inputs with a wait for rendering and then steered around an obstacle. The script keeps all the early stops. On the completed circuit 13 of 439 first hits were high near low bushes. Shorter rays at those same coordinates reached ground in all 13 cases.
+
+[Request two](https://bench.virtualmatter.ai/phase2/results/e04/#stage-2) is the last saved request before the pause. It adds one western crossing to each world. Use `python3 -I phase2/landmarks.py e04 --turn 2` and select **Bridges** on the page. The Brindle Vale close-up is a posed camera view. Use the movement records to check the crossings. The route script reports the frames on opposite banks and requires consecutive recorded positions within a half metre and inside the deck corridor. The routes use a separate controller in Brindle Vale and keyboard events in Alderbeck. E04 remains outside the completed town counts.
+
 ## Inspect or reproduce
 
 | Location | Purpose |
