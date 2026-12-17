@@ -95,3 +95,14 @@ def test_recovery_visible_on_site():
         assert part in page
     assert page.count("Recorder interrupted · disk full") >= 2
     assert 'id="guide-use"' in html["phase2/benchmarks/scene/index.html"].decode()
+
+
+def test_second_pair_has_one_notice_tip_and_direct_view_links():
+    html, _ = runpy.run_path("website/preview.py")["build"]()
+    page = html["phase2/results/e05/index.html"].decode()
+    stage = page.split('id="stage-2"', 1)[1].split("</article>", 1)[0]
+    assert stage.count("close the offer with its ×") == 1
+    assert "tap its × to close it" not in stage
+    for view in ("bridges", "inside", "approach", "reset", "accelerated"):
+        assert f'data-view="{view}"' in stage
+    assert 'href="/phase2/benchmarks/scene/#guide-e05-2"' in stage

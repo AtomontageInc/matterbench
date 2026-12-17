@@ -115,6 +115,37 @@ def summary(book, readings, layout):
     return result
 
 
+def reset_overlay(book, layout, annotation):
+    """Compare the original requested stick location with a later, manually marked area.
+
+    The rectangle is a conservative interior of an obstruction in the reset image.
+    This does not claim that a touch was tried after reset or that the obstruction
+    was already present when the initial contacts began.
+    """
+    (swipe,) = [s for s in book["steps"] if s["step"] == layout + "-walk-turn"]
+    (reset,) = [s for s in book["steps"] if s["step"] == layout + "-reset"]
+    (action,) = swipe["args"]["actions"]
+    if (
+        action["op"] != "swipe"
+        or annotation["frame"] != reset["frame"]
+        or annotation["sha256"] != reset["sha256"]
+    ):
+        raise ValueError("Wrong movement or annotated frame")
+    left, top, right, bottom = annotation["interior_px"]
+    view = book[layout]
+    if not (0 <= left < right <= view["width"] and 0 <= top < bottom <= view["height"]):
+        raise ValueError("Marked region outside the player")
+    x, y = action["x"], action["y"]
+    if not (0 <= x < view["width"] and 0 <= y < view["height"]):
+        raise ValueError("Requested stick point outside the player")
+    return dict(
+        stick_xy=[x, y],
+        frame=annotation["frame"],
+        manual_interior_px=annotation["interior_px"],
+        inside_after_reset=left < x < right and top < y < bottom,
+    )
+
+
 def inspect(folder, turn, tag="phone"):
     load = evidence(folder, "e05", turn)
     book = load(tag + "/touch.json")
@@ -123,7 +154,12 @@ def inspect(folder, turn, tag="phone"):
     readings = load(tag + "/touch-observed.json")
     if any(not item["step"].startswith(("portrait-", "landscape-")) for item in readings):
         raise ValueError("Unexpected layout")
-    return {layout: summary(book, readings, layout) for layout in ("portrait", "landscape")}
+    report = {layout: summary(book, readings, layout) for layout in ("portrait", "landscape")}
+    if tag == "phone" and folder.name == "vm" and turn == 2:
+        annotations = load("phone/covered.json")["annotations"]
+        for layout in report:
+            report[layout]["reset_notice"] = reset_overlay(book, layout, annotations[layout])
+    return report
 
 
 def main():

@@ -539,6 +539,33 @@ FEATURES = {
             "The earliest recorded construction in Bellwater was a bridge and a plaza after 159 seconds. Houses appeared by 338 seconds. Aldersee’s first recorded view at 318 seconds already showed a town. The creators chose when to take a picture.",
         ),
     },
+    ("e05", 2): {
+        "bridges": (
+            "banks/desktop-centre-1.jpg",
+            "cross/portal.jpg",
+            "Both players reached the covered crossing from the far bank. Bellwater added Apple Bridge to an existing stream. Aldersee added Foxglove Bridge over a new river.",
+        ),
+        "approach": (
+            "banks/desktop-far-bank-2.jpg",
+            "cross/approach.jpg",
+            "The other crossing in each walk. Bellwater kept its original Mill Bridge. Aldersee added the stone Shepherd’s Arch west of the fountain. The original footbridge in Aldersee crosses a different stream.",
+        ),
+        "inside": (
+            "banks/desktop-arch-1.jpg",
+            "cross/middle.jpg",
+            "Inside the two covered bridges. The Bellwater guest looked north toward the village. The Aldersee player turned to face Silverstep Falls.",
+        ),
+        "reset": (
+            "phone/portrait-reset.jpg",
+            "phone/portrait-reset.jpg",
+            "Both players returned to the starting point by touch. An offer to install the native client covers the Bellwater walking pad. It appeared after the first gesture began.",
+        ),
+        "accelerated": (
+            "accelerated/portrait-walk-turn.jpg",
+            "accelerated/portrait-walk-turn.jpg",
+            "A separate replay with graphics acceleration. Both players walked and turned with two simultaneous contacts. These are emulated phones.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -698,7 +725,8 @@ def figure(row, nmax, views):
     a = title
     retained = f"<span><b>{retention_text(row)}</b> retained</span>" if row["turn"] > 1 else ""
     controls = e(row["guide"])
-    if side == "vm" and row["slot"] != "e01":
+    has_dismiss_tip = "×" in controls and "close" in controls.lower()
+    if side == "vm" and row["slot"] != "e01" and not has_dismiss_tip:
         controls += " If the app notice covers the stick, tap its × to close it."
     if row.get("play"):
         latest = nmax if side == "vm" else row["turn"]
@@ -993,8 +1021,16 @@ def section(duo, nmax, d):
     prior = ""
     if i > 1:
         prior = "<p>[[comparison.retention]]</p>"
+
+    def guide_link(r):
+        if not r.get("amendment", {}).get("skill_available"):
+            return ""
+        return (
+            f'<a href="/phase2/benchmarks/scene/#guide-{r["slot"]}-{i}">[[comparison.request_guides]]</a>'
+        )
+
     observations = "".join(
-        f'<div><h3>{ARM[r["kind"]]}</h3><p>{e(r["review"]["development_notes"])}</p><p>{e(r["review"]["visual_notes"])}</p><div class="links"><a href="{shots(r)}/session.json">Session metrics</a><a href="{shots(r)}/source.json">Source manifest</a><a href="{shots(r)}/sha256.txt">Checksums</a></div></div>'
+        f'<div><h3>{ARM[r["kind"]]}</h3><p>{e(r["review"]["development_notes"])}</p><p>{e(r["review"]["visual_notes"])}</p><div class="links"><a href="{shots(r)}/session.json">Session metrics</a><a href="{shots(r)}/source.json">Source manifest</a><a href="{shots(r)}/sha256.txt">Checksums</a>{guide_link(r)}</div></div>'
         for r in duo
     )
     original = ""
@@ -1392,7 +1428,12 @@ def latest_town(pairs):
     names = feature_views(duo[0])
     # Choose a scene only if both worlds supplied it for this request.
     key = next(
-        (name for name in ("together", "district", "partner", "night", "people") if name in names), None
+        (
+            name
+            for name in ("together", "district", "partner", "night", "people", "bridges")
+            if name in names
+        ),
+        None,
     )
     if key and all(
         feature_asset(r, key) in r["review"]["evidence_digest"]

@@ -151,6 +151,83 @@ def compare(first, current):
     )
 
 
+def deeper_rows(replay, rays, files, probe):
+    """Check the file hashes and all visible hits in an additional saved-player replay."""
+    if replay["files"] != files or replay["probe"] != probe:
+        raise ValueError("Different player or observer")
+    stacks = {}
+    for row, ray in zip(replay["rows"], rays, strict=True):
+        key = (row["key"], *row["origin"], *row["direction"])
+        stack = row["intersections"]
+        length = math.hypot(*row["direction"])
+        if tuple(ray) != key or key in stacks or length <= 0 or len(stack) != min(32, row["count"]):
+            raise ValueError("Different replay ray or return count")
+        previous = 0
+        for obs in stack:
+            distance = obs["distance"]
+            expected = [
+                x + dx * distance / length for x, dx in zip(row["origin"], row["direction"], strict=True)
+            ]
+            if not previous <= distance <= length + 1e-5 or not math.dist(obs["point"], expected) <= 1e-4:
+                raise ValueError("Replay point outside the segment or out of order")
+            previous = distance
+        stacks[key] = [item["distance"] for item in stack]
+    return stacks
+
+
+def facade_replay(root, turn, first, current):
+    """Inspect apparent changes behind foreground detail without discarding first hits."""
+    path = root / "e05" / f"{turn:02d}" / "three"
+    fetch = evidence(path, "e05", turn)
+    observer = read(path / "result.json")["review"]["evidence_digest"]["facades/observer.js"]
+    rays = fetch("facades/rays.json")
+    stacks = []
+    for n, table in ((1, first), (turn, current)):
+        source = read(root / "e05" / f"{n:02d}" / "three/source.json")
+        files = {p: source["dist/" + p]["sha256"] for p in ("alder.js", "index.html")}
+        replay = fetch(f"facades/turn-{n}.json")
+        if replay["turn"] != n:
+            raise ValueError("Different archived request")
+        stack = deeper_rows(replay, rays, files, observer)
+        fronts = {k for k in table["points"] if k[0].startswith("front")}
+        if {k for k in stack if k[0].startswith("front")} != fronts:
+            raise ValueError("Different set of frontage rays")
+        for key in fronts:
+            recorded = [v["distance"] for v in table["surfaces"][key]]
+            if recorded != stack[key][:4]:
+                raise ValueError("Archived and repeated intersections differ")
+        stacks.append(stack)
+    a, b = stacks
+    shared = []
+    for key in a:
+        if not key[0].startswith("front") or not a[key] or not b[key]:
+            continue
+        matches = [old for old in a[key] if any(abs(old - new) < 0.00001 for new in b[key])]
+        shared.append(
+            {
+                "group": key[0],
+                "origin": key[1:4],
+                "original_first_m": a[key][0],
+                "current_first_m": b[key][0],
+                "common_hits_m": matches,
+            }
+        )
+    support = fetch("network/floor-support.csv")
+    extra = []
+    for point in support:
+        if not point["hit_y"] or abs(float(point["hit_y"]) - float(point["foot_y"])) <= 0.30:
+            continue
+        y = float(point["foot_y"])
+        key = (f"road-{point['frame']}", float(point["x"]), y + 0.65, float(point["z"]), 0, -1.4, 0)
+        hits = b[key]
+        if not hits or abs(y + 0.65 - hits[0] - float(point["hit_y"])) > 1e-5:
+            raise ValueError("Different road hit")
+        extra.append(
+            dict(frame=int(point["frame"]), distances_m=hits, heights_above_feet_m=[0.65 - v for v in hits])
+        )
+    return {"fronts": shared, "road": extra}
+
+
 def series(root, slot, arm):
     items = sorted((root / slot).glob(f"[0-9][0-9]/{arm}/result.json"))
     first = None
@@ -160,12 +237,15 @@ def series(root, slot, arm):
         current = load(root, slot, i, arm)
         if i == 1:
             first = current
+        report = compare(first, current)
+        if (slot, arm, i) == ("e05", "three", 2):
+            report["saved_player_replay"] = facade_replay(root, i, first, current)
         yield dict(
             slot=slot,
             arm=arm,
             turn=i,
             table=current["path"] if current else None,
-            **compare(first, current),
+            **report,
         )
 
 

@@ -114,7 +114,8 @@
 .config-coverage li{margin:.5em 0}
 .config-coverage ul{padding-inline-start:1.3em}
 
-#guide-use{scroll-margin-top:1rem}
+#guide-use,.guide-row{scroll-margin-top:1rem}
+.guide-row:target{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
 .guide-row:not([hidden]){display:grid;grid-template-columns:minmax(170px,1fr) 2fr auto;align-items:start;gap:12px 24px;border-top:1px solid var(--edge);padding:16px 0}
 .guide-row .sub{display:block;margin:2px 0 0}
 .guide-row ul{list-style:none;padding:0;margin:0}

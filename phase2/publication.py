@@ -3,6 +3,8 @@
 The deploy command returned successfully at the recorded second. Edge caches
 can take longer to update. Waiting includes evaluator and publication work,
 which can overlap the next request. Never sum these waits as creator effort.
+If a recorder failed, the time after the last observation is an upper bound
+on the interval after the creator finished. The precise interval is unknown.
 """
 
 from __future__ import annotations
@@ -45,11 +47,13 @@ def read_publications(root=HERE):
             session = doc["session"]
             if not session["start"] <= session["ended"] <= when:
                 raise ValueError("Publication precedes creation")
+            since_observation = round(when - session["ended"], 1)
             rows[arm] = {
                 "release": record["release_manifest_sha256"],
                 "published_utc": t,
                 "elapsed_s": round(when - session["start"], 1),
-                "after_creation_s": round(when - session["ended"], 1),
+                "after_creation_s": None if doc.get("interruption") else since_observation,
+                "after_last_observation_s": since_observation,
                 "linked": bool(doc["play"]),
             }
     for pair in measurements.values():
@@ -67,8 +71,12 @@ def main():
         print(f"{slot.upper()} {turn:02d}    {rows['vm']['published_utc']}")
         for arm in ("vm", "three"):
             item = rows[arm]
+            marker = (
+                "after last observation" if item["after_creation_s"] is None else "after creator stopped"
+            )
             print(
-                f"  {arm:5}   from request {item['elapsed_s']:7.1f}    after creator stopped {item['after_creation_s']:7.1f}    player linked {item['linked']}"
+                f"  {arm:5}   from request {item['elapsed_s']:7.1f}    {marker} "
+                f"{item['after_last_observation_s']:7.1f}    player linked {item['linked']}"
             )
 
 

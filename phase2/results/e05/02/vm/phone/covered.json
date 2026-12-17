@@ -1,0 +1,25 @@
+{
+  "note": "Manual rectangles well inside the visible native-app offer after reset. Coordinates in screenshot pixels from the top left. The original two-finger gestures succeeded. We made no second gesture at these points after reset.",
+  "annotations": {
+    "portrait": {
+      "frame": "portrait-reset.jpg",
+      "sha256": "14a7c432405121f42a7ea9d19232507db9710a6db3578118551b3a5696125772",
+      "interior_px": [
+        32,
+        552,
+        318,
+        681
+      ]
+    },
+    "landscape": {
+      "frame": "landscape-reset.jpg",
+      "sha256": "506b3348c0f7d50a23dba3a5bc6b51e398c8d1221d490acc5c79435927ea2fad",
+      "interior_px": [
+        32,
+        179,
+        318,
+        305
+      ]
+    }
+  }
+}

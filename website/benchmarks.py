@@ -306,7 +306,8 @@ def guide_use(info, words):
         title = f"{row['comparison'].upper()} · Request {row['turn']}"
         record = row["record"]
         activity = record.removesuffix("result.json") + "activity.csv"
-        rows.append(f"""<div class="guide-row" data-guide-id="{esc(row["trial_id"])}">
+        anchor = f"guide-{row['comparison']}-{row['turn']}"
+        rows.append(f"""<div class="guide-row" data-guide-id="{esc(row["trial_id"])}" id="{esc(anchor)}">
         <div><a href="{esc(row["url"])}">{esc(title)}</a>
         <span class="sub">{esc(row["title"])}</span></div>{observations}
         <div class="links"><a href="{esc(record)}">Record</a><a href="{esc(activity)}">Activity CSV</a></div>

@@ -80,3 +80,17 @@ def test_only_pairs_with_index_access_link_to_the_log():
         page = html.get(f"phase2/results/{pair}/index.html")
         if page is not None:
             assert page.count(link) == int(pair in {"l03", "v02", "e05"})
+
+
+def test_guide_links_land_on_the_specific_request():
+    pages, _ = runpy.run_path("website/preview.py")["build"]()
+    scene = pages["phase2/benchmarks/scene/index.html"].decode()
+    rows = [r for r in api["data"]()["scene_requests"] if r["trial_id"].endswith("-vm")]
+    assert sum(r["skill_available"] for r in rows) >= 3
+    for r in rows:
+        slot, turn = r["comparison"], r["turn"]
+        target = f"guide-{slot}-{turn}"
+        expected = int(r["skill_available"])
+        entry = pages[f"phase2/results/{slot}/index.html"].decode()
+        assert entry.count(f'href="/phase2/benchmarks/scene/#{target}"') == expected
+        assert scene.count(f'id="{target}"') == expected

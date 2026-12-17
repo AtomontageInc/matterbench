@@ -82,3 +82,28 @@ def test_layered_intersections_on_the_same_ray():
     for change in (dict(ordinal="2"), dict(face="1"), dict(intersections="4"), dict(dy="12")):
         with pytest.raises(ValueError):
             api["intersections"]([row | change], layers, 4)
+
+
+def test_longer_rays_recover_shared_surfaces_without_erasing_three_differences():
+    row = list(api["series"](Path("phase2/results"), "e05", "three"))[1]
+    result = row["saved_player_replay"]
+    assert row["both_hit"] == 55 and len(row["different_points"]) == 3
+    assert len(result["fronts"]) == 10
+    changed = [r for r in result["fronts"] if abs(r["original_first_m"] - r["current_first_m"]) >= 0.03]
+    assert [r["group"] for r in changed] == ["front2", "front2", "front3"]
+    assert all(r["common_hits_m"][0] == pytest.approx(0.587, abs=0.00001) for r in changed)
+    assert result["road"][0]["frame"] == 157
+    returns = result["road"][0]["heights_above_feet_m"]
+    assert returns[0] == pytest.approx(0.407425, abs=1e-5)
+    assert returns[2] == pytest.approx(0, abs=1e-5)
+
+
+def test_wrong_program_and_reordered_deeper_hits():
+    get = api["evidence"](Path("phase2/results/e05/02/three"), "e05", 2)
+    replay = get("facades/turn-1.json")
+    rays = get("facades/rays.json")
+    with pytest.raises(ValueError, match="Different player"):
+        api["deeper_rows"](replay, rays, {}, replay["probe"])
+    replay["rows"][0]["intersections"].reverse()
+    with pytest.raises(ValueError, match="order"):
+        api["deeper_rows"](replay, rays, replay["files"], replay["probe"])

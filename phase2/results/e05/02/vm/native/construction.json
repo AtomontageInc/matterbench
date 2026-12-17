@@ -1,0 +1,43 @@
+{
+  "search": {
+    "volume": "\\bVoxelData\\b|\\.voxelData\\b",
+    "brush": "\\bVox\\b",
+    "shape": "\\b(Box|Sphere|Cylinder|Capsule|Polyhedron|Torus|Cone)\\s*\\(",
+    "mesh": "\\bMesh\\b|AddVertex|AddIndex|PrimitiveTopology|\\.mesh\\b",
+    "other": "Billboard|Impostor|Sprite|RenderTexture|CustomShader|Voxelizer|DrawLine|ModelFile|VertexBuffer|LoadModel"
+  },
+  "changed_files": {
+    "Save.txt": {
+      "sha256": "59b238d00b360ce77d3301f587a7bcdafe3d8a174c0331c8db450a58f4199778",
+      "lines": {
+        "volume": [
+          16
+        ]
+      }
+    },
+    "Vale.lua": {
+      "sha256": "883c5dcf6bd823ed134e546964d6d8c43f40b8b66eeb263cc4a247a12f029121",
+      "lines": {
+        "volume": [
+          19
+        ],
+        "brush": [
+          24
+        ],
+        "shape": [
+          32,
+          35,
+          37,
+          39,
+          301,
+          333,
+          418,
+          1105,
+          1115,
+          1125
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

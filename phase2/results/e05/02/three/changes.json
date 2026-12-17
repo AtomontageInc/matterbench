@@ -1,0 +1,128 @@
+{
+  "turn": 2,
+  "summary": {
+    "edited_files": 7,
+    "edited_bytes_after": 43361,
+    "bytes_before_edited_or_removed": 39399,
+    "inserted": 326,
+    "deleted": 29,
+    "inserted_in_new_files": 259,
+    "new_files": 2,
+    "new_bytes_after": 9496,
+    "deleted_in_existing": 29,
+    "added_in_existing": 67,
+    "previous_custom_lines": 1884,
+    "previous_custom_bytes": 74208,
+    "current_custom_lines": 2181,
+    "current_custom_bytes": 86084
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 1,
+    "code": 8
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 4382,
+      "after_bytes": 5964,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 805637,
+      "after_bytes": 814814,
+      "path": "dist/alder.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4093,
+      "path": "src/banks.js",
+      "added": 102,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 102
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 4780,
+      "after_bytes": 5213,
+      "path": "src/gardens.js",
+      "added": 17,
+      "removed": 8,
+      "before_lines": 128,
+      "after_lines": 137
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5631,
+      "after_bytes": 6514,
+      "path": "src/lake.js",
+      "added": 12,
+      "removed": 2,
+      "before_lines": 157,
+      "after_lines": 167
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 8428,
+      "after_bytes": 8730,
+      "path": "src/main.js",
+      "added": 12,
+      "removed": 5,
+      "before_lines": 200,
+      "after_lines": 207
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5026,
+      "after_bytes": 5125,
+      "path": "src/pasture.js",
+      "added": 13,
+      "removed": 9,
+      "before_lines": 145,
+      "after_lines": 149
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5403,
+      "path": "src/river.js",
+      "added": 157,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 157
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 4489,
+      "after_bytes": 4538,
+      "path": "src/square.js",
+      "added": 3,
+      "removed": 2,
+      "before_lines": 128,
+      "after_lines": 129
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6663,
+      "after_bytes": 7277,
+      "path": "src/valley.js",
+      "added": 10,
+      "removed": 3,
+      "before_lines": 156,
+      "after_lines": 163
+    }
+  ]
+}

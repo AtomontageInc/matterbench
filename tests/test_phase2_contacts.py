@@ -95,3 +95,22 @@ def test_two_finger_and_blocked_gesture(arm, scale):
     book["portrait"]["turn_degrees"] = 358
     with pytest.raises(ValueError, match="turn_degrees"):
         api["summary"](book, records, "portrait")
+
+
+@pytest.mark.parametrize("layout,xy", [("portrait", [89, 595]), ("landscape", [102, 225])])
+def test_successful_swipe_then_visible_obstruction(layout, xy):
+    folder = api["HERE"] / "results/e05/02/vm"
+    load = api["evidence"](folder, "e05", 2)
+    item = api["inspect"](folder, 2)[layout]
+    assert item["net_change_m"] > 5 and item["turn_degrees"] > 24
+    assert item["reset_error_m"] == 0 and item["post_release_m"] == 0
+    assert item["reset_notice"]["stick_xy"] == xy
+    assert item["reset_notice"]["inside_after_reset"] is True
+    mark = load("phone/covered.json")["annotations"][layout]
+    book = load("phone/touch.json")
+    with pytest.raises(ValueError, match="frame"):
+        api["reset_overlay"](book, layout, dict(mark, sha256="0" * 64))
+    with pytest.raises(ValueError, match="outside"):
+        api["reset_overlay"](book, layout, dict(mark, interior_px=[0, 0, 500, 700]))
+    edge = api["reset_overlay"](book, layout, dict(mark, interior_px=[0, 0, xy[0], xy[1]]))
+    assert edge["inside_after_reset"] is False
