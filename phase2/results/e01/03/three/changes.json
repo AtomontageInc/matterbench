@@ -1,0 +1,80 @@
+{
+  "turn": 3,
+  "summary": {
+    "edited_files": 3,
+    "edited_bytes_after": 76009,
+    "bytes_before_edited_or_removed": 71581,
+    "inserted": 498,
+    "deleted": 20,
+    "inserted_in_new_files": 425,
+    "new_files": 1,
+    "new_bytes_after": 17050,
+    "deleted_in_existing": 20,
+    "added_in_existing": 73,
+    "previous_custom_lines": 1960,
+    "previous_custom_bytes": 79966,
+    "current_custom_lines": 2438,
+    "current_custom_bytes": 99848
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 2,
+    "code": 3
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 5133,
+      "after_bytes": 6729,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 3024,
+      "after_bytes": 3775,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 1348589,
+      "after_bytes": 1934611,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 17050,
+      "path": "src/cellars.js",
+      "added": 425,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 425
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 3024,
+      "after_bytes": 3775,
+      "path": "src/index.html",
+      "added": 8,
+      "removed": 0,
+      "before_lines": 40,
+      "after_lines": 48
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 63424,
+      "after_bytes": 65505,
+      "path": "src/main.js",
+      "added": 65,
+      "removed": 20,
+      "before_lines": 1611,
+      "after_lines": 1656
+    }
+  ]
+}

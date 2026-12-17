@@ -1,0 +1,856 @@
+[
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 6.923
+  },
+  {
+    "target": [
+      1.6800000000000002,
+      7.15
+    ],
+    "from_frame": 3,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      7.840000000000001,
+      -5.450000000000003
+    ],
+    "from_frame": 23,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      4.14,
+      -13.25
+    ],
+    "from_frame": 44,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "door-4",
+    "frame": 59,
+    "simulation_ms": 14907.5089,
+    "wall_s": 20.787,
+    "file": "door-4.jpg",
+    "sha256": "6503508f8edca68bb647b0b693aefc599d695a702266778c5dd32c5e6448aa43"
+  },
+  {
+    "target": [
+      4.14,
+      -15.450000000000001
+    ],
+    "from_frame": 59,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "inside-4",
+    "frame": 64,
+    "simulation_ms": 16233.3697,
+    "wall_s": 21.874,
+    "file": "inside-4.jpg",
+    "sha256": "0caf2d69a085a4b076f4b25d22a35515b3e252c56d7b7da079724f2786cbf17c"
+  },
+  {
+    "target": [
+      4.14,
+      -19.05
+    ],
+    "from_frame": 64,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "down-4",
+    "frame": 71,
+    "simulation_ms": 18072.051,
+    "wall_s": 22.97,
+    "file": "down-4.jpg",
+    "sha256": "2dc2b8a4582372c3aeedcf6636e9dc01062d41d3687885df8222b2a5a850ad73"
+  },
+  {
+    "target": [
+      4.14,
+      -20.89
+    ],
+    "from_frame": 71,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "passage-4",
+    "frame": 76,
+    "simulation_ms": 19266.0437,
+    "wall_s": 23.726,
+    "file": "passage-4.jpg",
+    "sha256": "50e00b4670595bf15d71e3e1feee821ce58887fd6f74fe9015dfcb86de24cfa0"
+  },
+  {
+    "target": [
+      4.14,
+      -21.9
+    ],
+    "from_frame": 76,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      4.14,
+      -25.16
+    ],
+    "from_frame": 78,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "hub-4",
+    "frame": 85,
+    "simulation_ms": 21350.1463,
+    "wall_s": 24.669,
+    "file": "hub-4.jpg",
+    "sha256": "1fb0208b98f7a87f9c3e81d5b56079113fad0794f5417b7b84b72b41dfe7245d"
+  },
+  {
+    "target": [
+      0.8800000000000026,
+      -25.16
+    ],
+    "from_frame": 89,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.3111263958041044,
+      -25.16
+    ],
+    "from_frame": 94,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.502468906990794,
+      -25.174239605330367
+    ],
+    "from_frame": 98,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -5.693871224771571,
+      -25.181683839252905
+    ],
+    "from_frame": 102,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -7.885262371843123,
+      -25.17988331130216
+    ],
+    "from_frame": 106,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -10.082230048837204,
+      -25.15893141412935
+    ],
+    "from_frame": 110,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -12.264997443347417,
+      -25.24783732621913
+    ],
+    "from_frame": 114,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -14.453065649787858,
+      -25.35686486021439
+    ],
+    "from_frame": 118,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -16.617649035367798,
+      -25.07498765942459
+    ],
+    "from_frame": 122,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -18.5761468521062,
+      -24.107118652967944
+    ],
+    "from_frame": 126,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -20.28435176918793,
+      -22.73937496448171
+    ],
+    "from_frame": 130,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -21.711369711855834,
+      -21.080686572787013
+    ],
+    "from_frame": 134,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -22.72439673249867,
+      -19.145039402355206
+    ],
+    "from_frame": 138,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -23.291931701050835,
+      -17.031485179458354
+    ],
+    "from_frame": 142,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -23.50353041615113,
+      -14.85258943043593
+    ],
+    "from_frame": 146,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -23.28185416070811,
+      -12.679360146279459
+    ],
+    "from_frame": 150,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -22.490716792769696,
+      -10.640220577218681
+    ],
+    "from_frame": 154,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -21.294407526399336,
+      -8.810479580586279
+    ],
+    "from_frame": 158,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -19.353314374079194,
+      -7.967151853947386
+    ],
+    "from_frame": 163,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -14.126371624798159,
+      -6.459614293639713
+    ],
+    "from_frame": 167,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "return-2",
+    "frame": 177,
+    "simulation_ms": 41994.3229,
+    "wall_s": 40.282,
+    "file": "return-2.jpg",
+    "sha256": "4758b8ba81a16cdc0b33928ca05d760bf9ced2612dd2fb0e1e62382cc8152ed2"
+  },
+  {
+    "target": [
+      -12.012534483544798,
+      -5.849948368515286
+    ],
+    "from_frame": 177,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "door-2",
+    "frame": 189,
+    "simulation_ms": 45065.5129,
+    "wall_s": 42.73,
+    "file": "door-2.jpg",
+    "sha256": "45bfad94ac404638c36e5fde0d8e9c2ac6012d018808b3a06caadd875f7e6821"
+  },
+  {
+    "target": [
+      -14.126371624798159,
+      -6.459614293639713
+    ],
+    "from_frame": 189,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "inside-2",
+    "frame": 194,
+    "simulation_ms": 46391.3737,
+    "wall_s": 43.606,
+    "file": "inside-2.jpg",
+    "sha256": "f5d25a01d9c5f69fdb60de6abf0ccdbd1fb87792d9b9ab3f655dbc35b547bc9d"
+  },
+  {
+    "target": [
+      -17.58537785594002,
+      -7.45724944384332
+    ],
+    "from_frame": 194,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "down-2",
+    "frame": 201,
+    "simulation_ms": 48230.0551,
+    "wall_s": 44.598,
+    "file": "down-2.jpg",
+    "sha256": "47c9f4576f7a0891596ed04bd6a213d1abdeaba43b9a971fa99971091521ba44"
+  },
+  {
+    "target": [
+      -19.353314374079194,
+      -7.967151853947386
+    ],
+    "from_frame": 201,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "passage-2",
+    "frame": 206,
+    "simulation_ms": 49424.0477,
+    "wall_s": 45.322,
+    "file": "passage-2.jpg",
+    "sha256": "598b6d1ea9b2a53f1528533aef4dfcb0221ef76b184710810bb3ee217ca51418"
+  },
+  {
+    "target": [
+      -20.429878540310153,
+      -8.16218964079482
+    ],
+    "from_frame": 207,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -21.945594550908655,
+      -9.690251323574063
+    ],
+    "from_frame": 211,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -22.942070815535363,
+      -11.638304307992446
+    ],
+    "from_frame": 215,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -23.46256444089287,
+      -13.75814410196068
+    ],
+    "from_frame": 219,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -23.44216092530869,
+      -15.946331053005872
+    ],
+    "from_frame": 223,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -23.055012781826214,
+      -18.100905792171442
+    ],
+    "from_frame": 227,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -22.28228998749665,
+      -20.146925337552425
+    ],
+    "from_frame": 231,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -21.037967931932577,
+      -21.944486809534947
+    ],
+    "from_frame": 235,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -19.461957202883067,
+      -23.462899842506417
+    ],
+    "from_frame": 239,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -17.62858073065535,
+      -24.655889879560007
+    ],
+    "from_frame": 243,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -15.54624637556568,
+      -25.296764226021242
+    ],
+    "from_frame": 247,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -13.358153347074941,
+      -25.321621640594124
+    ],
+    "from_frame": 251,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -11.171444725399327,
+      -25.18099307494347
+    ],
+    "from_frame": 255,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -8.980659214983179,
+      -25.17258833864904
+    ],
+    "from_frame": 259,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -6.7893449548569516,
+      -25.182464371309965
+    ],
+    "from_frame": 263,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.598178251649956,
+      -25.17863199798032
+    ],
+    "from_frame": 267,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.406824274269446,
+      -25.16
+    ],
+    "from_frame": 271,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.21545610381989666,
+      -25.16
+    ],
+    "from_frame": 275,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      0.8800000000000026,
+      -25.16
+    ],
+    "from_frame": 278,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      4.14,
+      -25.16
+    ],
+    "from_frame": 280,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "hub-2",
+    "frame": 287,
+    "simulation_ms": 67341.4035,
+    "wall_s": 62.392,
+    "file": "hub-2.jpg",
+    "sha256": "72266b14f6d2ff92681e9050d5dfdb977bcf0f3f97afd854b4500f844ef9d954"
+  },
+  {
+    "target": [
+      7.4,
+      -25.16
+    ],
+    "from_frame": 287,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      9.574796967203914,
+      -25.16
+    ],
+    "from_frame": 292,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      11.747020027738952,
+      -25.242231476527998
+    ],
+    "from_frame": 296,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      13.919085566652853,
+      -25.358695899037556
+    ],
+    "from_frame": 300,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      16.08464235498792,
+      -25.202685501355557
+    ],
+    "from_frame": 304,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      18.095728206355712,
+      -24.403193926542947
+    ],
+    "from_frame": 308,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      19.856681445393203,
+      -23.132012955150955
+    ],
+    "from_frame": 312,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      21.355499257533445,
+      -21.55977738731449
+    ],
+    "from_frame": 316,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      22.492715524667386,
+      -19.71272896988637
+    ],
+    "from_frame": 320,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      23.177357381425644,
+      -17.651458933397898
+    ],
+    "from_frame": 324,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      23.505672705356442,
+      -15.503456470788564
+    ],
+    "from_frame": 328,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      23.416560129694915,
+      -13.335661372508246
+    ],
+    "from_frame": 332,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      22.593557862778393,
+      -11.335815517033048
+    ],
+    "from_frame": 336,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      21.257833989628402,
+      -9.624294578496402
+    ],
+    "from_frame": 340,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      19.38159400682272,
+      -8.60035154119954
+    ],
+    "from_frame": 344,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "target": [
+      14.394185095104309,
+      -6.427944501229413
+    ],
+    "from_frame": 348,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "return-3",
+    "frame": 358,
+    "simulation_ms": 83744.9341,
+    "wall_s": 77.196,
+    "file": "return-3.jpg",
+    "sha256": "aff30f393dceb4b3969a0fa749ff7bb2349d9d6727a149429f14d92106bc4773"
+  },
+  {
+    "target": [
+      12.377218255806422,
+      -5.549397536535612
+    ],
+    "from_frame": 358,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "door-3",
+    "frame": 370,
+    "simulation_ms": 86816.1242,
+    "wall_s": 80.6,
+    "file": "door-3.jpg",
+    "sha256": "549dffaf9f307fd5e09260b2e3bd42f0ee2b6541a8cfd98073d9807b4b071d18"
+  },
+  {
+    "target": [
+      14.394185095104309,
+      -6.427944501229413
+    ],
+    "from_frame": 370,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "inside-3",
+    "frame": 375,
+    "simulation_ms": 88141.985,
+    "wall_s": 81.748,
+    "file": "inside-3.jpg",
+    "sha256": "1a0c41129d4a0f482746f9c157ac9520496ac3adff8e95d4935ccbd5e4b4173f"
+  },
+  {
+    "target": [
+      17.69467628668267,
+      -7.865566807091996
+    ],
+    "from_frame": 375,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "down-3",
+    "frame": 382,
+    "simulation_ms": 89980.6663,
+    "wall_s": 82.776,
+    "file": "down-3.jpg",
+    "sha256": "7cbe649436b183885d4a577d61efd8ec5aaa8b2d1ef3162b49833062b4542e32"
+  },
+  {
+    "target": [
+      19.38159400682272,
+      -8.60035154119954
+    ],
+    "from_frame": 382,
+    "speed": 2.73,
+    "max_step_ms": 272,
+    "keys": []
+  },
+  {
+    "tag": "passage-3",
+    "frame": 387,
+    "simulation_ms": 91174.659,
+    "wall_s": 83.378,
+    "file": "passage-3.jpg",
+    "sha256": "bf6a9133b9b801f71ad1f1de110848142b350eebd79db03bfcd00230189aca17"
+  }
+]

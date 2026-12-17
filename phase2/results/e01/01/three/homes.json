@@ -1,0 +1,49 @@
+{
+  "observation": "Coordinates in saved construction source. Confirm identity and rendered presence separately.",
+  "source_file": "src/main.js",
+  "source_sha256": "26881036e6fe670ae5c9225c8715aa209053086cdcd1469419f36be3cc0a3247",
+  "angle_units": "radians",
+  "houses": [
+    {
+      "reference": "1",
+      "x": -10.0,
+      "z": 6.0,
+      "yaw": 0.37,
+      "source_line": 396,
+      "definition_sha256": "9353606685afc859b314da6403d086cff8fcc59affcc8ed7d24aa8964e3ac588"
+    },
+    {
+      "reference": "2",
+      "x": 11.0,
+      "z": 6.0,
+      "yaw": -0.9,
+      "source_line": 397,
+      "definition_sha256": "5302f1b93d0f6e464dfe08bc220db1dc028b6842a8d4e61b3d8104878392294c"
+    },
+    {
+      "reference": "3",
+      "x": -16.0,
+      "z": -7.0,
+      "yaw": 1.29,
+      "source_line": 398,
+      "definition_sha256": "1f16b9e79aa83b3dc6681eb7acc7665abeb6d878753c31a6928aa1971c08da34"
+    },
+    {
+      "reference": "4",
+      "x": 16.0,
+      "z": -8.0,
+      "yaw": -1.16,
+      "source_line": 399,
+      "definition_sha256": "dbf5360c132280930b00c604fd09a6102dd1cc5f643ea4a41e3fed5e05c8ba32"
+    },
+    {
+      "reference": "5",
+      "x": 3.85,
+      "z": -17.0,
+      "yaw": 0.0,
+      "source_line": 400,
+      "definition_sha256": "a9337dd358cb40460ebb3ec0581f7229082643c9a51ad22aa016c8d93a631550"
+    }
+  ],
+  "matches_first_xz_yaw": 5
+}

@@ -1,0 +1,437 @@
+{
+  "issued": "2026-12-17T02:15:52.953608+00:00",
+  "steps": [
+    {
+      "name": "load",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 8000,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "seconds": 18.698
+    },
+    {
+      "name": "ready0",
+      "data": {
+        "connected_clients": 1,
+        "state": "running",
+        "out_of_memory": false
+      }
+    },
+    {
+      "name": "focus",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "click",
+            "x": 632,
+            "y": 438
+          }
+        ],
+        "wait_ms": 1700,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "seconds": 25.282
+    },
+    {
+      "name": "start",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "cdd8f4bd6483fa6259d3419ba852eb3487ee5c9bfa9982a0f9c753dddf671d30",
+      "seconds": 27.682
+    },
+    {
+      "name": "bakery",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 3662
+          },
+          {
+            "op": "up",
+            "key": "w"
+          },
+          {
+            "op": "down",
+            "key": "a"
+          },
+          {
+            "op": "wait",
+            "ms": 1785
+          },
+          {
+            "op": "up",
+            "key": "a"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "5e55763ae417b622c033cbf95c5e5384847321ad628542c341ddf49a9e20766a",
+      "seconds": 37.836
+    },
+    {
+      "name": "enter-bakery",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "f"
+          }
+        ],
+        "wait_ms": 1240
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "398cc4fcbf6e07328aac0865239f27ee65c42b15132c17bad0283577accfe3d1",
+      "seconds": 43.35
+    },
+    {
+      "name": "lantern",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 6154
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "dcace85aa05eac0ff3d60b125ffc363188db7b424cbb762ea77a35d1c9a32ec5",
+      "seconds": 55.971
+    },
+    {
+      "name": "leave-lantern",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "f"
+          }
+        ],
+        "wait_ms": 1240
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "8a8611b73020ae4e6354fc3b49345038ee15c951435cc92679fa6af0671c75d2",
+      "seconds": 61.84
+    },
+    {
+      "name": "enter-lantern",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "f"
+          }
+        ],
+        "wait_ms": 1240
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "427e4e7cc4179545ffcfc70d256fba5fbbb17e668d208a94094bc292e07e1ed8",
+      "seconds": 68.66
+    },
+    {
+      "name": "junction",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 3077
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "f65f62625630d24b48a35e92c82b327931039d4dbe6df6dfac22a6525067dc48",
+      "seconds": 78.337
+    },
+    {
+      "name": "junction-trim1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 641
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "a68061d549d8e862534602db449df020c47231a6312cb1bb57d56a079dfe22b5",
+      "seconds": 84.619
+    },
+    {
+      "name": "mill",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "d"
+          },
+          {
+            "op": "wait",
+            "ms": 6462
+          },
+          {
+            "op": "up",
+            "key": "d"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "b3bfd122dcd7bb180613df2510627d93a1f9f1845ca13d73ba0803a862a933ac",
+      "seconds": 96.556
+    },
+    {
+      "name": "mill-trim1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "d"
+          },
+          {
+            "op": "wait",
+            "ms": 1740
+          },
+          {
+            "op": "up",
+            "key": "d"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "4daec141b6c51401a252a3801aee9b20a438e059543cbd0da349bad778d9b9eb",
+      "seconds": 104.393
+    },
+    {
+      "name": "mill-trim2",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "d"
+          },
+          {
+            "op": "wait",
+            "ms": 541
+          },
+          {
+            "op": "up",
+            "key": "d"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "abc701de1bed1a5ba5a5234031b8f3fd3fce5de6e79cea1fd116abf6fd186919",
+      "seconds": 109.935
+    },
+    {
+      "name": "leave-mill",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "f"
+          }
+        ],
+        "wait_ms": 1240
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "c24f9939be5b4231bb3ed0b9eaff4ee734206f4f5d7ee7db188af04919e1d93b",
+      "seconds": 114.557
+    },
+    {
+      "name": "enter-mill",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "f"
+          }
+        ],
+        "wait_ms": 1240
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "3fe7a5ea32f8cbdfa88b68ba28f1ba5061bdf01c22804870e19ddb45503a858a",
+      "seconds": 119.004
+    },
+    {
+      "name": "return",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 6462
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "84d603ab7dd2a460571393eddf5907f4ad693ec2d3a83480f9be9c5d4a33313d",
+      "seconds": 129.574
+    }
+  ]
+}

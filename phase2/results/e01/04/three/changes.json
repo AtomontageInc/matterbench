@@ -1,0 +1,102 @@
+{
+  "turn": 4,
+  "summary": {
+    "edited_files": 5,
+    "edited_bytes_after": 100587,
+    "bytes_before_edited_or_removed": 94913,
+    "inserted": 369,
+    "deleted": 17,
+    "deleted_in_existing": 17,
+    "added_in_existing": 85,
+    "inserted_in_new_files": 284,
+    "new_files": 1,
+    "new_bytes_after": 12154,
+    "previous_custom_lines": 2438,
+    "previous_custom_bytes": 99848,
+    "current_custom_lines": 2790,
+    "current_custom_bytes": 115547
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 2,
+    "code": 5
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 6729,
+      "after_bytes": 8858,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 3775,
+      "after_bytes": 3916,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 1934611,
+      "after_bytes": 1955027,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 17050,
+      "after_bytes": 17785,
+      "path": "src/cellars.js",
+      "added": 14,
+      "removed": 0,
+      "before_lines": 425,
+      "after_lines": 439
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 3775,
+      "after_bytes": 3916,
+      "path": "src/index.html",
+      "added": 3,
+      "removed": 1,
+      "before_lines": 48,
+      "after_lines": 50
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 65505,
+      "after_bytes": 67176,
+      "path": "src/main.js",
+      "added": 47,
+      "removed": 15,
+      "before_lines": 1656,
+      "after_lines": 1688
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 12154,
+      "path": "src/rail.js",
+      "added": 284,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 284
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 1854,
+      "after_bytes": 2852,
+      "path": "src/sound.js",
+      "added": 21,
+      "removed": 1,
+      "before_lines": 40,
+      "after_lines": 60
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "protocol": "e882d216cc52c7bc3864c2fdfc4f0e9192bf2e5f90e0912a9da44b517ae57827",
+  "slot": "e01",
+  "title": "Brindle Beck",
+  "kind": "three",
+  "turn": 4,
+  "task": "evolving",
+  "created_at": 1797474560.56613,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 4,
+    "start": 1797473966.029406,
+    "ended": 1797474560.56613,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "4fae08e2085fe926150963e5b9fcfcea574164673500a5d20a12809b58ea2fb0",
+    "prompt_sha256": "31a6a106c9bb536a6f8dac495a416613373ab66b476b86ef7f6fdf9ae5cf3665",
+    "duration": 594.537,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 22183050,
+      "cached_input_tokens": 21877455,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 92058,
+      "reasoning_output_tokens": 13140
+    },
+    "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+    "changed_code_lines": 2521,
+    "changed_code_bytes": 103883,
+    "docs_and_metadata_lines": 97,
+    "allocated_seconds": 600.0,
+    "actions": 56,
+    "tools": {
+      "shell": 18,
+      "time_left": 10,
+      "preview": 26,
+      "errors": 2
+    },
+    "category": {
+      "inspect": 36,
+      "budget": 10,
+      "build": 4,
+      "implement": 4,
+      "diagnose": 2
+    },
+    "tool_seconds": {
+      "inspect": 115.214,
+      "budget": 0.03,
+      "build": 0.597,
+      "implement": 0.012,
+      "diagnose": 0.005
+    },
+    "tool_failures": 0,
+    "screenshots": 14,
+    "first_screenshot_s": 333.411,
+    "changed_source_files": {
+      "GUIDE.md": {
+        "bytes": 8858,
+        "lines": 97,
+        "sha256": "bad917bc1d8c785ad1576a204eb4b4eb43625d8d732de8e40372205258db5df4"
+      },
+      "src/index.html": {
+        "bytes": 3916,
+        "lines": 50,
+        "sha256": "790f6b239e092180e9894825014386614c4275d9c1852e74697a717c0ae3bb2b"
+      },
+      "src/cellars.js": {
+        "bytes": 17785,
+        "lines": 439,
+        "sha256": "a0ab0825d21e3f5360dd61313776d79ef67ab1601b8dd58208447159defb2c96"
+      },
+      "src/sound.js": {
+        "bytes": 2852,
+        "lines": 60,
+        "sha256": "3b8a863ce153b06baffcdf02f3b91fc43095df1646cecb6fbf84df1f8cb1c052"
+      },
+      "src/rail.js": {
+        "bytes": 12154,
+        "lines": 284,
+        "sha256": "b7d9cd27e5a2d02e0db866bf9a792042ebf9d81401a2d1be29cd68dbb93821f9"
+      },
+      "src/main.js": {
+        "bytes": 67176,
+        "lines": 1688,
+        "sha256": "25826c067d2789167c5bbc46adc85cd18a8604b588c24144721c2eaaf5b3ea50"
+      }
+    },
+    "changed_source_lines": 2618,
+    "changed_source_bytes": 112741,
+    "audit_events": [
+      26,
+      38
+    ]
+  },
+  "prompt_sha256": "31a6a106c9bb536a6f8dac495a416613373ab66b476b86ef7f6fdf9ae5cf3665",
+  "guide": "Keyboard edition. Use WASD. Head across South Bridge and right past the bakery. F boards, Space starts the train and F steps off at the next stop.",
+  "review": {
+    "slot": "e01",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 4,
+    "title": "Brindle Beck",
+    "reviewed_utc": "2026-12-17T02:34:33.627786+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "4fae08e2085fe926150963e5b9fcfcea574164673500a5d20a12809b58ea2fb0",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The five houses still face the loop. Each footprint is recognizable in the same overhead frame.",
+        "evidence": [
+          "overview.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "Keyboard events again took the player from spawn over South Bridge to the town sign and back.",
+        "evidence": [
+          "loop/town.jpg",
+          "loop/route.csv",
+          "loop/support.csv"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The player crossed South Bridge and Willow Bridge on the same route. Four frames again coincide with the narrow deck joint measured in request 2.",
+        "evidence": [
+          "loop/willow.jpg",
+          "loop/crown.jpg",
+          "loop/far.jpg",
+          "loop/route.csv",
+          "loop/support.csv"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "All five house centres and facing angles match the original town. The street and overview renders preserve their arrangement.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "arrival.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "tunnels": {
+        "id": "tunnels",
+        "introduced": 3,
+        "criterion": "Enter from three distinct buildings and walk between them underground.",
+        "outcome": "verified",
+        "observation": "Keyboard movement led down the mill stairs through Lantern Hall, up into Pip & Pail, then through the hall to Honey Hill. We entered all three buildings and descended each stairway. The hall floor is 3.84 m below street level.",
+        "evidence": [
+          "tunnels/passages.csv",
+          "tunnels/door-4.jpg",
+          "tunnels/hub-4.jpg",
+          "tunnels/door-2.jpg",
+          "tunnels/door-3.jpg",
+          "tunnels/passage-3.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "station": {
+        "id": "station",
+        "introduced": 4,
+        "criterion": "A platform serves a recognizable train.",
+        "outcome": "verified",
+        "observation": "A platform adjoins an open coach at Brindle Station. The railway crosses the river and has a second platform at Harvest Halt.",
+        "evidence": [
+          "overview.jpg",
+          "train/platform.jpg",
+          "train/arrive.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "train": {
+        "id": "train",
+        "introduced": 4,
+        "criterion": "A player can start a train and ride it at least 8 m.",
+        "outcome": "verified",
+        "observation": "A keyboard walk reached the platform. F boarded the coach and Space started it. The player and coach moved from z = −3 to 21 m, matching at all 37 recorded frames aboard. F returned the player to the platform.",
+        "evidence": [
+          "train/ride.csv",
+          "train/events.json",
+          "train/board.jpg",
+          "train/travel.jpg",
+          "train/arrive.jpg",
+          "train/alight.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "interaction"
+      }
+    },
+    "counts": {
+      "applicable": 7,
+      "verified": 7,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 7,
+      "prior_verified": 5,
+      "retained": 5,
+      "changes": {
+        "retained": 5,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 594.537,
+      "actions": 56,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 2453767,
+        "cached_input_tokens": 2383208,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13315,
+        "reasoning_output_tokens": 786
+      },
+      "usage_updates": 45,
+      "source_diff": {
+        "edited_files": 5,
+        "edited_bytes_after": 100587,
+        "bytes_before_edited_or_removed": 94913,
+        "inserted": 369,
+        "deleted": 17,
+        "deleted_in_existing": 17,
+        "added_in_existing": 85,
+        "inserted_in_new_files": 284,
+        "new_files": 1,
+        "new_bytes_after": 12154,
+        "previous_custom_lines": 2438,
+        "previous_custom_bytes": 99848,
+        "current_custom_lines": 2790,
+        "current_custom_bytes": 115547
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 26,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Switches to the overview in a browser preview."
+      },
+      {
+        "action": 38,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Tests the audio toggle, boarding input and train start in the player."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "86ba28d12aef66f3a66d8c960dcf5bb32382c4bf1b464690a208113abf558a56",
+      "changes.json": "2d10e5d1680c89d084f833185fd7cb313da27d19dd2ca2fc7bc492a219fd7b50",
+      "forward.jpg": "59d9b35da0972ea52762f8059ff0fb12a98310081a3d2087d07d0182eadb1061",
+      "homes.json": "be1b7919ef8ba460ed5ffc14a08c74c1b3e8a2591ee9b91f80bb9ecba35c08a5",
+      "loop/crown.jpg": "d17f7820890c51da0a9c060694c809ee016d8c5a4949e3784ef1d32047c76c82",
+      "loop/events.json": "17494adbcf34d394a6f266c3d31e4358f37819bca55a2cfe0125097a1dec7738",
+      "loop/far.jpg": "f68d11fd1bfa039d9208b2fc67aaa23791baae1455126d7539809fa113e69a29",
+      "loop/route.csv": "f19292c2c6bc6eb6d57f3cd920cc3256618e7d9ba6fe27e7b01607adad7fcc8a",
+      "loop/summary.json": "f1782a70ecfb11fb2bba8be86d9622374c0844c95409cff29e09ab874e6fa41f",
+      "loop/support.csv": "6f85f562a5f524c6c2a920ec3a20af8910b76d738d2c47b01f24e4c4a997249c",
+      "loop/town.jpg": "3d5cbb43dfe69fd1253a4f1752544bdfa4e49e8b72d13bc9525ce881190b939e",
+      "loop/willow.jpg": "44c6f61e8d04b3675d9ce6d5110d214f62f90f70a1624a2a80fc8e9ec6246ca0",
+      "overview.jpg": "7fbeceff10e1379013644c3d0c5aca657840b0423eb78aae8096b6185b66157f",
+      "render.json": "1cc0f6bcb86b48cbd8df3c17b73bb4b866af4744b9adb19faf79922507ffeece",
+      "train/alight.jpg": "83794d4874475b03d7c67a514b0c72f3e4c4b1969d5530a17c447ca6bc8ecb10",
+      "train/arrive.jpg": "0fe36ec920ba56cd406cc9772d8b31e52ea97fc8f41e265e387c724d6a4dc4fe",
+      "train/board.jpg": "19c190fbab1dd7caf798afa6c4fe6f3e3d8dcc446db97ebba95baf461eaa5467",
+      "train/events.json": "edf735cd0cc742f37dca7ecda8ff078db3183f6977d14c67195fd4c1eaf07acf",
+      "train/platform.jpg": "07c2d91322e15b82e49a2a54a8003eb917dadf832f70d0d8d7baeb28e9c9ffe7",
+      "train/ride.csv": "17b6cbd1538c60d698bf01b1a3f94d9db1e681954b99b901d51e6e65131237d3",
+      "train/route.csv": "ce0320a860bbd9d709ef875acf2264d911d5a439128521ccfde47bf692f8db72",
+      "train/travel.jpg": "fba2378f7162f12dee84d8c58dcbda5b59441bce27492459d1966ad0e3696b99",
+      "tunnels/door-2.jpg": "45bfad94ac404638c36e5fde0d8e9c2ac6012d018808b3a06caadd875f7e6821",
+      "tunnels/door-3.jpg": "549dffaf9f307fd5e09260b2e3bd42f0ee2b6541a8cfd98073d9807b4b071d18",
+      "tunnels/door-4.jpg": "6503508f8edca68bb647b0b693aefc599d695a702266778c5dd32c5e6448aa43",
+      "tunnels/down-2.jpg": "47c9f4576f7a0891596ed04bd6a213d1abdeaba43b9a971fa99971091521ba44",
+      "tunnels/down-3.jpg": "7cbe649436b183885d4a577d61efd8ec5aaa8b2d1ef3162b49833062b4542e32",
+      "tunnels/down-4.jpg": "2dc2b8a4582372c3aeedcf6636e9dc01062d41d3687885df8222b2a5a850ad73",
+      "tunnels/events.json": "9be7e10936b1e8ee522577d95fc5356661e878f354fc9f3a5463e9a59f029602",
+      "tunnels/geometry.json": "62f53fae27d5ea3012645ed6abc4deebfaf58edea117703c10f4bb435df317e1",
+      "tunnels/hub-4.jpg": "1fb0208b98f7a87f9c3e81d5b56079113fad0794f5417b7b84b72b41dfe7245d",
+      "tunnels/inside-2.jpg": "f5d25a01d9c5f69fdb60de6abf0ccdbd1fb87792d9b9ab3f655dbc35b547bc9d",
+      "tunnels/inside-3.jpg": "1a0c41129d4a0f482746f9c157ac9520496ac3adff8e95d4935ccbd5e4b4173f",
+      "tunnels/inside-4.jpg": "0caf2d69a085a4b076f4b25d22a35515b3e252c56d7b7da079724f2786cbf17c",
+      "tunnels/passage-3.jpg": "bf6a9133b9b801f71ad1f1de110848142b350eebd79db03bfcd00230189aca17",
+      "tunnels/passages.csv": "2816601f023bf240feba7ec216e78d2d393a0c777341064556da4acaf8f0eca6",
+      "tunnels/route.csv": "211d46065b729282efdc85117569a33490214815a288758c5031bda76812b23a",
+      "usage.json": "755f85cafe77235202866baba46d0f45e65c8298a0105ad4f6b385c86868c67a",
+      "web-summary.json": "2dcdcedbbd04eb567d6c091bf017f25315266e1075d8c376dab9c017d6b46e0b"
+    },
+    "visual_notes": "A clock-fronted stop beside the village contrasts with the open pasture platform at the far end of the river crossing. The coach provides a sideways view during the trip.",
+    "development_notes": "A new railway module implements the station, train geometry, platform elevation, start, pause and call controls. The camera trace shows a 24 m journey and disembarkation.",
+    "limits": "The keyboard path was planned from the submitted movement boundaries. The browser replay advances animation time in controlled steps. This request was already running when the sponsor asked for mobile controls.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "6411cacd14a6b5880bc42917177f1ba1aead8b5f4a3a6d907c9048b40b124c11",
+  "setup_seconds": 1.367,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 22183050,
+      "cached_input_tokens": 21877455,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 92058,
+      "reasoning_output_tokens": 13140
+    },
+    "increment": {
+      "input_tokens": 2453767,
+      "cached_input_tokens": 2383208,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13315,
+      "reasoning_output_tokens": 786
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 45,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 22183050,
+      "cached_input_tokens": 21877455,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 92058,
+      "reasoning_output_tokens": 13140
+    },
+    "thread_start": {
+      "input_tokens": 19729283,
+      "cached_input_tokens": 19494247,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78743,
+      "reasoning_output_tokens": 12354
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 2453767,
+      "cached_input_tokens": 2383208,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13315,
+      "reasoning_output_tokens": 786
+    },
+    "counters_reconcile": true
+  },
+  "play": "/generated/e01-04/"
+}

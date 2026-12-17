@@ -1,0 +1,73 @@
+{
+  "method": "Live hosted controller, using its camera elevation. First-person illustrations at measured positions.",
+  "ends": {
+    "start": [
+      0.0,
+      64.0,
+      18.55
+    ],
+    "bank": [
+      0.0,
+      64.0,
+      21.8
+    ],
+    "wood": [
+      0.0,
+      64.0,
+      9.99167
+    ],
+    "lane": [
+      -11.48333,
+      64.0,
+      9.99167
+    ],
+    "stone": [
+      -11.48333,
+      64.0,
+      21.69167
+    ],
+    "path": [
+      0.0,
+      64.0,
+      21.69167
+    ]
+  },
+  "supported": 94,
+  "samples": 95,
+  "pictures": [
+    {
+      "file": "south.jpg",
+      "pose": {
+        "at": [
+          0.0,
+          65.62,
+          21.8
+        ],
+        "rot": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "time": "2026-12-17T02:03:50.152024+00:00",
+      "sha256": "43c8927040c158d786f86a77140cb3d549517907e6d358b33c88c907a5ba5486"
+    },
+    {
+      "file": "return.jpg",
+      "pose": {
+        "at": [
+          -11.48333,
+          65.62,
+          9.99167
+        ],
+        "rot": [
+          180,
+          -6,
+          0
+        ]
+      },
+      "time": "2026-12-17T02:03:52.779673+00:00",
+      "sha256": "52648f18981e9801e795b4dec03ac3eb74cf03b515a798c07508d16c263dfe52"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 8,
+    "new_bytes_after": 70648,
+    "inserted": 1638,
+    "deleted": 0,
+    "inserted_in_new_files": 1638,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1638,
+    "current_custom_bytes": 66974
+  },
+  "group_files": {
+    "document": 1,
+    "code": 7,
+    "bundle": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3674,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 157,
+      "path": "build.sh",
+      "added": 5,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 5
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3024,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1317243,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3024,
+      "path": "src/index.html",
+      "added": 40,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 40
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 53131,
+      "path": "src/main.js",
+      "added": 1349,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 1349
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3833,
+      "path": "src/meadow.js",
+      "added": 82,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 82
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3016,
+      "path": "src/sky.js",
+      "added": 72,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 72
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1854,
+      "path": "src/sound.js",
+      "added": 40,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 40
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1959,
+      "path": "src/visibility.js",
+      "added": 50,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 50
+    }
+  ]
+}

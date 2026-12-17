@@ -1,0 +1,47 @@
+{
+  "turn": 3,
+  "summary": {
+    "edited_files": 3,
+    "edited_bytes_after": 93030,
+    "bytes_before_edited_or_removed": 86568,
+    "inserted": 131,
+    "deleted": 6,
+    "deleted_in_existing": 6,
+    "added_in_existing": 131,
+    "previous_custom_lines": 2132,
+    "previous_custom_bytes": 79599,
+    "current_custom_lines": 2257,
+    "current_custom_bytes": 84686
+  },
+  "group_files": {
+    "document": 2,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 6553,
+      "after_bytes": 7698,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 77049,
+      "after_bytes": 82136,
+      "path": "Larkwater.lua",
+      "added": 131,
+      "removed": 6,
+      "before_lines": 2071,
+      "after_lines": 2196
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 2966,
+      "after_bytes": 3196,
+      "path": "NOTES.md"
+    }
+  ]
+}

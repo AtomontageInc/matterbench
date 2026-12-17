@@ -1,0 +1,352 @@
+{
+  "protocol": "e882d216cc52c7bc3864c2fdfc4f0e9192bf2e5f90e0912a9da44b517ae57827",
+  "slot": "e01",
+  "title": "Brindle Beck",
+  "kind": "three",
+  "turn": 1,
+  "task": "evolving",
+  "created_at": 1797472259.745267,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 1,
+    "start": 1797470497.994787,
+    "ended": 1797472259.745267,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "f8076c5d5e9576c1d3ae68eb12bf3c2810682d847ca1d94d50d02b0d1b7d153b",
+    "prompt_sha256": "e3c7919fdad897794e51cccbbe0eb6b2c807ce3c4158c367f0fdd12ee177fa73",
+    "duration": 1761.75,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 7799700,
+      "cached_input_tokens": 7678583,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48680,
+      "reasoning_output_tokens": 7596
+    },
+    "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+    "changed_code_lines": 1638,
+    "changed_code_bytes": 66974,
+    "docs_and_metadata_lines": 54,
+    "allocated_seconds": 1800.0,
+    "actions": 114,
+    "tools": {
+      "shell": 28,
+      "time_left": 13,
+      "preview": 70,
+      "errors": 3
+    },
+    "category": {
+      "inspect": 74,
+      "budget": 13,
+      "build": 20,
+      "implement": 3,
+      "docs": 1,
+      "diagnose": 3
+    },
+    "tool_seconds": {
+      "inspect": 272.29,
+      "budget": 0.06,
+      "build": 3.542,
+      "implement": 0.019,
+      "docs": 0.001,
+      "diagnose": 0.01
+    },
+    "tool_failures": 1,
+    "screenshots": 47,
+    "first_screenshot_s": 256.227,
+    "changed_source_files": {
+      "build.sh": {
+        "bytes": 157,
+        "lines": 5,
+        "sha256": "c021fc86be614a1f5deebcbc2087a41c40389a376172b7cac41d8e7c18678180"
+      },
+      "GUIDE.md": {
+        "bytes": 3674,
+        "lines": 54,
+        "sha256": "fd76ff6d1fac1ae59ff24af10796b48a139ccfb464d31d69a27ccdd0d2295cf2"
+      },
+      "src/index.html": {
+        "bytes": 3024,
+        "lines": 40,
+        "sha256": "d921cf936b52b8abb37be182bf1fd3fa33c247b9ffbfc380a2a1573b3fc2cc03"
+      },
+      "src/sound.js": {
+        "bytes": 1854,
+        "lines": 40,
+        "sha256": "4a5ed53e7333ad3f46b939c0201172f49bb848ce8e501ceda5e0eac28f1d8d53"
+      },
+      "src/meadow.js": {
+        "bytes": 3833,
+        "lines": 82,
+        "sha256": "b6a322bdd8c306f253e8888a6d4075ee688e91dd57569a21a4e886b50e35b185"
+      },
+      "src/main.js": {
+        "bytes": 53131,
+        "lines": 1349,
+        "sha256": "26881036e6fe670ae5c9225c8715aa209053086cdcd1469419f36be3cc0a3247"
+      },
+      "src/sky.js": {
+        "bytes": 3016,
+        "lines": 72,
+        "sha256": "43a5588d1e02f69af30577cab9a853b842f44e36b152c913f68c0e1c1c54ccb4"
+      },
+      "src/visibility.js": {
+        "bytes": 1959,
+        "lines": 50,
+        "sha256": "eebcb9da68aa874c1c65a44cba58d9cc879add4ce7a844cb89344d4a44353683"
+      }
+    },
+    "changed_source_lines": 1692,
+    "changed_source_bytes": 70648,
+    "audit_events": [
+      35,
+      43,
+      56,
+      68,
+      99,
+      114
+    ]
+  },
+  "prompt_sha256": "e3c7919fdad897794e51cccbbe0eb6b2c807ce3c4158c367f0fdd12ee177fa73",
+  "guide": "Walk with WASD. Drag or use arrows to look. E reads a note at a door. O switches views, M enables audio and R resets.",
+  "review": {
+    "slot": "e01",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 1,
+    "title": "Brindle Beck",
+    "reviewed_utc": "2026-12-17T01:53:10.340677+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "f8076c5d5e9576c1d3ae68eb12bf3c2810682d847ca1d94d50d02b0d1b7d153b",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "Five different homes open onto lanes around the green. The left-hand waterwheel and far mill form landmarks on the same road network. Five placements are recorded.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "W carried the player over the bridge, onto the approach lane and past the fork by the green. Displacement was 15.29 m. A ray met a rendered surface within 30 cm of the foot position in all 37 frames.",
+        "evidence": [
+          "walk/route.csv",
+          "walk/support.csv",
+          "walk/over-bridge.jpg",
+          "walk/on-road.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      }
+    },
+    "counts": {
+      "applicable": 2,
+      "verified": 2,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 2,
+      "prior_verified": 0,
+      "retained": 0,
+      "changes": {
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 1761.75,
+      "actions": 114,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 7799700,
+        "cached_input_tokens": 7678583,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 48680,
+        "reasoning_output_tokens": 7596
+      },
+      "usage_updates": 106,
+      "source_diff": {
+        "new_files": 8,
+        "new_bytes_after": 70648,
+        "inserted": 1638,
+        "deleted": 0,
+        "inserted_in_new_files": 1638,
+        "previous_custom_lines": 0,
+        "previous_custom_bytes": 0,
+        "current_custom_lines": 1638,
+        "current_custom_bytes": 66974
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 35,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Drives forward in the browser preview."
+      },
+      {
+        "action": 43,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Poses the preview camera for inspection. This is not a walking test."
+      },
+      {
+        "action": 56,
+        "category": "build",
+        "tool": "shell",
+        "assessment": "mixed",
+        "description": "Combines a change to the meadow texture with a build."
+      },
+      {
+        "action": 68,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Reads browser render and player state."
+      },
+      {
+        "action": 99,
+        "category": "inspect",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Examines working files and the end of the main script."
+      },
+      {
+        "action": 114,
+        "category": "build",
+        "tool": "shell",
+        "assessment": "mismatch",
+        "description": "Lists the build script by name and runs comparison and syntax checks, without rebuilding."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "18d3e2921e66da5b6415292fe973a669041f0fb664d019d6fb433d10eac09ac9",
+      "changes.json": "15f8fc3216e3ed230b18abaccdc8f1559412c5d07f1a3ce5c8d12578a3d9c124",
+      "first.jpg": "236b8c611c3aea1cadf155492345982ef838e5b2d254aff17a8e10c1a4be6c3d",
+      "first.json": "765b04c74b9ec328ad182af258238c7e99edfea1226bf454272c633ef36bf302",
+      "forward.jpg": "ce121f0a8136c64f9178422b5867179ab69ecd8a8c6e50280523003777fc0c7f",
+      "homes.json": "46a43b18ccc69cce4921e79fd2021d002e4f58407523a3082ab8854e6b38dc2c",
+      "motion-0.jpg": "236b8c611c3aea1cadf155492345982ef838e5b2d254aff17a8e10c1a4be6c3d",
+      "motion-1.jpg": "b1bdaee429d8b07ef01a1bd1e34170b787a2c925fbbbc230675642edf242d3cf",
+      "motion.json": "368bf70732f305188d871bbacb443b6fbb0614bbe5d4ffcde5ec218660d910e9",
+      "overview.jpg": "e8841d823235cc481bbbad7aa9ce2b61d3056d1cbe227c17abc364e6db11b580",
+      "render.json": "aa2712bb2f58853a497b48d9f48874d8b10352b12be55eee983d4ea7bc9551b8",
+      "usage.json": "dc1c37d026397da8a5564d0480217e494a292e59b764eec00fb31f6d10f265c6",
+      "walk/events.json": "78cf7223770c0aa4fe2e2d3d96847dcac27d236e45ed87a4458a9f2d21b13e1a",
+      "walk/on-road.jpg": "ede5e74b433ea77dbcf661e8b357d83c438da46dc703eafa9fb6e9eec7473e0c",
+      "walk/over-bridge.jpg": "6e58b644f76fec375a9c5ab6864011842f7e964d04a9bf56c99dcf8c1d16b710",
+      "walk/pause.jpg": "0c74f83437e9cf5e919cfe6f7304033e96a1da6650e6c84f01fb2688d7372b6f",
+      "walk/route.csv": "467b47af0ce95a5f39a92c6328587964a14f5835ba1f7bae3819fb698ab9bbd8",
+      "walk/summary.json": "f3b1aaea211b95e6726812d074b652a53e272fd0b88c6c4f370fe87e68d05373",
+      "walk/support.csv": "da7bb424b89bfb996e3d0fef73375c9a1f4cb55f163983479a367457efe7ee0b",
+      "web-summary.json": "9fc538e2fc06bfa6ea997e1fa8d6aa092d28fd384f3acd69729cda584aa0fe7a"
+    },
+    "visual_notes": "A low stone parapet leads past a waterwheel toward the mill. Orchard trees soften the outline of the village. Signage and the well make the path split easy to recognize.",
+    "development_notes": "The creator combined Three.js geometry and procedural paint with path splines, custom collision, visibility culling, adaptive rendering and synthesized sound. All interaction runs locally at this point.",
+    "limits": "The homes are exterior sets. Four GPU readback warnings appeared during browser capture. The trace uses a controlled animation clock, so its duration measures simulated movement. The straight walk ends on grass beyond the fork.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "26f2bad71ecae31fd98a77cd3299ecb0ce051b15c937460186c99575105f3bc9",
+  "setup_seconds": 1.367,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 7799700,
+      "cached_input_tokens": 7678583,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48680,
+      "reasoning_output_tokens": 7596
+    },
+    "increment": {
+      "input_tokens": 7799700,
+      "cached_input_tokens": 7678583,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48680,
+      "reasoning_output_tokens": 7596
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 106,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 7799700,
+      "cached_input_tokens": 7678583,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48680,
+      "reasoning_output_tokens": 7596
+    },
+    "thread_start": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 7799700,
+      "cached_input_tokens": 7678583,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48680,
+      "reasoning_output_tokens": 7596
+    },
+    "counters_reconcile": true
+  },
+  "early_capture": {
+    "creator_capture_index": 0,
+    "by_seconds": 256.186,
+    "method": "preview",
+    "sha256": "236b8c611c3aea1cadf155492345982ef838e5b2d254aff17a8e10c1a4be6c3d"
+  },
+  "early_input": {
+    "steps": [
+      {
+        "index": 0,
+        "by_seconds": 256.186,
+        "via": "preview",
+        "actions": [],
+        "additional_script": false,
+        "file": "motion-0.jpg",
+        "sha256": "236b8c611c3aea1cadf155492345982ef838e5b2d254aff17a8e10c1a4be6c3d"
+      },
+      {
+        "index": 1,
+        "by_seconds": 264.285,
+        "via": "preview",
+        "actions": [
+          {
+            "op": "press",
+            "key": "o"
+          }
+        ],
+        "additional_script": true,
+        "file": "motion-1.jpg",
+        "sha256": "b1bdaee429d8b07ef01a1bd1e34170b787a2c925fbbbc230675642edf242d3cf"
+      }
+    ],
+    "by_seconds": 264.285,
+    "observation": "The O key changes the player view from the bridge to an aerial view of the same village. The accompanying script reads renderer and player properties. This early response shows a working control. Later footage confirms walking."
+  },
+  "play": "/generated/e01-01/"
+}

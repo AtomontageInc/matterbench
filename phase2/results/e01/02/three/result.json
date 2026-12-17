@@ -1,0 +1,292 @@
+{
+  "protocol": "e882d216cc52c7bc3864c2fdfc4f0e9192bf2e5f90e0912a9da44b517ae57827",
+  "slot": "e01",
+  "title": "Brindle Beck",
+  "kind": "three",
+  "turn": 2,
+  "task": "evolving",
+  "created_at": 1797472958.647949,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 2,
+    "start": 1797472397.529452,
+    "ended": 1797472958.647949,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "edcd93f5681bd59f159bb5070ccb3e0a68ae7ad5e7d28889b9982e1e2678b5d7",
+    "prompt_sha256": "ed37fd88416a683d9a258bd579f70d6db2935afc912da070c973b23b702ff46c",
+    "duration": 561.118,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 13572192,
+      "cached_input_tokens": 13394117,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 63192,
+      "reasoning_output_tokens": 10016
+    },
+    "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+    "changed_code_lines": 1671,
+    "changed_code_bytes": 66123,
+    "docs_and_metadata_lines": 68,
+    "allocated_seconds": 600.0,
+    "actions": 51,
+    "tools": {
+      "shell": 12,
+      "time_left": 6,
+      "preview": 28,
+      "errors": 5
+    },
+    "category": {
+      "inspect": 31,
+      "budget": 6,
+      "build": 7,
+      "diagnose": 6,
+      "implement": 1
+    },
+    "tool_seconds": {
+      "inspect": 93.238,
+      "budget": 0.015,
+      "build": 1.179,
+      "diagnose": 0.048,
+      "implement": 0.002
+    },
+    "tool_failures": 0,
+    "screenshots": 18,
+    "first_screenshot_s": 98.681,
+    "changed_source_files": {
+      "GUIDE.md": {
+        "bytes": 5133,
+        "lines": 68,
+        "sha256": "7ed1e0ee0ceff6b591b6d7021ebf10c4569c1482f7e8e85ea7bb204c83e4b885"
+      },
+      "src/main.js": {
+        "bytes": 63424,
+        "lines": 1611,
+        "sha256": "7d64747fcbc3b6bd57440d052f4850d7b5d4862872b3faf4fc0613b5bc073d1c"
+      },
+      "src/river.js": {
+        "bytes": 2699,
+        "lines": 60,
+        "sha256": "492e6faf6b0f4ba28cacc88df487c6b0378defa78418717ab79f07cae16fefe8"
+      }
+    },
+    "changed_source_lines": 1739,
+    "changed_source_bytes": 71256,
+    "audit_events": [
+      15,
+      41
+    ]
+  },
+  "prompt_sha256": "ed37fd88416a683d9a258bd579f70d6db2935afc912da070c973b23b702ff46c",
+  "guide": "Use WASD and drag to look. Follow the left path across the pasture to Willow Bridge. Press O for the overview and R to reset.",
+  "review": {
+    "slot": "e01",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 2,
+    "title": "Brindle Beck",
+    "reviewed_utc": "2026-12-17T02:05:14.113000+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "edcd93f5681bd59f159bb5070ccb3e0a68ae7ad5e7d28889b9982e1e2678b5d7",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The five houses still face the loop. Each footprint is recognizable in the same overhead frame.",
+        "evidence": [
+          "overview.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "A fresh player walked from the arrival lane across South Bridge to the town signpost and back. The measured player stayed on the road through both approaches.",
+        "evidence": [
+          "loop/town.jpg",
+          "loop/route.csv",
+          "loop/support.csv"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "A keyboard route crosses South Bridge in both directions. It continues along the pasture path and across Willow Bridge to the other side. The camera rose with the arch. Four rays at one stationary position missed between deck boards. New rays hit wood just 3 mm to either side.",
+        "evidence": [
+          "loop/route.csv",
+          "loop/support.csv",
+          "loop/willow.jpg",
+          "loop/crown.jpg",
+          "loop/far.jpg",
+          "loop/detail/seam.csv"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "All five house centres and facing angles match the original town. The street and overview renders preserve their arrangement.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "arrival.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      }
+    },
+    "counts": {
+      "applicable": 4,
+      "verified": 4,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 4,
+      "prior_verified": 2,
+      "retained": 2,
+      "changes": {
+        "retained": 2,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 561.118,
+      "actions": 51,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 5772492,
+        "cached_input_tokens": 5715534,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14512,
+        "reasoning_output_tokens": 2420
+      },
+      "usage_updates": 35,
+      "source_diff": {
+        "edited_files": 2,
+        "edited_bytes_after": 68557,
+        "bytes_before_edited_or_removed": 56805,
+        "inserted": 359,
+        "deleted": 37,
+        "deleted_in_existing": 37,
+        "added_in_existing": 299,
+        "inserted_in_new_files": 60,
+        "new_files": 1,
+        "new_bytes_after": 2699,
+        "previous_custom_lines": 1638,
+        "previous_custom_bytes": 66974,
+        "current_custom_lines": 1960,
+        "current_custom_bytes": 79966
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 15,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Samples paths and tests movement validity in the preview."
+      },
+      {
+        "action": 41,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Retrieves the stored result of the creator’s browser check."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "4102c3a98790cfb798e6be1457f26dfb3a7b30162ea9fb6ac0f4744f93c8c645",
+      "changes.json": "7d73964dae4b00e06f65f100ac644268db4ee1a3b795e76aa805705ffe3c1883",
+      "forward.jpg": "7a99fa35ce3d6b95553f41230f08f2c54a7e0a79b4ac500064696a8a95c932c8",
+      "homes.json": "c7d05f3690b6ff620d6ad7105301a1ebb8afdbaa36d29194b5444701851a835f",
+      "loop/crown.jpg": "3e5a06228f6805e0f03896c1bfd32fb633eb6edee96f2da7837ee1e917e6a8af",
+      "loop/detail/seam.csv": "874f4e1e6e5abfe41c8f4c9fa8d9055ba0cae1d6bceab95d8d85d288cb0b7eee",
+      "loop/events.json": "177baedaedf7ceda0c5b97a5f09082451bdb64e2e6debeeaa1e45c1da9529ebd",
+      "loop/far.jpg": "7e85a5fce9d9c7c9db78cae67f02e8fcdf046ec07a7e01b6aaab618efaa30b4c",
+      "loop/route.csv": "adce1b2f13fd5769c789026fc15c8114cf6ec50c5c74c902ad0601fd455c8238",
+      "loop/summary.json": "734b63626343fa2d67671df6e32dad2b063b1a1bffea17352e4301346f5908eb",
+      "loop/support.csv": "87d282d9b90b209c66c985443440383e2c605e0e0b19abda6069e81fc4d7f599",
+      "loop/town.jpg": "f2b0778d2ece22fb65ef284a97fcaf91bfafbe8613f319d96cc3421b85b29731",
+      "loop/willow.jpg": "ba0fbcb4fc4cd9af5d3df3e22c68074b84e3a67d0727c7563c8629ca01da56c8",
+      "overview.jpg": "3ec59c912a386a0adc27cd22ba855253fdfc7fc51bdcb5e00a54b7bffcd16be7",
+      "render.json": "13110ea87dc0cc13ac0069df63c8ac1354b1da621d65f262bea18b0bdebd0f23",
+      "usage.json": "ff6e59f3245bca06b71072ebafadbd6cb6319a761433096970e64e8e049128e0",
+      "web-summary.json": "c32c24c354b4b9e42e7a4787dd32c995130bf9e5b00539c3cbd9c5a681cba8ab"
+    },
+    "visual_notes": "A widening stream curves under two distinct decks. Teal railings and lanterns distinguish Willow Bridge and lead back toward the mill.",
+    "development_notes": "The initial town already had South Bridge and a stream. The agent added a river rendering module, bank profiles, another wooden crossing and an arched height function for the walking camera.",
+    "limits": "The route contains 126 frames. Four of them at the same board joint lack a central ray hit. The measured gap is millimetre-scale and the actual player crossed it. The walking clock was controlled.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "4c78d968a7344c98075f907566b3464e933f17e57afeaa652fc4628b6aca6cc0",
+  "setup_seconds": 1.367,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 13572192,
+      "cached_input_tokens": 13394117,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 63192,
+      "reasoning_output_tokens": 10016
+    },
+    "increment": {
+      "input_tokens": 5772492,
+      "cached_input_tokens": 5715534,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 14512,
+      "reasoning_output_tokens": 2420
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 35,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 13572192,
+      "cached_input_tokens": 13394117,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 63192,
+      "reasoning_output_tokens": 10016
+    },
+    "thread_start": {
+      "input_tokens": 7799700,
+      "cached_input_tokens": 7678583,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48680,
+      "reasoning_output_tokens": 7596
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 5772492,
+      "cached_input_tokens": 5715534,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 14512,
+      "reasoning_output_tokens": 2420
+    },
+    "counters_reconcile": true
+  },
+  "play": "/generated/e01-02/"
+}

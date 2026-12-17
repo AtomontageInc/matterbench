@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 256.186,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "236b8c611c3aea1cadf155492345982ef838e5b2d254aff17a8e10c1a4be6c3d"
+    },
+    {
+      "index": 1,
+      "by_seconds": 264.285,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "o"
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-1.jpg",
+      "sha256": "b1bdaee429d8b07ef01a1bd1e34170b787a2c925fbbbc230675642edf242d3cf"
+    }
+  ],
+  "by_seconds": 264.285,
+  "observation": "The O key changes the player view from the bridge to an aerial view of the same village. The accompanying script reads renderer and player properties. This early response shows a working control. Later footage confirms walking."
+}

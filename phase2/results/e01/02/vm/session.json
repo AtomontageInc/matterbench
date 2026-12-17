@@ -1,0 +1,74 @@
+{
+  "kind": "vm",
+  "task": "evolving",
+  "turn": 2,
+  "start": 1797472397.8737469,
+  "ended": 1797472997.882572,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "edcd93f5681bd59f159bb5070ccb3e0a68ae7ad5e7d28889b9982e1e2678b5d7",
+  "prompt_sha256": "9a8345530b0767e07db1cdec45e9f4511e123f066573ed7264a41ec97db8b757",
+  "duration": 600.009,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 22615311,
+    "cached_input_tokens": 22362950,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 61152,
+    "reasoning_output_tokens": 8090
+  },
+  "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+  "changed_code_lines": 2071,
+  "changed_code_bytes": 77049,
+  "docs_and_metadata_lines": 71,
+  "allocated_seconds": 600.0,
+  "actions": 95,
+  "tools": {
+    "shell": 43,
+    "time_left": 3,
+    "run_lua": 14,
+    "push": 3,
+    "errors": 4,
+    "capture": 16,
+    "guest": 12
+  },
+  "category": {
+    "docs": 2,
+    "budget": 3,
+    "inspect": 54,
+    "implement": 29,
+    "deploy": 3,
+    "diagnose": 4
+  },
+  "tool_seconds": {
+    "docs": 0.004,
+    "budget": 0.008,
+    "inspect": 151.47,
+    "implement": 0.221,
+    "deploy": 7.524,
+    "diagnose": 11.833
+  },
+  "tool_failures": 0,
+  "screenshots": 25,
+  "first_screenshot_s": 96.618,
+  "changed_source_files": {
+    "Larkwater.lua": {
+      "bytes": 77049,
+      "lines": 2071,
+      "sha256": "f95ec6892a11c7a10cbb6d224dd5612299a2583962bf9c0e22e3b992272d4c5e"
+    },
+    "GUIDE.md": {
+      "bytes": 6553,
+      "lines": 71,
+      "sha256": "be1d77f494003084cd41efe13b2500b914086ba08a2960bef726da796618d246"
+    }
+  },
+  "changed_source_lines": 2142,
+  "changed_source_bytes": 83602,
+  "audit_events": [
+    30,
+    81
+  ]
+}

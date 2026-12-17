@@ -47,6 +47,20 @@ The calibration preceded the [mobile registration](https://bench.virtualmatter.a
 
 For a new paired run, change into `phase2/registration-mobile` and follow the setup instructions there. The launcher checks the original versions and requires the original hosted revision. A different toolchain belongs in a separately named condition. The stored agent code expects the macOS execution environment described in the guide. Review generated work before execution and use your own resources. No platform access, deployment or AI provider credentials are embedded.
 
+## Audit a town sequence
+
+The public [E01 timeline](https://bench.virtualmatter.ai/phase2/results/e01/) contains all four requests from the earlier registration. Each world kept five houses, two bridge crossings, a three-building underground connection and a working railway. This is the keyboard condition. We stopped it at the mobile amendment and preserved the interrupted sessions, including the third Virtual Matter request that hit the time limit. The downloader below reads the checksums in this checkout and fetches missing files only from the public site. It needs curl and a new destination directory.
+
+```sh
+python3 -I phase2/audit_results.py e01
+python3 -I phase2/fetch_pair.py e01 --out evidence-e01
+python3 -I phase2/audit_results.py e01 --results evidence-e01 --full
+```
+
+The offline check recomputes prompt and source identities, action and usage totals, the deterministic classification sample, requirement transitions, retention and measured changes. The full check requires every listed image, observation and ZIP member. It reads the recordings without executing submitted code. A checksum cannot confirm that an agent really crossed the bridge. Inspect the route and re-run it on your own isolated copy to challenge that judgment.
+
+When a sequence is still in progress, add `--partial` to the audit command. The registered E01 stop is four requests. The mobile condition calls for ten in each new town pair.
+
 ## Independent challenges
 
 Check whether the routes really cross the doorway. Reproduce the ray measurements with an independent inspector. Look for an error in category assignments or a missing control on the conventional web side. Report both successes and failures with the exact source hashes, commands and input traces. Include a small sanitized evidence set and the conditions needed for someone else to reproduce it. See [the contribution guide](../CONTRIBUTING.md).

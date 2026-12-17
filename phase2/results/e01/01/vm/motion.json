@@ -1,0 +1,42 @@
+{
+  "steps": [
+    {
+      "index": 7,
+      "by_seconds": 362.397,
+      "via": "guest",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-7.jpg",
+      "sha256": "2ee131c7d005f754caf1e5ccc43a9c3ba8731d115c921b65303921b5119533ae"
+    },
+    {
+      "index": 8,
+      "by_seconds": 373.085,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "click",
+          "x": 640,
+          "y": 360
+        },
+        {
+          "op": "down",
+          "key": "w"
+        },
+        {
+          "op": "wait",
+          "ms": 2200
+        },
+        {
+          "op": "up",
+          "key": "w"
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-8.jpg",
+      "sha256": "2e79670fb4a477d742b13aef1a5b318128b132b1bb92e655b73a49ce6474132b"
+    }
+  ],
+  "by_seconds": 373.085,
+  "observation": "A signed-out player clicks and holds W for 2.2 seconds. It moves along the bridge toward the street."
+}

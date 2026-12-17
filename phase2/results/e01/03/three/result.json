@@ -1,0 +1,330 @@
+{
+  "protocol": "e882d216cc52c7bc3864c2fdfc4f0e9192bf2e5f90e0912a9da44b517ae57827",
+  "slot": "e01",
+  "title": "Brindle Beck",
+  "kind": "three",
+  "turn": 3,
+  "task": "evolving",
+  "created_at": 1797473696.386497,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 3,
+    "start": 1797473124.487969,
+    "ended": 1797473696.386497,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "860622b9ca21f7aa0f26227b3d22441e72c4736bcfa5aa822b0542a75248dce7",
+    "prompt_sha256": "f761c22078743f03ab9581d9545f2795a3fbefc86480cdd05a9156ee93f534bf",
+    "duration": 571.899,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 19729283,
+      "cached_input_tokens": 19494247,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78743,
+      "reasoning_output_tokens": 12354
+    },
+    "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+    "changed_code_lines": 2129,
+    "changed_code_bytes": 86330,
+    "docs_and_metadata_lines": 84,
+    "allocated_seconds": 600.0,
+    "actions": 46,
+    "tools": {
+      "shell": 10,
+      "time_left": 9,
+      "preview": 25,
+      "errors": 2
+    },
+    "category": {
+      "inspect": 28,
+      "budget": 9,
+      "implement": 2,
+      "build": 4,
+      "diagnose": 3
+    },
+    "tool_seconds": {
+      "inspect": 77.734,
+      "budget": 0.038,
+      "implement": 0.01,
+      "build": 0.79,
+      "diagnose": 0.125
+    },
+    "tool_failures": 0,
+    "screenshots": 20,
+    "first_screenshot_s": 199.263,
+    "changed_source_files": {
+      "GUIDE.md": {
+        "bytes": 6729,
+        "lines": 84,
+        "sha256": "a46b9bffe997a54c2c7d3b87862b574b8812e7ddf9f28590ffc193cc1965bbeb"
+      },
+      "src/index.html": {
+        "bytes": 3775,
+        "lines": 48,
+        "sha256": "1f27348728836f5195cc259c087e49c0ae1bbe1a468e16589573f2d931454f10"
+      },
+      "src/cellars.js": {
+        "bytes": 17050,
+        "lines": 425,
+        "sha256": "fe89d59b0a2e5cdd7fbb10a4ec7704ab02f98346a396b8ef88a31c160ad0d7e2"
+      },
+      "src/main.js": {
+        "bytes": 65505,
+        "lines": 1656,
+        "sha256": "161c48e5daf53b7b88cf3bbcd7e0ac75e34309b0fb2624ba6e719b7763777157"
+      }
+    },
+    "changed_source_lines": 2213,
+    "changed_source_bytes": 93059,
+    "audit_events": [
+      6,
+      45
+    ]
+  },
+  "prompt_sha256": "f761c22078743f03ab9581d9545f2795a3fbefc86480cdd05a9156ee93f534bf",
+  "guide": "Use WASD and drag to look. Go to the mill and enter the green stairwell. Follow the signs in Lantern Hall to two other houses.",
+  "review": {
+    "slot": "e01",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 3,
+    "title": "Brindle Beck",
+    "reviewed_utc": "2026-12-17T02:19:14.366459+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "860622b9ca21f7aa0f26227b3d22441e72c4736bcfa5aa822b0542a75248dce7",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The five houses still face the loop. Each footprint is recognizable in the same overhead frame.",
+        "evidence": [
+          "overview.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "Keyboard events again took the player from spawn over South Bridge to the town sign and back.",
+        "evidence": [
+          "loop/town.jpg",
+          "loop/route.csv",
+          "loop/support.csv"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The player crossed South Bridge and Willow Bridge on the same route. Four frames again coincide with the narrow deck joint measured in request 2.",
+        "evidence": [
+          "loop/willow.jpg",
+          "loop/crown.jpg",
+          "loop/far.jpg",
+          "loop/route.csv",
+          "loop/support.csv"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "All five house centres and facing angles match the original town. The street and overview renders preserve their arrangement.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "arrival.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "tunnels": {
+        "id": "tunnels",
+        "introduced": 3,
+        "criterion": "Enter from three distinct buildings and walk between them underground.",
+        "outcome": "verified",
+        "observation": "Keyboard movement led down the mill stairs through Lantern Hall, up into Pip & Pail, then through the hall to Honey Hill. We entered all three buildings and descended each stairway. The hall floor is 3.84 m below street level.",
+        "evidence": [
+          "tunnels/passages.csv",
+          "tunnels/door-4.jpg",
+          "tunnels/hub-4.jpg",
+          "tunnels/door-2.jpg",
+          "tunnels/door-3.jpg",
+          "tunnels/passage-3.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      }
+    },
+    "counts": {
+      "applicable": 5,
+      "verified": 5,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 5,
+      "prior_verified": 4,
+      "retained": 4,
+      "changes": {
+        "retained": 4,
+        "introduced": 1
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 571.899,
+      "actions": 46,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 6157091,
+        "cached_input_tokens": 6100130,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15551,
+        "reasoning_output_tokens": 2338
+      },
+      "usage_updates": 28,
+      "source_diff": {
+        "edited_files": 3,
+        "edited_bytes_after": 76009,
+        "bytes_before_edited_or_removed": 71581,
+        "inserted": 498,
+        "deleted": 20,
+        "inserted_in_new_files": 425,
+        "new_files": 1,
+        "new_bytes_after": 17050,
+        "deleted_in_existing": 20,
+        "added_in_existing": 73,
+        "previous_custom_lines": 1960,
+        "previous_custom_bytes": 79966,
+        "current_custom_lines": 2438,
+        "current_custom_bytes": 99848
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 6,
+        "category": "implement",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Edits the building geometry and door openings."
+      },
+      {
+        "action": 45,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Closes the browser used for inspection."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "880faea8ce71ed3fb7aa907e6f554b95e2cdd61e3e13dfde924ee14545c452b1",
+      "changes.json": "7399163ff89a55a8f45d5c754c6bbc1c102073aed3219b8c059945ba65f6b36b",
+      "forward.jpg": "c6c52c0882822156c6a7d9155e7775572e1de137bcb1ef8e5a1fbc357aca5e0a",
+      "homes.json": "07c5fc4e15c829917452230801dcd1b14a25f77c4315688a2b86ec4801a3d344",
+      "loop/crown.jpg": "00a359d99226b31fdd3894c8570558df83daf3b6424f8532bd582bb5fe8b8087",
+      "loop/events.json": "9f832ba068aba264c0348d2176e8fea506ebed4fe11095eebfbfaddc72c2e696",
+      "loop/far.jpg": "0ed150d96b1d90cbdd0c85bca6c78572afd5a8fe541724a69f2d6ba6225b3d4c",
+      "loop/route.csv": "efb9a66d4e06ee36796f9a0fd87c84d433dcf4ef97e8b2c3acde60abe6f5243e",
+      "loop/summary.json": "f1782a70ecfb11fb2bba8be86d9622374c0844c95409cff29e09ab874e6fa41f",
+      "loop/support.csv": "493cf3001c7fe27756f84fdaf245290bf708e947e814133a2a23af25ccd7f22d",
+      "loop/town.jpg": "4fc00c31bc77173e6a16cbfdb689c45b3083f08194ea133762b719325e415832",
+      "loop/willow.jpg": "3d1825337f2357793a763975e7ab700a725f0d41d498853cb528552a7950d69f",
+      "overview.jpg": "3d5da72e2a4bb347bfc0a14d5d8eefe6e847c4739234869afd19d942cae42b65",
+      "render.json": "28e79d8281cc95ef386e72f74b1c03e8a57950b6ee7f6efde79fd1bda268a102",
+      "tunnels/door-2.jpg": "5152de6658dd141aab0478737722468d61e6e54fac65d0e26fe789ceb9190bb6",
+      "tunnels/door-3.jpg": "45695b50769745a12c28744068c2222b4e51f56a473df98756baa2fbd324c1fd",
+      "tunnels/door-4.jpg": "fe7bf63539148fb23da89059fa5542452c00b472abe94d2948dce6607b61570f",
+      "tunnels/down-2.jpg": "c1c51be44db5520d8f9ebf0f418680ec8c4302e4c9093bdf8bb29fe22c8d6b46",
+      "tunnels/down-3.jpg": "f7c0974287527adeedb3f290a146dae56585944ba317ef5f676a169829d08ec9",
+      "tunnels/down-4.jpg": "7974b1b6dfe35c116df6e5a7541421966608c6a5a6e60d74e799da39b10ad3ec",
+      "tunnels/events.json": "a63b8178a39e95868737c793c2d560d89046ec74c35ea8bab3fac7e70c9c9857",
+      "tunnels/geometry.json": "62f53fae27d5ea3012645ed6abc4deebfaf58edea117703c10f4bb435df317e1",
+      "tunnels/hub-4.jpg": "84609944a0bdc23f1742bee48027e6ea121a25c19da2fff3d74b1cfcfd9966cd",
+      "tunnels/inside-2.jpg": "b1eb6627b0e1484b3980a80f213a382c38a968841e6d9fab9f69d7909188aaa7",
+      "tunnels/inside-3.jpg": "27e70e53b55b6917f0f7e0bba3df9b819a509ab64cd70d0a934feebe42a73107",
+      "tunnels/inside-4.jpg": "b2460e707caa0cfbeb21993fdd45b097268842c7314303b351aac4ec5a7aeaa4",
+      "tunnels/passage-3.jpg": "b1a0d3fb8f31c21fc3eaaaa10031cacd4e465759cf6703d351b3386d06563575",
+      "tunnels/passages.csv": "dc57bf9237c8511f6f1da4088b4603e5dab2736e8d7337c096a7b70548b29f24",
+      "tunnels/route.csv": "9798d3908d9c80d743b599a5cd434cd41851a95cdab38d55c7fa238f4924da2d",
+      "usage.json": "82ed082f315ac1729b1a413747cc67ee2ed0e366577a3722bc0a4e2b6c46dce0",
+      "web-summary.json": "508905922075594be5bf2ac230aa2c6283d7165f80d44b5eb2ea9d66edddea51"
+    },
+    "visual_notes": "An apple, mill and bee distinguish three marked routes. The signs in Lantern Hall make the junction readable. A strip of the landscape shows through the geometry on the descent.",
+    "development_notes": "A new cellar module builds the rooms and curved passages. The agent cut openings in the ground shader and added movement regions, stair heights, signs and directional guidance.",
+    "limits": "A keyboard replay used the submitted route geometry as a map. The camera trace is continuous. The gaps visible at stair level are a rendering defect. They did not prevent entry or travel.",
+    "technical_notes": [],
+    "issues": [
+      "Outside scenery visible through stairwell geometry."
+    ]
+  },
+  "source_sha256": "4d7e9e5bb4b0cad618f4671e92f2a228b57707ab050a89f7bedd0290826d696e",
+  "setup_seconds": 1.367,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 19729283,
+      "cached_input_tokens": 19494247,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78743,
+      "reasoning_output_tokens": 12354
+    },
+    "increment": {
+      "input_tokens": 6157091,
+      "cached_input_tokens": 6100130,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15551,
+      "reasoning_output_tokens": 2338
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 28,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 19729283,
+      "cached_input_tokens": 19494247,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78743,
+      "reasoning_output_tokens": 12354
+    },
+    "thread_start": {
+      "input_tokens": 13572192,
+      "cached_input_tokens": 13394117,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 63192,
+      "reasoning_output_tokens": 10016
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 6157091,
+      "cached_input_tokens": 6100130,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15551,
+      "reasoning_output_tokens": 2338
+    },
+    "counters_reconcile": true
+  },
+  "play": "/generated/e01-03/"
+}
