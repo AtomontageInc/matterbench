@@ -626,6 +626,7 @@ def section(duo, nmax, d):
     assert entry["brief_sha256"] == a["review"]["request_sha256"] == b["review"]["request_sha256"]
     common = e(entry["brief"])
     action = STEPS[i - 1] if task == "evolving" else shape["title"]
+    gallery_title = action if task == "evolving" else "[[comparison.gallery_title]]"
     captions = {
         "overview": words.plain("comparison.overview"),
         "arrival": words.plain("comparison.arrival"),
@@ -661,7 +662,7 @@ def section(duo, nmax, d):
         for j, v in enumerate(views)
     )
     if views:
-        gallery = f'''<div class="feature" data-gallery><div class="row heading"><h2>{action}</h2><div class="switch" data-switch data-count-views="{len(views)}" role="group" aria-label="Camera views, interactions and phone tests">{buttons}</div></div>
+        gallery = f'''<div class="feature" data-gallery><div class="row heading"><h2>{gallery_title}</h2><div class="switch" data-switch data-count-views="{len(views)}" role="group" aria-label="Camera views, interactions and phone tests">{buttons}</div></div>
   <div class="pair">{"".join(figure(r, nmax, views) for r in duo)}</div><p data-caption aria-live="polite" class="caption">{e(captions[views[0]])}</p>
   <button type="button" class="blind" data-mask aria-pressed="false">[[comparison.blind]]</button></div>'''
     else:
@@ -813,12 +814,12 @@ def build_pair(slot, directory, start=1):
     for i, (r, s) in enumerate(data, 1):
         assert r["turn"] == s["turn"] == i and r["slot"] == s["slot"] == slot
     title = f"{name} · Pair {cid}"
-    description = "The same agent received the same brief in Virtual Matter and Three.js. Explore each result, its source and the functional evidence."
+    description = words.plain("comparison.description")
     start = min(start, size)
     introtext = (
-        f"{e(a['title'])} and {e(b['title'])} began with the same brief. Follow the saved versions to see what the agents added, what survived and what broke."
+        words.html("comparison.evolving_intro", vm=a["title"], three=b["title"])
         if task == "evolving"
-        else description
+        else words.html(f"comparison.{task}_intro")
     )
     output = intro(
         f"Phase 2 &nbsp; / &nbsp; {PLANS['tasks'][task]['number']} &nbsp; / &nbsp; Pair {cid}",
@@ -827,7 +828,10 @@ def build_pair(slot, directory, start=1):
         [
             "GPT-6.3 Astra · high reasoning",
             "Two independent Codex sessions",
-            f"{size} saved requests per world" if size > 1 else "30 minutes per creator",
+            f"{size} saved requests per world" if size > 1 else "One brief per world",
+            "30 min initial build · 10 min per change"
+            if task == "evolving"
+            else "Up to 30 minutes per creator",
         ],
     )
     if slot == "e01":
@@ -1013,12 +1017,8 @@ def card(slot, rows):
         if i > 1:
             links += f'<a href="{slug}#retention">[[home.retention]]</a><a href="{slug}#stage-{i}">[[home.latest]]</a>'
     else:
-        text = (
-            "Walk from the landing into the tower and up to the moving beacon."
-            if slot[0] == "l"
-            else "Explore the harbor, find the village square and walk inside two different buildings."
-        )
-        links = f'<a class="button" href="{slug}">Inspect the pair <span aria-hidden="true">→</span></a>'
+        text = "[[home.lighthouse]]" if slot[0] == "l" else "[[home.village]]"
+        links = f'<a class="button" href="{slug}">Compare the builds <span aria-hidden="true">→</span></a>'
     if not all(r.get("play") for r in rows[-1]):
         text += " At least one public player is unavailable. See the saved evidence for details."
     return f"""<section class="spotlight" data-stage id="example-{slot}">{gallery}<div class="row trial-end"><p>{text}</p><div class="links">{links}</div></div></section>"""
@@ -1040,7 +1040,7 @@ def homepage(pairs, data):
     validate(first["slot"] == "e03" and vm["applicable"] == web["applicable"], "Check E03 scope")
     text = words.html("findings.summary", vm=vm["verified"], three=web["verified"], total=vm["applicable"])
     meta = [
-        "GPT-6.3 Astra",
+        "GPT-6.3 Astra · Codex CLI 0.178.0",
         words.html("home.pair_count", count=len(pairs)),
         "[[home.devices]]",
         '<a href="#all-pairs">[[home.all_scores]]</a>',

@@ -1,71 +1,71 @@
 # Edit the text inside the quotes. Keep the keys and {placeholders}. Plain text only.
 # The changing results paragraph lives in findings.toml.
 
-title = "How much does the development environment matter when AI builds interactive 3D worlds?"
+title = "Testing AI-built 3D worlds in Virtual Matter and Three.js"
 
-browser_title = "AI-built 3D worlds"
+browser_title = "How well can AI build playable 3D worlds?"
 
-description = "Play worlds made by the same AI coding agent using Virtual Matter and Three.js. Explore all paired results, briefs, evidence and source."
+description = "Compare playable 3D worlds built by the same AI coding agent in Virtual Matter and Three.js. See which features work and which survive later changes."
 
-devices = "Desktop and touch"
+devices = "Desktop and emulated phones"
 
 all_scores = "All scores"
 
-pair_count = "{count} of 9 pairs with results"
+pair_count = "{count} of 9 pairs published"
 
-selection = "We show the first registered pair for each task as results become available, including unsuccessful attempts. The full table includes every published pair. Independent preference review is pending."
+selection = "Featured worlds come from the first scheduled attempt at each task, including failures."
 
-calibration_label = "Before scoring · Lighthouse calibration"
+calibration_label = "Lighthouse calibration · excluded from scoring"
 
-calibration_intro = "We used these first two islands to test the procedure. They are excluded from the scored results. You can play both with added touch controls or open the preserved originals."
+calibration_intro = "These two islands tested the procedure before the scored trials. The table below reports the original builds."
 
-lighthouse_note = "Play opens a separate edition with touch controls added after calibration. The original builds, screenshots, source ZIPs and measurements stay unchanged."
+lighthouse_note = "Play opens editions with touch controls added later. The original source, images and measurements are available in the calibration record."
 
-lighthouse_heading = "Two routes to a working gallery"
+lighthouse_heading = "Two routes up 96 steps"
 
-climb = "Both towers have a rotating beacon and a 96-step climb. Downward probes found support at 48 of 48 sampled positions in each. We tested the hosted Lua controller in Virtual Matter and sent keyboard inputs to the Three.js browser build. Only the latter recorded a complete walk in a player client."
+climb = "Both beacons rotated. Each staircase had support at all 48 sampled positions. Virtual Matter used the submitted Lua movement controller. Three.js recorded a complete climb with keyboard input in the browser."
 
-comparison_time = "The creator sessions finished four seconds apart. Each worked close to the 30-minute cap. This leaves little evidence about how quickly either could have met a minimum bar."
+comparison_time = "The creators finished four seconds apart, close to the 30-minute limit. These times tell us when they stopped. Neither creator recorded the earliest moment all requirements worked."
 
-calibration_table = "The first pair · calibration only"
+calibration_table = "Original calibration builds"
 
-selection_lighthouse = "We show the entire calibration pair, selected by run order. Action size varies by tool. A faster beam carries no extra credit."
+selection_lighthouse = "The two toolsets group actions differently. The rotation test checks whether the light turns at least 15° per second."
 
-history_label = "The Evolving World · early trials"
+history_label = "Earlier town trials · excluded from scoring"
 
-history_title = "Why we changed the town test"
+history_title = "Why the construction rule changed"
 
-history = "Two agents drew houses with triangles inside Virtual Matter. Neither brief required voxels. All 50 probes aimed at the two towns’ house sites missed voxel surfaces. We now require native voxel construction and verify it in the running world."
+history = "Larkwater E01 and Bellwater E02 used polygon meshes for houses in Virtual Matter. Their briefs allowed that choice. All 50 probes at the house sites missed voxel surfaces."
 
-history_exclusion = "Earlier results · excluded from the new comparison"
+history_exclusion = "Earlier rules and results"
 
-keyboard = "E01 · Keyboard. Four requests, from the first five houses to a functioning railway. Larkwater uses polygon scenery."
+keyboard = "E01 · Keyboard. Four requests took Larkwater from five houses to a working railway."
 
-mobile = "E02 · Touch and desktop. Both phone users could board and start a train. Bellwater uses polygon scenery."
+mobile = "E02 · Touch and desktop. Phone emulation confirmed that players could board and start both trains."
 
-research_title = "What the experiment measures"
+research_title = "What the scores tell you"
 
-research_question = "Can a coding agent deliver a working world, and keep it working as requests accumulate? We hold the model and creative brief constant. The language, tooling, libraries, hosting and runtime change together. A difference could come from any of them."
+research_question = "The scores show which requested features worked with each set of tools. The language, libraries, hosting and runtime change together, so a score difference cannot tell us which one caused it."
 
-research_method = "Every new brief requires phone and desktop controls. We also check the construction medium, editable native voxels in Virtual Matter and editable scene geometry in Three.js. The scored study covers the Lighthouse, Fishing Village and Evolving World. It calls for three fresh attempts in each environment per task. The first pair tested the procedure and is reported separately."
+research_method = "The plan calls for three pairs each for Lighthouse, Fishing Village and Evolving World. A full pass requires the requested features, usable phone controls and editable construction. The evaluator checks native voxels in Virtual Matter and 3D scene geometry in Three.js."
 
-archive_title = "Research archive"
+archive_title = "Earlier studies and controls"
 
-archive_summary = "Explore 65 earlier records, including 19 authored controls. The original studies tested smaller models and calibrations of the grading tools. Their tasks, evidence and failures remain available separately."
+archive_summary = "The archive contains 65 records, including 19 authored controls. It covers smaller models, tests of the grading tools and failed attempts. These records are outside Phase 2."
 
-table_label = "All scored pairs"
+table_label = "Scored comparisons"
 
-table_title = "Which worlds worked?"
+table_title = "Which requirements passed?"
 
-table_intro = "Select any pair to inspect its controls, time budget, source, failures and screenshots. Verified checks include phone controls and native construction. The preference vote needs outside reviewers and has its own status."
+table_intro = "A pair is two independent builds of the same brief, one in each environment. Select a row to see the controls, source code and evidence for each check."
 
-table_note = "Each town counts once at request ten. Ongoing projects show their latest checks and elapsed creator time so far. A creator may use spare time for polish. Counts from different tasks have different denominators."
+table_note = "Each town counts once. Its row shows the latest request and total creator time so far. The ten requests include the initial build and nine changes."
 
-table_legend = "Cells show requirements verified and total creator time. Partial, failed and unverified checks count separately in each pair’s record."
+table_legend = "Each cell shows verified checks out of all checks due, followed by creator time. Partial, failed and unverified checks earn no credit. Independent visual review is pending."
 
-evolving = "Start with five houses and a road, then change the same world nine times. Follow each version to see where features survive or break."
+evolving = "Both towns started with five houses and a connected road. Both kept every previously verified feature through nine changes."
 
-inspect = "Inspect the town pair"
+inspect = "Compare the towns"
 
 retention = "Feature retention"
 
@@ -74,3 +74,7 @@ latest = "Latest checks"
 download = "Download results"
 
 prompts = "All prompts"
+
+lighthouse = "Both lighthouses had a working climb and a rotating beacon. Gannet Rock uses the walking pad for the stairs. Kestrel Head has a climb button."
+
+village = "The player entered five buildings in Brinewick Bay and four in Brinebell. Both villages had three fishing boats. A host prompt blocked Reset in the first Brinewick Bay portrait test."

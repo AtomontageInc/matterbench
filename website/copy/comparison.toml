@@ -6,7 +6,7 @@ details = "Full creative brief"
 
 intro = "Each creator also received the same time budget and instructions specific to the assigned tools. The exact prompts are linked under the worlds."
 
-results = "Functional checks and supporting evidence"
+results = "Checks, failures and supporting evidence"
 
 work = "Work, usage and changes to existing code"
 
@@ -14,7 +14,7 @@ numbers = "Reading these numbers"
 
 actions = "Actions can bundle multiple operations. A nonzero exit can be a diagnostic. Changed lines come from the diff of the submitted source, with bundles, dependencies and generated binary data excluded. A small change can alter an entire generated town."
 
-unknown = "Full passes require direct evidence. Unknowns appear separately. An empty retention denominator displays as a dash. The outside review of final polish stays separate."
+unknown = "Only directly verified checks count toward the score. A dash means there were no earlier passes to recheck. Independent visual preference is separate."
 
 creator = "What the creators built and where they struggled"
 
@@ -28,11 +28,11 @@ mobile_note = "The native voxel requirement arrived while this pair was working 
 
 retained = "Which features survived?"
 
-legend = "Each column is a saved request. Select a symbol to inspect that version. A verified feature that became partial or failed counts as a regression. The dots show requests before the feature was due."
+legend = "Each column is a saved request. Select a symbol to see the evidence. A regression means a verified feature became partial or failed. A dot means the feature was not due yet."
 
 about = "Inspect the experiment"
 
-method = "Each creator used only its own project and the technical tools assigned to it. The sponsor’s evaluator checked the submitted work separately. The registration defines the endpoints and how we handle missing evidence. These records are one matched pair in an exploratory study."
+method = "Each creator had access only to its own project and assigned tools. The sponsor’s evaluator checked the submitted builds separately. A single pair gives one result per environment."
 
 blind = "Hide labels and shuffle the views"
 
@@ -49,3 +49,13 @@ series_retention = "Each time a feature was verified, it became eligible for ano
 series_effort = "The clock includes time spent waiting for tools. Overlapping tool calls count once in the measured waiting time. The first visible scene and first response are the earliest documented examples. Earlier work may have gone unobserved. Token totals include the usage updates we received and may be incomplete. They cannot establish a monetary cost."
 
 series_method = "From a checkout, run python3 -I phase2/compare.py {slot} --out measurements to produce the per-request rows and project totals. Use a new directory for the output."
+
+evolving_intro = "Compare {vm} in Virtual Matter with {three} in Three.js. Each request changes the same town. The evaluator checks the new features and retests the earlier ones."
+
+lighthouse_intro = "The player must reach the balcony from the pier. The evaluator checks the route, samples the stairs and measures how fast each beacon turns."
+
+village_intro = "The player must reach five doors from the square and enter at least two buildings. The evaluator also checks the harbor, boats and fishing details in both worlds."
+
+description = "Compare the same brief in Virtual Matter and Three.js. Inspect the controls, construction, source and evidence for each check."
+
+gallery_title = "Compare the views and controls"

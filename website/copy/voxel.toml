@@ -4,15 +4,15 @@ browser_title = "Native construction protocol"
 
 description = "Read the registered voxel rules, inspect the earlier towns and reproduce the measurements."
 
-title = "How we verify voxel construction"
+title = "How we verify what the worlds are made of"
 
-intro = "Two earlier agents drew polygon towns inside Virtual Matter. The new comparison requires editable native voxels in Virtual Matter and editable 3D geometry in Three.js. We check the running world against the source."
+intro = "Virtual Matter requires editable voxels. Three.js requires editable scene geometry. The evaluator compares the source with the running world and probes the buildings at their measured locations."
 
 why_we_changed_the_test = "Why we changed the test"
 
-what_is_a_house_made = "What is a house made of?"
+what_is_a_house_made = "Larkwater E01 and Bellwater E02 used meshes"
 
-we_aimed_five_vertical_rays = "We aimed five vertical rays at each house, from 18 m above street level to 4 m below. All 50 missed voxel surfaces. Seven more rays through the street in each town missed too. The few occupied voxel objects sit far below the houses."
+we_aimed_five_vertical_rays = "Five vertical probes per house ran from 18 m above street level to 4 m below. All 50 missed voxel surfaces, as did seven street probes in each town. The original briefs allowed polygon construction."
 
 earlier_worlds_diagnostic_probes = "Earlier worlds · diagnostic probes"
 
@@ -20,12 +20,12 @@ all_active_server_meshes_including = "All active server meshes, including starte
 
 first_registered_town_e_request = "First registered town · E03 · Request 1"
 
-did_the_new_rule_work = "Did the new rule work?"
+did_the_new_rule_work = "Bellwater E03 used editable voxels"
 
-yes_in_this_example_a = "Yes in this example. A fresh agent also chose the name Bellwater. It built the houses, streets and windmill with native voxel operations. All 25 vertical house probes hit editable voxel objects well above the meadow."
+yes_in_this_example_a = "All 25 roof probes hit editable voxel objects above the meadow. The source also builds the streets and windmill with native voxel operations."
 
 eight_of_ten_side_probes = "Eight of ten side probes missed where the house plans show windows. We kept those observations and sampled beside the windows. All 20 offset probes hit editable voxels."
 
 the_server_found_occupied_editable = "The server found 25 occupied editable volumes among the town’s 35 direct children. None of those children held a mesh. The Lua script uses a polyhedron as a brush to stamp voxels into the landscape."
 
-bellwater_e_the_earlier_town = "Bellwater · E03. The earlier town with a similar name is a different project. The samples check specific landmarks. We also reviewed the full source and the running guest."
+bellwater_e_the_earlier_town = "Bellwater E03 and E02 are separate projects. These samples cover selected landmarks. The evaluator also inspected the submitted source and the running guest."
