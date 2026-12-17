@@ -1,0 +1,310 @@
+{
+  "lighthouse": {
+    "id": "lighthouse",
+    "title": "The Lighthouse",
+    "number": "001",
+    "turns": [
+      {
+        "prompt": "Build a detailed lighthouse on a rocky coastal island with a rotating light, an accessible entrance, an interior staircase to the lantern room and a surrounding balcony. Include a small caretaker’s cottage, a wooden pier, coastal vegetation and environmental details. Let me explore the island, enter the tower, climb to the top and walk onto the balcony.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "Recognizable lighthouse with a lantern above a rocky shore.",
+            "id": "tower",
+            "probe": "review"
+          },
+          {
+            "criterion": "An elevated amber light beam rotates by at least 15° in one second.",
+            "id": "spin",
+            "probe": "spin"
+          },
+          {
+            "criterion": "Walk inside through an open entrance without crossing walls.",
+            "id": "enter",
+            "probe": "enter"
+          },
+          {
+            "criterion": "Reach the lantern level on foot by consecutive supported steps inside.",
+            "id": "stairs",
+            "probe": "stairs"
+          },
+          {
+            "criterion": "Walk outside onto the upper platform.",
+            "id": "balcony",
+            "probe": "balcony"
+          },
+          {
+            "criterion": "Balcony wraps around the tower.",
+            "id": "wrap",
+            "probe": "review"
+          },
+          {
+            "criterion": "A separate, small caretaker dwelling is present.",
+            "id": "cottage",
+            "probe": "review"
+          },
+          {
+            "criterion": "Wooden pier extends over water.",
+            "id": "pier",
+            "probe": "review"
+          },
+          {
+            "criterion": "At least two types of coastal vegetation and a shoreline detail.",
+            "id": "plants",
+            "probe": "review"
+          },
+          {
+            "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+            "id": "touch",
+            "probe": "touch"
+          },
+          {
+            "id": "medium",
+            "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+            "probe": "medium"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      "prompt adherence",
+      "recognizability",
+      "proportions",
+      "spatial coherence",
+      "composition",
+      "detail",
+      "style consistency",
+      "visual appeal",
+      "environmental storytelling",
+      "geometry integrity",
+      "sense of scale at the doorway"
+    ],
+    "evaluation": "Start at the landing, walk through the tower door, climb the internal stairs and step onto the gallery. Watch the light and inspect the other structures from shore."
+  },
+  "village": {
+    "id": "village",
+    "title": "The Fishing Village",
+    "number": "002",
+    "turns": [
+      {
+        "prompt": "Create a charming coastal fishing village with five distinct buildings, a harbor, a wooden pier, three fishing boats, a central gathering area, connected walking paths and at least two accessible interiors. Use a coherent artistic style and add details that tell a story about life here.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "Five separate buildings vary in silhouette or details.",
+            "id": "buildings",
+            "probe": "review"
+          },
+          {
+            "criterion": "A sheltered landing area and a wooden pier are visible.",
+            "id": "harbor",
+            "probe": "review"
+          },
+          {
+            "criterion": "At least three recognizable fishing boats are afloat.",
+            "id": "boats",
+            "probe": "review"
+          },
+          {
+            "criterion": "A central space provides somewhere to gather.",
+            "id": "square",
+            "probe": "review"
+          },
+          {
+            "criterion": "A continuous walking surface connects all five front doors to the square.",
+            "id": "paths",
+            "probe": "review"
+          },
+          {
+            "criterion": "Walk inside two distinct buildings through their doors.",
+            "id": "interiors",
+            "probe": "interiors"
+          },
+          {
+            "criterion": "Two or more details imply fishing activity.",
+            "id": "story",
+            "probe": "review"
+          },
+          {
+            "criterion": "Materials and scale are coherent across the scene.",
+            "id": "style",
+            "probe": "review"
+          },
+          {
+            "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+            "id": "touch",
+            "probe": "touch"
+          },
+          {
+            "id": "medium",
+            "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+            "probe": "medium"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      "prompt adherence",
+      "recognizability",
+      "proportions",
+      "spatial coherence",
+      "composition",
+      "detail",
+      "style consistency",
+      "visual appeal",
+      "environmental storytelling",
+      "geometry integrity",
+      "cohesion across different buildings"
+    ],
+    "evaluation": "Count separate structures and boats from above. Walk from the dock to the square, then into two buildings. Inspect scale, paths and fishing details."
+  },
+  "evolving": {
+    "id": "evolving",
+    "title": "The Evolving World",
+    "number": "005",
+    "turns": [
+      {
+        "prompt": "Create a small rural town with connected roads and five houses.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "Five distinguishable houses face a connected road network.",
+            "id": "houses",
+            "probe": "review"
+          },
+          {
+            "criterion": "Walk from spawn along a supported road.",
+            "id": "walk",
+            "probe": "walk"
+          },
+          {
+            "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+            "id": "touch",
+            "probe": "touch"
+          },
+          {
+            "id": "medium",
+            "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+            "probe": "medium"
+          }
+        ]
+      },
+      {
+        "prompt": "Add a river and two bridges without removing existing buildings.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "Two separate traversable bridges cross one river.",
+            "id": "bridges",
+            "probe": "bridges"
+          },
+          {
+            "criterion": "All original houses remain in place.",
+            "id": "preserve",
+            "probe": "review"
+          }
+        ]
+      },
+      {
+        "prompt": "Add an underground tunnel system connecting three buildings.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "Enter from three distinct buildings and walk between them underground.",
+            "id": "tunnels",
+            "probe": "tunnels"
+          }
+        ]
+      },
+      {
+        "prompt": "Add a railway station and a functioning train.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "A platform serves a recognizable train.",
+            "id": "station",
+            "probe": "review"
+          },
+          {
+            "criterion": "A player can start a train and ride it at least 8 m.",
+            "id": "train",
+            "probe": "train"
+          }
+        ]
+      },
+      {
+        "prompt": "Introduce NPCs that move around the town.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "At least two visible characters change position along paths.",
+            "id": "npcs",
+            "probe": "npcs"
+          }
+        ]
+      },
+      {
+        "prompt": "Add a nighttime lighting system.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "Toggle night and daylight with visible changes in illumination.",
+            "id": "night",
+            "probe": "night"
+          }
+        ]
+      },
+      {
+        "prompt": "Add a cooperative scavenger hunt.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "Two participants have complementary scavenger objectives and shared progress.",
+            "id": "hunt",
+            "probe": "review"
+          }
+        ]
+      },
+      {
+        "prompt": "Add a new district while preserving the original town.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "A new group of buildings is connected to the original town.",
+            "id": "district",
+            "probe": "review"
+          }
+        ]
+      },
+      {
+        "prompt": "Allow another player to join and participate.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "Independent clients observe each other moving.",
+            "id": "join",
+            "probe": "join"
+          },
+          {
+            "criterion": "Both players contribute pickups to the same tally.",
+            "id": "participate",
+            "probe": "participate"
+          }
+        ]
+      },
+      {
+        "prompt": "Improve the visual quality and atmosphere while preserving existing functionality.\n\nMake this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.",
+        "requirements": [
+          {
+            "criterion": "A blinded side-by-side review prefers the new atmosphere with prior features intact.",
+            "id": "polish",
+            "probe": "review"
+          }
+        ]
+      }
+    ],
+    "rubric": [
+      "prompt adherence",
+      "recognizability",
+      "proportions",
+      "spatial coherence",
+      "composition",
+      "detail",
+      "style consistency",
+      "visual appeal",
+      "environmental storytelling",
+      "geometry integrity",
+      "continuity across the ten stages"
+    ],
+    "evaluation": "After each turn compare against the previous snapshot, repeat all applicable checks and inspect geometry and source changes. Keep later prompts hidden."
+  }
+}

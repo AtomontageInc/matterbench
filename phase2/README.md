@@ -10,7 +10,7 @@ From a clean Git clone with Python 3.12, run the following command at the reposi
 python3 -I phase2/verify.py
 ```
 
-The verifier uses the standard library and no network. It compares the files in both registrations to their frozen SHA-256 values, checks the creative prompts and task order, reads every listed calibration artifact and validates each member of both generated source archives. It independently recomputes rotation and stair support from the recorded observations.
+The verifier uses the standard library and no network. It compares the files in all three registrations to their frozen SHA-256 values, checks the creative prompts and task order, reads every listed calibration artifact and validates each member of both generated source archives. It independently recomputes rotation and stair support from the recorded observations.
 
 | Lighthouse C01 | Virtual Matter | Three.js |
 |---|---:|---:|
@@ -29,15 +29,18 @@ The hosted test applied movement inputs to an independent walker using the submi
 
 ## Which registration to use
 
-[Registration 02](registration-mobile/PROTOCOL.md) requires mobile controls in every prompt. The creator can open either orientation and test simultaneous touch gestures with the same preview actions in both environments. We assess touch once per world, reassessing it after each change. The earlier [keyboard registration](registration/PROTOCOL.md) stopped after four requests in the first town pair when the mobile requirement arrived. Inspect all [eight original submissions](https://bench.virtualmatter.ai/phase2/results/e01/) separately. Fresh town projects begin at E02.
+Start with [registration 03](registration-voxel/PROTOCOL.md). Both creators receive the same creative request and phone controls. Each also receives an explicit [construction rule](registration-voxel/medium.py) for its environment on every request. Virtual Matter uses native Vox operations to make editable physical content. Three.js uses editable scene geometry. Normal controls, lighting and non-solid effects remain available. Judge play, touch and construction separately. A failure to build in the assigned medium prevents a complete pass. Keep the attempt in the comparison.
+
+We made this change after inspecting two earlier towns. Larkwater and Bellwater both created buildings with triangles in the Virtual Matter editor. Neither older condition required voxels. The [desktop trial](registration/PROTOCOL.md) stopped after four E01 requests when the touch requirement arrived. The [mobile trial](registration-mobile/PROTOCOL.md) stopped at four E02 requests when we received the voxel requirement. We preserve all sixteen submissions and their original criteria separately. Fresh towns start at E03.
 
 ## Inspect or reproduce
 
 | Location | Purpose |
 |---|---|
-| [registration-mobile/PROTOCOL.md](registration-mobile/PROTOCOL.md) | Population, exposure rules, endpoints, failure handling and uncertainty |
-| [registration-mobile/protocol.json](registration-mobile/protocol.json) | Machine-readable briefs, criteria, conditions and file hashes |
-| [registration-mobile/RUNNING.md](registration-mobile/RUNNING.md) | Live execution with your own subscription, editor and isolated workspace |
+| [registration-voxel/PROTOCOL.md](registration-voxel/PROTOCOL.md) | Population, exposure rules, endpoints, failure handling and uncertainty |
+| [registration-voxel/protocol.json](registration-voxel/protocol.json) | Machine-readable briefs, criteria, conditions and file hashes |
+| [registration-voxel/RUNNING.md](registration-voxel/RUNNING.md) | Live execution with your own subscription, editor and isolated workspace |
+| [registration-voxel/inspection.lua](registration-voxel/inspection.lua) | Read-only component inventory and voxel rays. Substitute the observed landmarks of your own world. |
 | [calibration/brief.txt](calibration/brief.txt) | Byte-identical task wording supplied to each creator |
 | [Eider package manifest](calibration/vm/source.json) and [Vesper package manifest](calibration/three/source.json) | Source ZIPs, exact prompts, ledgers, direct captures and route files |
 | [calibration/inspection.zip](calibration/inspection.zip) | Original runtime observation code for these specific creations |
@@ -45,7 +48,7 @@ The hosted test applied movement inputs to an independent walker using the submi
 
 The calibration preceded the [mobile registration](https://bench.virtualmatter.ai/phase2/mobile/). Its two sessions are excluded from the scored study. The scored study comprises three independent attempts per environment for each of the Lighthouse, Fishing Village and Evolving World. A town stays in one conversation through ten requests, with nine changes after initial creation.
 
-For a new paired run, change into `phase2/registration-mobile` and follow the setup instructions there. The launcher checks the original versions and requires the original hosted revision. A different toolchain belongs in a separately named condition. The stored agent code expects the macOS execution environment described in the guide. Review generated work before execution and use your own resources. No platform access, deployment or AI provider credentials are embedded.
+For a new paired run, change into `phase2/registration-voxel` and follow the setup instructions there. The launcher checks the original versions and requires the original hosted revision. A different toolchain belongs in a separately named condition. The stored agent code expects the macOS execution environment described in the guide. Review generated work before execution and use your own resources. No platform access, deployment or AI provider credentials are embedded.
 
 ## Audit a town sequence
 
@@ -59,7 +62,7 @@ python3 -I phase2/audit_results.py e01 --results evidence-e01 --full
 
 The offline check recomputes prompt and source identities, action and usage totals, the deterministic classification sample, requirement transitions, retention and measured changes. The full check requires every listed image, observation and ZIP member. It reads the recordings without executing submitted code. A checksum cannot confirm that an agent really crossed the bridge. Inspect the route and re-run it on your own isolated copy to challenge that judgment.
 
-When a sequence is still in progress, add `--partial` to the audit command. The registered E01 stop is four requests. The mobile condition calls for ten in each new town pair.
+When a sequence is still in progress, add `--partial` to the audit command. E01 and E02 each stopped at four requests. Registration 03 calls for ten in each fresh town pair.
 
 ## Independent challenges
 

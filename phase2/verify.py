@@ -45,6 +45,7 @@ def manifest(root: Path, name: str) -> None:
 
 
 MOBILE = "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6"
+VOXEL = "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a"
 
 
 def check_registration(folder: Path, expected: str) -> None:
@@ -55,6 +56,11 @@ def check_registration(folder: Path, expected: str) -> None:
         require(plan["supersedes"]["protocol_sha256"] == REGISTRATION, "Previous registration")
         require(plan["supersedes"]["retained_excluded_pairs"] == {"e01": 4}, "Earlier results")
         require("e01" not in plan["pairs"], "Do not pool the earlier town pair")
+    if expected == VOXEL:
+        require(plan["supersedes"]["protocol_sha256"] == MOBILE, "Previous registration")
+        require(plan["supersedes"]["retained_excluded_pairs"] == {"e01": 4, "e02": 4}, "Archive")
+        require(not {"e01", "e02"}.intersection(plan["pairs"]), "Earlier attempts stay separate")
+        require({"medium.py", "inspection.lua"} <= plan["checksums"].keys(), "Medium instructions")
     for name, digest in plan["checksums"].items():
         require(sha(safe_file(folder, name).read_bytes()) == digest, name)
     criteria = read(folder / "criteria.json")
@@ -64,10 +70,13 @@ def check_registration(folder: Path, expected: str) -> None:
             zip(details["requests"], criteria[task]["turns"], strict=True), 1
         ):
             require(req["number"] == number, task)
-            if expected == MOBILE:
+            if expected in (MOBILE, VOXEL):
                 require("phone in portrait and landscape" in req["brief"], task)
                 ids = [row["id"] for row in req["requirements"]]
                 require(ids.count("touch") == int(number == 1), "Touch starts once per world")
+                if expected == VOXEL:
+                    require("native medium" in req["brief"], task)
+                    require(ids.count("medium") == int(number == 1), "Medium starts once per world")
             require(req["brief"].startswith(original["prompt"]), task)
             require(sha(req["brief"].encode()) == req["brief_sha256"], task)
             require(req["requirements"] == original["requirements"], task)
@@ -134,12 +143,13 @@ def inspect(folder: Path, arm: str) -> dict:
 def main() -> None:
     check_registration(ROOT / "registration", REGISTRATION)
     check_registration(ROOT / "registration-mobile", MOBILE)
+    check_registration(ROOT / "registration-voxel", VOXEL)
     cal = ROOT / "calibration"
     manifest(cal, "SHA256SUMS")
     results = read(cal / "pair.json")
     common = (cal / "brief.txt").read_bytes()
-    print("Both protocols verified. Protocol 02 has 18 registered creations and 72 planned requests.")
-    print("The four earlier E01 requests per world are reported separately.")
+    print("Three protocols verified. Protocol 03 has 18 registered creations and 72 planned requests.")
+    print("Four earlier requests per world in E01 and E02 are reported separately.")
     print("Calibration C01 is excluded from scoring.")
     for arm in ("vm", "three"):
         session = read(cal / arm / "session.json")
