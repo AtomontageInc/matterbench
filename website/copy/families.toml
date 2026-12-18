@@ -11,7 +11,7 @@ object_limit = "Does not tell you: artistic quality, performance in a game engin
 object_metric = "Object checks passed"
 
 iteration_name = "Iterated small object"
-iteration_purpose = "Can a model keep one small 3D object working while it applies successive edits? Each trial is one model run that answers one edit prompt."
+iteration_purpose = "Can a model keep one small 3D object working while it applies successive edits? A trial follows one object through its initial request and any subsequent edits."
 iteration_measure = "Counted: the features verified after the previous edit that still pass after the new edit, out of the features previously verified."
 iteration_method = "Scoring: after each edit the evaluator repeats the earlier checks. A missing observation is recorded separately from a broken feature."
 iteration_decision = "Tells you: whether a workflow preserves working details across several edit rounds."
@@ -19,7 +19,7 @@ iteration_limit = "Does not tell you: how the object looks beyond the recorded c
 iteration_metric = "Earlier features retained"
 
 scene_name = "Iterated scene"
-scene_purpose = "Can a model build and extend a playable 3D world across several requests? Each trial is one model run that answers one build or edit request for a town."
+scene_purpose = "Can a model build and extend a playable 3D world across several requests? A trial follows one project and one creator conversation across up to ten requests."
 scene_measure = "Counted: the world requirements verified at the latest saved request, out of all requirements due. Requirements cover requested features, phone controls in two emulated layouts and editable construction."
 scene_method = "Scoring: the evaluator plays the submitted build in a browser, checks controls in portrait and landscape phone layouts, and inspects construction and voxels."
 scene_decision = "Tells you: which model, harness and environment produced a playable world and which features survived later requests."

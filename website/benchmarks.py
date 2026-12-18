@@ -21,7 +21,6 @@ SLUGS = {
     "photo": "photo-matching",
     "changes": "diff-instruction-following",
 }
-PLACEHOLDER_MODELS = ("gpt-6.3-astra", "claude-opus", "claude-sonnet-5", "deepseek", "qwen")
 
 
 def family_url(key):
@@ -37,6 +36,8 @@ def context_label(value):
             return f"{value // 1024}k tokens"
         return f"{value:,} tokens"
     return esc(SETUP.get(value, value))
+
+
 GITHUB = "https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/"
 SETUP = {
     "objects-01": "Object pilot",
@@ -144,7 +145,7 @@ def image_ref(path, text):
 # PURPOSE: render the filterable trial table with unit-bearing headers and values.
 def trial_table(key, trials):
     names = (
-        "Model run (trial) · evidence",
+        "Project (trial) · evidence",
         "Model",
         "Harness",
         "Context window",
@@ -333,7 +334,7 @@ def elo(key, info, trials):
         <button type="button" data-choice="tie">Tie</button><button type="button" data-choice="uncertain">Unsure</button></div></div>
         <a data-save hidden download="matterbench-vote.json">Download review</a>
         <p class="sub">The file stays on this device. A reviewer’s identity, independence and unique submission need separate verification before inclusion.</p></details>"""
-    return f'''<section class="block" id="preference"><div class="row heading"><h2>Visual preference Elo by matched pair of builds (placeholder)</h2>
+    return f'''<section class="block" id="preference"><div class="row heading"><h2>Visual preference Elo by matched pair of builds</h2>
       <span class="label">{count} eligible · {excluded} excluded</span></div>
       <p>Each comparison has its own rating pool. A reviewer sees both orders. Agreement counts once, a tie scores ½, and inconsistent or uncertain answers are excluded.</p>
       <div class="bench-duo"><div><h3>Elo by matched pair of builds</h3>{"".join(bars)}{empty}</div>
@@ -513,62 +514,19 @@ def coverage_details(key, info):
     <p>Find the matching trial IDs and gaps in <code>configuration_coverage</code> in the <a href="{ROOT}data.json" download>trial data</a>. Untested settings have no score.</p></details>"""
 
 
-# PURPOSE: build the exact model/size/harness/context rows for the Elo section;
-# Elo and instruction-following values stay labeled placeholder.
-def ranking_rows(trials):
-    """Exact model, size, harness and max context; Elo and instruction following are placeholders."""
-    rows, seen = [], set()
-    for r in trials:
-        key = (r["model_id"], r["harness_id"], r["max_context_tokens"])
-        if key in seen:
-            continue
-        seen.add(key)
-        context = context_label(r["max_context_tokens"])
-        rows.append(
-            (r["model_id"], "unrecorded", r["harness_id"], context, 1500, "placeholder")
-        )
-    for model in PLACEHOLDER_MODELS:
-        for window in API["WINDOWS"]:
-            key = (model, "placeholder", window)
-            if key in seen or (model, "placeholder", window) in seen:
-                continue
-            rows.append(
-                (model, "placeholder", "placeholder", context_label(window), 1500, "placeholder")
-            )
-    return rows
-
-
-# PURPOSE: top-of-page linear Elo chart, table and A vs B list for one benchmark.
-def ranking_section(trials):
-    rows = ranking_rows(trials)
-    bars, cells, pairs = [], [], []
-    for model, size, harness, context, elo, follow in rows:
-        label_text = f"{model} · size {size} · {harness} · max context {context}"
-        pct = (elo - 1000) / 1000 * 100
-        bars.append(
-            f'<div class="elo-row"><b>{esc(label_text)}</b>'
-            f'<div class="elo-track"><span class="elo-bar" style="width:{pct:.1f}%"></span></div>'
-            f'<span class="elo-score">{elo:,} Elo <small>placeholder</small></span></div>'
-        )
-        cells.append(
-            f'<tr><th scope="row">{esc(model)}</th><td>{esc(size)}</td><td>{esc(harness)}</td>'
-            f'<td>{esc(context)}</td><td>{elo:,} Elo <small>placeholder</small></td><td>{esc(follow)}</td></tr>'
-        )
-    labels = [
-        f"{model} · size {size} · {harness} · max context {context}"
-        for model, size, harness, context, _elo, _follow in rows
-    ]
-    for i, a in enumerate(labels):
-        for b in labels[i + 1 :]:
-            pairs.append(f"<li>{esc(a)} vs {esc(b)} — placeholder</li>")
-    return f'''<section class="block bench-elo" id="ranking" data-elo-chart="linear">
-      <div class="row heading"><h2>Model and harness Elo ranking (placeholder)</h2><span class="label">placeholder</span></div>
-      <p class="sub" data-elo-note>Linear Elo scale from 1,000 to 2,000 Elo. Bars show placeholder values (1,500 Elo) until pairwise votes are recorded. The Y label and table use exact recorded model names, harnesses and max context; the Size column shows the recorded model size when present and unrecorded/placeholder when the source data has no size field. Max context is shown separately as 32k, 64k and 128k tokens.</p>
-      <div class="elo-axis"><span>1,000</span><span>1,250</span><span>1,500</span><span>1,750</span><span>2,000</span></div>
-      {"".join(bars)}
-      <div class="bench-scroll"><table class="elo-table"><thead><tr><th scope="col">Model</th><th scope="col">Size</th><th scope="col">Harness</th><th scope="col">Max context (tokens)</th><th scope="col">Elo score</th><th scope="col">Instruction following</th></tr></thead><tbody>{"".join(cells)}</tbody></table></div>
-      <h3>Pairwise A vs B comparisons (placeholder)</h3><ul class="elo-pairs">{"".join(pairs)}</ul>
-      </section>'''
+def ranking_section(trials, ratings):
+    """Report only the settings observed in this family and keep each ballot pool separate."""
+    present = {t["trial_id"] for t in trials}
+    votes = sum(r["votes"] for r in ratings if r["trial_id"] in present) // 2
+    status = (
+        f"{votes} eligible preference {'vote' if votes == 1 else 'votes'} in matched comparisons."
+        if votes
+        else "No eligible preference votes yet."
+    )
+    return (
+        '<section class="block" id="ranking"><h2>Visual preference</h2>'
+        f'<p>{status} <a href="#preference">See matched comparisons and voting rules</a></p></section>'
+    )
 
 
 def redirect_page(target, page):
@@ -576,11 +534,11 @@ def redirect_page(target, page):
         target,
         "Moved",
         f"This benchmark moved to {target}.",
-        f'<section class="intro"><p class="lede">This benchmark moved to <a href="{esc(target)}">{esc(target)}</a>.</p></section>',
+        f'<section class="intro"><p class="lede">This benchmark moved to <a data-benchmark-redirect href="{esc(target)}">{esc(target)}</a>.</p></section>',
     )
     return doc.replace(
         "</head>",
-        f'<meta http-equiv="refresh" content="0; url={esc(target)}"><meta name="robots" content="noindex"></head>',
+        f'<noscript><meta http-equiv="refresh" content="0; url={esc(target)}"></noscript><meta name="robots" content="noindex"></head>',
     )
 
 
@@ -636,12 +594,12 @@ def build(key, info, words, page):
     body = f'''<div class="bench-view" data-benchmark="{key}" data-report="{payload}">
     <section class="intro"><p class="eyebrow">Benchmark {API["FAMILIES"].index(key) + 1:02d} of 05</p>
     <h1>{esc(name)}</h1><p class="lede">{esc(purpose)}</p><dl class="bench-intent">{desc}</dl></section>
-    {ranking_section(trials)}
+    {ranking_section(trials, info["ratings"])}
     {schedule(info, words) if key == "scene" else ""}
     {controls(trials)}
-    <div class="row bench-info"><p aria-live="polite" data-count>{len(trials)} trials · {available} complete. A trial is one model run that answers one prompt.</p>
+    <div class="row bench-info"><p aria-live="polite" data-count>{len(trials)} trials · {available} complete. A trial follows one project through its recorded requests.</p>
     <a href="{ROOT}data.json" download>Download trial data</a><a href="{GITHUB}phase2/FAMILIES.md">Definitions</a></div>
-    {plot(trials, "one model run (trial)", None, metric, empty)}
+    {plot(trials, "project (trial)", None, metric, empty)}
     <section class="bench-data"><h2>{esc(name)}: every trial by model and harness</h2>
     {trial_table(key, trials)}<p data-empty class="bench-empty"{" hidden" if trials else ""}>{empty}</p>
     <p class="sub">One trial is one creation. A comparison matches two trials on a brief. Unrecorded limits and object counts remain unknown. Source size excludes dependency and build output.</p>{extra}</section>
@@ -666,6 +624,9 @@ def showcase_records():
     project = HERE.parent
     records = []
     for result_path in sorted((project / "phase2/results").glob("*/*/*/result.json")):
+        # Include only registered comparisons. Earlier towns have different rules.
+        if result_path.parent.parent.parent.name not in API["SLOTS"]:
+            continue
         result = json.loads(result_path.read_text(encoding="utf-8"))
         folder = result_path.parent
         image = HERE / "media" / folder.relative_to(project) / "overview.jpg"
@@ -689,7 +650,7 @@ def showcase_records():
                 "render": "overview render",
                 "verified": verified,
                 "applicable": applicable,
-                "url": f"/phase2/results/{result.get('slot', folder.parent.parent.name)}/",
+                "url": f"/phase2/results/{result['slot']}/#stage-{result['turn']}",
                 "image": "/" + str(image.relative_to(HERE / "media").as_posix()),
             }
         )
@@ -731,8 +692,8 @@ def showcase_records():
 # reader sees which model, harness, task, environment and render type produced it.
 def showcase_card(r):
     harness_short = r["harness"].split(" ")[0]
-    return f'''<article class="showcase-card" data-showcase-card data-model="{esc(r["model"])}" data-harness="{esc(harness_short)}" data-task="{esc(r["task"])}" data-environment="{esc(r["environment"])}" data-render="{esc(r["render"])}" data-score="{r["verified"]}">
-  <a class="showcase-shot" href="{esc(r["image"])}" target="_blank" rel="noopener"><img loading="lazy" src="{esc(r["image"])}" alt="{esc(r["title"])} overview render" width="320" height="180"></a>
+    return f'''<article class="showcase-card" data-showcase-card data-model="{esc(r["model"])}" data-harness="{esc(harness_short)}" data-task="{esc(r["task"])}" data-environment="{esc(r["environment"])}" data-render="{esc(r["render"])}" data-score="{r["verified"] / max(r["applicable"], 1)}">
+  <a class="showcase-shot" href="{esc(r["image"])}" target="_blank" rel="noopener"><img loading="lazy" src="{esc(r["image"])}" alt="{esc(r["title"])} · {esc(r["render"])}" width="320" height="180"></a>
   <div class="showcase-meta">
     <h3>{esc(r["title"])} · request {r["turn"]}</h3>
     <p class="showcase-score"><strong>{r["verified"]} of {r["applicable"]} checks passed</strong></p>
@@ -781,7 +742,7 @@ def showcase_page(words, page):
   <label>Environment<select data-showcase-filter="environment"><option value="all">All environments</option>{options(envs)}</select></label>
   <label>Render type<select data-showcase-filter="render"><option value="all">All render types</option>{options(renders)}</select></label>
   <label>Sort by<select data-showcase-sort>
-    <option value="score">Score: most checks passed first</option>
+    <option value="score">Highest fraction of checks passed</option>
     <option value="task">Task name</option>
     <option value="model">Model name</option>
     <option value="harness">Harness name</option>
@@ -792,8 +753,8 @@ def showcase_page(words, page):
     body = f'''<div class="bench-view">
   <section class="intro"><p class="eyebrow">MatterBench · recorded 3D builds</p>
   <h1>3D asset showcase</h1>
-  <p class="lede">Best recorded 3D builds from MatterBench runs, across models, harnesses, tasks, environments and render types. Every card links to its recorded result. Nothing in the gallery is generated for display.</p>
-  <p class="sub">Each score states the checks passed out of the checks due. A check is one pass/fail test of a stated requirement. A trial is one model run that answers one prompt.</p></section>
+  <p class="lede">Each image shows a recorded request from a registered world or the controlled object pilot. The gallery excludes the early E01 and E02 town studies.</p>
+  <p class="sub">Cards start in order of the fraction of checks passed. The requirements vary across tasks and requests. Several images can come from the same trial.</p></section>
   {controls}
   <p class="sub" data-showcase-count>{len(records)} recorded assets</p>
   <div class="showcase-grid">{cards}</div>
@@ -807,69 +768,49 @@ def showcase_page(words, page):
     return doc.replace("</head>", '<script defer src="/phase2/showcase.js"></script></head>')
 
 
-# PURPOSE: ranking page with the three categories (model, harness, harness and
-# model) and linear Elo charts. Values are placeholders until pairwise votes
-# are recorded; recorded model, harness and context names stay exact.
 def ranking_page(info, page):
-    trials = info["trials"]
-    recorded_models = sorted({r["model_id"] for r in trials if r.get("model_id")})
-    models = list(dict.fromkeys([*recorded_models, *PLACEHOLDER_MODELS]))
-    recorded_harnesses = sorted({r["harness_id"] for r in trials if r.get("harness_id")})
-    harnesses = list(dict.fromkeys([*recorded_harnesses, *API["HARNESS"], "placeholder"]))
-    windows = [f"{w // 1024}k tokens" for w in API["WINDOWS"]] + ["1,000k tokens"]
-    windows = list(dict.fromkeys(windows))
-
-    # PURPOSE: render one linear Elo chart with placeholder bars and the shared 1,000-2,000 axis.
-    def chart(title, labels):
-        bars = "".join(
-            f'<div class="elo-row"><b>{esc(label)}</b>'
-            f'<div class="elo-track"><span class="elo-bar" style="width:50.0%"></span></div>'
-            f'<span class="elo-score">1,500 Elo <small>placeholder</small></span></div>'
-            for label in labels
+    """Show observed settings and link to ratings in their original matched pools."""
+    sections = []
+    for key, title, fields in (
+        ("model", "Model", ("model_id",)),
+        ("harness", "Harness", ("harness_id",)),
+        ("combined", "Model and harness", ("model_id", "harness_id")),
+    ):
+        settings = defaultdict(int)
+        for trial in info["trials"]:
+            name = " · ".join(trial[field] for field in fields)
+            settings[name, context_label(trial["max_context_tokens"])] += 1
+        rows = "".join(
+            f'<tr><th scope="row">{esc(name)}</th><td>{context}</td><td>{count}</td></tr>'
+            for (name, context), count in sorted(settings.items())
         )
-        return (
-            f'<h3>{esc(title)}</h3>'
-            '<div class="elo-axis"><span>1,000</span><span>1,250</span><span>1,500</span><span>1,750</span><span>2,000</span></div>'
-            + bars
+        sections.append(
+            f'<section class="block" id="{key}"><h2>{title} coverage</h2>'
+            f'<div class="bench-scroll"><table><thead><tr><th scope="col">{title}</th>'
+            '<th scope="col">Context window</th><th scope="col">Trials</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div></section>'
         )
-
-    model_labels = [f"{m} · max context {', '.join(windows)}" for m in models]
-    harness_labels = [f"{h} · max context {', '.join(windows)}" for h in harnesses]
-    combined_labels = [f"{m} · {h} · max context {', '.join(windows)}" for m in models for h in harnesses[:2]]
-
-    # PURPOSE: render one ranking table with the exact recorded names and labeled placeholders.
-    def table(headers, rows):
-        head = "".join(f'<th scope="col">{esc(h)}</th>' for h in headers)
-        body = "".join(
-            "<tr>" + "".join(f"<td>{esc(c)}</td>" for c in row) + "</tr>" for row in rows
-        )
-        return f'<div class="bench-scroll"><table class="elo-table"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
-
-    body = f'''<div class="bench-view">
-  <section class="intro"><p class="eyebrow">MatterBench · ranking categories</p>
-  <h1>Model, harness and combined rankings</h1>
-  <p class="lede">Compare models, harnesses, and model + harness pairs on the same 1,000-2,000 linear Elo scale. Elo and instruction-following values are placeholders until pairwise votes and instruction-following trials are recorded. Model names, harness names and context windows are exact recorded values.</p>
-  <nav class="benchmark-tabs wrap" aria-label="Ranking categories"><a href="#model">Model ranking</a><a href="#harness">Harness ranking</a><a href="#combined">Harness and model ranking</a></nav></section>
-  <section class="block bench-elo" id="model" data-elo-chart="linear">
-    <h2>Model ranking</h2>
-    <p class="sub">Each model across its harnesses and context windows. Bars are placeholder 1,500 Elo.</p>
-    {chart("Model Elo ranking (placeholder)", model_labels)}
-    {table(["Model", "Context windows", "Elo score", "Instruction following"], [[m, ", ".join(windows), "1,500 Elo (placeholder)", "placeholder"] for m in models])}
-  </section>
-  <section class="block bench-elo" id="harness" data-elo-chart="linear">
-    <h2>Harness ranking</h2>
-    <p class="sub">Each harness across models and context windows. Bars are placeholder 1,500 Elo.</p>
-    {chart("Harness Elo ranking (placeholder)", harness_labels)}
-    {table(["Harness", "Context windows", "Elo score", "Instruction following"], [[h, ", ".join(windows), "1,500 Elo (placeholder)", "placeholder"] for h in harnesses])}
-  </section>
-  <section class="block bench-elo" id="combined" data-elo-chart="linear">
-    <h2>Harness and model ranking</h2>
-    <p class="sub">Each model + harness pair, with context windows listed. Bars are placeholder 1,500 Elo.</p>
-    {chart("Harness and model Elo ranking (placeholder)", combined_labels)}
-    {table(["Model", "Harness", "Context windows", "Elo score", "Instruction following"], [[m, h, ", ".join(windows), "1,500 Elo (placeholder)", "placeholder"] for m in models for h in harnesses[:2]])}
-  </section>
-</div>'''
-    return page("/phase2/rankings/", "Model, harness and combined rankings", "Model ranking, harness ranking and harness and model ranking with linear Elo charts.", body)
+    links = "".join(
+        f'<a href="{family_url(key)}#preference">[[families.{key}_name]]</a>'
+        for key in API["FAMILIES"]
+    )
+    status = (
+        "Reviewed ratings are available within matched comparisons."
+        if info["ratings"]
+        else "No eligible preference votes yet."
+    )
+    title = "Preference rankings and recorded configurations"
+    body = (
+        '<div class="bench-view"><section class="intro"><p class="eyebrow">MatterBench</p>'
+        f'<h1>{title}</h1><p class="lede">{status} Each comparison rates builds on the same brief. '
+        'The results cannot establish an overall model or harness ranking.</p>'
+        f'<div class="links">{links}</div></section>'
+        '<p>The tables count projects, including incomplete trials. Each project counts once per table. '
+        'An unrecorded context window means the run did not specify a limit.</p>'
+        + "".join(sections)
+        + "</div>"
+    )
+    return page("/phase2/rankings/", title, "Recorded settings and links to matched comparisons.", body)
 
 
 # PURPOSE: render the five benchmark pages, redirects, object trial pages,
@@ -953,8 +894,8 @@ def object_page(row, words, page):
             return f'<figure><a href="{path}"><img src="{path}" alt="{esc(caption)}" width="640"></a><figcaption>{esc(caption)}</figcaption></figure>'
 
         links = [
-            link("prompt.txt", "Prompt text"),
-            link("source.txt", "Model response source"),
+            link("prompt.txt", "Full request"),
+            link("source.txt", "Raw response"),
             link("receipt.json", "Run record (receipt.json)"),
             link("checked.json", "Requirement checks"),
         ]

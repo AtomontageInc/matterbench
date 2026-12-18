@@ -94,7 +94,7 @@ def test_recovery_visible_on_site():
     ):
         assert part in page
     assert page.count("Recorder interrupted · disk full") >= 2
-    assert 'id="guide-use"' in html["phase2/benchmarks/scene/index.html"].decode()
+    assert 'id="guide-use"' in html["phase2/benchmarks/iterated-scene/index.html"].decode()
 
 
 def test_second_pair_has_one_notice_tip_and_direct_view_links():
@@ -110,7 +110,7 @@ def test_second_pair_has_one_notice_tip_and_direct_view_links():
     assert "close the offer with its ×" not in stage
     for view in ("bridges", "inside", "approach", "reset", "accelerated"):
         assert f'data-view="{view}"' in stage
-    assert 'href="/phase2/benchmarks/scene/#guide-e05-2"' in stage
+    assert 'href="/phase2/benchmarks/iterated-scene/#guide-e05-2"' in stage
 
 
 def test_tunnel_release_includes_landing_and_interruption():
@@ -127,7 +127,7 @@ def test_tunnel_release_includes_landing_and_interruption():
         "passage/overhead.csv",
     ):
         assert f'href="/phase2/results/e05/03/vm/{name}"' in stage
-    assert 'href="/phase2/benchmarks/scene/#guide-e05-3"' in stage
+    assert 'href="/phase2/benchmarks/iterated-scene/#guide-e05-3"' in stage
     assert 'data-path-landscape="phone-resume/landscape-walk-turn.jpg"' in stage
 
 

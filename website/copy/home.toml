@@ -87,11 +87,11 @@ village = "The player entered five buildings in Brinewick Bay and four in Brineb
 
 why_eyebrow = "MatterBench · AI production readiness benchmark for the video-game industry"
 
-why_exists = "MatterBench asks one question: is AI ready for production work on 3D worlds and 3D assets in game art workflows? Each benchmark gives models the same prompt, scores the submitted build against concrete checks, and publishes the raw result. A trial is one model run that answers one prompt and submits one object or world."
+why_exists = "MatterBench tests how well coding agents build 3D assets and playable worlds for games. Each trial follows one project through one or more requests. The published records include failed attempts."
 
 showcase_title = "3D asset showcase"
 
-showcase_intro = "Recorded 3D builds from MatterBench runs. Filter by model, harness, task, environment and render type; sort by score, task or model. Every image comes from a recorded result; nothing is generated for the gallery."
+showcase_intro = "These six recorded views have the highest fraction of checks passed among available images from registered worlds and the object pilot. Checks differ across tasks and requests. The early E01 and E02 trials are excluded."
 
 showcase_all = "Open the full 3D asset showcase"
 
@@ -101,6 +101,6 @@ benchmarks_intro = "Each benchmark isolates one production workflow. Every score
 
 ranking_title = "Model, harness and combined rankings"
 
-ranking_intro = "Compare models, harnesses and model + harness pairs on the 1,000-2,000 linear Elo scale. Values are labeled placeholder until pairwise votes are recorded."
+ranking_intro = "Explore recorded model and harness combinations. Visual preference ratings are calculated within each matched comparison."
 
 ranking_all = "Open the ranking page"

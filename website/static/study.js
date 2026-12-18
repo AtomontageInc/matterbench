@@ -9,6 +9,12 @@ function captureLayout(path){
   return ({1:'portrait',2:'landscape'})[guest||local];
 }
 function oldLinks(){
+  // Retain links to a particular request, guide entry or progress panel on renamed pages.
+  const [moved] = document.querySelectorAll('a[data-benchmark-redirect]');
+  if (moved) {
+    location.replace(moved.pathname + location.search + location.hash);
+    return;
+  }
   if(location.pathname==='/' && /^#(?:look|axes|family|walk|descent|floor|tasks|farm|field|validation|explore|findings|controls|task|experiment|history|method|reproduce|home)(?:$|[/:?])/.test(location.hash)){
     location.replace('/archive.html'+location.hash);
   }

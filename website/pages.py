@@ -1281,7 +1281,7 @@ def section(duo, nmax, d):
         if not r.get("amendment", {}).get("skill_available"):
             return ""
         return (
-            f'<a href="/phase2/benchmarks/scene/#guide-{r["slot"]}-{i}">[[comparison.request_guides]]</a>'
+            f'<a href="/phase2/benchmarks/iterated-scene/#guide-{r["slot"]}-{i}">[[comparison.request_guides]]</a>'
         )
 
     observations = "".join(
@@ -1489,7 +1489,7 @@ def build_pair(slot, directory, start=1):
             )
             output += f'<p class="sub">Virtual Matter stills include a two-second wait. {note} <a href="{GH}/indexed">Creator tools and method</a></p>'
             if indexed:
-                output += '<p class="sub"><a href="/phase2/benchmarks/scene/#guide-use">[[comparison.guide_use]]</a></p>'
+                output += '<p class="sub"><a href="/phase2/benchmarks/iterated-scene/#guide-use">[[comparison.guide_use]]</a></p>'
             if task in ("lighthouse", "village"):
                 output += '<p class="sub"><a href="/phase2/benchmarks/iterated-scene/#documentation">Compare indexed and original guides on this brief</a></p>'
     if slot == "e04":

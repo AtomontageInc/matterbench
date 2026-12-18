@@ -75,7 +75,7 @@ def test_lookup_summary_counts_index_separately_and_keeps_failures():
 
 def test_only_pairs_with_index_access_link_to_the_log():
     html, _ = runpy.run_path("website/preview.py")["build"]()
-    link = b'href="/phase2/benchmarks/scene/#guide-use"'
+    link = b'href="/phase2/benchmarks/iterated-scene/#guide-use"'
     for pair in api["SLOTS"]:
         page = html.get(f"phase2/results/{pair}/index.html")
         if page is not None:
@@ -84,7 +84,7 @@ def test_only_pairs_with_index_access_link_to_the_log():
 
 def test_guide_links_land_on_the_specific_request():
     pages, _ = runpy.run_path("website/preview.py")["build"]()
-    scene = pages["phase2/benchmarks/scene/index.html"].decode()
+    scene = pages["phase2/benchmarks/iterated-scene/index.html"].decode()
     rows = [r for r in api["data"]()["scene_requests"] if r["trial_id"].endswith("-vm")]
     assert sum(r["skill_available"] for r in rows) >= 3
     for r in rows:
@@ -92,5 +92,5 @@ def test_guide_links_land_on_the_specific_request():
         target = f"guide-{slot}-{turn}"
         expected = int(r["skill_available"])
         entry = pages[f"phase2/results/{slot}/index.html"].decode()
-        assert entry.count(f'href="/phase2/benchmarks/scene/#{target}"') == expected
+        assert entry.count(f'href="/phase2/benchmarks/iterated-scene/#{target}"') == expected
         assert scene.count(f'id="{target}"') == expected

@@ -114,21 +114,6 @@
 .config-coverage li{margin:.5em 0}
 .config-coverage ul{padding-inline-start:1.3em}
 
-.bench-elo{margin:26px 0 8px;border:1px solid var(--edge);border-radius:11px;padding:clamp(14px,1.8vw,26px);background:#141a1d}
-.bench-elo .elo-axis{display:flex;justify-content:space-between;margin:10px 0 6px calc(34% + 15px);font-family:var(--mono);font-size:.72rem;color:var(--dim)}
-.bench-elo .elo-row{display:grid;grid-template-columns:34% minmax(0,1fr) 140px;gap:15px;align-items:center;padding:8px 0;border-bottom:1px solid var(--edge);font-size:.92rem}
-.bench-elo .elo-row b{font-weight:620;overflow-wrap:anywhere}
-.bench-elo .elo-track{position:relative;height:14px;background:#293638;border-radius:3px;overflow:hidden}
-.bench-elo .elo-bar{display:block;height:100%;background:var(--accent)}
-.bench-elo .elo-score{text-align:right;font-variant-numeric:tabular-nums}
-.bench-elo .elo-score small,.bench-elo .elo-table small{color:var(--dim);font-size:.78rem}
-.bench-elo .elo-table{width:100%;min-width:820px;border-collapse:collapse;margin-top:16px;font-size:.88rem}
-.bench-elo .elo-table th,.bench-elo .elo-table td{padding:9px 8px;text-align:left;border-bottom:1px solid var(--edge);vertical-align:top}
-.bench-elo .elo-table thead th{color:#c5d5d5;font-size:.8rem}
-.bench-elo .elo-pairs{padding-inline-start:1.2em;max-width:60ch}
-.bench-elo .elo-pairs li{margin:.25em 0}
-@media(max-width:680px){.bench-elo .elo-row{grid-template-columns:1fr;gap:4px}.bench-elo .elo-axis{margin-left:0}.bench-elo .elo-score{text-align:left}}
-
 /* PURPOSE: discrete per-item tokens replace unitless percentage bars. Each square is one counted item; green/blue = passed, dark = missed. */
 .unit-tokens{display:flex;flex-wrap:wrap;gap:4px;align-items:center;min-width:0}
 .unit-token{display:inline-block;width:12px;height:12px;border-radius:2px;border:1px solid #2f6f78;background:#1a2427}

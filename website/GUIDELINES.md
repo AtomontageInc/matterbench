@@ -32,8 +32,8 @@ whether the result answers the production-readiness question.
   "n=1".
 - Show context windows in k tokens: 32k, 64k, 128k, 1,000k. Write the exact
   number only when it is not a round multiple of 1,024.
-- Define "trial" at first use: one trial is one model run that answers one
-  prompt and submits one object or world. Never use "trial" as a bare heading.
+- A trial follows one project through its recorded requests. A scene
+  can have ten requests in one creator conversation.
 - A filter dropdown lists only values that occur in the recorded data, with
   the trial count beside each value. A zero-count option is omitted.
 
@@ -100,7 +100,7 @@ with rankings.
 1. Benchmark name and the production question it answers.
 2. "What is counted", "How it is scored", "What this tells you", "What it
    does not tell you" — each concrete and unit-bearing.
-3. Top linear Elo ranking section (placeholder values labeled).
+3. Preference vote status and a link to the matched comparisons.
 4. Discrete check tokens by model, harness, context, task size and source
    size.
 5. Trial table, coverage and documentation notes.
@@ -108,22 +108,25 @@ with rankings.
 
 ### 3.4 Ranking page
 
-`/phase2/rankings/` has three categories with charts:
+`/phase2/rankings/` shows the trial counts for three categories.
 
 - Model ranking (each model across harnesses and context windows).
 - Harness ranking (each harness across models and context windows).
 - Harness and model ranking (each model + harness pair, with context
   windows).
 
-Every chart uses the same 1,000–2,000 linear Elo axis and labels
-placeholder values until pairwise votes are recorded.
+Only list configurations present in the recorded trials. Keep missing
+limits unrecorded. Show ratings within matched comparisons once eligible
+votes exist. No overall model or harness ranking follows from those votes.
 
 ### 3.5 Showcase page
 
 `/phase2/showcase/` lists only recorded assets from `phase2/` and
 `website/media/`. Each card shows the recorded image, model, harness, task,
 environment, render type and score. Tags filter the gallery; sort controls
-order it by score, task, model or harness. No fabricated asset appears.
+order it by pass fraction, task, model or harness. The homepage selects
+the first six views by pass fraction. Exclude the earlier E01 and E02
+towns and keep their original history links.
 
 ## 4. ARCHITECTURE PRINCIPLES
 
