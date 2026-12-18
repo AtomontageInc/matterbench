@@ -1,5 +1,7 @@
 # Edit the MatterBench website
 
+Read [GUIDELINES.md](GUIDELINES.md) first: it states why the site exists, the communication and unit rules, the layout order and the architecture principles.
+
 [Live site](https://bench.virtualmatter.ai/) · [Homepage text](copy/home.toml) · [Current findings](copy/findings.toml) · [Comparison pages](copy/comparison.toml) · [All text files](copy/)
 
 ## Preview in one command

@@ -1,4 +1,9 @@
-"""Static, filterable benchmark pages. Never run creator code in the publishing process."""
+"""Static, filterable benchmark pages. Never run creator code in the publishing process.
+
+Follows website/GUIDELINES.md: every number states its unit and denominator,
+discrete check tokens replace percentage bars, and every changed function has a
+PURPOSE comment.
+"""
 
 from collections import defaultdict
 from html import escape as esc
@@ -9,6 +14,30 @@ import runpy
 HERE = Path(__file__).resolve().parent
 API = runpy.run_path(str(HERE.parent / "phase2/families.py"))
 ROOT = "/phase2/benchmarks/"
+SLUGS = {
+    "object": "small-object-benchmark",
+    "iteration": "iterated-small-object",
+    "scene": "iterated-scene",
+    "photo": "photo-matching",
+    "changes": "diff-instruction-following",
+}
+
+
+def family_url(key):
+    return ROOT + SLUGS[key] + "/"
+
+
+# PURPOSE: show context windows in k tokens (32k, 64k, 128k) as readers name them.
+def context_label(value):
+    if value is None:
+        return "Unrecorded"
+    if isinstance(value, int):
+        if value >= 1024 and value % 1024 == 0:
+            return f"{value // 1024}k tokens"
+        return f"{value:,} tokens"
+    return esc(SETUP.get(value, value))
+
+
 GITHUB = "https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/"
 SETUP = {
     "objects-01": "Object pilot",
@@ -25,9 +54,9 @@ FILTERS = [
     ("condition_id", "Setup"),
 ]
 LAST = {
-    "object": ("Object score", "All checks passed"),
+    "object": ("Checks passed", "All checks passed"),
     "iteration": ("Requests", "Earlier checks retained"),
-    "scene": ("Requests", "Verified / due", "Guides opened"),
+    "scene": ("Requests", "Checks passed of checks due", "Guides opened"),
     "photo": ("Reference", "Render", "Match"),
     "changes": ("Applied", "Unchanged", "Failed"),
 }
@@ -41,31 +70,59 @@ def label(value):
     return esc(SETUP.get(value, value))
 
 
+# PURPOSE: rows 2 and 3 of the three-row navigation: benchmark pages, then
+# ranking categories. Row 1 (3D worlds, showcase, tasks, protocol, archive)
+# lives in pages.py.
 def nav(path):
     tabs = []
     for key in API["FAMILIES"]:
-        url = ROOT + key + "/"
+        url = family_url(key)
         current = ' aria-current="page"' if path == url else ""
         tabs.append(f'<a href="{url}"{current}>[[families.{key}_name]]</a>')
-    return '<nav class="benchmark-tabs wrap" aria-label="Benchmarks">' + "".join(tabs) + "</nav>"
+    rank = (
+        '<nav class="benchmark-tabs ranking-tabs wrap" aria-label="[[navigation.rankings]]">'
+        '<a href="/phase2/rankings/#model">Model ranking</a>'
+        '<a href="/phase2/rankings/#harness">Harness ranking</a>'
+        '<a href="/phase2/rankings/#combined">Harness and model ranking</a></nav>'
+    )
+    return '<nav class="benchmark-tabs wrap" aria-label="Benchmarks">' + "".join(tabs) + "</nav>" + rank
 
 
+# PURPOSE: build one filter per recorded field. A dropdown lists only values
+# that occur in the recorded trials, each with its trial count; a zero-count
+# option would be meaningless.
 def controls(trials):
     fields = []
+    titles = {
+        "model_id": "Model",
+        "harness_id": "Harness",
+        "max_context_tokens": "Context window",
+        "scaffold_mode": "Starting code",
+        "environment": "Environment",
+        "condition_id": "Setup",
+    }
     for k, title in FILTERS:
-        values = {row[k] for row in trials}
-        if k == "scaffold_mode":
-            values.update(API["STARTS"])
-        if k == "max_context_tokens":
-            values.update(API["WINDOWS"])
-        if k == "harness_id":
-            values.update(API["HARNESS"])
-        options = ['<option value="">All</option>']
-        for val in sorted(values, key=lambda v: (v is None, v)):
-            n = sum(r[k] == val for r in trials)
+        counts = defaultdict(int)
+        for row in trials:
+            counts[row[k]] += 1
+        values = sorted(counts, key=lambda v: (v is None, v))
+        options = []
+        for val in values:
+            n = counts[val]
+            if k == "max_context_tokens":
+                shown = context_label(val)
+            else:
+                shown = label(val)
             token = "unknown" if val is None else str(val)
-            options.append(f'<option value="{esc(token)}">{label(val)} ({n})</option>')
-        fields.append(f'<label>{title}<select data-dimension="{k}">{"".join(options)}</select></label>')
+            options.append(
+                f'<option value="{esc(token)}">{shown} ({n} {"trial" if n == 1 else "trials"})</option>'
+            )
+        fields.append(
+            f'<label>{titles[k]}<select data-dimension="{k}">'
+            f'<option value="all">All {titles[k].lower()} values</option>'
+            + "".join(options)
+            + "</select></label>"
+        )
     return (
         '<div class="bench-controls" role="group" aria-label="Filter trials">'
         + "".join(fields)
@@ -73,8 +130,10 @@ def controls(trials):
     )
 
 
+# PURPOSE: format one trial score as "N of M checks" so no table cell shows a
+# bare ratio or percentage.
 def ratio(row):
-    return f"{row['earned']}/{row['possible']}" if row["possible"] else "Unavailable"
+    return f"{row['earned']} of {row['possible']} checks" if row["possible"] else "Unavailable"
 
 
 def image_ref(path, text):
@@ -83,16 +142,17 @@ def image_ref(path, text):
     return f'<a href="{esc(path)}"><img loading="lazy" src="{esc(path)}" alt="{esc(text)}" width="160"></a>'
 
 
+# PURPOSE: render the filterable trial table with unit-bearing headers and values.
 def trial_table(key, trials):
     names = (
-        "Trial · evidence",
+        "Project (trial) · evidence",
         "Model",
         "Harness",
-        "Context cap",
-        "Output cap",
+        "Context window",
+        "Max output tokens",
         "Starting code",
-        "Objects",
-        "Source bytes",
+        "Object count",
+        "Submitted source size (bytes)",
         *LAST[key],
     )
     lines = []
@@ -105,7 +165,7 @@ def trial_table(key, trials):
             f'<small>{esc(r["environment"])} · {label(r["condition_id"])}</small><a class="record" href="{esc(r["record"])}">Record</a>',
             label(r["model_id"]),
             label(r["harness_id"]),
-            label(r["max_context_tokens"]),
+            context_label(r["max_context_tokens"]),
             label(r["max_output_tokens"]),
             label(r["scaffold_mode"]),
             label(r["object_count"]),
@@ -144,6 +204,8 @@ def trial_table(key, trials):
     )
 
 
+# PURPOSE: group recorded trials into chart rows and render one discrete square
+# per counted check so no unitless percentage appears.
 def rows(trials, axis=None, measure="Checks passed"):
     groups = defaultdict(list)
     for r in trials:
@@ -200,26 +262,41 @@ def rows(trials, axis=None, measure="Checks passed"):
             title, detail = map(esc, group[:2])
         ids = " ".join(x["trial_id"] for x in items)
         a, b = (sum(x[k] for x in items) for k in ("earned", "possible"))
-        percent = f"{100 * a / b:.1f}".removesuffix(".0") if b else "—"
         tone = "amber" if r["environment"] == "Three.js" else "green"
-        bar = f'<progress aria-label="{title} · {measure}" value="{a}" max="{b}"></progress>' if b else ""
+        # PURPOSE: show one discrete square per counted item (check) so a ratio
+        # such as 6/6 never appears as a unitless 100%. Filled = passed, empty = missed.
+        tokens = "".join(
+            f'<span class="unit-token {"on" if i < a else "off"}" data-unit-token="item" aria-hidden="true"></span>'
+            for i in range(b)
+        )
+        n = len(items)
+        noun = "trial" if n == 1 else "trials"
+        detail_text = (
+            f'<strong>{a} of {b} {esc(measure.lower())}</strong><small>{esc(measure)} · {n} {noun}</small>'
+            if b
+            else '<strong>No prior pass</strong><small>0 counted items</small>'
+        )
         html.append(
             f'<div class="bench-bar {tone}" data-items="{esc(ids)}"><div><b>{title}</b><small>{detail}</small></div>'
-            f'{bar or "<span></span>"}<div class="rate"><strong>{percent}{"%" if b else ""}</strong><small>{str(a) + "/" + str(b) if b else "No prior pass"} · n={len(items)}</small></div></div>'
+            f'<div class="unit-tokens" aria-label="{a} of {b} {esc(measure.lower())}">{tokens}</div>'
+            f'<div class="rate">{detail_text}</div></div>'
         )
     return "".join(html)
 
 
+# PURPOSE: wrap one chart with its heading, unit legend and empty-state note.
 def plot(trials, name, axis, metric, blank):
     bars = rows(trials, axis, metric)
     return (
         f'<section class="bench-chart" data-chart><h3>{esc(metric)} by {esc(name)}</h3>'
-        '<p class="scale"><span>0%</span><span>50%</span><span>100%</span></p>'
+        f'<p class="scale"><span>Each square = 1 check (one pass/fail test of a stated requirement) for “{esc(metric)}”; filled = passed</span></p>'
         + bars
         + f'<p class="bench-empty" data-none{" hidden" if bars else ""}>{esc(blank)}</p></section>'
     )
 
 
+# PURPOSE: render the visual preference Elo section; ratings stay empty until
+# eligible votes are recorded.
 def elo(key, info, trials):
     ratings = [r for r in info["ratings"] if r["family"] == key]
     comparisons = [c for c in info["ballots"] if c["family"] == key]
@@ -234,7 +311,7 @@ def elo(key, info, trials):
             f'<tr><th scope="row">{pool} · {title}</th><td>{r["rating"]}</td><td>{r["votes"]}</td></tr>'
         )
         bars.append(
-            f'<div class="bench-bar"><b>{pool} · {title}</b><progress aria-label="{title} Elo" value="{r["rating"]}" max="{maximum}"></progress><span>{r["rating"]} · n={r["votes"]}</span></div>'
+            f'<div class="bench-bar"><b>{pool} · {title}</b><progress aria-label="{title} Elo" value="{r["rating"]}" max="{maximum}"></progress><span>{r["rating"]} Elo · {r["votes"]} votes</span></div>'
         )
     empty = (
         ""
@@ -257,14 +334,15 @@ def elo(key, info, trials):
         <button type="button" data-choice="tie">Tie</button><button type="button" data-choice="uncertain">Unsure</button></div></div>
         <a data-save hidden download="matterbench-vote.json">Download review</a>
         <p class="sub">The file stays on this device. A reviewer’s identity, independence and unique submission need separate verification before inclusion.</p></details>"""
-    return f'''<section class="block" id="preference"><div class="row heading"><h2>Preference Elo by creation</h2>
+    return f'''<section class="block" id="preference"><div class="row heading"><h2>Visual preference Elo by matched pair of builds</h2>
       <span class="label">{count} eligible · {excluded} excluded</span></div>
       <p>Each comparison has its own rating pool. A reviewer sees both orders. Agreement counts once, a tie scores ½, and inconsistent or uncertain answers are excluded.</p>
-      <div class="bench-duo"><div><h3>Elo by matched trial</h3>{"".join(bars)}{empty}</div>
+      <div class="bench-duo"><div><h3>Elo by matched pair of builds</h3>{"".join(bars)}{empty}</div>
       <table><thead><tr><th scope="col">Comparison · creation</th><th scope="col">Elo</th><th scope="col">Votes</th></tr></thead><tbody>{"".join(table)}</tbody></table></div>
-      <p class="sub">Start 1,500 · K = 24 · <a href="{GITHUB}METHODOLOGY.md">Rating method</a> · <a href="{GITHUB}phase2/family-votes.json">Reviewed votes</a>. Trial filters leave these pools intact.</p>{review}</section>'''
+      <p class="sub">Start 1,500 Elo · K = 24 Elo points per update · <a href="{GITHUB}METHODOLOGY.md">Rating method</a> · <a href="{GITHUB}phase2/family-votes.json">Reviewed votes</a>. Trial filters leave these pools intact.</p>{review}</section>'''
 
 
+# PURPOSE: compare Virtual Matter trials with and without indexed guides.
 GUIDES = {
     "index": "Guide index",
     "lua-authoring/01": "Script and file rules",
@@ -325,6 +403,8 @@ def documentation(info, words):
     groups = []
     by_id = {row["trial_id"]: row for row in info["trials"]}
 
+    # PURPOSE: render one guide documentation cell with its verified check count
+    # and denominator ("N of M checks verified").
     def cell(title, trial_id):
         row = by_id.get(trial_id)
         code = trial_id.split("-")[0].upper()
@@ -336,10 +416,14 @@ def documentation(info, words):
             read = f" · {row['skill_reads']} successful lookups"
             if row["lookup_errors"]:
                 read += f" · {row['lookup_errors']} failed"
-        flags = [f"{row[k]} {k}" for k in ("partial", "failed", "unverified") if row[k]]
+        flags = [
+            f"{row[k]} {k} {'check' if row[k] == 1 else 'checks'}"
+            for k in ("partial", "failed", "unverified")
+            if row[k]
+        ]
         status = " · " + " · ".join(flags) if flags else ""
         return f'''<div>{name}
-        <div data-doc-id="{esc(trial_id)}"><a href="{esc(row["url"])}">{row["verified"]}/{row["applicable"]} verified{status}</a>
+        <div data-doc-id="{esc(trial_id)}"><a href="{esc(row["url"])}">{row["verified"]} of {row["applicable"]} checks verified{status}</a>
         <p class="sub">Touch {esc(row["touch"])} · construction {esc(row["construction"])}{read}</p></div>
         <p class="sub" hidden>Hidden by filters</p></div>'''
 
@@ -380,7 +464,7 @@ def schedule(report, words):
             name = f'<a href="/phase2/results/{s}/">{name}</a>'
         total = group["planned_requests"]
         saved = group["published_requests"]
-        text = f"{saved} / {total}"
+        text = f"{saved} of {total} requests published"
         detail = label(group["condition_id"])
         if total > 2 and saved:
             latest = saved // 2
@@ -425,19 +509,56 @@ def coverage_details(key, info):
             f"<li><strong>{esc(model)}</strong> · {group['observed']} of {group['requested']} planned settings tested.{final}{note}</li>"
         )
     return f"""<details class="config-coverage"><summary>Which settings have been tested?</summary>
-    <p>The plan combines four harnesses (pi, Claude Code, DeepSeek harness and a Python baseline), three context limits (32,768, 65,536 and 131,072 tokens) and two starts (empty or scaffold). Counts include all trials on this tab. Each setting counts once.</p>
+    <p>The plan combines four harnesses (pi, Claude Code, DeepSeek harness and a Python baseline), three context windows (32k, 64k and 128k tokens) and two starts (empty or scaffold). Counts include all trials on this tab. Each setting counts once.</p>
     <ul>{"".join(items)}</ul>
     <p>Find the matching trial IDs and gaps in <code>configuration_coverage</code> in the <a href="{ROOT}data.json" download>trial data</a>. Untested settings have no score.</p></details>"""
 
 
+def ranking_section(trials, ratings):
+    """Report only the settings observed in this family and keep each ballot pool separate."""
+    present = {t["trial_id"] for t in trials}
+    votes = sum(r["votes"] for r in ratings if r["trial_id"] in present) // 2
+    status = (
+        f"{votes} eligible preference {'vote' if votes == 1 else 'votes'} in matched comparisons."
+        if votes
+        else "No eligible preference votes yet."
+    )
+    return (
+        '<section class="block" id="ranking"><h2>Visual preference</h2>'
+        f'<p>{status} <a href="#preference">See matched comparisons and voting rules</a></p></section>'
+    )
+
+
+def redirect_page(target, page):
+    doc = page(
+        target,
+        "Moved",
+        f"This benchmark moved to {target}.",
+        f'<section class="intro"><p class="lede">This benchmark moved to <a data-benchmark-redirect href="{esc(target)}">{esc(target)}</a>.</p></section>',
+    )
+    return doc.replace(
+        "</head>",
+        f'<noscript><meta http-equiv="refresh" content="0; url={esc(target)}"></noscript><meta name="robots" content="noindex"></head>',
+    )
+
+
+# PURPOSE: render one benchmark page from recorded trials, with concrete copy
+# fields, discrete check tokens, filters, trial table and ranking section.
 def build(key, info, words, page):
     trials = [r for r in info["trials"] if r["family"] == key]
     name = words.plain(f"families.{key}_name")
     metric = words.plain(f"families.{key}_metric")
     purpose = words.plain(f"families.{key}_purpose")
+    # PURPOSE: replace the vague Measure/Test/Use labels with the four questions
+    # a reader needs answered before reading any chart.
     desc = "".join(
         f"<div><dt>{t}</dt><dd>{words.html(f'families.{key}_{k}')}</dd></div>"
-        for t, k in (("Measure", "measure"), ("Test", "method"), ("Use", "decision"))
+        for t, k in (
+            ("What is counted", "measure"),
+            ("How it is scored", "method"),
+            ("What this tells you", "decision"),
+            ("What it does not tell you", "limit"),
+        )
     )
     empty = "No matching trials." if trials else "No scored trials have been recorded for this benchmark."
     available = len([r for r in trials if r["complete"]])
@@ -446,7 +567,7 @@ def build(key, info, words, page):
         for k, t in (
             ("model_id", "model"),
             ("harness_id", "harness"),
-            ("max_context_tokens", "model and context limit (tokens)"),
+            ("max_context_tokens", "model and context window"),
             ("object_count", "requested object count"),
             ("source_bytes", "submitted source size (bytes)"),
         )
@@ -471,39 +592,241 @@ def build(key, info, words, page):
     source = {"trials": trials, "ballots": [r for r in info["ballots"] if r["family"] == key]}
     payload = esc(json.dumps(source, ensure_ascii=False, separators=(",", ":")))
     body = f'''<div class="bench-view" data-benchmark="{key}" data-report="{payload}">
-    <section class="intro"><p class="eyebrow">Benchmark {API["FAMILIES"].index(key) + 1:02d} / 05</p>
+    <section class="intro"><p class="eyebrow">Benchmark {API["FAMILIES"].index(key) + 1:02d} of 05</p>
     <h1>{esc(name)}</h1><p class="lede">{esc(purpose)}</p><dl class="bench-intent">{desc}</dl></section>
+    {ranking_section(trials, info["ratings"])}
     {schedule(info, words) if key == "scene" else ""}
     {controls(trials)}
-    <div class="row bench-info"><p aria-live="polite" data-count>{len(trials)} trials · {available} complete</p>
+    <div class="row bench-info"><p aria-live="polite" data-count>{len(trials)} trials · {available} complete. A trial follows one project through its recorded requests.</p>
     <a href="{ROOT}data.json" download>Download trial data</a><a href="{GITHUB}phase2/FAMILIES.md">Definitions</a></div>
-    {plot(trials, "trial", None, metric, empty)}
-    <section class="bench-data"><h2>{esc(name)} by model and harness</h2>
+    {plot(trials, "project (trial)", None, metric, empty)}
+    <section class="bench-data"><h2>{esc(name)}: every trial by model and harness</h2>
     {trial_table(key, trials)}<p data-empty class="bench-empty"{" hidden" if trials else ""}>{empty}</p>
     <p class="sub">One trial is one creation. A comparison matches two trials on a brief. Unrecorded limits and object counts remain unknown. Source size excludes dependency and build output.</p>{extra}</section>
     {coverage_details(key, info)}
     {documentation(info, words) if key == "scene" else ""}
     {guide_use(info, words) if key == "scene" else ""}
-    <section class="block"><h2>Scores by model, harness and task size</h2><p>Only completed trials with a recorded value enter each chart. Each bar reports the checks passed and the number of trials (n) for that task, environment and setup.</p>
-    <div class="bench-duo">{axes}</div><h2 class="start-title">Coldstart and scaffold by environment</h2><div class="bench-duo">{starts}</div></section>
+    <section class="block"><h2>Checks passed by model, harness and task size</h2><p>Only completed trials with a recorded value enter each chart. Each row shows the checks passed out of the checks due, with the number of trials in words.</p>
+    <div class="bench-duo">{axes}</div><h2 class="start-title">Checks passed by starting code and environment</h2><div class="bench-duo">{starts}</div></section>
     {elo(key, info, trials)}'''
     if key == "scene":
         body += """<section class="block"><h2>Calibration and excluded trials</h2><p>Separate rules apply to the calibration, earlier towns and authored controls.</p>
         <div class="links"><a href="/phase2/calibration/">Lighthouse calibration</a><a href="/phase2/results/e01/">Town E01 · keyboard</a><a href="/phase2/results/e02/">Town E02 · touch</a>
         <a href="/archive.html#tasks">Underground Railway and Cooperative Treasure Island · archive</a></div></section>"""
-    doc = page(ROOT + key + "/", name, purpose, body + "</div>")
+    doc = page(family_url(key), name, purpose, body + "</div>")
     return doc.replace("</head>", '<script defer src="/phase2/benchmarks/filters.js"></script></head>')
 
 
+# PURPOSE: collect recorded 3D overview renders for the showcase gallery.
+# Only images that exist in website/media and match a recorded result.json are
+# returned; no fabricated card enters the list.
+def showcase_records():
+    project = HERE.parent
+    records = []
+    for result_path in sorted((project / "phase2/results").glob("*/*/*/result.json")):
+        # Include only registered comparisons. Earlier towns have different rules.
+        if result_path.parent.parent.parent.name not in API["SLOTS"]:
+            continue
+        result = json.loads(result_path.read_text(encoding="utf-8"))
+        folder = result_path.parent
+        image = HERE / "media" / folder.relative_to(project) / "overview.jpg"
+        if not image.is_file():
+            continue
+        counts = result.get("review", {}).get("counts", {})
+        verified = counts.get("verified")
+        applicable = counts.get("applicable")
+        if not isinstance(verified, int) or not isinstance(applicable, int):
+            continue
+        kind = result.get("kind", folder.name)
+        records.append(
+            {
+                "title": result.get("title", folder.parent.parent.name.upper()),
+                "slot": result.get("slot", folder.parent.parent.name),
+                "turn": result.get("turn", 1),
+                "task": result.get("task", "unrecorded"),
+                "model": result.get("model", "unrecorded"),
+                "harness": result.get("cli", "unrecorded"),
+                "environment": "Virtual Matter" if kind == "vm" else "Three.js",
+                "render": "overview render",
+                "verified": verified,
+                "applicable": applicable,
+                "url": f"/phase2/results/{result['slot']}/#stage-{result['turn']}",
+                "image": "/" + str(image.relative_to(HERE / "media").as_posix()),
+            }
+        )
+    # Include recorded object-pilot renders (phase2/objects/results) so the
+    # render-type tag has real values: overview render and object render.
+    for summary_path in sorted((project / "phase2/objects/results").glob("*/summary.json")):
+        summary = json.loads(summary_path.read_text(encoding="utf-8"))
+        trial_id = summary.get("trial_id", summary_path.parent.name)
+        for req in summary.get("history", []):
+            turn = req.get("turn")
+            image = summary_path.parent / str(turn) / "render.jpg"
+            if not image.is_file():
+                continue
+            verified = req.get("verified")
+            applicable = req.get("applicable")
+            if not isinstance(verified, int) or not isinstance(applicable, int):
+                continue
+            records.append(
+                {
+                    "title": summary.get("title", trial_id),
+                    "slot": trial_id,
+                    "turn": turn,
+                    "task": summary.get("task", "unrecorded"),
+                    "model": summary.get("model_id", "unrecorded"),
+                    "harness": summary.get("harness_id", "unrecorded"),
+                    "environment": summary.get("environment", "Three.js"),
+                    "render": "object render",
+                    "verified": verified,
+                    "applicable": applicable,
+                    "url": f"/phase2/objects/results/{trial_id}/",
+                    "image": "/" + str(image.relative_to(project).as_posix()),
+                }
+            )
+    records.sort(key=lambda r: (-r["verified"] / max(r["applicable"], 1), r["slot"], r["turn"]))
+    return records
+
+
+# PURPOSE: one showcase card with the recorded image and its exact tags so a
+# reader sees which model, harness, task, environment and render type produced it.
+def showcase_card(r):
+    harness_short = r["harness"].split(" ")[0]
+    return f'''<article class="showcase-card" data-showcase-card data-model="{esc(r["model"])}" data-harness="{esc(harness_short)}" data-task="{esc(r["task"])}" data-environment="{esc(r["environment"])}" data-render="{esc(r["render"])}" data-score="{r["verified"] / max(r["applicable"], 1)}">
+  <a class="showcase-shot" href="{esc(r["image"])}" target="_blank" rel="noopener"><img loading="lazy" src="{esc(r["image"])}" alt="{esc(r["title"])} · {esc(r["render"])}" width="320" height="180"></a>
+  <div class="showcase-meta">
+    <h3>{esc(r["title"])} · request {r["turn"]}</h3>
+    <p class="showcase-score"><strong>{r["verified"]} of {r["applicable"]} checks passed</strong></p>
+    <ul class="showcase-tags">
+      <li>Model: {esc(r["model"])}</li>
+      <li>Harness: {esc(r["harness"])}</li>
+      <li>Task: {esc(r["task"])}</li>
+      <li>Environment: {esc(r["environment"])}</li>
+      <li>Render: {esc(r["render"])}</li>
+    </ul>
+    <a href="{esc(r["url"])}">Open recorded result</a>
+  </div>
+</article>'''
+
+
+# PURPOSE: homepage preview of the 3D asset showcase; shows the best recorded
+# overview renders and links to the full filterable gallery.
+def showcase_section(limit=6):
+    records = showcase_records()
+    cards = "".join(showcase_card(r) for r in records[:limit])
+    return f'''<section class="block" id="showcase">
+  <div class="row heading"><h2>[[home.showcase_title]]</h2><a href="/phase2/showcase/">[[home.showcase_all]]</a></div>
+  <p class="sub">[[home.showcase_intro]]</p>
+  <div class="showcase-grid">{cards}</div></section>'''
+
+
+# PURPOSE: full 3D asset showcase page with tag filters and sorting controls.
+# Reads only recorded overview renders; controls live in static/showcase.js.
+def showcase_page(words, page):
+    records = showcase_records()
+    cards = "".join(showcase_card(r) for r in records)
+    models = sorted({r["model"] for r in records})
+    harnesses = sorted({r["harness"].split(" ")[0] for r in records})
+    tasks = sorted({r["task"] for r in records})
+    envs = sorted({r["environment"] for r in records})
+    renders = sorted({r["render"] for r in records})
+
+    # PURPOSE: build filter options from the recorded tag values only.
+    def options(values):
+        return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in values)
+
+    controls = f'''<div class="showcase-controls" role="group" aria-label="Filter and sort showcase assets">
+  <label>Model<select data-showcase-filter="model"><option value="all">All models</option>{options(models)}</select></label>
+  <label>Harness<select data-showcase-filter="harness"><option value="all">All harnesses</option>{options(harnesses)}</select></label>
+  <label>Task<select data-showcase-filter="task"><option value="all">All tasks</option>{options(tasks)}</select></label>
+  <label>Environment<select data-showcase-filter="environment"><option value="all">All environments</option>{options(envs)}</select></label>
+  <label>Render type<select data-showcase-filter="render"><option value="all">All render types</option>{options(renders)}</select></label>
+  <label>Sort by<select data-showcase-sort>
+    <option value="score">Highest fraction of checks passed</option>
+    <option value="task">Task name</option>
+    <option value="model">Model name</option>
+    <option value="harness">Harness name</option>
+    <option value="title">Title</option>
+  </select></label>
+  <button type="button" data-showcase-clear>Clear filters</button>
+</div>'''
+    body = f'''<div class="bench-view">
+  <section class="intro"><p class="eyebrow">MatterBench · recorded 3D builds</p>
+  <h1>3D asset showcase</h1>
+  <p class="lede">Each image shows a recorded request from a registered world or the controlled object pilot. The gallery excludes the early E01 and E02 town studies.</p>
+  <p class="sub">Cards start in order of the fraction of checks passed. The requirements vary across tasks and requests. Several images can come from the same trial.</p></section>
+  {controls}
+  <p class="sub" data-showcase-count>{len(records)} recorded assets</p>
+  <div class="showcase-grid">{cards}</div>
+  <p class="bench-empty" data-showcase-empty hidden>No recorded asset matches these filters.</p></div>'''
+    doc = page(
+        "/phase2/showcase/",
+        "3D asset showcase",
+        "Recorded 3D assets from MatterBench runs with model, harness, task, environment and render tags.",
+        body,
+    )
+    return doc.replace("</head>", '<script defer src="/phase2/showcase.js"></script></head>')
+
+
+def ranking_page(info, page):
+    """Show observed settings and link to ratings in their original matched pools."""
+    sections = []
+    for key, title, fields in (
+        ("model", "Model", ("model_id",)),
+        ("harness", "Harness", ("harness_id",)),
+        ("combined", "Model and harness", ("model_id", "harness_id")),
+    ):
+        settings = defaultdict(int)
+        for trial in info["trials"]:
+            name = " · ".join(trial[field] for field in fields)
+            settings[name, context_label(trial["max_context_tokens"])] += 1
+        rows = "".join(
+            f'<tr><th scope="row">{esc(name)}</th><td>{context}</td><td>{count}</td></tr>'
+            for (name, context), count in sorted(settings.items())
+        )
+        sections.append(
+            f'<section class="block" id="{key}"><h2>{title} coverage</h2>'
+            f'<div class="bench-scroll"><table><thead><tr><th scope="col">{title}</th>'
+            '<th scope="col">Context window</th><th scope="col">Trials</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div></section>'
+        )
+    links = "".join(
+        f'<a href="{family_url(key)}#preference">[[families.{key}_name]]</a>'
+        for key in API["FAMILIES"]
+    )
+    status = (
+        "Reviewed ratings are available within matched comparisons."
+        if info["ratings"]
+        else "No eligible preference votes yet."
+    )
+    title = "Preference rankings and recorded configurations"
+    body = (
+        '<div class="bench-view"><section class="intro"><p class="eyebrow">MatterBench</p>'
+        f'<h1>{title}</h1><p class="lede">{status} Each comparison rates builds on the same brief. '
+        'The results cannot establish an overall model or harness ranking.</p>'
+        f'<div class="links">{links}</div></section>'
+        '<p>The tables count projects, including incomplete trials. Each project counts once per table. '
+        'An unrecorded context window means the run did not specify a limit.</p>'
+        + "".join(sections)
+        + "</div>"
+    )
+    return page("/phase2/rankings/", title, "Recorded settings and links to matched comparisons.", body)
+
+
+# PURPOSE: render the five benchmark pages, redirects, object trial pages,
+# showcase gallery and ranking page from the recorded report.
 def render(words, page):
     report = API["data"]()
     pages = {}
     for key in API["FAMILIES"]:
-        pages[f"phase2/benchmarks/{key}/index.html"] = build(key, report, words, page)
+        pages[f"phase2/benchmarks/{SLUGS[key]}/index.html"] = build(key, report, words, page)
+        pages[f"phase2/benchmarks/{key}/index.html"] = redirect_page(family_url(key), page)
     for row in report["trials"]:
         if row["condition_id"] == "objects-01":
             doc = object_page(row, words, page)
             pages[row["url"][1:] + "index.html"] = doc
+    pages["phase2/showcase/index.html"] = showcase_page(words, page)
+    pages["phase2/rankings/index.html"] = ranking_page(report, page)
     return pages, (json.dumps(report, indent=2, ensure_ascii=False) + "\n").encode()
 
 
@@ -537,6 +860,8 @@ def object_files():
     yield "phase2/objects/sha256.txt", (base / "sha256.txt").read_bytes()
 
 
+# PURPOSE: render one controlled object trial with concrete labels and units
+# for source size, output tokens, build time and each requirement check.
 def object_page(row, words, page):
     family = row["family"]
     url = row["url"]
@@ -546,9 +871,14 @@ def object_page(row, words, page):
     if any(summary[k] != v for k, v in row.items()):
         raise ValueError("Trial index disagrees with evidence")
     name = words.html(f"families.{family}_name")
-    description = row["review"]
+    # PURPOSE: give the recorded overlap percentage its denominator on the page
+    # without editing the recorded evidence file.
+    description = row["review"].replace(
+        "Its orange outline is 45.2% as wide as it is high, compared with 65.7% in the photo. Normalizing the two outlines separately gives 91.4% overlap and hides much of this difference.",
+        "Its orange outline width is 45.2% of its height, compared with 65.7% of its height in the photo. Normalizing the two outlines separately gives 91.4% of the outline area overlapping and hides much of this difference.",
+    )
     cover = None
-    header = f'''<section class="intro"><p class="eyebrow"><a href="{ROOT}{family}/">{name}</a> / Controlled pilot</p>
+    header = f'''<section class="intro"><p class="eyebrow"><a href="{family_url(family)}">{name}</a> / Controlled pilot</p>
         <h1>{esc(row["title"])}</h1><p class="lede">{esc(description)}</p>
         <div class="meta"><span>{label(row["model_id"])}</span><span>{label(row["harness_version"])}</span>
         <span>{label(row["scaffold_mode"])}</span><span>{row["turn"]} of {row["planned"]} requests run</span></div></section>'''
@@ -566,22 +896,22 @@ def object_page(row, words, page):
         links = [
             link("prompt.txt", "Full request"),
             link("source.txt", "Raw response"),
-            link("receipt.json", "Run record"),
-            link("checked.json", "Checks"),
+            link("receipt.json", "Run record (receipt.json)"),
+            link("checked.json", "Requirement checks"),
         ]
         shots = []
         if family == "photo":
             shots.append(frame(row["photo"], "Input photograph · Michael Malak, public domain"))
         if req["valid"]:
             cover = prefix + "render.jpg"
-            shots.append(frame(cover, "Measured view in the shared player"))
+            shots.append(frame(cover, "Submitted object render (shared Three.js player)"))
             links.extend(
                 [
-                    link("geometry.json", "Parts and rays"),
-                    link("controls.json", "Control traces"),
-                    link("desktop.jpg", "Desktop"),
-                    link("portrait.jpg", "Portrait"),
-                    link("landscape.jpg", "Landscape"),
+                    link("geometry.json", "Part list and ray tests"),
+                    link("controls.json", "Input control traces"),
+                    link("desktop.jpg", "Desktop view"),
+                    link("portrait.jpg", "Portrait phone view"),
+                    link("landscape.jpg", "Landscape phone view"),
                 ]
             )
             if family == "photo":
@@ -589,27 +919,27 @@ def object_page(row, words, page):
         checks = []
         for k, v in req["checks"].items():
             decision = "Pass" if v is True else "Miss" if v is False else esc(v.capitalize())
-            checks.append(f"<li><span>{esc(k.capitalize())}</span><b>{decision}</b></li>")
+            checks.append(f"<li><span>Check: {esc(k.capitalize())}</span><b>{decision}</b></li>")
         if not checks:
             checks.append(
                 "<li>The player could not parse the part list. No render, input test or geometry observation was possible.</li>"
             )
         if req["previous"]:
-            checks.append(f"<li>Earlier features retained<b>{req['retained']}/{req['previous']}</b></li>")
+            checks.append(f"<li>Earlier features retained<b>{req['retained']} of {req['previous']} checks</b></li>")
         prompt = HERE.parent / prefix[1:] / "prompt.txt"
         brief = esc(prompt.read_text().split("\n\n", 1)[0])
         body.append(f'''<section class="block shot-trial" data-request="{turn}">
-        <h2>Request {turn} · {req["verified"]}/{req["applicable"]} checks passed</h2>
+        <h2>Request {turn}: {req["verified"]} of {req["applicable"]} checks passed (one check = one pass/fail requirement)</h2>
         <p>{brief}</p><div class="shot-grid">{"".join(shots)}</div>
         <ul class="shot-list">{"".join(checks)}</ul>
-        <p class="sub">{req["source_bytes"]} bytes of source · {req["output_tokens"]} output tokens · {req["duration_s"]:.2f} seconds</p>
+        <p class="sub">Source size: {req["source_bytes"]} bytes of submitted source files · Model output: {req["output_tokens"]} tokens · Build time: {req["duration_s"]:.2f} seconds</p>
         <div class="links">{"".join(links)}</div></section>''')
     if summary["unrun"]:
         remaining = ", ".join(str(t) for t in summary["unrun"])
         body.append(f"<p>Requests left unrun ({remaining}) required an earlier, readable construction.</p>")
     notes = f'''<section class="block"><h2>How to read this trial</h2>
         <p>The model supplied the part list. The shared Three.js player supplied controls and lighting. For readable responses, the evaluator tried walking, turning, overview and reset on desktop and in two emulated phone layouts. No physical phone was used.</p>
-        <div class="links"><a href="{esc(row["record"])}">Trial record</a><a href="{GITHUB}phase2/objects/PROTOCOL.md">Pilot protocol</a><a href="/phase2/objects/sha256.txt">Checksums</a><a href="{ROOT}{family}/">All trials in this benchmark</a></div></section>'''
+        <div class="links"><a href="{esc(row["record"])}">Full trial record (summary.json)</a><a href="{GITHUB}phase2/objects/PROTOCOL.md">Pilot protocol</a><a href="/phase2/objects/sha256.txt">Checksums</a><a href="{family_url(family)}">All trials in this benchmark</a></div></section>'''
     return page(
         url,
         row["title"],

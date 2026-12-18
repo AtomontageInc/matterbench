@@ -101,18 +101,26 @@ def test_registration_and_bridge_controls():
 
 def test_separate_pages_and_local_ballot():
     rendered, _ = runpy.run_path("website/preview.py")["build"]()
+    slugs = runpy.run_path("website/benchmarks.py")["SLUGS"]
     root = "phase2/benchmarks/"
     assert json.loads(rendered[root + "data.json"]) == data
     for key in api["FAMILIES"]:
-        body = rendered[root + key + "/index.html"].decode()
+        slug = slugs[key]
+        body = rendered[root + slug + "/index.html"].decode()
         assert body.count('aria-current="page"') == 1
         assert body.count('data-dimension="') == 6
         assert body.count("data-chart") == 8
         assert body.count('data-trial="') == sum(t["family"] == key for t in data["trials"])
         assert body.index("bench-controls") < body.index('class="bench-table"')
-        assert "Preference Elo" in body
+        assert "Visual preference Elo" in body
         assert "configuration_coverage" in body
         assert 'class="config-coverage"' in body
+        assert 'href="#preference"' in body
+        assert 'class="elo-score"' not in body
+        assert "Elo ranking (placeholder)" not in body
+        old = rendered[root + key + "/index.html"].decode()
+        assert f'data-benchmark-redirect href="/phase2/benchmarks/{slug}/"' in old
+        assert 'http-equiv="refresh"' in old and "/" + slug + "/" in old
     script = rendered[root + "filters.js"].decode()
     for symbol in ("fetch(", "localStorage", "innerHTML", "sendBeacon", "XMLHttpRequest"):
         assert symbol not in script
@@ -235,3 +243,39 @@ def test_coverage_never_guesses_an_unknown_context_or_credits_the_wrong_model():
     assert groups["trial-b"]["observed"] == 1
     assert api["coverage"](rows, families=["photo"]) == []
     assert all(t["family"] in api["FAMILIES"] for t in data["configuration_coverage"])
+
+
+def test_rankings_only_describe_observed_settings():
+    site = runpy.run_path("website/pages.py")
+    report = dict(data, ratings=[])
+    page = site["benchmarks"]["ranking_page"](report, site["page"])
+    assert "No eligible preference votes yet." in page
+    assert "claude-sonnet-5 · claude-code</th><td>1,000,000 tokens" in page
+    assert "gpt-6.3-astra · codex</th><td>Unrecorded" in page
+    assert "qwen" not in page and "32k tokens" not in page and "1,500 Elo" not in page
+    assert "placeholder" not in page
+    ratings, _ = api["rankings"](report["trials"], [vote(["A", "B"])])
+    voted = site["benchmarks"]["ranking_page"](dict(report, ratings=ratings), site["page"])
+    assert "No eligible preference votes yet." not in voted
+    assert "Reviewed ratings" in voted
+
+
+def test_gallery_uses_registered_worlds_and_orders_by_pass_fraction():
+    site = runpy.run_path("website/benchmarks.py")
+    records = site["showcase_records"]()
+    scores = [r["verified"] / max(1, r["applicable"]) for r in records]
+    assert len(records) > 6 and scores == sorted(scores, reverse=True)
+    for record, score in zip(records, scores, strict=True):
+        if record["render"] == "overview render":
+            assert record["slot"] in api["SLOTS"]
+            assert record["url"].endswith(f"#stage-{record['turn']}")
+        assert f'data-score="{score}"' in site["showcase_card"](record)
+    pages, _ = runpy.run_path("website/preview.py")["build"]()
+    home = pages["index.html"].decode()
+    panel = home.split('id="showcase">', 1)[1].split("</section>", 1)[0]
+    assert panel.count("data-showcase-card") == 6
+    assert "highest fraction" in panel and "excluded" in panel
+    assert all(r["image"] in panel for r in records[:6])
+    scene = pages["phase2/benchmarks/iterated-scene/index.html"].decode()
+    assert "one project and one creator conversation" in scene
+    assert "one model run that answers one prompt" not in scene

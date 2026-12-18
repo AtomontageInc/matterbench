@@ -94,11 +94,13 @@ def has_image(arm, image):
 logo = '<a class="logo" href="/"><img src="/mark.svg" width="40" height="40" alt="">MatterBench</a>'
 nav = f'''<a href="#main" class="skip">[[navigation.skip]]</a>
 <header class="top"><div class="wrap bar">{logo}<nav aria-label="Primary">
-<a href="/#experiments">[[navigation.worlds]]</a><a href="/phase2/tasks/">[[navigation.tasks]]</a><a href="/phase2/voxel/">[[navigation.protocol]]</a><a href="/archive.html">[[navigation.archive]]</a></nav>
+<a href="/#experiments">[[navigation.worlds]]</a><a href="/phase2/showcase/">[[navigation.showcase]]</a><a href="/phase2/tasks/">[[navigation.tasks]]</a><a href="/phase2/voxel/">[[navigation.protocol]]</a><a href="/archive.html">[[navigation.archive]]</a></nav>
 <a class="mail" href="mailto:bench@atomontage.com">bench@atomontage.com</a>\n<a class="github" href="{git}"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .8a11.5 11.5 0 0 0-3.63 22.4c.58.1.79-.25.79-.55v-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.24 3.36.95.1-.74.4-1.24.74-1.53-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05a4.46 4.46 0 0 1 1.19 3.09c0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.14c0 .31.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub</a></div></header>'''
 foot = f'''<footer class="wrap foot">{logo}<p>Research by <a href="https://atomontage.com">Atomontage</a>, maker of Virtual Matter.</p><div class="links"><a href="{git}/issues">[[navigation.research]]</a><a href="/release.json">Release</a><a href="/release-sha256.txt">Checksums</a></div></footer>'''
 
 
+# PURPOSE: wrap every page in the shared header (navigation row 1), the
+# benchmark and ranking rows from benchmarks.nav, and the footer.
 def page(path, title, description, content, cover="/phase2/calibration/vm/overview.jpg"):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -233,14 +235,17 @@ def repeated(data, k):
     return data["review"]["counts"][k]
 
 
+# PURPOSE: name the unit and denominator of a review count in cards and tables.
 def count_text(r):
     c = r["review"]["counts"]
-    return f"{c['verified']} / {c['applicable']}"
+    return f"{c['verified']} of {c['applicable']} checks"
 
 
+# PURPOSE: state retained checks with numerator, denominator and unit
+# ("N of M prior checks") instead of a bare ratio.
 def retention_text(r):
     c = r["review"]["counts"]
-    return f"{c['retained']} / {c['prior_verified']}" if c["prior_verified"] else "—"
+    return f"{c['retained']} of {c['prior_verified']} prior checks" if c["prior_verified"] else "—"
 
 
 def warm(r):
@@ -418,22 +423,22 @@ FEATURES = {
         "roles": (
             "hunt-b/start-1.jpg",
             "hunt-c/player-1/start.jpg",
-            "Player one starts on the bridge with a Sun to find. A second player in each town has a different task, finding the Moon. The score starts at 0/2.",
+            "Player one starts on the bridge with a Sun to find. A second player in each town has a different task, finding the Moon. The score starts at 0 of 2 prizes collected.",
         ),
         "first": (
             "hunt-b/collect-1-2.jpg",
             "hunt-c/player-2/collect-1.jpg",
-            "Player two is still on the bridge. The score has already reached 1/2 because the other player found the Sun.",
+            "Player two is still on the bridge. The score has already reached 1 of 2 prizes collected because the other player found the Sun.",
         ),
         "together": (
             "hunt-b/collect-2-1.jpg",
             "hunt-c/player-1/collect-2.jpg",
-            "Player two took the Moon. Look at player one’s screen. Both towns show 2/2 and the Sun and Moon have moved to the fountain.",
+            "Player two took the Moon. Look at player one’s screen. Both towns show 2 of 2 prizes collected and the Sun and Moon have moved to the fountain.",
         ),
         "again": (
             "hunt-b/next-round-2.jpg",
             "hunt-c/player-2/vote-2.jpg",
-            "Both games are back at 0/2. One player restarted Brindle Vale at the spring and the roles switched. In Alderbeck both players voted to play again and kept their roles.",
+            "Both games are back at 0 of 2 prizes collected. One player restarted Brindle Vale at the spring and the roles switched. In Alderbeck both players voted to play again and kept their roles.",
         ),
     },
     ("e04", 8): {
@@ -732,7 +737,7 @@ FEATURES = {
         "finish": (
             "visitors-b/collect-2-1.jpg",
             "hunt/player-1/collect-2.jpg",
-            "Both players found their prizes. The first screen in each world shows 2/2. The records include the other players’ views and the earlier missed approach.",
+            "Both players found their prizes. The first screen in each world shows 2 of 2 prizes collected. The records include the other players’ views and the earlier missed approach.",
         ),
     },
     ("e03", 9): {
@@ -768,17 +773,17 @@ FEATURES = {
         "sun": (
             "hunt/reach-1-1.jpg",
             "hunt/player-1/reach-1.jpg",
-            "Player one. Each portrait guest has walked to a Sun pickup. In Bellwater the Sun is beside the bakery. In Val Fiora the Sun is on the path to the mill. Both scores are 0/2.",
+            "Player one. Each portrait guest has walked to a Sun pickup. In Bellwater the Sun is beside the bakery. In Val Fiora the Sun is on the path to the mill. Both scores are 0 of 2 prizes collected.",
         ),
         "moon": (
             "hunt/reach-2-2.jpg",
             "hunt/player-2/reach-2.jpg",
-            "Player two. The landscape guests see 1/2 after their partners took the Sun. They can now collect the Moon. The Virtual Matter host overlaps a top control in this layout.",
+            "Player two. The landscape guests see 1 of 2 prizes collected after their partners took the Sun. They can now collect the Moon. The Virtual Matter host overlaps a top control in this layout.",
         ),
         "finish": (
             "hunt/collect-2-1.jpg",
             "hunt/player-1/collect-2.jpg",
-            "Back on the first screens. Both players now see 2/2. The tests used two live guests on the hosted engine and two browsers connected by the registered local relay for Three.js.",
+            "Back on the first screens. Both players now see 2 of 2 prizes collected. The tests used two live guests on the hosted engine and two browsers connected by the registered local relay for Three.js.",
         ),
     },
     ("e03", 6): {
@@ -888,6 +893,19 @@ def figure(row, nmax, views):
 REVIEW_NOTES = record(PHASE / "REVIEW_NOTES.json")
 
 
+# PURPOSE: state the unit of the two-prize game score ("0 of 2 prizes
+# collected") when archived observations show a bare 0/2, 1/2 or 2/2 ratio,
+# without editing the recorded result.json files.
+def with_units(text):
+    return (
+        text.replace("0/2", "0 of 2 prizes collected")
+        .replace("1/2", "1 of 2 prizes collected")
+        .replace("2/2", "2 of 2 prizes collected")
+    )
+
+
+# PURPOSE: show corrections against an exact archived observation without
+# rewriting it, adding the prize unit to bare score ratios.
 def observation(row, key, item):
     """Show corrections against an exact archived observation without rewriting it."""
     for note in REVIEW_NOTES:
@@ -899,12 +917,12 @@ def observation(row, key, item):
             ):
                 raise ValueError("Review note does not match the recorded observation")
             return (
-                e(note["observation"])
+                e(with_units(note["observation"]))
                 + "</p><p><strong>Correction</strong> · "
                 + e(note["reason"])
                 + f' <a href="{shots(row)}/result.json">Original record</a>'
             )
-    return e(item["observation"])
+    return e(with_units(item["observation"]))
 
 
 def requirements(row):
@@ -1263,7 +1281,7 @@ def section(duo, nmax, d):
         if not r.get("amendment", {}).get("skill_available"):
             return ""
         return (
-            f'<a href="/phase2/benchmarks/scene/#guide-{r["slot"]}-{i}">[[comparison.request_guides]]</a>'
+            f'<a href="/phase2/benchmarks/iterated-scene/#guide-{r["slot"]}-{i}">[[comparison.request_guides]]</a>'
         )
 
     observations = "".join(
@@ -1353,8 +1371,9 @@ def project_totals(slot, directory):
     def row(label, measure):
         return [label] + [e(str(measure(r))) for r in results]
 
-    def fraction(a, b):
-        return f"{a} / {b}" if b else "—"
+    # PURPOSE: state numerator, denominator and unit for one comparison metric.
+    def fraction(a, b, unit="checks"):
+        return f"{a} of {b} {unit}" if b else "—"
 
     def count(k):
         return lambda r: number(r[k])
@@ -1369,8 +1388,8 @@ def project_totals(slot, directory):
             "Final checks including phone and construction",
             lambda r: fraction(r["verified"], r["applicable"]),
         ),
-        row("Versions passing the phone check", lambda r: fraction(r["touch_verified_states"], r["turn"])),
-        row("Versions passing construction", lambda r: fraction(r["medium_verified_states"], r["turn"])),
+        row("Versions passing the phone check", lambda r: fraction(r["touch_verified_states"], r["turn"], "versions")),
+        row("Versions passing construction", lambda r: fraction(r["medium_verified_states"], r["turn"], "versions")),
         row("Prior checks verified again", lambda r: fraction(r["retained"], r["previous"])),
         row("Regressions", count("regressions")),
         row("Gaps in verification after a pass", count("verification_gaps")),
@@ -1381,8 +1400,8 @@ def project_totals(slot, directory):
         row("Total creator time", lambda r: recorded(r["creator_s"], r.get("creator_s_lower_bound"))),
         row("Interrupted recordings", lambda r: r.get("recording_interruptions", 0)),
         row("Time with a tool running", timing("tool_wall_s")),
-        row("Sessions reaching the limit", lambda r: fraction(r["time_limits"], r["turn"])),
-        row("Failed calls or nonzero exits", lambda r: fraction(r["failure_actions"], r["actions"])),
+        row("Sessions reaching the limit", lambda r: fraction(r["time_limits"], r["turn"], "versions")),
+        row("Failed calls or nonzero exits", lambda r: fraction(r["failure_actions"], r["actions"], "actions")),
         row("Changes after inspection", count("changes_after_inspection")),
         row("Lines added or removed in prior code", count("changed_lines_in_prior_files")),
         row("Lines of custom code at the end", count("custom_lines")),
@@ -1401,6 +1420,9 @@ def project_totals(slot, directory):
     )
 
 
+# PURPOSE: render one recorded town comparison page from the paired evidence;
+# request labels state "Request N of M requests" and result links use the new
+# benchmark URLs.
 def build_pair(slot, directory, start=1):
     d = directory / slot
     numbers = sorted(int(p.name) for p in d.iterdir() if p.is_dir() and p.name.isdigit())
@@ -1456,7 +1478,7 @@ def build_pair(slot, directory, start=1):
         output += '<p class="sub">The briefs require editable voxels in Virtual Matter and editable Three.js geometry in the browser. <a href="/phase2/voxel/">Construction checks</a>.</p>'
     if slot in ORDER:
         setup = benchmarks["API"]["amendment"](a)
-        output += f'<p class="sub">Setup · {benchmarks["label"](setup)} · <a href="/phase2/benchmarks/scene/">Compare all scene trials</a></p>'
+        output += f'<p class="sub">Setup · {benchmarks["label"](setup)} · <a href="/phase2/benchmarks/iterated-scene/">Compare all scene trials</a></p>'
         if "amendment" in a:
             indexed = a["amendment"]["skill_available"]
             opened = sum(x["received"] for step in data for x in step[0]["amendment"]["skill_reads"])
@@ -1467,9 +1489,9 @@ def build_pair(slot, directory, start=1):
             )
             output += f'<p class="sub">Virtual Matter stills include a two-second wait. {note} <a href="{GH}/indexed">Creator tools and method</a></p>'
             if indexed:
-                output += '<p class="sub"><a href="/phase2/benchmarks/scene/#guide-use">[[comparison.guide_use]]</a></p>'
+                output += '<p class="sub"><a href="/phase2/benchmarks/iterated-scene/#guide-use">[[comparison.guide_use]]</a></p>'
             if task in ("lighthouse", "village"):
-                output += '<p class="sub"><a href="/phase2/benchmarks/scene/#documentation">Compare indexed and original guides on this brief</a></p>'
+                output += '<p class="sub"><a href="/phase2/benchmarks/iterated-scene/#documentation">Compare indexed and original guides on this brief</a></p>'
     if slot == "e04":
         output += '<aside class="call"><p>[[comparison.e04_pause]]</p></aside>'
     if task == "evolving" and size == 10 and slot in ORDER:
@@ -1480,7 +1502,7 @@ def build_pair(slot, directory, start=1):
             f'<button type="button" data-tick="{n}" title="{STEPS[n - 1]}" aria-label="Request {n}. {STEPS[n - 1]}">{n}</button>'
             for n in numbers
         )
-        output += f'''<div class="stages"><div class="row"><div><span class="label" data-count>Request {start} / {planned}</span><output for="sequence" aria-live="polite">{STEPS[start - 1]}</output></div><div class="arrows"><button type="button" data-move="-1" aria-label="Previous request">←</button><button type="button" data-move="1" aria-label="Next request">→</button></div></div>
+        output += f'''<div class="stages"><div class="row"><div><span class="label" data-count>Request {start} of {planned} requests</span><output for="sequence" aria-live="polite">{STEPS[start - 1]}</output></div><div class="arrows"><button type="button" data-move="-1" aria-label="Previous request">←</button><button type="button" data-move="1" aria-label="Next request">→</button></div></div>
   <input id="sequence" aria-label="Select a saved request" data-sequence type="range" min="1" max="{size}" step="1" value="{start}"><div class="ticks">{ticks}</div></div>'''
     output += "".join(section(duo, size, d) for duo in data) + "</section>"
     if size > 1:
@@ -1598,16 +1620,18 @@ def overview(pairs):
     return original
 
 
+# PURPOSE: show one creator's verified checks with unit and denominator.
 def side(row):
     c = row["final_counts"]
-    return f"<b>{c['verified']}/{c['applicable']}</b><span>{recorded(row['agent_s'], row.get('agent_s_lower_bound'))}</span>"
+    return f"<b>{c['verified']} of {c['applicable']} checks</b><span>{recorded(row['agent_s'], row.get('agent_s_lower_bound'))}</span>"
 
 
+# PURPOSE: render the homepage table of all scored comparison pairs.
 def table(data):
     lines = []
     for item in data["pairs"]:
         slot = item["slot"]
-        progress = f" · {item['saved']}/10" if slot.startswith("e") and item["saved"] < 10 else ""
+        progress = f" · {item['saved']} of 10 requests" if slot.startswith("e") and item["saved"] < 10 else ""
         lines.append(
             f'''<tr><th scope="row"><a href="{item["path"]}">{SHORT[slot[0]]} <span>{slot.upper()}{progress} · {benchmarks["label"](benchmarks["API"]["read"](PHASE / "indexed/lock.json")["comparisons"].get(slot, "original-03"))}</span></a></th><td>{side(item["vm"])}</td><td>{side(item["three"])}</td></tr>'''
         )
@@ -1695,6 +1719,8 @@ def latest_town(pairs):
     return f'<a href="{e(path)}" data-latest-town>{label}</a>'
 
 
+# PURPOSE: render the homepage in the GUIDELINES.md order: WHY IT EXISTS,
+# 3D asset showcase, individual benchmarks, rankings, then recorded results.
 def homepage(pairs, data, progress):
     first = data["pairs"][0]
     vm = first["vm"]["final_counts"]
@@ -1705,7 +1731,7 @@ def homepage(pairs, data, progress):
         "Model · GPT-6.3 Astra",
         "Harness · Codex CLI 0.178.0",
         "Context cap · unrecorded",
-        '<a href="/phase2/benchmarks/scene/#progress">'
+        '<a href="/phase2/benchmarks/iterated-scene/#progress">'
         + words.html(
             "home.pair_count", count=progress["published_requests"], total=progress["planned_requests"]
         )
@@ -1716,9 +1742,43 @@ def homepage(pairs, data, progress):
         "[[home.devices]]",
         latest_town(pairs),
         '<a href="#all-pairs">[[home.all_scores]]</a>',
-        '<a href="/phase2/benchmarks/scene/">Filter trials and view charts</a>',
+        '<a href="/phase2/benchmarks/iterated-scene/">Filter trials and view charts</a>',
     ]
-    content = intro("MatterBench &nbsp; / &nbsp; Phase 2", "[[home.title]]", text, meta)
+    # PURPOSE: the homepage opens with WHY the site exists, then the 3D asset
+    # showcase, then the individual benchmarks and the ranking entry. This order
+    # follows website/GUIDELINES.md section 3.2.
+    intro_block = intro(
+        "[[home.why_eyebrow]]",
+        "[[home.title]]",
+        "[[home.why_exists]]",
+        [
+            "[[home.devices]]",
+            '<a href="#showcase">[[home.showcase_title]]</a>',
+            '<a href="#benchmarks">[[home.benchmarks_title]]</a>',
+            '<a href="/phase2/rankings/">[[home.ranking_title]]</a>',
+        ],
+    )
+    benchmark_links = "".join(
+        f'<li><a href="{benchmarks["family_url"](key)}">[[families.{key}_name]]</a></li>'
+        for key in benchmarks["API"]["FAMILIES"]
+    )
+    content = intro_block
+    content += benchmarks["showcase_section"](6)
+    content += (
+        '<section class="block" id="benchmarks"><h2>[[home.benchmarks_title]]</h2>'
+        '<p class="sub">[[home.benchmarks_intro]]</p>'
+        f'<ul class="benchmark-links">{benchmark_links}</ul></section>'
+    )
+    content += (
+        '<section class="block" id="rankings"><h2>[[home.ranking_title]]</h2>'
+        '<p class="sub">[[home.ranking_intro]]</p>'
+        '<p><a href="/phase2/rankings/">[[home.ranking_all]]</a></p></section>'
+    )
+    content += (
+        '<section class="block" id="findings"><h2>Current findings</h2>'
+        f'<p>{text}</p>'
+        '<div class="meta">' + "".join("<span>" + x + "</span>" for x in meta) + "</div></section>"
+    )
     pilot = benchmarks["API"]["read"](PHASE / "family-trials.json")
     pilot = [r for r in pilot if r["condition_id"] == "objects-01"]
     if pilot:
@@ -1730,7 +1790,7 @@ def homepage(pairs, data, progress):
             loaded=sum(h["valid"] for h in attempts),
             attempts=len(attempts),
         )
-        content += f'<aside class="call"><p class="label"><a href="/phase2/benchmarks/object/">Controlled object trials</a></p><p>{pilot_text}</p></aside>'
+        content += f'<aside class="call"><p class="label"><a href="/phase2/benchmarks/small-object-benchmark/">Controlled object trials</a></p><p>{pilot_text}</p></aside>'
     sample = "".join(card(slot, pairs[slot]) for slot in ORDER[:3] if slot in pairs)
     content += (
         '<div id="experiments">' + sample + '<p class="sub">[[home.selection]]</p></div>' + table(data)
@@ -1788,6 +1848,7 @@ def render():
     yield from benchmarks["object_files"]()
     for asset in ("filters.js", "families.css"):
         yield "phase2/benchmarks/" + asset, (HERE / "static" / asset).read_bytes()
+    yield "phase2/showcase.js", (HERE / "static" / "showcase.js").read_bytes()
     for slug, cover in REFERENCE.items():
         path = f"/phase2/{slug}/"
         content = read(HERE / f"templates/{slug}.html")

@@ -114,6 +114,30 @@
 .config-coverage li{margin:.5em 0}
 .config-coverage ul{padding-inline-start:1.3em}
 
+/* PURPOSE: discrete per-item tokens replace unitless percentage bars. Each square is one counted item; green/blue = passed, dark = missed. */
+.unit-tokens{display:flex;flex-wrap:wrap;gap:4px;align-items:center;min-width:0}
+.unit-token{display:inline-block;width:12px;height:12px;border-radius:2px;border:1px solid #2f6f78;background:#1a2427}
+.unit-token.on{background:#38f2c4;border-color:#38f2c4;box-shadow:0 0 6px rgba(56,242,196,.55)}
+.unit-token.off{background:#243136;border-color:#3c5b63}
+.bench-bar.green .unit-token.on{background:#38f2c4;border-color:#38f2c4}
+.bench-bar.amber .unit-token.on{background:#3aa0ff;border-color:#3aa0ff;box-shadow:0 0 6px rgba(58,160,255,.55)}
+
+/* PURPOSE: three-row navigation. Row 1 is the primary header nav; rows 2 and 3 are benchmark tabs and ranking tabs. */
+.ranking-tabs{margin-top:4px;border-top:1px solid var(--edge)}
+.benchmark-links{display:flex;flex-wrap:wrap;gap:10px 18px;list-style:none;padding:0}
+/* PURPOSE: 3D asset showcase gallery cards and tag/sort controls. */
+.showcase-controls{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:18px 0}
+.showcase-controls label{display:flex;flex-direction:column;gap:4px;font-size:.85rem}
+.showcase-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:18px}
+.showcase-card{border:1px solid var(--edge);border-radius:10px;background:#141a1d;overflow:hidden;display:flex;flex-direction:column}
+.showcase-card[hidden]{display:none}
+.showcase-shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.showcase-meta{padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.showcase-meta h3{margin:0;font-size:1rem}
+.showcase-score{margin:0}
+.showcase-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;font-size:.78rem}
+.showcase-tags li{border:1px solid #3c5b63;border-radius:999px;padding:2px 8px;background:#1a2427}
+
 #guide-use,.guide-row{scroll-margin-top:1rem}
 .guide-row:target{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
 .guide-row:not([hidden]){display:grid;grid-template-columns:minmax(170px,1fr) 2fr auto;align-items:start;gap:12px 24px;border-top:1px solid var(--edge);padding:16px 0}
