@@ -152,3 +152,25 @@ towns and keep their original history links.
   32k/64k/128k tokens; trial defined on first use; filter options list only
   recorded values; benchmark copy fields state what is counted, how it is
   scored, what the result tells the reader and what it does not.
+
+## 6. COHERENCE, SETTINGS, TYPOGRAPHY AND SUPER-SAMPLING (2026-12-18)
+
+- Navigation has exactly three rows on every page. Row 1 starts with
+  "Showcase · best of generation" and links the 3D asset showcase, then
+  3D worlds, Tasks, Protocol and Archive. Row 2 holds the five benchmark
+  tabs. Row 3 holds Model ranking, Harness ranking and Harness and model
+  ranking.
+- Homepage order: WHY IT EXISTS, Showcase · best of generation, Individual
+  benchmarks, Rankings, Recorded evidence.
+- Rankings are keyed on settings `(model, context window, harness,
+  workflow)`. Workflow is the recorded benchmark workflow plus starting-code
+  mode. Inference settings are never fixed per model. Unrecorded values stay
+  visible and labeled. Elo values are labeled placeholder until eligible
+  votes are recorded.
+- Typography uses the bundled JetBrains Mono woff2 files (regular and bold)
+  with its OFL license in `website/static/`. No network font is loaded.
+- Super-sampling: `website/static/supersample.js` renders each output pixel
+  with 16 jittered samples downsampled by average or median. It runs in a
+  live game-like WebGL2 scene at `/phase2/supersample-test/` and on recorded
+  showcase renders with a before/after toggle. Recorded evidence images are
+  never modified.

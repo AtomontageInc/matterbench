@@ -722,6 +722,69 @@ def showcase_section(limit=6):
 
 # PURPOSE: full 3D asset showcase page with tag filters and sorting controls.
 # Reads only recorded overview renders; controls live in static/showcase.js.
+# PURPOSE: 16-sample super-sampling demo markup. The image demo shows a
+# recorded showcase render before (1 sample) and after (16-texel average or
+# median downsample). The scene demo renders a live game-like WebGL2 scene with
+# the same 16-sample shader and before/average/median buttons.
+def supersample_image_demo(image_src, caption):
+    return f'''<div class="supersample-image" data-supersample-image data-src="{esc(image_src)}">
+  <div class="supersample-controls">
+    <span class="label">View:</span>
+    <button type="button" data-supersample-view="both" class="active">Before + after</button>
+    <button type="button" data-supersample-view="before">Before only</button>
+    <button type="button" data-supersample-view="after">After only</button>
+    <span class="label">16-sample filter:</span>
+    <button type="button" data-supersample-method="average" class="active">Average</button>
+    <button type="button" data-supersample-method="median">Median</button>
+  </div>
+  <div class="supersample-canvases">
+    <figure data-supersample-figure="before"><canvas data-supersample-before></canvas><figcaption>Before: 1 sample per output pixel (nearest)</figcaption></figure>
+    <figure data-supersample-figure="after"><canvas data-supersample-after></canvas><figcaption>After: 16 samples per output pixel (average or median)</figcaption></figure>
+  </div>
+  <p class="sub">{esc(caption)}</p>
+  <p class="sub" data-supersample-status aria-live="polite">Loading recorded image…</p>
+</div>'''
+
+
+# PURPOSE: live game-like WebGL2 scene markup for the 16-sample super-sampling
+# shader test. The scene is procedural; it uses no recorded asset.
+def supersample_scene_demo():
+    return '''<div class="supersample-scene">
+  <div class="supersample-controls">
+    <span class="label">Render mode:</span>
+    <button type="button" data-supersample-scene-mode="before">Before: 1 sample</button>
+    <button type="button" data-supersample-scene-mode="average" class="active">After: 16-sample average</button>
+    <button type="button" data-supersample-scene-mode="median">After: 16-sample median</button>
+  </div>
+  <canvas data-supersample-scene width="640" height="360"></canvas>
+  <p class="sub" data-supersample-scene-status aria-live="polite">Starting WebGL2 scene…</p>
+</div>'''
+
+
+# PURPOSE: standalone test page that renders the live game-like WebGL2 scene
+# and the recorded showcase image with the 16-sample average/median shader.
+def supersample_page(words, page):
+    records = showcase_records()
+    image_src = records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg"
+    body = f'''<div class="bench-view">
+  <section class="intro"><p class="eyebrow">MatterBench · render test</p>
+  <h1>Super-sampling test: 16 samples per pixel</h1>
+  <p class="lede">Compare a single-sample render with 16 samples per output pixel downsampled by average or median. Test in the live game-like WebGL2 scene and on a recorded showcase render.</p></section>
+  <section class="block"><h2>Game-like WebGL2 scene</h2>
+  <p class="sub">A procedural village scene. Before uses one centre sample per pixel; after renders 16 jittered samples and downsamples with average or median.</p>
+  {supersample_scene_demo()}</section>
+  <section class="block"><h2>Recorded showcase render</h2>
+  {supersample_image_demo(image_src, "Recorded image: " + image_src)}
+  </section></div>'''
+    doc = page(
+        "/phase2/supersample-test/",
+        "Super-sampling test",
+        "16-sample average/median super-sampling test for a live WebGL2 scene and a recorded showcase render.",
+        body,
+    )
+    return doc.replace("</head>", '<script defer src="/phase2/supersample.js"></script></head>')
+
+
 def showcase_page(words, page):
     records = showcase_records()
     cards = "".join(showcase_card(r) for r in records)
@@ -755,6 +818,9 @@ def showcase_page(words, page):
   <h1>3D asset showcase</h1>
   <p class="lede">Each image shows a recorded request from a registered world or the controlled object pilot. The gallery excludes the early E01 and E02 town studies.</p>
   <p class="sub">Cards start in order of the fraction of checks passed. The requirements vary across tasks and requests. Several images can come from the same trial.</p></section>
+  <section class="block" id="supersample"><h2>Super-sampling render test</h2>
+  <p class="sub">Before vs 16-sample after on a recorded render. <a href="/phase2/supersample-test/">Open the game-like WebGL2 scene test</a>.</p>
+  {supersample_image_demo(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg", "Recorded showcase render with 16-sample average/median downsampling.")}</section>
   {controls}
   <p class="sub" data-showcase-count>{len(records)} recorded assets</p>
   <div class="showcase-grid">{cards}</div>
@@ -765,52 +831,122 @@ def showcase_page(words, page):
         "Recorded 3D assets from MatterBench runs with model, harness, task, environment and render tags.",
         body,
     )
-    return doc.replace("</head>", '<script defer src="/phase2/showcase.js"></script></head>')
+    return doc.replace("</head>", '<script defer src="/phase2/showcase.js"></script><script defer src="/phase2/supersample.js"></script></head>')
 
 
-def ranking_page(info, page):
-    """Show observed settings and link to ratings in their original matched pools."""
+# PURPOSE: rankings page with the three categories (model, harness, model +
+# harness). Every row is a recorded setting (model, context window, harness,
+# workflow); inference settings are not fixed per model, unrecorded values stay
+# visible, and Elo values are labeled placeholders until votes are recorded.
+def ranking_page(info, page, words=None):
+    fallback_names = {
+        "object": "Small object benchmark",
+        "iteration": "Iterated small object",
+        "scene": "Iterated scene",
+        "photo": "Photo matching",
+        "changes": "Diff / instruction following",
+    }
+    family_names = {
+        key: (words.plain(f"families.{key}_name") if words else fallback_names[key])
+        for key in API["FAMILIES"]
+    }
+
+    def workflow_label(trial):
+        family = trial.get("family")
+        name = family_names.get(family, str(family) if family else "unrecorded")
+        start = trial.get("scaffold_mode") or "unrecorded"
+        return f"{name} · {start} starting code"
+
+    def setting_key(trial):
+        return (
+            trial.get("model_id") or "unrecorded",
+            context_label(trial.get("max_context_tokens")),
+            trial.get("harness_id") or "unrecorded",
+            workflow_label(trial),
+        )
+
+    def elo_chart(title, labels):
+        bars = "".join(
+            f'<div class="elo-row"><b>{esc(label)}</b>'
+            '<div class="elo-track"><span class="elo-bar" style="width:50.0%"></span></div>'
+            '<span class="elo-score">1,500 Elo <small>placeholder</small></span></div>'
+            for label in labels
+        )
+        return (
+            f'<h3>{esc(title)}</h3>'
+            '<div class="elo-axis"><span>1,000</span><span>1,250</span><span>1,500</span><span>1,750</span><span>2,000</span></div>'
+            + bars
+        )
+
     sections = []
-    for key, title, fields in (
-        ("model", "Model", ("model_id",)),
-        ("harness", "Harness", ("harness_id",)),
-        ("combined", "Model and harness", ("model_id", "harness_id")),
+    for key, title, headers, fields in (
+        (
+            "model",
+            "Model ranking",
+            ("Model", "Context window", "Harness", "Workflow", "Trials"),
+            ("model_id", "context", "harness_id", "workflow"),
+        ),
+        (
+            "harness",
+            "Harness ranking",
+            ("Harness", "Model", "Context window", "Workflow", "Trials"),
+            ("harness_id", "model_id", "context", "workflow"),
+        ),
+        (
+            "combined",
+            "Harness and model ranking",
+            ("Model", "Harness", "Context window", "Workflow", "Trials"),
+            ("model_id", "harness_id", "context", "workflow"),
+        ),
     ):
         settings = defaultdict(int)
         for trial in info["trials"]:
-            name = " · ".join(trial[field] for field in fields)
-            settings[name, context_label(trial["max_context_tokens"])] += 1
+            model, context, harness, workflow = setting_key(trial)
+            values = {
+                "model_id": model,
+                "context": context,
+                "harness_id": harness,
+                "workflow": workflow,
+            }
+            settings[tuple(values[f] for f in fields)] += 1
         rows = "".join(
-            f'<tr><th scope="row">{esc(name)}</th><td>{context}</td><td>{count}</td></tr>'
-            for (name, context), count in sorted(settings.items())
+            '<tr><th scope="row">' + esc(values[0]) + "</th>"
+            + "".join(f"<td>{esc(v)}</td>" for v in values[1:-1])
+            + f"<td>{values[-1]}</td></tr>"
+            for values in sorted(settings)
         )
+        labels = [" · ".join(values[:-1]) for values in sorted(settings)]
+        head = "".join(f'<th scope="col">{esc(h)}</th>' for h in headers)
         sections.append(
-            f'<section class="block" id="{key}"><h2>{title} coverage</h2>'
-            f'<div class="bench-scroll"><table><thead><tr><th scope="col">{title}</th>'
-            '<th scope="col">Context window</th><th scope="col">Trials</th></tr></thead>'
+            f'<section class="block bench-elo" id="{key}" data-elo-chart="linear" data-setting="model-context-harness-workflow">'
+            f'<h2>{title}</h2>'
+            '<p class="sub">Linear Elo scale 1,000 to 2,000 Elo. Bars are placeholder 1,500 Elo until eligible pairwise votes are recorded.</p>'
+            + elo_chart(f"{title} Elo (placeholder)", labels)
+            + f'<div class="bench-scroll"><table class="elo-table"><thead><tr>{head}</tr></thead>'
             f'<tbody>{rows}</tbody></table></div></section>'
         )
-    links = "".join(
-        f'<a href="{family_url(key)}#preference">[[families.{key}_name]]</a>'
-        for key in API["FAMILIES"]
-    )
     status = (
         "Reviewed ratings are available within matched comparisons."
         if info["ratings"]
-        else "No eligible preference votes yet."
+        else "No eligible preference votes yet. Elo values are placeholders."
     )
-    title = "Preference rankings and recorded configurations"
+    title = "Rankings · settings (model, context, harness, workflow)"
     body = (
         '<div class="bench-view"><section class="intro"><p class="eyebrow">MatterBench</p>'
         f'<h1>{title}</h1><p class="lede">{status} Each comparison rates builds on the same brief. '
-        'The results cannot establish an overall model or harness ranking.</p>'
-        f'<div class="links">{links}</div></section>'
-        '<p>The tables count projects, including incomplete trials. Each project counts once per table. '
-        'An unrecorded context window means the run did not specify a limit.</p>'
+        'A setting is one recorded combination of model, context window, harness and workflow. '
+        'Inference settings are not fixed per model; unrecorded values stay visible and labeled.</p></section>'
+        '<p>The tables count trials, including incomplete trials. Each trial counts once per table. '
+        'An unrecorded value means the run did not specify it.</p>'
         + "".join(sections)
         + "</div>"
     )
-    return page("/phase2/rankings/", title, "Recorded settings and links to matched comparisons.", body)
+    return page(
+        "/phase2/rankings/",
+        title,
+        "Rankings by setting (model, context window, harness, workflow) from recorded trials.",
+        body,
+    )
 
 
 # PURPOSE: render the five benchmark pages, redirects, object trial pages,
@@ -826,7 +962,8 @@ def render(words, page):
             doc = object_page(row, words, page)
             pages[row["url"][1:] + "index.html"] = doc
     pages["phase2/showcase/index.html"] = showcase_page(words, page)
-    pages["phase2/rankings/index.html"] = ranking_page(report, page)
+    pages["phase2/rankings/index.html"] = ranking_page(report, page, words)
+    pages["phase2/supersample-test/index.html"] = supersample_page(words, page)
     return pages, (json.dumps(report, indent=2, ensure_ascii=False) + "\n").encode()
 
 
