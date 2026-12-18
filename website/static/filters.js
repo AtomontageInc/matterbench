@@ -46,6 +46,12 @@
       }
       panel.hidden = !shown;
     }
+    const guides = box.querySelector("[data-guide-use]");
+    if (guides) {
+      const rows = [...guides.querySelectorAll("[data-guide-id]")];
+      for (const row of rows) row.hidden = !ids.has(row.dataset.guideId);
+      guides.hidden = rows.every(row => row.hidden);
+    }
     for (const chart of box.querySelectorAll("[data-chart]")) {
       let visible = false;
       for (const bar of chart.querySelectorAll("[data-items]")) {

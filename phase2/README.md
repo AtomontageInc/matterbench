@@ -212,7 +212,7 @@ In Alderbeck the first walk stopped by the bench and cart. The next walk went ar
 
 In Brindle Vale the guest measures the passenger and the moving voxel object at boarding, during travel and at arrival. A guest screenshot precedes the state query, so the distance on screen can lag the reading. The first path to the second stop met a fence. The [walkability map](results/e04/04/vm/platforms/walkable.json) helped the reviewer find a route around it. In Alderbeck the observer matches actor positions against the rendered train transform across 130 onboard samples per run. A local disk error interrupted the first real-time landscape control check. The separate replay retains both layouts. These are emulated phones.
 
-[Request five](https://bench.virtualmatter.ai/phase2/results/e04/#stage-5) added residents. Select **People** and the later view to compare the same bridge cameras. Run `python3 -I phase2/audit_residents.py` to check the individual tracks and the change in distance between residents. In Brindle Vale the guest sampled ten moving voxel parts each on Nell, Bram and Ida at 14 instants over 95.27 game seconds. Inspect the [jacket and limb positions](results/e04/05/vm/residents/people.csv) alongside the images. An active voxel can be out of view. In Alderbeck the observer followed four people at 21 instants over 46.75 game seconds. The [sightline test](results/e04/05/three/residents/observer.js) checks that the first opaque surface belongs to the character. The clocks and tests differ between builds. Neither count includes a dog.
+[Request five](https://bench.virtualmatter.ai/phase2/results/e04/#stage-5) added residents. Select **People** and the later view to compare the same bridge cameras. Run `python3 -I phase2/audit_residents.py` to check the individual tracks and the change in distance between residents. In Brindle Vale the guest sampled ten moving voxel parts each on Nell, Bram and Ida at 14 instants over 95.27 game seconds. Inspect the [jacket and limb positions](results/e04/05/vm/residents/people.csv) alongside the images. An active voxel can be out of view. In Alderbeck the observer followed four people at 21 instants over 46.75 game seconds. The [sightline test](https://bench.virtualmatter.ai/phase2/results/e04/05/three/residents/observer.js) checks that the first opaque surface belongs to the character. The clocks and tests differ between builds. Neither count includes a dog.
 
 On the Brindle Vale bridge walk, one ground probe hit high and four head probes hit editable volumes. Three more head probes hit above the approach to the cellars. The [server repeats](results/e04/05/vm/clearance/replay.csv) cover all eight segments at 34 instants. Honeystone supported the foot position. Every head segment was clear at least once. The repeated probes identify moving volumes by name when present. The original probes recorded no names, so their exact causes remain uncertain.
 
@@ -254,6 +254,260 @@ In Brindle Vale the guest followed the [original movement routine](results/e04/0
 The [87.76 m keyboard route](results/e04/08/three/district/positions.csv) in Alderbeck reached all four buildings. The first inspection, after the walk, found ten eye-level intersections and five high ground hits. A [replay at the corresponding animation frames](results/e04/08/three/street/intersections.json) found support at all five points. Nine intersections were at doors that opened as the player approached. The [remaining hit](https://bench.virtualmatter.ai/phase2/results/e04/#stage-8-signs) came from the Copper Row sign. Another [approach](results/e04/08/three/sidewalk/positions.csv) clipped the sign, the [next one](results/e04/08/three/sidewalk-b/positions.csv) stopped short and the [45.47 m walk](results/e04/08/three/sidewalk-c/positions.csv) reached the district with all 242 eye-level segments clear. The connection is verified. The sign still clips on two paths.
 
 Run `python3 -I phase2/audit_district.py` to recheck the movement, building samples, moving sails and phone map. To replay the hunt with the [request eight archive](https://bench.virtualmatter.ai/phase2/results/e04/08/three/source.zip), pass `--slot e04 --turn 8` to `phase2/play_hunt.py`. The [published request count](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress) opens all nine comparisons.
+
+### Follow a second player
+
+Open [request nine](https://bench.virtualmatter.ai/phase2/results/e04/#stage-9-partner) and select **Partner**. The player in landscape holds still while the player in portrait walks. Choose **Across** to see the next stop, then **Moon** and **Ahead** to switch to the other player’s view. The published Three.js player runs solo.
+
+Run `python3 -I phase2/audit_visitors.py` from the repository root to recheck the movement inputs, role assignments, distance travelled by each player and the positions the other client received and displayed. Each stop has a pair of views. The horizontal comparison uses the guest jacket in Brindle Vale and the character root in Alderbeck. Inspect the paired views for occlusion. The two cameras were read successively, so these checks cannot measure network delay. Both phone layouts ran in Chromium emulation.
+
+Use `python3 -I phase2/audit_hunt.py` to recheck who tapped each pickup and how the two scores changed. **Reproduce this version** links to the [Brindle Vale readings](results/e04/09/vm/hunt/pair.json) and [Alderbeck readings](results/e04/09/three/hunt/pair.json). The [Brindle Vale samples](results/e04/09/vm/crest-check/replay.csv) also name the moving bodies that the rays struck. The same nine rays struck the Sun nine times and the crescent Moon two to four times at each of ten additional observations.
+
+Select [Trains](https://bench.virtualmatter.ai/phase2/results/e04/#stage-9-trains). In a separate check, both players boarded at the same station. Only the first player pressed Start. In [Brindle Vale](results/e04/09/vm/trains/pair.json) that player travelled 15 m. The second player received the new position but stayed at Brindle Station until they pressed Start too. In [Alderbeck](results/e04/09/three/wave/pair.json), the first player started a 16.7 m ride for both passengers, then the second started the return. We also checked that tapping Wave on either phone changed the corresponding shoulder and elbow angles on the other screen. These supplementary tests do not add points.
+
+A local disk error stopped the Brindle Vale recorder after both players reached 2/2. All 20 images through the completed round match the first [guest log](results/e04/09/vm/hunt/guest.json). The first player’s later view at the spring is preserved too. The [separate replay check](results/e04/09/vm/replay/pair.json) used two fresh guests and the same build. The recorder ran out of space again after the starting views, before the first pickup. We could verify the original shared score. The optional Play again action remains unverified in this build. The ordinary Reset control worked in both layouts.
+
+To run the Alderbeck check, review the [archived source](https://bench.virtualmatter.ai/phase2/results/e04/09/three/source.zip) and use an isolated workspace. The replay starts two Chromium clients with a local copy of the registered room relay. The final command lets you control them.
+
+```sh
+curl -fL https://bench.virtualmatter.ai/phase2/results/e04/09/three/source.zip -o alderbeck-09.zip
+python -I phase2/play_hunt.py --slot e04 --turn 9 --archive alderbeck-09.zip --check-only
+python -I phase2/play_hunt.py --slot e04 --turn 9 --archive alderbeck-09.zip
+python -I phase2/play_hunt.py --slot e04 --turn 9 --archive alderbeck-09.zip --interactive
+```
+
+### Compare the harvest revisions
+
+Open the [unlabelled comparison](https://bench.virtualmatter.ai/phase2/review/e04/) before reading about the changes. It uses the two original arrival views and two original overviews for each town, in shuffled order. The form saves a local ballot. Readers who saw the results or worked on the study can try the interface. Their answers do not count toward the independent panel.
+
+[Request ten](https://bench.virtualmatter.ai/phase2/results/e04/#stage-10) asked the creators to improve the look and feel of their towns and preserve earlier activities. Brindle Vale's creator reached the 600-second cutoff. One guest check found no game surface and a later tap reached a loading screen. The evaluation covers the last saved work and the available usage updates. No final creator message arrived. Alderbeck's creator finished after 588 seconds. Two early preview calls could not find the town object. An automated scene check failed on geometry without an index. The creator updated the check to count vertices on those meshes and ran it again successfully.
+
+Run these commands from the repository root.
+
+```sh
+python3 -I phase2/audit_views.py
+python3 -I phase2/audit_festival.py
+python3 -I phase2/audit_roofs.py
+python3 -I phase2/audit_results.py --partial
+```
+
+The [view check](audit_views.py) matches the saved camera records to image hashes in the review and the release manifest. In Brindle Vale the camera settings for each regular view match across all ten requests. The recorder waited at least two seconds between the warmup and the saved image at each pose. The E03 records predate these wait receipts. In Three.js the evaluator used the initial view and the Overview control. Those records omit camera coordinates, so identical framing cannot be established from the settings.
+
+The [construction check](audit_festival.py) reads observations taken after both creators stopped. Brindle Vale's clock hands changed direction by about 2.55° and 30.55°. The four ducks each spanned over four metres horizontally between sampled positions. The spans use the greatest separation between four observations of each duck. Four passes over the [same 40 rays](results/e04/10/vm/festival/plan.json) found the dial 47 times and the moving minute hand once. The dog intercepted one paving measurement. The remaining 71 hit the sandstone path. Three layer lookups initially used the wrong name suffix. The [first query](https://bench.virtualmatter.ai/phase2/results/e04/10/vm/festival/probes/layers-0.lua) and the [revision check](results/e04/10/vm/festival/revisions.csv) account for all 14 layers.
+
+In Alderbeck five swallows moved between 39.83 and 40.76 m across the sampled positions. The smallest measured change in a wing angle was 0.23 radians. All ten rays cast at the two [bridge banners](results/e04/10/three/festival/banners.csv) found scene geometry. The [six observations](results/e04/10/three/festival/air.json) also record the visibility flags and positions of 81 leaves by day, 90 fireflies by night and 40 moving puffs of smoke. These measurements establish motion in the scene. The visibility flags alone cannot tell which objects a player could see on screen.
+
+### Check the houses under the new details
+
+The [roof check](audit_roofs.py) repeats the first request's 55 measurements for each town. All five placements matched in each town. The first intersection moved at least 3 cm at five points in Brindle Vale and three in Alderbeck. The 3 cm threshold flags differences for inspection. It does not determine the grade.
+
+* **Brindle Vale.** The five [first hits](results/e04/10/vm/roofs/replay.csv) were 3.1 to 7.8 cm higher. All five struck ridge tiles. Probes starting 16 mm above the old surface still began inside the tiles. [Probes starting 1.6 m below](results/e04/10/vm/interior-check/replay.csv) began inside the named buildings, the apiary, weaver and botanist. A hit at zero distance confirms material at the starting point. The old surface beneath a tile could not be located exactly. Of 30 wall probes, 29 hit the expected building. One started inside an orchard tree. Reversing the same segment found the weaver's wall. The largest difference between a reported hit and the position implied by its ray and distance was 6.58 mm.
+* **Alderbeck.** Three rays hit moving chimney smoke 4.11 to 5.17 m above Briar Bakery's original roof. In the first of [three new passes](results/e04/10/three/festival/roofs.json), the geometry, instances and faces matched the earlier final-build measurements. The three smoke positions differed by 2.99 to 7.45 mm. Across the passes, smoke came first on three, three and four rays. The first surface below the smoke, or the nearest hit when there was no smoke, matched the initial build's recorded coordinates in all 165 comparisons. The file retains the full stacks of intersections.
+
+### Repeat the two-player check
+
+In [both final builds](https://bench.virtualmatter.ai/phase2/results/e04/#stage-10-score) each player collected a different token. Both screens showed 0, 1 and 2 in sequence. Two new guests in Brindle Vale could start another round and exchange roles at the fountain. This supplies a new observation for request ten. Request nine's interrupted attempt remains unresolved. In Alderbeck both players voted to play again and both scores returned to zero.
+
+The first extra two-passenger ride stopped when the local recorder ran out of space before boarding. The [first seven events](results/e04/10/vm/trains/guest.json) and four images remain available. On the [same build with fresh guests](results/e04/10/vm/trains-b/pair.json), one player started the train and moved 15 m while the other saw the new position but stayed at the station. The second player reached the same stop after pressing Start too. In [Alderbeck](results/e04/10/three/wave/pair.json) one player started a 16.7 m ride for both passengers, then the other took them back. Run `python3 -I phase2/audit_visitors.py` to check the taps and positions. These extra measurements carry no points.
+
+After reviewing the archive, use a separate workspace for the local Alderbeck replay. The hosted public Three.js page runs without the relay.
+
+```sh
+curl -fL https://bench.virtualmatter.ai/phase2/results/e04/10/three/source.zip -o alderbeck-10.zip
+python -I phase2/play_hunt.py --slot e04 --turn 10 --archive alderbeck-10.zip --check-only
+python -I phase2/play_hunt.py --slot e04 --turn 10 --archive alderbeck-10.zip
+python -I phase2/play_hunt.py --slot e04 --turn 10 --archive alderbeck-10.zip --interactive
+```
+
+### Check the first indexed town
+
+[Open the players at the bridge](https://bench.virtualmatter.ai/phase2/results/e05/#stage-1-guest). E05 starts a fresh Bellwater in Virtual Matter and Aldersee in Three.js. The earlier Bellwater projects have different sources. The Virtual Matter creator opened the index after 11.50 seconds and the voxel editing guide after 11.53 seconds. [The lookup table](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#guide-use) links each request to its activity. E05 has no matching town with the same setup and the index withheld.
+
+**The first recording ended early on both sides.** Local storage filled during the 1,800-second request. The [Virtual Matter timing receipt](results/e05/01/vm/recovery.json) establishes at least 1,582.7 seconds and the [Three.js timing receipt](results/e05/01/three/recovery.json) at least 1,587.7 seconds. The receipts report the last completed project calls, including a failed editor image. These two `session.json` files use that time for `ended` and the corresponding elapsed time for `duration`. The process exit times, exit codes, token totals and final handoffs are unknown.
+
+We kept the partial streams and the original workspaces. We hashed the files and recovered the missing summaries with the registered scripts. Only complete actions in each stream enter the activity tables. Each project tool recorded one later response that the session recorder missed. The receipts include checksums of the private logs. No one reran the creative request or edited the games. The [three Lua scripts](results/e05/01/vm/verified-mirror.json) matched the editor and an [independent build](results/e05/01/three/clean-rebuild.json) reproduced the two web files.
+
+```sh
+python3 -I phase2/audit_results.py e05 --partial
+python3 -I phase2/landmarks.py e05 --turn 1
+python3 -I phase2/audit_roads.py --turn 1
+python3 -I phase2/audit_contacts.py --turn 1
+python3 -I phase2/audit_contacts.py --turn 1 --accelerated
+```
+
+- **Bellwater** passed three of four checks. The desktop guest walked 16.05 m net to the square. A separate observer initially failed to parse a newline. After correction a simulated walker stopped near the bakery. A route around the corner brought it within 1.63 m of each front door, with nearby support at all 293 samples. [Both attempts are recorded](results/e05/01/vm/road-check.json). The server held 32 active, editable, populated groups. The guest reported empty data in those same groups. The [first-hit table](results/e05/01/vm/native/landmarks.csv) identifies two side hits on bankside scenery. Two clockmaker side probes missed. [Additional probes](results/e05/01/vm/windows/clock.csv) at those openings also found surrounding walls and branches.
+- **Aldersee** passed all four. An independent keyboard walk advanced 20.37 m net. A longer keyboard circuit passed all five front doors within 1.52 m, with nearby support at all 236 samples. The [94 building and road probes](results/e05/01/three/walk/landmarks.csv) all hit visible geometry. The [four nearest returns](results/e05/01/three/walk/landmarks-intersections.json) may include faces of the same mesh at the same point. Mesh numbers apply only to that scene traversal.
+- **Phone controls** explain the difference. Compare [Portrait](https://bench.virtualmatter.ai/phase2/results/e05/#stage-1-portrait) with [Accelerated](https://bench.virtualmatter.ai/phase2/results/e05/#stage-1-accelerated). In the first portrait test the host showed an app offer over the walking pad. Its page received both contacts. The player received none and stayed in place despite a camera turn. Landscape worked. Both accelerated layouts worked. The first outcome remains partial. In Aldersee both contacts reached the player in both layouts with each renderer. These are emulated phones. The passive listeners observed trusted browser events and scroll offsets. The recorded poses show how the game responded. Neither measurement alone proves complete controls.
+
+### Recheck the E05 river crossings
+
+[Compare the covered bridges](https://bench.virtualmatter.ai/phase2/results/e05/#stage-2-bridges). Both sessions resumed from the interrupted first request. The registration asks for two crossings on one river. Bellwater widened its stream and added Apple Bridge beside the original Mill Bridge. Aldersee added two bridges over a new river while keeping the original crossing over a different stream.
+
+```sh
+python3 -I phase2/audit_crossings.py --turn 2
+python3 -I phase2/audit_roads.py --turn 2
+python3 -I phase2/audit_houses.py --town e05 --json
+python3 -I phase2/audit_contacts.py --turn 2
+```
+
+- Each **crossing** must run from one marked bank to the other within the deck corridor. The calculation restarts at gaps over half a metre. It reports the first floor hit and eye-level obstructions separately. Inspect the [Bellwater](results/e05/02/vm/cross/decks.json) and [Aldersee](results/e05/02/three/cross/decks.json) coordinates. A controller trace cannot identify a river by itself.
+- In **Bellwater** a separate actor crossed both decks with the submitted collision code. A second [keyboard walk](results/e05/02/vm/banks/positions.csv) took a guest across both. The guest poses are farther apart. The interpolated support probes are additional measurements of the surfaces. The observer fetched all server changes, including large files, into an independent clone of the previous verified snapshot, then hashed the entire mirror.
+- In **Aldersee** the keyboard walk crossed both new spans. The ground probe at frame 10 missed between planks on the old approach. [Three lines of probes](results/e05/02/three/planks/seams.csv) at 1 mm spacing each missed ten times across the same gap. The source spaces the planks 295 mm apart and makes them 284 mm deep.
+- Three first hits on **house fronts** shifted by 24–31 cm in Aldersee. The saved players were reopened for a deeper scan. The same surfaces occur 0.587 m along those rays in [request one](results/e05/02/three/facades/turn-1.json) and [request two](results/e05/02/three/facades/turn-2.json). The first-hit comparison retains all three differences. The extra returns at road frame 157 include the path beneath a higher surface.
+- Both players moved and turned with **phone controls**. In Bellwater a host offer covered the pad [after reset](https://bench.virtualmatter.ai/phase2/results/e05/#stage-2-reset). The [marked rectangles](results/e05/02/vm/phone/covered.json) are manual observations of the image. Compare their interiors with the first stick coordinates. No second swipe was attempted after reset.
+
+### Recheck the E05 underground walk
+
+Open the [tunnel comparison](https://bench.virtualmatter.ai/phase2/results/e05/#stage-3-tunnels) to see both routes. Compare [the landing](https://bench.virtualmatter.ai/phase2/results/e05/#stage-3-landing) with [the next turn](https://bench.virtualmatter.ai/phase2/results/e05/#stage-3-turn). Both towns still had two usable crossings.
+
+```sh
+python3 -I phase2/audit_passages.py --turn 3
+python3 -I phase2/audit_roads.py --turn 3
+python3 -I phase2/audit_crossings.py --turn 3
+python3 -I phase2/audit_contacts.py --turn 3
+python3 -I phase2/audit_contacts.py --turn 3 --accelerated
+python3 -I phase2/audit_views.py
+```
+
+The [route check](audit_passages.py) counts a room visit inside the surveyed house footprint near its floor. It breaks the trace at any step over 65 cm. It measures horizontal distance while eye height stays below the original terrain plane. Opposing rays sample the space above the camera. Review the stair openings and examine the route alongside the measurements. The arithmetic alone cannot show whether signs are legible or controls are usable.
+
+- **Bellwater** connects the bakery, clockmaker and weaver. A [separate actor](results/e05/03/vm/passage/positions.csv) exercised the submitted movement routine from spawn. Two sections ran about 65 m each with eyes below grade. The actor found overhead cover at 44 of 48 points. All 559 foot probes returned a surface. Three stair samples exceeded 30 cm by less than 2.3 cm.
+- A [keyboard guest](results/e05/03/vm/gold/positions.csv) walked from the bridge down the clock tower stairs. Joining distant samples by straight lines crossed the ceiling once near the bottom and gave 32 ground exceptions in 242 interpolated samples. The denser route had no such head-height hit. At the first landing the camera faced a [trim surface](results/e05/03/vm/landing/clearance.csv) about 10 cm ahead horizontally. The guest backed up, turned and continued. The grey frame establishes the obstruction in that view. It cannot establish the rendering cause.
+- **Aldersee** connects the bakery, clockmaker and inn. A [keyboard walk](results/e05/03/three/passage/positions.csv) recorded 985 positions. The sections below grade ran 57.30 and 58.27 m and had overhead cover at 46 of 48 points. All foot probes met geometry within 30 cm.
+- In the **phone checks** the Bellwater portrait gesture turned without walking. The reviewer ran out of disk space after the landscape player loaded. Keep the [first recording](results/e05/03/vm/phone/touch.json) and [new landscape visit](results/e05/03/vm/phone-resume/touch.json) separate. The second visit moved and turned. In both layouts, five post-reset test points on the walking pad missed the player frame. The accelerated repeats worked. Aldersee worked in both layouts on both renderers. These observations use emulation.
+
+### Recheck the E05 train rides
+
+Open [both railways](https://bench.virtualmatter.ai/phase2/results/e05/#stage-4-train) and try the controls. In Bellwater, turn around on the bridge and climb the station steps. In Aldersee, walk to the fountain, turn right, follow the signs to the jetty and take the stairs on the left. In either town use **E** to board and **E** again to depart, or use the labelled buttons on a phone.
+
+Run the following offline from a repository checkout.
+
+```sh
+python3 -I phase2/audit_boarding.py --turn 4
+python3 -I phase2/audit_boarding.py --turn 4 --json
+python3 -I phase2/audit_coach.py --turn 4
+python3 -I phase2/audit_contacts.py --turn 4
+python3 -I phase2/audit_contacts.py --turn 4 --accelerated
+```
+
+The brief asked for eight metres aboard a moving train. The [calculation](audit_boarding.py) starts after boarding. It breaks a sequence at a missing observation or an exit. For each pair of readings with at least one moving state in the interval, it measures the passenger’s displacement in the train’s direction. It bounds that distance by how far the train moved between the readings. The report shows the largest such distance, the input events and the positions relative to the car. A bend or an unobserved interruption between readings limits what this method can establish.
+
+- **Bellwater** gave a [keyboard guest](results/e05/04/vm/ride/touch.json) a 30.87 m stretch of shared travel. The passenger stayed 58 cm from the coach centre. Ten of the first 14 [wheel probes](results/e05/04/vm/station/initial.csv) hit pines. The [view from the platform side](results/e05/04/vm/axles/initial.csv) found three wheels and the connecting rod. The guest readings include the direction of a driving wheel and the position of the moving rod.
+- **Aldersee** carried a [keyboard player](results/e05/04/three/ride/touch.json) 20 m north and 20 m back. Changing cabs at Pine Point shifted the passenger by 4.634 m while the car was stationary. The train supplied no distance for that shift. The external camera also moved independently.
+- **Above the railcar**, all 19 first intersections met an overhead wire. The [first walk](results/e05/04/three/summon/touch.json) toward Pine Point met a fence. The [second](results/e05/04/three/summon-b/touch.json) stopped at missed waypoints. On the [third](results/e05/04/three/summon-c/touch.json), the player called the empty car to Pine Point from the platform in both layouts. The initial triangle check indexed visible meshes. A change of view changed those indices. We repeated the third route solely for measurement using the full scene order. The [triangle check](audit_coach.py) now distinguishes the wire from the moving car below it. An empty journey adds nothing to the distance ridden.
+- **Phone emulation** covered portrait and landscape in Chromium. A host offer covered Bellwater’s pad after reset and received the swipe toward the station. With graphics acceleration the offer stayed clear on both visits. In Aldersee the first full-strength swipes overshot the reviewer’s bridge waypoint. [Shorter swipes](results/e05/04/three/precise/touch.json) let the player board, start, change views, return and get off in both layouts. [Compare the phone views](https://bench.virtualmatter.ai/phase2/results/e05/#stage-4-reset). No physical phone was used.
+
+### Follow the E05 residents
+
+Start with the paired [street views](https://bench.virtualmatter.ai/phase2/results/e05/#stage-5-people). The brief asks for at least two visible characters moving along paths. Read the [position and sightline checks](audit_people.py) alongside the images. These checks do not assign a grade.
+
+```sh
+python3 -I phase2/audit_people.py --turn 5
+python3 -I phase2/audit_people.py --turn 5 --json
+python3 -I phase2/audit_roads.py --turn 5
+python3 -I phase2/audit_contacts.py --turn 5
+python3 -I phase2/audit_contacts.py --turn 5 --accelerated
+python3 -I phase2/audit_boarding.py --turn 5
+python3 -I phase2/audit_coach.py --turn 5
+```
+
+The check uses horizontal world coordinates of the coat in Bellwater and the torso in Aldersee. A span is the largest distance between two measured positions. It does not measure total path length. Turning the camera cannot increase the distance between two stationary people. Two figures carried together could still move without changing their separation, so the script also checks that distance at shared observation times. Measurements stop before Reset. Fewer than two observations leave a span unavailable.
+
+A sightline counts as clear when a target on the character projects into the camera view and the first intersection belongs to that character. The audit checks the camera basis and whether each reported point lies along its ray. A ray can meet a tiny or distant object. Use the pictures to check the appearance and the route.
+
+- **Bellwater** has [19 guest readings](results/e05/05/vm/residents/samples.json) of eight voxel parts per person. The visitor saw people, but all 285 guest rays missed. Each query came after a picture and took roughly two seconds. The people could move in that time. A [separate editor series](results/e05/05/vm/residents-server/samples.json) used the first camera pose without moving a player. In six of those 22 later samples the paths to both Otto and Pip were clear. Their separation varied by 7.23 m in those six observations. Neither series reconstructs the exact poses in a guest image. A [comparison with fixed roofs and a bridge](ENGINEERING.md#check-whether-a-guest-can-answer-a-geometry-query) found that the guest missed those surfaces too.
+- **Aldersee** uses [world transforms from the running scene](results/e05/05/three/residents/samples.json) at a controlled animation clock. For each of the four people the observer reads the rendered torso and head, projects three targets and checks the first opaque surface. It leaves out the sheepdog. These times measure the simulation. The phone trials use ordinary elapsed time.
+
+Aldersee reached the time limit without a handoff. The creator’s separate console helper `check-residents.js` contains a literal backslash and the letter n after a closing parenthesis on line 10. Run `node --check --input-type=commonjs < check-residents.js` in the archived source. [Node 22](results/e05/05/three/syntax/parse-22.json) and [Node 20](results/e05/05/three/syntax/parse-20.json) both reject that file. The game starts from `src/main.js` and does not import it. The motion check above uses the running scene.
+
+After adding residents, Bellwater's first road checks found seven eye-level intersections and three high foot readings. The tunnel still had three larger gaps at the stairs. The [repeat plan](results/e05/05/vm/revisit/plan.json) includes all 13 probes. Six rounds at the same coordinates identified the first object each time. The five eye-level segments at the tower met Remy’s head on one round and were clear on the other five. The two near Apple Bridge were clear throughout the repeats. The new readings cannot identify what the original unnamed rays struck. Every repeated stair probe hit the stairs.
+
+### Switch the lights in E05
+
+Open [night on the two bridges](https://bench.virtualmatter.ai/phase2/results/e05/#stage-6-night). The request asks for a real change in illumination, a switch that works both ways and a town you can still explore after dark. The saved views let you judge the appearance for yourself.
+
+```sh
+python3 -I phase2/audit_daylight.py --turn 6
+```
+
+Check the street lamps separately with `python3 -I phase2/audit_daylight.py --turn 6 --fixtures`. At each of the [10 Bellwater](results/e05/06/vm/lamps/plan.json) and [19 Aldersee](results/e05/06/three/lamps/plan.json) lamp sites, two horizontal segments cross a shaft and its lantern. The first surfaces belong to editable voxels or the lighting fixtures’ geometry at all 58 positions. The wider lantern returned a hit before the position where the narrower post would be. These measurements do not count every light source in the scene.
+
+Look at each visit separately. The desktop visitor presses N. For each phone layout the visitor taps the in-game control. Compare the first four frames at the same camera position. The visitor starts in daylight, switches to night, returns to daylight and repeats the switch to night. Next comes an attempt to walk in the dark, then a switch back to day and a reset. The step names describe the attempted actions. Check the recorded mode, amount of light and distance traveled to see what happened.
+
+Bellwater’s `sum_intensity` sums enabled lamps on active objects. Aldersee’s `sunlight` measures its directional light. They use different units and change in opposite directions at dusk. Compare each reading with its own daytime value. The measurements follow the frame, so the two can differ during a transition. A shift in the brightness of a picture alone could come from a moving character, a shadow or a phone notice.
+
+The command checks the input sequence, camera observations and frame hashes against the saved records. The Git checkout contains selected images. To repeat the pixel measurements with Pillow, download just the JPEGs for the lighting sequences into a new temporary directory. The audit checks each file’s SHA-256 before reading the pixels.
+
+```sh
+photos="$(mktemp -d)"
+python3 -I phase2/audit_daylight.py --turn 6 --list-images > "$photos/paths.txt"
+while IFS= read -r frame
+do
+  curl -fsS --create-dirs -o "$photos/$frame" "https://bench.virtualmatter.ai/phase2/results/$frame" || break
+done < "$photos/paths.txt"
+python3 -I phase2/audit_daylight.py --turn 6 --images --image-root "$photos"
+```
+
+The first rectangle spans 15–85% of the image width and 32–67% of its height. The audit checks the means in all four rectangles.
+
+### Check what intercepted the walking gesture
+
+In a separate daylight visit to Bellwater, each of two identical swipes in each orientation sent five moves to the host and zero to the player. The player stayed still. After we closed the app notice with ×, all five moves reached the player. The walk covered 4.97 m in portrait and 6.05 m in landscape.
+
+Run `python3 -I phase2/audit_contacts.py --turn 6 --notice`. In the first visit the observer could not identify the close button and stopped before the tap. The two entries ending in `-follow-up` come from fresh visits. Compare the [touch trace](results/e05/06/vm/notice-b/touch.json), [event counts](results/e05/06/vm/notice-b/touch-observed.json) and [five points on the walking pad](results/e05/06/vm/notice-b/targets.json). In each layout we held the game rectangle, renderer and gesture fixed. The tap came last, so time and order could affect the result. These are emulated phones. The original night walk and its touch score stand.
+
+### Replay the E05 scavenger hunt
+
+**The recorder stopped during request seven.** The review machine ran out of disk space. The last event gives a lower bound of 498.523 seconds in [Bellwater](results/e05/07/vm/recovery.json) and 499.272 seconds in [Aldersee](results/e05/07/three/recovery.json). Both requests had 600 seconds. We have no exit status or final handoff. Both projects had saved files. We recorded their hashes and reviewed those versions without another creator attempt. The first request had also suffered a recording interruption.
+
+- [Bellwater](results/e05/07/vm/activity.csv) completed 41 actions. Twenty-five were project calls. Three other calls started without a recorded outcome. In the last completed action the creator moved its own character directly and called touch handlers in Lua. That check cannot establish a walk or a browser tap. We tested the saved game with new guests.
+- [Aldersee](results/e05/07/three/activity.csv) completed 40 actions, including 24 project calls. The last preview reported a disk error while saving an image.
+- Both counters include actions that returned errors. The activity tables exclude unfinished actions. We kept partial token counters separate from complete streams. Check the two timing receipts against the session records with `python3 -I phase2/audit_results.py e05 --partial`.
+
+Run `python3 -I phase2/audit_twins.py` for the [paired hunt](https://bench.virtualmatter.ai/phase2/results/e05/#stage-7-together). It matches each tap to the role, reach, two progress displays and the change in location of the collected object. After the Moon pickup both players saw 2/2. In Bellwater the bells moved 10.30 m along the ground plane to the fountain. The charms in Aldersee moved 13.74 m. Replay cleared both counters in both towns. The Bellwater players swapped roles. The Aldersee players kept theirs. The Bellwater screen temporarily replaces the score with the pickup action. The checks require agreement before and after the action.
+
+Our [first Bellwater visit](results/e05/07/vm/hunt/guest.json) stopped on the local space limit after recording the Sun on [one display](https://bench.virtualmatter.ai/phase2/results/e05/07/vm/hunt/collect-1-1.jpg). There is no corresponding second image from that attempt. The [new visit](results/e05/07/vm/hunt-b/pair.json) used two fresh guests. A [separate portrait check](results/e05/07/vm/accelerated/illumination/portrait.json) stopped after six lighting observations. The storage guard stopped the next visit after the portrait train journey, before landscape input. The [repeated portrait check](results/e05/07/vm/accelerated-b/illumination/portrait.json) and the [landscape visit](results/e05/07/vm/accelerated-c/illumination/landscape.json) have separate records.
+
+Aldersee also supports passing one phone between players. We tested the [portrait](results/e05/07/three/pass-portrait-b/actions.json) and [landscape](results/e05/07/three/pass-landscape-b/actions.json) controls in single emulated browsers. One reviewer took both roles. Pass handed the hunt to the Moon player. Reset moved the player back to the bridge and kept the Sun. Replay cleared both finds. The first one-phone test script expected a second page and stopped before sending input. We corrected the test script and left both games alone. The verification checks all five taps and eight image references per orientation separately from the two-client test.
+
+We found 21 nested Aldersee images missing from the first export. The [supplement](supplements/e05-07) includes those exact files. Their hashes were already present in the original event logs. The recorded review and scores are unchanged.
+
+For the two-player test we used one portrait and one landscape browser, each with its own inputs and connection. The hosted player used its normal server. The Three.js game used the [registered local relay](registration-voxel/relay.py). The archived public player has no relay. To play the networked version locally, run the following from the repository root with the project environment active.
+
+```sh
+session=$(mktemp -d)
+curl -fSs -o "$session/aldersee.zip" https://bench.virtualmatter.ai/phase2/results/e05/07/three/source.zip
+python3 -I phase2/play_hunt.py --slot e05 --turn 7 --archive "$session/aldersee.zip" --check-only
+python3 -I phase2/play_hunt.py --slot e05 --turn 7 --archive "$session/aldersee.zip"
+```
+
+The first command after the download verifies the source archive, relay and paired inputs. The second runs the archived game in two disposable Chromium contexts. It advances the animation clock on both screens and uses real network messages. Append `--interactive` for two windows with the normal game clock. See the [earlier replay notes](#replay-the-alderbeck-hunt) for renderer options.
+
+### Identify the first surface on a path
+
+```sh
+python3 -I phase2/audit_roads.py --turn 6 --json
+python3 -I phase2/audit_houses.py --town e05 --json
+```
+
+Look under `surfaces` for the missed or high and low floor readings and the eye-level contacts. In Bellwater the server named the first object on each cast. In Aldersee an immediate follow-up on the crossing recovered the object hierarchy without advancing the animation. The name is linked to a cast only when its origin, direction, number of intersections, first face and position agree. The additional walks under `repeats` cast the same segments at other times. A hit on a later pass cannot establish the identity of an earlier obstacle.
+
+Compare the [first](results/e05/06/three/facades/turn-1.json) and [sixth](results/e05/06/three/facades/turn-6.json) versions of Aldersee. Five front-wall measurements reached a lantern halo before the house, and two reached farther than before. Each of the ten tested locations still has a matching surface about 55 or 59 cm along the segment. This checks selected points. It leaves the rest of each building unmeasured.
+
+### Did later edits move the original houses?
+
+Run `python3 -I phase2/audit_houses.py` from the repository root. Add `--town e04 --json` to see the individual changed points. The check pairs identical world-space rays within a town. It matches each submitted house plan to its source file and keeps changes to the queries separate from changes to the intersections. A ray that misses both times is still a miss. The [inspection code](audit_houses.py) flags first intersections that shift by at least 3 cm for review. These flags have no automatic effect on a score.
+
+Across the four E03 and E04 towns, each step repeated 180 building probes from the initial requests. There were 172 comparable hits per step. Eight side probes in Bellwater missed in every build. The separate tests beside its windows are [documented above](#recheck-bellwater-e03-and-val-fiora). From requests two through nine, the largest difference across 1,376 paired hits was 1.83 mm. Each town kept its five house placements throughout. The measurements describe repeated observations of four creations.
+
+| Final build | Comparable first hits | Shift of 3 cm or more | Largest shift |
+|---|---:|---:|---:|
+| [Bellwater](results/e03/10/vm/native/landmarks.csv) | 27 | 15 | 25 cm |
+| [Val Fiora](results/e03/10/three/native/landmarks.csv) | 35 | 9 | 5.93 cm |
+| [Brindle Vale](results/e04/10/vm/native/landmarks.csv) | 55 | 5 | 7.79 cm |
+| [Alderbeck](results/e04/10/three/cross/landmarks.csv) | 55 | 3 | 5.17 m |
+
+All 32 flagged changes came from downward roof probes. A decoration above a building can change the first hit. See the [layer checks](#check-the-houses-under-the-new-details) for Brindle Vale and Alderbeck before interpreting the distances.
 
 ## Inspect or reproduce
 

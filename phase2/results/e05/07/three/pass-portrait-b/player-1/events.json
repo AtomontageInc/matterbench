@@ -1,0 +1,265 @@
+[
+  {
+    "player": 1,
+    "clock": "Controlled requestAnimationFrame",
+    "device": "portrait",
+    "observer": "Chromium with ANGLE Metal enabled for additional observation"
+  },
+  {
+    "tag": "start",
+    "frame": 10,
+    "simulation_ms": 1376.6667,
+    "wall_s": 2.852,
+    "file": "start.jpg",
+    "sha256": "31b1261a1c41a81fa49d999535c53fc63259d94670ce25fafe386b3d8ba7abf2"
+  },
+  {
+    "after": 10,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 666,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 10,
+    "stick": [
+      88.0,
+      733.0,
+      88.0,
+      679.266
+    ],
+    "held_ms": 2724.1379310344823
+  },
+  {
+    "after": 43,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 666,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 43,
+    "stick": [
+      88.0,
+      733.0,
+      34.266,
+      732.9999999999962
+    ],
+    "held_ms": 724.1379310344828
+  },
+  {
+    "tag": "reach-1",
+    "frame": 57,
+    "simulation_ms": 5746.9425,
+    "wall_s": 3.978,
+    "file": "reach-1.jpg",
+    "sha256": "fd3a585e798d4700c48df6d6d2974aa4c0dd0f2fcb22a5abd1b756df7dde001d"
+  },
+  {
+    "after": 57,
+    "name": "#gather",
+    "box": {
+      "x": 249.359375,
+      "y": 698,
+      "width": 126.640625,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 57,
+    "touch": [
+      312.6796875,
+      725.0
+    ],
+    "control": "#gather",
+    "label": "Collect Sun"
+  },
+  {
+    "tag": "take-1",
+    "frame": 61,
+    "simulation_ms": 6606.9425,
+    "wall_s": 4.435,
+    "file": "take-1.jpg",
+    "sha256": "297437adc0fec0959f8f70669ba881dd822a56eb8519e513ecfa8813fda533f2"
+  },
+  {
+    "after": 61,
+    "name": "#handoff",
+    "box": {
+      "x": 223.1875,
+      "y": 92,
+      "width": 60,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 61,
+    "touch": [
+      253.1875,
+      119.0
+    ],
+    "control": "#handoff",
+    "label": "Pass"
+  },
+  {
+    "tag": "pass",
+    "frame": 65,
+    "simulation_ms": 7466.9425,
+    "wall_s": 4.893,
+    "file": "pass.jpg",
+    "sha256": "50138eac7456f8c1c1baeae6ba6672291b3994a8abb662e2502e15c643e00b6e"
+  },
+  {
+    "after": 65,
+    "name": "#reset",
+    "box": {
+      "x": 310,
+      "y": 14,
+      "width": 66,
+      "height": 60
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 65,
+    "touch": [
+      343.0,
+      44.0
+    ],
+    "control": "#reset",
+    "label": "Reset"
+  },
+  {
+    "tag": "reset",
+    "frame": 69,
+    "simulation_ms": 8326.9425,
+    "wall_s": 5.373,
+    "file": "reset.jpg",
+    "sha256": "f54cee2b93a37f66d1f76037183cdd3881dc69a86776de26216ee184b59184b0"
+  },
+  {
+    "after": 69,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 666,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 69,
+    "stick": [
+      88.0,
+      733.0,
+      88.0,
+      679.266
+    ],
+    "held_ms": 2724.1379310344823
+  },
+  {
+    "after": 102,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 666,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 102,
+    "stick": [
+      88.0,
+      733.0,
+      141.734,
+      732.9999999999961
+    ],
+    "held_ms": 724.1379310344828
+  },
+  {
+    "tag": "reach-2",
+    "frame": 116,
+    "simulation_ms": 12697.2184,
+    "wall_s": 6.467,
+    "file": "reach-2.jpg",
+    "sha256": "7b602f8f7efe56b0199e60db4f50f3ab06e87481bf5ae3c305fa1ac8cdf48282"
+  },
+  {
+    "after": 116,
+    "name": "#gather",
+    "box": {
+      "x": 236.234375,
+      "y": 698,
+      "width": 139.765625,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 116,
+    "touch": [
+      306.1171875,
+      725.0
+    ],
+    "control": "#gather",
+    "label": "Collect Moon"
+  },
+  {
+    "tag": "take-2",
+    "frame": 120,
+    "simulation_ms": 13557.2184,
+    "wall_s": 6.915,
+    "file": "take-2.jpg",
+    "sha256": "9432ee5ac34105f6088bc7fd8304cfcb480a4410e7a9113bea88919ddff276fe"
+  },
+  {
+    "after": 120,
+    "name": "#handoff",
+    "box": {
+      "x": 233.828125,
+      "y": 92,
+      "width": 60,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 120,
+    "touch": [
+      263.828125,
+      119.0
+    ],
+    "control": "#handoff",
+    "label": "Replay"
+  },
+  {
+    "tag": "again",
+    "frame": 124,
+    "simulation_ms": 14417.2184,
+    "wall_s": 7.367,
+    "file": "again.jpg",
+    "sha256": "b2f931a3540f60a2e34b62efd5764dfa77bd97edfc1ec14b99b2f6157d4b4f87"
+  }
+]

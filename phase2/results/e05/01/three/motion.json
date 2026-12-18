@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 318.49,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "bafe2c4ca8be80584b9df647971e016f688b5d15637dbb099292e0dc13d37301"
+    },
+    {
+      "index": 1,
+      "by_seconds": 326.506,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "o"
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-1.jpg",
+      "sha256": "68d04d6d44e2b1e3306b4311076fea1a122a5ee850cb69e95e75471210943e16"
+    }
+  ],
+  "by_seconds": 326.506,
+  "observation": "Pressing O changed the arrival view to an aerial map. The accompanying expression only read renderer statistics."
+}

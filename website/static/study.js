@@ -1,4 +1,13 @@
 'use strict';
+
+function captureLayout(path){
+  const phone=path.match(/\/(portrait|landscape)-[^/]+\.jpg$/)?.[1];
+  if(phone)return phone;
+  // Both towns used a portrait phone for player one and a landscape phone for player two.
+  const guest=path.match(/\/e0[45]\/(?:0[7-9]|10)\/vm\/(?:hunt|trains)(?:-[a-z])?\/[^/]+-([12])\.jpg$/)?.[1];
+  const local=path.match(/\/e0[45]\/(?:0[7-9]|10)\/three\/(?:hunt(?:-[a-z])?|wave)\/player-([12])\/[^/]+\.jpg$/)?.[1];
+  return ({1:'portrait',2:'landscape'})[guest||local];
+}
 function oldLinks(){
   if(location.pathname==='/' && /^#(?:look|axes|family|walk|descent|floor|tasks|farm|field|validation|explore|findings|controls|task|experiment|history|method|reproduce|home)(?:$|[/:?])/.test(location.hash)){
     location.replace('/archive.html'+location.hash);
@@ -14,10 +23,7 @@ for(const box of document.querySelectorAll('[data-gallery]')){
     for(const fig of shots){
       const a=fig.querySelector('.full'),img=a.querySelector('img');
       const path=fig.dataset.dir+'/'+(fig.getAttribute('data-path-'+v)||v+'.jpg');
-      const guest=path.match(/\/e04\/07\/vm\/hunt-b\/[^/]+-([12])\.jpg$/)?.[1];
-      const local=path.match(/\/e04\/07\/three\/hunt-c\/player-([12])\/[^/]+\.jpg$/)?.[1];
-      const orientation=path.match(/\/(portrait|landscape)-[^/]+\.jpg$/)?.[1]
-        || ({1:'portrait',2:'landscape'})[guest||local];
+      const orientation=captureLayout(path);
       if(orientation)a.dataset.layout=orientation;
       else delete a.dataset.layout;
       if(a.getAttribute('href')!==path){a.href=path;img.src=path}

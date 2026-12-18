@@ -1,0 +1,75 @@
+{
+  "kind": "three",
+  "task": "evolving",
+  "turn": 7,
+  "start": 1797562202.751702,
+  "ended": 1797562702.0235121,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "0723dc058d8cb37d4cafcde2470e85adbbb810a411bd11c1a7944faa8d3583a0",
+  "prompt_sha256": "077632aa70f39d8d3cfb53b95983d94c15796c613dedf6cc8deb9afc369ee348",
+  "duration": 499.272,
+  "timeout": false,
+  "exit": null,
+  "usage": null,
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 1168,
+  "changed_code_bytes": 51109,
+  "docs_and_metadata_lines": 155,
+  "allocated_seconds": 600.0,
+  "actions": 40,
+  "tools": {
+    "shell": 16,
+    "time_left": 2,
+    "preview": 22
+  },
+  "category": {
+    "build": 5,
+    "inspect": 31,
+    "budget": 2,
+    "implement": 2
+  },
+  "tool_seconds": {
+    "build": 0.891,
+    "inspect": 390.266,
+    "budget": 0.022,
+    "implement": 0.007
+  },
+  "tool_failures": 2,
+  "screenshots": 12,
+  "first_screenshot_s": 169.685,
+  "changed_source_files": {
+    "GUIDE.md": {
+      "bytes": 17463,
+      "lines": 155,
+      "sha256": "4a8de6b939fb820ce4be14beed4e36b062d3099b2933519fc23968470a2c606f"
+    },
+    "src/hunt.js": {
+      "bytes": 8462,
+      "lines": 219,
+      "sha256": "0189d7e6b20b16aa3a0dc68d8642aa1b4fead22393bdc38c0695f8ab4125369a"
+    },
+    "src/index.html": {
+      "bytes": 9813,
+      "lines": 128,
+      "sha256": "49903ef777b91c6e87e26bd88eb1eaed855ded4cc237a014f734b6d2e97e6cee"
+    },
+    "src/residents.js": {
+      "bytes": 20658,
+      "lines": 547,
+      "sha256": "c1473ce77989c56b1b2be675137e924bdaa8890136b415c378e068d4d5d004d1"
+    },
+    "src/main.js": {
+      "bytes": 12176,
+      "lines": 274,
+      "sha256": "e66c381ea34c7453e1268913fbed6715608b999964cf9eeeed34708796af5f8b"
+    }
+  },
+  "changed_source_lines": 1323,
+  "changed_source_bytes": 68572,
+  "audit_events": [
+    16,
+    26
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "cause": "Local recorder ran out of disk space",
+  "registration": "03",
+  "slot": "e05",
+  "turn": 7,
+  "arm": "vm",
+  "started": 1797562203.116544,
+  "limit_s": 600,
+  "exit": null,
+  "handoff_received": false,
+  "usage_returned": false,
+  "duration_basis": "Lower bound from the timestamp of the last complete event row. The process exit time is unknown.",
+  "final_event": {
+    "type": "item.started",
+    "tool": "run_lua",
+    "status": "in_progress"
+  },
+  "pending_tool_starts": [
+    {
+      "name": "run_lua",
+      "at_s": 484.819
+    },
+    {
+      "name": "errors",
+      "at_s": 496.264
+    },
+    {
+      "name": "run_lua",
+      "at_s": 498.523
+    }
+  ],
+  "elapsed_s": 498.523,
+  "last_recorded_event_s": 498.523,
+  "event_rows": 93,
+  "tool_completions_in_stream": 25,
+  "tool_records_on_bridge": 25,
+  "final_tool": {
+    "name": "run_lua",
+    "started": 1797562699.373249,
+    "duration_s": 2.251,
+    "failed": false
+  },
+  "stream_sha256": "fe034ff38b7e03b37af16b2ec5dd45d2d497b3affe72a14d944ebb49e51328c8",
+  "tool_log_sha256": "b130e4672b69e2ca9d4d4e66c695023790ca7fd0ecc147e3a3edfdccf9033bb9",
+  "recovery": "Both logs have complete last rows. The number of completed project tool actions matches the project log. Only completed actions enter the action table. Pending starts have no recorded outcome. We preserved the workspaces and did not rerun either creator."
+}

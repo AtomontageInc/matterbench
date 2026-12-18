@@ -56,7 +56,12 @@ def link_guides(path, supplements):
             for name in snapshot.namelist()
             if re.fullmatch(r"[\w./-]+", name) and not {"", ".", ".."}.intersection(name.split("/"))
         }
+        folders = {}
         for name in files:
+            parent, _, child = name.rpartition("/")
+            while parent:
+                folders.setdefault(parent, set()).add(child)
+                parent, _, child = parent.rpartition("/")
             if name in locations:
                 continue
             if name.startswith("examples/") and name.removeprefix("examples/") in EXAMPLE_SOURCES:
@@ -94,15 +99,16 @@ def link_guides(path, supplements):
                 key = posixpath.normpath(posixpath.join(posixpath.dirname(src), target))
                 if src.startswith("phase2/") and target.startswith("/phase2/"):
                     return "](https://bench.virtualmatter.ai" + match[1] + ")"
-                if target.endswith("/") and not target.startswith("/") and key not in locations:
-                    # An archive directory has no page. List its tracked children without
-                    # installing templates, application scripts or styles in the gallery.
-                    prefix = key + "/"
-                    children = {f[len(prefix) :].split("/")[0] for f in files if f.startswith(prefix)}
-                    if children:
-                        listing = prefix + "contents.txt"
-                        body = f"Open repository.zip and browse to {prefix}\n\n"
-                        write(path / listing, body + "\n".join(sorted(children)) + "\n")
+                if target and key in folders and key not in locations:
+                    # GitHub opens a directory's README even when the link has no trailing slash.
+                    index = key + "/README.md"
+                    if index in locations:
+                        key = index
+                    else:
+                        # Keep images, templates and scripts in the ZIP and list their names.
+                        listing = key + "/contents.txt"
+                        body = f"Open repository.zip and browse to {key}/\n\n"
+                        write(path / listing, body + "\n".join(sorted(folders[key])) + "\n")
                         return "](" + posixpath.relpath(listing, posixpath.dirname(base) or ".") + ")"
                 if not target or target.startswith("/") or key not in locations:
                     return match[0]

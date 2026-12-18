@@ -156,7 +156,93 @@ def score(record, rules, files, history):
     return counts
 
 
+def verify_interruption(folder, record):
+    """Distinguish a missing recorder tail from a normal exit or a deadline."""
+    receipt = record.get("interruption")
+    turn = record["turn"]
+    required = record["slot"] == "e05" and turn in (1, 7)
+    if not receipt and not required:
+        return
+    check(required and isinstance(receipt, dict), "Missing or unexpected recording interruption")
+    check(receipt == read(folder / "recovery.json"), "Recovery receipt")
+    check(
+        digest(folder / "recovery.json") == record["review"]["evidence_digest"]["recovery.json"],
+        "Recovery digest",
+    )
+    s = record["session"]
+    check(
+        (receipt["slot"], receipt["arm"], receipt["turn"]) == ("e05", folder.name, turn),
+        "Wrong recovery record",
+    )
+    check(
+        s["start"] == receipt["started"]
+        and receipt["limit_s"] == s["allocated_seconds"] == (1800 if turn == 1 else 600),
+        "Recovery window",
+    )
+    check(s["exit"] is None and not s["timeout"] and s["usage"] is None, "Missing final status")
+    check(
+        receipt["exit"] is None and not receipt["handoff_received"] and not receipt["usage_returned"],
+        "Invented handoff",
+    )
+    check(
+        "partial" in (record["usage"].get("source") or "") or record["usage"]["increment"] is None,
+        "Incomplete token record",
+    )
+    last = receipt["final_tool"]
+    last_tool_end = last["started"] + last["duration_s"]
+    check(
+        s["duration"] == receipt["elapsed_s"]
+        and 0 < receipt["last_recorded_event_s"] <= s["duration"] < s["allocated_seconds"],
+        "Wrong interruption time",
+    )
+    if turn == 7:
+        # The last complete stream row in this request follows the last logged tool response.
+        vm = folder.name == "vm"
+        kind = "run_lua" if vm else "preview"
+        event = dict(
+            type="item.started" if vm else "item.completed",
+            tool=kind,
+            status="in_progress" if vm else "failed",
+        )
+        expected = ["run_lua", "errors", "run_lua"] if vm else []
+        pending = receipt["pending_tool_starts"]
+        times = [r["at_s"] for r in pending]
+        check(
+            receipt["final_event"] == event and last["name"] == kind and last["failed"] == (not vm),
+            "Wrong final event",
+        )
+        check(
+            [x["name"] for x in pending] == expected
+            and times == sorted(set(times))
+            and (not times or (times[0] > 0 and times[-1] == s["duration"])),
+            "Incomplete tool calls",
+        )
+        check(
+            0 <= s["ended"] - last_tool_end < 0.02
+            and abs(s["ended"] - s["start"] - s["duration"]) < 0.00051
+            and receipt["last_recorded_event_s"] == s["duration"],
+            "Last stream time",
+        )
+        check(
+            receipt["tool_records_on_bridge"]
+            == receipt["tool_completions_in_stream"]
+            == s["actions"] - s["tools"].get("shell", 0),
+            "Completed project calls",
+        )
+        return
+    check(abs(s["ended"] - last_tool_end) < 0.001, "Last tool time")
+    check(abs(last["started"] - s["start"] - receipt["last_recorded_event_s"]) < 0.002, "Last tool start")
+    check(
+        receipt["tool_records_on_bridge"] == receipt["tool_completions_in_stream"] + 1, "Missing final tool"
+    )
+    check(
+        all(len(bytes.fromhex(receipt[k])) == 32 for k in ("stream_sha256", "tool_log_sha256")),
+        "Private stream digests",
+    )
+
+
 def verify_activity(folder, record):
+    verify_interruption(folder, record)
     session = record["session"]
     turn = record["turn"]
     actions = rows(folder / "activity.csv")

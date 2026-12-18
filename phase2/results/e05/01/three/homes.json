@@ -1,0 +1,53 @@
+{
+  "file": "src/valley.js",
+  "sha256": "0e3afe0236154fe4ca50e83e06878c108bb0344c6f244a1034a804dc559665ac",
+  "placements": [
+    {
+      "name": "Millbrook Bakery",
+      "x": -10.0,
+      "z": 9.0,
+      "a": 0.99,
+      "w": 7.3,
+      "d": 6.4,
+      "base": 0
+    },
+    {
+      "name": "The Angler’s Rest",
+      "x": 10.4,
+      "z": 8.7,
+      "a": -1.07,
+      "w": 6.6,
+      "d": 6.6,
+      "base": 0
+    },
+    {
+      "name": "Rose Cottage",
+      "x": -12.5,
+      "z": -5.5,
+      "a": 1.04,
+      "w": 6.5,
+      "d": 7.0,
+      "base": 0
+    },
+    {
+      "name": "Honeybell Farm",
+      "x": 12.0,
+      "z": -6.0,
+      "a": -0.84,
+      "w": 7.5,
+      "d": 6.0,
+      "base": 0
+    },
+    {
+      "name": "Clockmaker’s House",
+      "x": -0.6,
+      "z": -11.6,
+      "a": 0.0,
+      "w": 8.3,
+      "d": 6.7,
+      "base": 0
+    }
+  ],
+  "match_first": 5,
+  "method": "Exported homes array in valley.js. The call at(h.x,0,h.z,h.a,...) in cottages.js transforms each shell by yaw radians around Y. Measurements are metres. Width and depth describe the full footprints."
+}

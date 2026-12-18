@@ -1,0 +1,65 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.37
+  },
+  {
+    "tag": "day",
+    "frame": 10,
+    "simulation_ms": 516.6667,
+    "wall_s": 1.464,
+    "file": "day.jpg",
+    "sha256": "45b981897a7e92d4c69b3af119693755b81e9f3d9b9ac688b6f715951b443e34"
+  },
+  {
+    "press": "n",
+    "after": 10
+  },
+  {
+    "tag": "night",
+    "frame": 54,
+    "simulation_ms": 3416.6667,
+    "wall_s": 2.003,
+    "file": "night.jpg",
+    "sha256": "389068869c69aa3c3b7fc30385cc3c532313bce73f1b82b1f7e5381abf03825e"
+  },
+  {
+    "tag": "night-cross",
+    "frame": 95,
+    "simulation_ms": 6116.6667,
+    "wall_s": 2.493,
+    "file": "night-cross.jpg",
+    "sha256": "d6861de4ac651b817baa55a247184f37ae00829b3d62fbfb91912d2ee2d36c3f"
+  },
+  {
+    "press": "n",
+    "after": 95
+  },
+  {
+    "tag": "return",
+    "frame": 139,
+    "simulation_ms": 9016.6667,
+    "wall_s": 2.965,
+    "file": "return.jpg",
+    "sha256": "857c457340acdc7d08d89892ad86921a82e42bad3ccff65e968d93b91b0d1cb2"
+  },
+  {
+    "press": "r",
+    "after": 139
+  },
+  {
+    "tag": "reset",
+    "frame": 153,
+    "simulation_ms": 9876.6667,
+    "wall_s": 3.153,
+    "file": "reset.jpg",
+    "sha256": "133e294bf91a50d91268a2bb5a44155eed6be129a07d97caf93bb785320a7a62"
+  }
+]

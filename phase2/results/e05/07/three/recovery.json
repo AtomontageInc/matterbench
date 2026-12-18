@@ -1,0 +1,33 @@
+{
+  "cause": "Local recorder ran out of disk space",
+  "registration": "03",
+  "slot": "e05",
+  "turn": 7,
+  "arm": "three",
+  "started": 1797562202.751702,
+  "limit_s": 600,
+  "exit": null,
+  "handoff_received": false,
+  "usage_returned": false,
+  "duration_basis": "Lower bound from the timestamp of the last complete event row. The process exit time is unknown.",
+  "final_event": {
+    "type": "item.completed",
+    "tool": "preview",
+    "status": "failed"
+  },
+  "pending_tool_starts": [],
+  "elapsed_s": 499.272,
+  "last_recorded_event_s": 499.272,
+  "event_rows": 89,
+  "tool_completions_in_stream": 24,
+  "tool_records_on_bridge": 24,
+  "final_tool": {
+    "name": "preview",
+    "started": 1797562693.133651,
+    "duration_s": 8.879,
+    "failed": true
+  },
+  "stream_sha256": "3e5d214fa06b4ba5589cccb9c92ce184a28b240dbd75c439ecf3a1a8a554d0bf",
+  "tool_log_sha256": "367635500a923869c3acd039391880fcbe0a8e83684b7d1556b1a032b101fd7e",
+  "recovery": "Both logs have complete last rows. The number of completed project tool actions matches the project log. Only completed actions enter the action table. Pending starts have no recorded outcome. We preserved the workspaces and did not rerun either creator."
+}

@@ -1,0 +1,70 @@
+{
+  "turn": 9,
+  "summary": {
+    "edited_files": 5,
+    "edited_bytes_after": 162996,
+    "bytes_before_edited_or_removed": 148641,
+    "inserted": 271,
+    "deleted": 20,
+    "deleted_in_existing": 20,
+    "added_in_existing": 271,
+    "new_files": 1,
+    "new_bytes_after": 1675,
+    "previous_custom_lines": 3184,
+    "previous_custom_bytes": 126515,
+    "current_custom_lines": 3435,
+    "current_custom_bytes": 137384
+  },
+  "group_files": {
+    "document": 5,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 18326,
+      "after_bytes": 21213,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 126515,
+      "after_bytes": 137384,
+      "path": "Vale/Brindle Vale.lua",
+      "added": 271,
+      "removed": 20,
+      "before_lines": 3184,
+      "after_lines": 3435
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 1385,
+      "after_bytes": 1460,
+      "path": "Vale/Fair checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 1159,
+      "after_bytes": 1234,
+      "path": "Vale/People checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 1256,
+      "after_bytes": 1705,
+      "path": "Vale/River checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1675,
+      "path": "Vale/Team checks.txt"
+    }
+  ]
+}

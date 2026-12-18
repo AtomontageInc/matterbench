@@ -321,7 +321,7 @@ def report(folder, tag, turn=1):
         print(f"  Wider ground offsets outside stairs or landings at frames {outside}.")
     if (
         hosted
-        and turn in (5, 6, 7, 8)
+        and turn in (5, 6, 7, 8, 9, 10)
         and (outside or obstacles or (tag == "cross" and support["inspect_indices"]))
     ):
         repeated = repeat_guest(rays, load("clearance/plan.json"), load("clearance/replay.csv"), tag)
@@ -359,7 +359,7 @@ def report(folder, tag, turn=1):
             print(
                 f"  {key}    {name} on replay, ground below. Height difference {error * 1000:.3f} mm, {match}."
             )
-    if hosted and turn in (3, 4, 5, 6, 7, 8) and tag == "passage":
+    if hosted and turn in (3, 4, 5, 6, 7, 8, 9, 10) and tag == "passage":
         offsets = cellar_steps(probes) if turn < 7 else cellar_observations(probes)[0]
         print(
             f"  {len(offsets)} wider eye offsets on stairs or landings. "
@@ -407,7 +407,7 @@ def main():
         print("Alderbeck. Bridges, stopped approach and gallery detour.")
         for tag in ("cross", "passage", "gallery"):
             report(third / "three", tag, 3)
-    for turn in (4, 5, 6, 7, 8):
+    for turn in (4, 5, 6, 7, 8, 9, 10):
         folder = HERE / "results/e04" / f"{turn:02d}"
         if all((folder / arm / "result.json").is_file() for arm in ("vm", "three")):
             print(f"Request {turn}. Repeat the road, bridge and cellar walks.")

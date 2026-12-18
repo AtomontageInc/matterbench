@@ -1,0 +1,57 @@
+{
+  "steps": [
+    [
+      "north",
+      0,
+      12.33
+    ],
+    [
+      "town-bridge",
+      0,
+      21.88
+    ],
+    [
+      "pasture",
+      -1.11,
+      24.84
+    ],
+    [
+      "west",
+      -10.37,
+      24.83
+    ],
+    [
+      "apple-approach",
+      -12,
+      23.05
+    ],
+    [
+      "apple-south",
+      -12,
+      20.86
+    ],
+    [
+      "apple-north",
+      -12,
+      12.39
+    ],
+    [
+      "orchard",
+      -12,
+      11.31
+    ]
+  ],
+  "scope": "server",
+  "mode": "Separate actor. Start at the original pose and call the submitted walk function at 60 Hz with a pair of stick components. Record every sixth step and every endpoint. No position writes after initialization. This does not measure real-time controls.",
+  "reached_legs": [
+    "spawn",
+    "north",
+    "town-bridge",
+    "pasture",
+    "west",
+    "apple-approach",
+    "apple-south",
+    "apple-north",
+    "orchard"
+  ]
+}

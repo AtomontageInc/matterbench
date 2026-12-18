@@ -118,6 +118,7 @@ def table(root, plan, pin, arms):
                     "last_request": i == len(requests),
                     "counts": review["counts"],
                     "seconds": session["duration"],
+                    "seconds_lower_bound": bool(record.get("interruption")),
                     "tool_failures": session["tool_failures"],
                     "source": record["source_sha256"],
                     "criteria": {k: v["outcome"] for k, v in review["requirements"].items()},
@@ -136,7 +137,10 @@ def display(tables):
                 cells.append("unavailable")
                 continue
             c = item["counts"]
-            cells.append(f"{c['verified']}/{c['applicable']} in {item['seconds']:.1f} s")
+            seconds = (
+                f"≥ {int(item['seconds'])}" if item.get("seconds_lower_bound") else f"{item['seconds']:.1f}"
+            )
+            cells.append(f"{c['verified']}/{c['applicable']} in {seconds} s")
         print(f"{label:<12}" + "   ".join(f"{s:<21}" for s in cells))
     print("Verified checks and seconds for each request. Multiple rows of a town describe one creation.")
     print("Counts include partial and unavailable checks in the denominator when applicable.")

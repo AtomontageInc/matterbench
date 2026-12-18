@@ -62,7 +62,7 @@ def test_missing_or_unordered_samples():
 
 
 @pytest.mark.parametrize("layout", ["desktop", "portrait", "landscape"])
-@pytest.mark.parametrize("turn", [4, 5, 6, 7, 8])
+@pytest.mark.parametrize("turn", [4, 5, 6, 7, 8, 9, 10])
 def test_departure_and_joint_motion_in_both_received_builds(layout, turn):
     root = api["HERE"] / "results/e04" / f"{turn:02d}"
     load = api["checks"]["evidence"]
@@ -90,7 +90,7 @@ def test_departure_and_joint_motion_in_both_received_builds(layout, turn):
 
 
 @pytest.mark.parametrize("layout", ["portrait", "landscape"])
-@pytest.mark.parametrize("turn", [4, 5, 6, 7, 8])
+@pytest.mark.parametrize("turn", [4, 5, 6, 7, 8, 9, 10])
 def test_empty_train_reaches_waiting_passenger(layout, turn):
     root = api["HERE"] / "results/e04" / f"{turn:02d}"
     load = api["checks"]["evidence"]

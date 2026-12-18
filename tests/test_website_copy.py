@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import runpy
+import subprocess
 
 import pytest
 
@@ -39,6 +40,15 @@ def test_complete_site_layer_and_registered_counts():
             f'<progress value="{group["published_requests"]}" max="{group["planned_requests"]}" '
             f'aria-label="{group["slot"].upper()} published requests"'
         ) in scheduled
+        slot = group["slot"]
+        saved = group["published_requests"]
+        if group["planned_requests"] > 2 and saved:
+            n = saved // 2
+            assert (
+                f'href="/phase2/results/{slot}/#stage-{n}" data-town-step="{slot}">Open request {n} of 10</a>'
+            ) in scheduled
+        else:
+            assert f'data-town-step="{slot}"' not in scheduled
     episode = generated["phase2/results/e04/index.html"].decode()
     saved = episode.count("<article data-stage")
     assert f"{saved} of 10 requests published per world" in episode
@@ -140,6 +150,14 @@ def test_latest_town_link_goes_to_a_paired_view():
             for arm in ("vm", "three")
         ]
 
+    assert "#stage-4-train" in pages["latest_town"]({"e04": [snapshots(4)]})
+    residents = [
+        json.loads(Path(f"phase2/results/e05/05/{arm}/result.json").read_bytes()) for arm in ("vm", "three")
+    ]
+    linked = pages["latest_town"]({"e04": [snapshots(10)], "e05": [residents]})
+    assert 'href="/phase2/results/e05/#stage-5-people"' in linked and "Moving townspeople" in linked
+    del residents[1]["review"]["evidence_digest"][pages["feature_asset"](residents[1], "people")]
+    assert '#stage-5"' in pages["latest_town"]({"e05": [residents]})
     six, seven = snapshots(6), snapshots(7)
     assert "#stage-6-night" in pages["latest_town"]({"e04": [six]})
     link = pages["latest_town"]({"e04": [six, seven]})
@@ -147,6 +165,82 @@ def test_latest_town_link_goes_to_a_paired_view():
     eight = snapshots(8)
     latest = pages["latest_town"]({"e04": [six, seven, eight]})
     assert 'href="/phase2/results/e04/#stage-8-district"' in latest and "New district" in latest
+    nine = snapshots(9)
+    visitors = pages["latest_town"]({"e04": [six, seven, eight, nine]})
+    assert 'href="/phase2/results/e04/#stage-9-partner"' in visitors and "A second player" in visitors
+    final = pages["latest_town"]({"e04": [six, seven, eight, nine, snapshots(10)]})
+    assert 'href="/phase2/results/e04/#stage-10-night"' in final and "Visual polish" in final
     photo = pages["feature_asset"](seven[0], "together")
     del seven[0]["review"]["evidence_digest"][photo]
     assert '#stage-7"' in pages["latest_town"]({"e04": [six, seven]})
+
+
+@pytest.mark.parametrize("arm", ["vm", "three"])
+@pytest.mark.parametrize("turn", [7, 8, 9, 10])
+def test_links_point_to_the_two_player_trace_used_in_the_review(arm, turn):
+    folder = Path(f"phase2/results/e04/{turn:02d}/{arm}")
+    row = json.loads((folder / "result.json").read_bytes())
+    proof = pages["replication"](row, folder)
+    pairs = [p for p in row["review"]["requirements"]["hunt"]["evidence"] if p.endswith("/pair.json")]
+    if turn == 9 and arm == "vm":
+        assert set(pairs) == {"hunt/pair.json", "replay/pair.json"}
+        assert '/replay/pair.json">Interrupted Play again check</a>' in proof
+        assert '/replay/pair.json">Both players’ readings</a>' not in proof
+        assert '/hunt/pair.json">Both players’ readings</a>' in proof
+    else:
+        assert len(pairs) == 1
+        assert f'/{pairs[0]}">Both players’ readings</a>' in proof
+    if turn == 7:
+        assert pairs[0] == ("hunt-b/pair.json" if arm == "vm" else "hunt-c/pair.json")
+    if arm == "three":
+        anchor = {
+            7: "replay-the-alderbeck-hunt",
+            8: "replay-the-alderbeck-hunt",
+            9: "follow-a-second-player",
+            10: "repeat-the-two-player-check",
+        }[turn]
+        assert f'phase2/README.md#{anchor}">Replay both players locally' in proof
+    if turn == 10:
+        files = (
+            [
+                "roofs/replay.csv",
+                "interior-check/replay.csv",
+                "festival/replay.csv",
+                "trains/pair.json",
+                "trains-b/pair.json",
+            ]
+            if arm == "vm"
+            else ["festival/air.json", "festival/roofs.json", "wave/pair.json"]
+        )
+        for path in files:
+            assert f'/{arm}/{path}">' in proof
+            assert path in row["review"]["evidence_digest"]
+
+
+def test_gallery_sizes_the_observed_player_in_each_town():
+    checks = {
+        "/phase2/results/e05/07/vm/phone/landscape-reset.jpg": "landscape",
+        "/phase2/results/e05/07/vm/phone/portrait-reset.jpg": "portrait",
+        "/phase2/results/e05/07/vm/overview.jpg": None,
+        "/phase2/results/e05/07/vm/notice/start-2.jpg": None,
+        "/phase2/results/e05/07/three/hunt/frames.jpg": None,
+    }
+    for slot, portraits in (("e04", {"roles", "together"}), ("e05", {"roles", "again"})):
+        for arm in ("vm", "three"):
+            folder = Path(f"phase2/results/{slot}/07/{arm}")
+            row = json.loads((folder / "result.json").read_bytes())
+            for view in ("roles", "first", "together", "again"):
+                frame = pages["feature_asset"](row, view)
+                assert frame in row["review"]["evidence_digest"]
+                checks[f"/{folder}/{frame}"] = "portrait" if view in portraits else "landscape"
+
+    mock = """
+    const location={},addEventListener=()=>{};
+    const document={querySelectorAll:()=>[],documentElement:{classList:{add(){}}}};
+    """
+    script = Path("website/static/study.js").read_text()
+    runner = "console.log(JSON.stringify(JSON.parse(process.argv[2]).map(captureLayout)));"
+    actual = subprocess.check_output(
+        ["node", "-", json.dumps(list(checks))], text=True, input=mock + script + "\n" + runner
+    )
+    assert json.loads(actual) == list(checks.values())

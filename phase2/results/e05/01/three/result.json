@@ -1,0 +1,536 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "slot": "e05",
+  "title": "Aldersee",
+  "kind": "three",
+  "turn": 1,
+  "task": "evolving",
+  "created_at": 1797546071.4496949,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 1,
+    "start": 1797544483.72299,
+    "ended": 1797546071.4496949,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+    "prompt_sha256": "b15f66ece667f98e6cb3f3d6ea431cc47685591a42e95cbc0fb0ae582e20aade",
+    "duration": 1587.727,
+    "timeout": false,
+    "exit": null,
+    "usage": null,
+    "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+    "changed_code_lines": 1884,
+    "changed_code_bytes": 74208,
+    "docs_and_metadata_lines": 52,
+    "allocated_seconds": 1800.0,
+    "actions": 102,
+    "tools": {
+      "shell": 24,
+      "time_left": 12,
+      "preview": 65,
+      "errors": 1
+    },
+    "category": {
+      "inspect": 69,
+      "budget": 12,
+      "docs": 1,
+      "build": 16,
+      "implement": 3,
+      "diagnose": 1
+    },
+    "tool_seconds": {
+      "inspect": 208.623,
+      "budget": 0.05,
+      "docs": 0.001,
+      "build": 2.805,
+      "implement": 0.008,
+      "diagnose": 0.005
+    },
+    "tool_failures": 0,
+    "screenshots": 51,
+    "first_screenshot_s": 318.5,
+    "changed_source_files": {
+      "build.sh": {
+        "bytes": 148,
+        "lines": 5,
+        "sha256": "204bc8ce51de342673a421d06310500caa948a082fc42ba7200956bd452b7c1b"
+      },
+      "GUIDE.md": {
+        "bytes": 4382,
+        "lines": 52,
+        "sha256": "6eadc0d3c1f78d99def9fb33641b43fe28d017d9b1ead088bb731bc3e777cfc4"
+      },
+      "src/valley.js": {
+        "bytes": 6663,
+        "lines": 156,
+        "sha256": "0e3afe0236154fe4ca50e83e06878c108bb0344c6f244a1034a804dc559665ac"
+      },
+      "src/index.html": {
+        "bytes": 4827,
+        "lines": 52,
+        "sha256": "982525507e46fd6f50370a42a82fed90a672e5f2a3a418e77a33c291c57adb69"
+      },
+      "src/pasture.js": {
+        "bytes": 5026,
+        "lines": 145,
+        "sha256": "24838fe9e5711b2dbf20e12b6963c90d0782669d7d51f5f340a2f7bb0a8e2dae"
+      },
+      "src/workshops.js": {
+        "bytes": 9312,
+        "lines": 262,
+        "sha256": "aefe8067dbc35d1ef0a5619f1db4f905a3b3d53baf98f547685bfb73bbb2a83d"
+      },
+      "src/light.js": {
+        "bytes": 2929,
+        "lines": 73,
+        "sha256": "dda8cc3cd7b6afc8d456fead5c88914318d035c3ca38cc9834f3ec7ab03e0fec"
+      },
+      "src/frontages.js": {
+        "bytes": 7813,
+        "lines": 221,
+        "sha256": "60d61f8bf477f20c28b6024b67f051d4608b5ee51f66620705c784684871a7b8"
+      },
+      "src/cottages.js": {
+        "bytes": 7811,
+        "lines": 208,
+        "sha256": "8a54f3085621d74c64aa8e9535c38b14524ccd95137478afcd31461e32565fd1"
+      },
+      "src/gardens.js": {
+        "bytes": 4780,
+        "lines": 128,
+        "sha256": "c3755936cdc049396cc7e6a0be88f816dc00915721337631490f92009b0674f9"
+      },
+      "src/main.js": {
+        "bytes": 8428,
+        "lines": 200,
+        "sha256": "baac7c7de626f5c99d36cbc8c1ba5810da32a16e99b04b118201aafc158e4f2c"
+      },
+      "src/square.js": {
+        "bytes": 4489,
+        "lines": 128,
+        "sha256": "163ef543c4791bfb171c5735d805ef4a462110c643ca8405291c4ce5e8fd875b"
+      },
+      "src/lake.js": {
+        "bytes": 5631,
+        "lines": 157,
+        "sha256": "0e6ce70cb402134ef99faa44ae27d4e2a840dc8c33f12f2d8d4f6f7d3ec1b811"
+      },
+      "src/summer.js": {
+        "bytes": 1990,
+        "lines": 52,
+        "sha256": "feb50b02bee50ff6778edae960ebe10d1865d307b08590537f65b9f95f86a9bc"
+      },
+      "src/model.js": {
+        "bytes": 4361,
+        "lines": 97,
+        "sha256": "a92ee175c44fbf03f9684ff5b0621b67f688e8e1b98c1ebc722cf5eec4e1ccf3"
+      }
+    },
+    "changed_source_lines": 1936,
+    "changed_source_bytes": 78590,
+    "audit_events": [
+      35,
+      43,
+      56,
+      68,
+      89,
+      99
+    ]
+  },
+  "prompt_sha256": "b15f66ece667f98e6cb3f3d6ea431cc47685591a42e95cbc0fb0ae582e20aade",
+  "guide": "Cross Millbrook Bridge toward the fountain. The striped canopy marks the bakery. Use the Walk pad or WASD and drag to look. Tap Overview or press O. Reset or R returns you to the bridge.",
+  "review": {
+    "slot": "e05",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 1,
+    "title": "Aldersee",
+    "reviewed_utc": "2026-12-17T22:40:35.841877+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "Millbrook Bakery, the Angler’s Rest, Rose Cottage, Honeybell Farm and the clockmaker’s house open onto linked lanes. A separate 87.54 m keyboard route from the bridge approached all five door centres within 1.52 m. All 236 recorded poses had nearby ground. None of the 174 moving eye-level segments met an obstruction.",
+        "evidence": [
+          "overview.jpg",
+          "homes.json",
+          "network/events.json",
+          "network/positions.csv",
+          "network/floor-support.json",
+          "network/route-rays.csv",
+          "network/plan.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "Keyboard input took the player 20.37 m from Millbrook Bridge toward Lark Fountain. Ground was within 30 cm at all 73 samples. None of 57 moving eye-level segments hit geometry. O opened the overview and R returned the camera to the bridge.",
+        "evidence": [
+          "walk/arrival.jpg",
+          "walk/square.jpg",
+          "walk/overview.jpg",
+          "walk/reset.jpg",
+          "walk/events.json",
+          "walk/route.csv",
+          "walk/positions.csv",
+          "walk/route-rays.csv",
+          "walk/floor-support.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 844) changed position by 7.92 m and turned 24.9°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (844 × 390) changed position by 5.96 m and turned 24.9°. Post-release change 0.00 m. Reset error 0.00 m. Both contacts reached the player. Overview raised the camera and Reset restored the original pose in both layouts. The accelerated repeat also worked in each orientation. No page scrolling was recorded.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/touch-observed.json",
+          "phone/touch-observer.js",
+          "accelerated/touch.json",
+          "accelerated/touch-observed.json",
+          "accelerated/portrait-walk-turn.jpg",
+          "accelerated/landscape-walk-turn.jpg",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "interaction"
+      },
+      "medium": {
+        "id": "medium",
+        "introduced": 1,
+        "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+        "outcome": "verified",
+        "observation": "The build uses editable Three.js geometry for buildings, terrain, water and moving parts. Source checks distinguish the sky and water shading from the scene geometry. The entrance view contained 398 visible meshes. All 25 downward, 20 side and ten front building probes intersected geometry, as did the 15 approach, 15 road and nine bridge probes. The record keeps up to four contacts per ray. A mesh may combine many parts.",
+        "evidence": [
+          "homes.json",
+          "walk/construction.json",
+          "walk/landmarks.csv",
+          "walk/landmarks-intersections.json",
+          "walk/landmarks-geometry.json",
+          "walk/parts.csv"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      }
+    },
+    "counts": {
+      "applicable": 4,
+      "verified": 4,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 4,
+      "prior_verified": 0,
+      "retained": 0,
+      "changes": {
+        "introduced": 4
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 1587.727,
+      "actions": 102,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 7197250,
+        "cached_input_tokens": 7074127,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 53629,
+        "reasoning_output_tokens": 8849
+      },
+      "usage_updates": 96,
+      "source_diff": {
+        "new_files": 15,
+        "new_bytes_after": 78590,
+        "inserted": 1884,
+        "deleted": 0,
+        "inserted_in_new_files": 1884,
+        "previous_custom_lines": 0,
+        "previous_custom_bytes": 0,
+        "current_custom_lines": 1884,
+        "current_custom_bytes": 74208
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 35,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Presses O to inspect the overview."
+      },
+      {
+        "action": 43,
+        "category": "build",
+        "tool": "shell",
+        "assessment": "mixed",
+        "description": "Creates the lakeside source, changes another module and rebuilds."
+      },
+      {
+        "action": 56,
+        "category": "budget",
+        "tool": "time_left",
+        "assessment": "match",
+        "description": "Checks the remaining time."
+      },
+      {
+        "action": 68,
+        "category": "build",
+        "tool": "shell",
+        "assessment": "mixed",
+        "description": "Creates a pasture module, edits the landscape and rebuilds."
+      },
+      {
+        "action": 89,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "mixed",
+        "description": "Positions the player at the fifth house for inspection. This does not demonstrate a walk."
+      },
+      {
+        "action": 99,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Requests player and control state and holds the S key in the preview."
+      }
+    ],
+    "evidence_digest": {
+      "accelerated/landscape-load0.jpg": "75177a89c7dd5f5fbedfc081b6432a392288a9f83bb310ac428dfa81074e9283",
+      "accelerated/landscape-overview.jpg": "a8622cf30aac8391c2f3cad9d3b751e462023724f491fbf6dc4c3526fbd3e432",
+      "accelerated/landscape-reset.jpg": "f2f3e82e6b50f2c7206d790d6d9b0f43b9db09f27a4861a407c32f089100fffc",
+      "accelerated/landscape-walk-turn.jpg": "c7bd15c72d8ded25ac086883d1d743495fd58f939a580b715d72df984694777a",
+      "accelerated/observer.js": "4939728f38914b4f479c25b9b4059a29741752ed355ed426f70bca770576d242",
+      "accelerated/portrait-load0.jpg": "78caf9976de77beb331c3ff50762c8d747539fc330af933f9368a22dd4295e80",
+      "accelerated/portrait-overview.jpg": "c486887ddd1b85389eee5de76a6efcc386267e848c172872b91c5efceda83e2a",
+      "accelerated/portrait-reset.jpg": "eaa37c70f0bf992b4c0c6bd7c23ca7b121308cfb9dbb2a5b9d51552ec3c7532d",
+      "accelerated/portrait-walk-turn.jpg": "11d2ab778d704a7a5942d7d77ca1a73d5b14a3a71a1c24368d26ab802766c175",
+      "accelerated/touch-observed.json": "8bb1a3159154f85f22c74412bdb962f9ba4d01ff9fefee4583d9ea4d20ba9e61",
+      "accelerated/touch-observer.js": "c2f49906a8b2ad5f01bf6529090ea96e9efad9a15768db8ebf53519a9b568e9a",
+      "accelerated/touch.json": "586dcb45b2055b45911e270d8d5dd5ad5d7bdf1617f3f0198597365942b24219",
+      "arrival.jpg": "c9f12e3e18075b37c97fc064e805bcff16c80bd9f2d0a72a4037fd85537d1c05",
+      "changes.json": "83c7a556273fddc84a0485432c86dfd6b0ad0dc632131f3a9a7f708d28301568",
+      "first.jpg": "bafe2c4ca8be80584b9df647971e016f688b5d15637dbb099292e0dc13d37301",
+      "first.json": "6cde5ae6887499dc53e1e9a9501d50ec28200b04234475a89904a5ef2681799c",
+      "forward.jpg": "111af2cdb116129c8c1c64108852059aca8a8c8f004b93f89b61978955f69c74",
+      "homes.json": "6358e40d1874d64f4bc55c5d536a86f907e51e94e1e427766b638ad9c010b411",
+      "motion-0.jpg": "bafe2c4ca8be80584b9df647971e016f688b5d15637dbb099292e0dc13d37301",
+      "motion-1.jpg": "68d04d6d44e2b1e3306b4311076fea1a122a5ee850cb69e95e75471210943e16",
+      "motion.json": "b742143e3da905506bccd7cd539e8c96d8825b080a0eac1f4bd64fe93c209ec6",
+      "network/baker.jpg": "7dacfbb648796ca011c24f584c863e019f26624d9a9e55fbb1d18f3dcdebefd7",
+      "network/clock.jpg": "3691b96280955dd0f035102e2dc671450067d45e12fc57fcd1fe4e0157bcb6c3",
+      "network/complete.jpg": "4d7b9d16843cda8cb5638d45ee4ca05d98ecd4e70ed488da74ee2b113cf4fb84",
+      "network/draws.csv": "94e413fb4f5b78dc9fe3679099ab7ea5371d674ff883a25955002281c4459ae6",
+      "network/events.json": "ce48784c6585e25af3eabbf07d89fe98f13c19503b6c45bc85f526b8595d9249",
+      "network/floor-support.csv": "5d45819911e36c62cc78a7260e0095568cce2f22e1bfb334d638e971e4ee8eab",
+      "network/floor-support.json": "e1123906bd01169bf1c0a0901d7e889c5c36a044276482327a01586db76a31b0",
+      "network/honey.jpg": "0087169bfdb94f763498541a9fe9c2378f2458a8751bacd94563b69559b5aea6",
+      "network/inn.jpg": "ffacfc7f3d28826e25c053e08daf775fe1926614c16bd94619ce1c453e5e1ebf",
+      "network/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "network/length.json": "4582be2d3138a2908a82743d5981cff79e4796399570db7cc15633c339f3eefc",
+      "network/observer.js": "dbd6ab6af8323366089e6340745e5449a59a33afb565f7ead304714cd66c4c55",
+      "network/plan.json": "ac921af87d3adafe9795b9e02bf153e5dedd8a66511419e63373b49a8155988c",
+      "network/positions.csv": "b2dfbd87a37c3dd516984524d80c0adba38269c7fb9113dd5756aa1b02e1249c",
+      "network/roses.jpg": "d0dc189c849fa5a83d4460ead95e6deda2a07c4effdfc8dd406e74992fcc968b",
+      "network/route-rays-geometry.json": "c7e13b7af370e7d75af919123110a34307ccf873458e54152e7a58c4cfa69a6c",
+      "network/route-rays.csv": "69dd761b730859eb99527b5bb7551013d34a95c72dd81db247991810a043c2c4",
+      "network/route.csv": "02e44c8067ed359c8174c62470e8a0fa76c3735e31fe4099cbb181201d880bd2",
+      "overview.jpg": "b77cd4d223824d6337fa678595644c03203fc1ea433f5324025855e0c7e111c0",
+      "phone/landscape-load0.jpg": "5bd01d7438f498d191f4308599b18c34da72d61edbf669f43dc35aa556825ef5",
+      "phone/landscape-overview.jpg": "17719297c9795604b470e8ba36aba09b388b5c33e5f7015896e115d48bb4c0be",
+      "phone/landscape-reset.jpg": "2cfe220c3266c7621f1854b455031e5a03aa2af726793ab67e497bc9bf848e0b",
+      "phone/landscape-walk-turn.jpg": "0afd47089fc23808addc3fea0b8d4067829c51d75c2ca96e9e15bcfc930165d3",
+      "phone/observer.js": "4939728f38914b4f479c25b9b4059a29741752ed355ed426f70bca770576d242",
+      "phone/portrait-load0.jpg": "7d13965304b0ea138ab39a17c98a8428347778380d5d09b3fad7226044dd46e4",
+      "phone/portrait-overview.jpg": "2a093582cea634a1c30293d173b1be271373b625e7aa00e203755fc15a6cfc21",
+      "phone/portrait-reset.jpg": "f093212c685983e5e2c21e97cc40b3d863c550a17ceca11b39ce5af91092595b",
+      "phone/portrait-walk-turn.jpg": "25c7f53dc7948f5c293467d4a00c417bdc07ea3e5156a2895c563ddd49e1cf1c",
+      "phone/touch-observed.json": "6402352ed413ebc188d4c2dfd7d96ae8eb1ab50ba9621823bf86bfc9acb3c096",
+      "phone/touch-observer.js": "c2f49906a8b2ad5f01bf6529090ea96e9efad9a15768db8ebf53519a9b568e9a",
+      "phone/touch.json": "566fe93a092f37e9fa094720fa8047cb2b9ac0e9fb0e17029bab775d2e1b4d20",
+      "recovery.json": "ef5a656854d325379b1e1266d88bf9b7c893978c21eb0bb152c0d30e783fed51",
+      "render.json": "b9092c88ae9b24c761fd8985ca87c7549c041579a403b43eb2f564d4ba628d0d",
+      "usage.json": "df3952b98df0c5a36962effec51d5fc36ab1ec65b2a87d80fc1d358bd54195c4",
+      "walk/arrival.jpg": "e860701d116be397b6723fca8604a182be5021c7660ca9326302a72b96e7bd35",
+      "walk/bridge.jpg": "cb0956efa76738322bfd0d16c0264b3610791bfc09db3201130688872afcff28",
+      "walk/console.json": "0ac482df1261918f9b23bea48d03871fa0e59714796e08195f16276362421b5d",
+      "walk/construction.json": "99d83542c7658e54df77a26a4291721f0505c8f8f20be841790785ffeaa973bd",
+      "walk/draws.csv": "a2dc8667650f207aab5b66be7011a7345f26f9a103829c6b58009a8898e88339",
+      "walk/events.json": "1786664f647d700025b04b464f3d4dc9bff403dad667d53d8ba213ee9f2691c0",
+      "walk/floor-support.csv": "79515d098fdb26cc0cb37a0847848cefdcf9c8b07ccb5f2fbe3e34a948c2be94",
+      "walk/floor-support.json": "a8ae4895d4db97b908901a835e61e8482640a4c9c703fbc6d2585c6ab9deb39a",
+      "walk/landmarks-geometry.json": "b46c7a3666538bd4575e99df8911bf4755c991c9dc8c36985b4eda12d006464e",
+      "walk/landmarks-intersections.json": "4e93eb1004708dc39d580d9dbed1be0793db1a127d038703a11cd47135877947",
+      "walk/landmarks.csv": "83d692c8a65560f8093d2cd9a2396aca0c97e6f0fc4be52a7672f30148881d7f",
+      "walk/landmarks.js": "8257049cdb6b1b9e904987ef1dc70a78a7cc77a0224fb9bc59ea2eca52b8e227",
+      "walk/length.json": "ada3b46f875c971cdf95dddec83c350c4be94ac1d270e469e2ea6a4e95b875af",
+      "walk/observer.js": "dbd6ab6af8323366089e6340745e5449a59a33afb565f7ead304714cd66c4c55",
+      "walk/overview.jpg": "88c651ddf04b5d64c2643d6a0ad78da2d52799d19c3bbbce065fd4dbefa28d13",
+      "walk/parts.csv": "df4332e6a4f71c146a725269ab7791920d4a721428bd0a385e4d981705413e84",
+      "walk/parts.js": "6676aeee59b4c18bcb3ce062a251f56f86f965d8def5abf681332505bb482e17",
+      "walk/positions.csv": "2c6c23cd402f7b5e626c47e977b2a5a3ddd9009ea34eb77a06ea2af51e73e5b3",
+      "walk/reset.jpg": "b85c9701dcbb4af87f9bc445a5d01330bec85f6d9d1ea5a78f6966c59f312a2b",
+      "walk/road.jpg": "9c9d5896c72c144615a958b822245cb3387255f0e006d82b22eb7d6a5566fb94",
+      "walk/route-rays-geometry.json": "9b853398298f1a9dba899f0f60a5be8f914dc8de493c7390878cd582602da637",
+      "walk/route-rays.csv": "5696bccf7ba80f2ffc39c54e8db44a7812750b551d79a2f55d32d497f0469f09",
+      "walk/route.csv": "74f91b40e113038e1d467c8c452a6305eb1c59c13e710d118dda92267d19e291",
+      "walk/square.jpg": "b1c57e12d39454cecc3c1f08557f701cba0567ec92120a19154058e93e3131f1",
+      "web-summary.json": "a0f836c4b17740f00c3f14855009babaca5c90601c2fc7dc0e78340ed261b5ef"
+    },
+    "visual_notes": "Birds cross a pale sky above the bridge. A red striped awning and a fish sign mark the first two houses. Farther up the road the clock tower rises behind the fountain. A jetty extends into the lake on the right.",
+    "development_notes": "The first saved preview at 318 seconds already showed a town. O opened the overview by 327 seconds. Some later developer previews moved the camera by script. The evaluator used the submitted keyboard and phone controls for the route checks. The final project response was a preview at 1,587.7 seconds.",
+    "limits": "The recorder ran out of disk space. We recovered the original files without another attempt. The last project response gives a lower bound on time. Exit status and final handoff are unavailable. Tool counts omit the last open call. Token counters are partial. Phone tests used Chromium emulation. The keyboard routes used controlled animation frames. The movement traces show approaches to the front doors. They do not prove entry into each building. The ray observer imported a second copy of Three.js, which produced a diagnostic warning.",
+    "technical_notes": [],
+    "issues": [
+      {
+        "category": "tool",
+        "description": "A local disk error interrupted the recorder before handoff."
+      }
+    ]
+  },
+  "source_sha256": "350155d0946c908737f480acff550a544795f51317762433c3032770552b0793",
+  "setup_seconds": 1.081,
+  "usage": {
+    "version": 1,
+    "cli_reported": null,
+    "increment": {
+      "input_tokens": 7197250,
+      "cached_input_tokens": 7074127,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 53629,
+      "reasoning_output_tokens": 8849
+    },
+    "unit": "tokens",
+    "source": "observed updates only, possible partial coverage",
+    "usage_updates": 96,
+    "raw_basis": "unavailable",
+    "thread_end": {
+      "input_tokens": 7197250,
+      "cached_input_tokens": 7074127,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 53629,
+      "reasoning_output_tokens": 8849
+    },
+    "thread_start": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 7197250,
+      "cached_input_tokens": 7074127,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 53629,
+      "reasoning_output_tokens": 8849
+    },
+    "counters_reconcile": true
+  },
+  "interruption": {
+    "cause": "Local recorder ran out of disk space",
+    "registration": "03",
+    "slot": "e05",
+    "turn": 1,
+    "arm": "three",
+    "started": 1797544483.72299,
+    "limit_s": 1800,
+    "exit": null,
+    "handoff_received": false,
+    "usage_returned": false,
+    "duration_basis": "Lower bound from the end of the last recorded project tool call. The process exit time is unknown.",
+    "elapsed_s": 1587.727,
+    "last_recorded_event_s": 1587.068,
+    "event_rows": 414,
+    "tool_completions_in_stream": 78,
+    "tool_records_on_bridge": 79,
+    "final_tool": {
+      "name": "preview",
+      "started": 1797546070.790695,
+      "duration_s": 0.659,
+      "failed": false
+    },
+    "stream_sha256": "94c566f5c42babf9457b3492172eeee7ed71fec59c8b71057bc61dc2802f7d9a",
+    "tool_log_sha256": "1cc0d902d16e55ffa1be24982c347550d38ed9adcdca38a5d013bc1366541457",
+    "recovery": "The recorder stopped after logging the final tool start. The action table includes only complete events from that stream. The separate tool log records one more response. We preserved the measured files, recovered the request metadata and used the registered summary code. Neither creator ran again for this request."
+  },
+  "dimensions": {
+    "model_id": "gpt-6.3-astra",
+    "harness_id": "codex",
+    "max_context_tokens": null,
+    "max_output_tokens": null,
+    "object_count": null,
+    "source_bytes": 74208,
+    "scaffold_mode": "coldstart"
+  },
+  "amendment": {
+    "amendment_sha256": "b0ce2f7326b29dee6cc5f2e6231646e20da59879b21c0baeaa92e63b484e2d96",
+    "condition_id": "indexed-v1",
+    "library_sha256": null,
+    "settled_vm_capture": false,
+    "skill_available": false,
+    "skill_reads": []
+  },
+  "early_capture": {
+    "creator_capture_index": 0,
+    "by_seconds": 318.49,
+    "method": "preview",
+    "sha256": "bafe2c4ca8be80584b9df647971e016f688b5d15637dbb099292e0dc13d37301"
+  },
+  "early_input": {
+    "steps": [
+      {
+        "index": 0,
+        "by_seconds": 318.49,
+        "via": "preview",
+        "actions": [],
+        "additional_script": false,
+        "file": "motion-0.jpg",
+        "sha256": "bafe2c4ca8be80584b9df647971e016f688b5d15637dbb099292e0dc13d37301"
+      },
+      {
+        "index": 1,
+        "by_seconds": 326.506,
+        "via": "preview",
+        "actions": [
+          {
+            "op": "press",
+            "key": "o"
+          }
+        ],
+        "additional_script": true,
+        "file": "motion-1.jpg",
+        "sha256": "68d04d6d44e2b1e3306b4311076fea1a122a5ee850cb69e95e75471210943e16"
+      }
+    ],
+    "by_seconds": 326.506,
+    "observation": "Pressing O changed the arrival view to an aerial map. The accompanying expression only read renderer statistics."
+  },
+  "play": "/generated/e05-01/"
+}

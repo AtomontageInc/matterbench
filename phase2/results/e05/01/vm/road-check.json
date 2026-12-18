@@ -1,0 +1,10 @@
+{
+  "observer": "separate evaluator",
+  "error": "[mcp:run_lua]:28: unfinished string near '\"'",
+  "probe": "network/probes/network.lua",
+  "details": "The optional guest route observer failed to parse a line break. The ordinary guest walk continued. The corrected supplementary controller check used a separate actor on the server. Its first path stopped at the bakery. A second path went around the corner.",
+  "retry": [
+    "circuit/plan.json",
+    "lanes/plan.json"
+  ]
+}

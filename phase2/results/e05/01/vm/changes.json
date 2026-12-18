@@ -1,0 +1,81 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 7,
+    "new_bytes_after": 59241,
+    "inserted": 1404,
+    "deleted": 0,
+    "inserted_in_new_files": 1404,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1404,
+    "current_custom_bytes": 51979
+  },
+  "group_files": {
+    "document": 4,
+    "code": 3
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 941,
+      "path": "Build.txt"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 222,
+      "path": "Current.lua",
+      "added": 8,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 8
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5393,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 13321,
+      "path": "Ramble.lua",
+      "added": 327,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 327
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 656,
+      "path": "Save.txt"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 38436,
+      "path": "Vale.lua",
+      "added": 1069,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 1069
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 272,
+      "path": "views.json"
+    }
+  ]
+}

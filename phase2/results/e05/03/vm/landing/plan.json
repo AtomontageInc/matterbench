@@ -1,0 +1,11 @@
+{
+  "step": "bottom-1",
+  "xyz": [
+    -3.165177,
+    -5.799999999999999,
+    -26.105165
+  ],
+  "aisle": -25.1,
+  "source": "gold/positions.csv",
+  "method": "Sample from the aisle centre toward the far wall, then along and against the view direction from the observed camera position. Compare three heights and three lateral offsets. The first hit can include an inlaid sign."
+}

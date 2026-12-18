@@ -1,0 +1,379 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.085
+  },
+  {
+    "target": [
+      0,
+      14.36
+    ],
+    "from_frame": 2,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "tag": "millbrook",
+    "frame": 31,
+    "simulation_ms": 2860.6897,
+    "wall_s": 1.492
+  },
+  {
+    "target": [
+      -3.17,
+      11.41
+    ],
+    "from_frame": 31,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 48,
+    "simulation_ms": 4509.5663,
+    "wall_s": 1.594
+  },
+  {
+    "target": [
+      -3.21,
+      6.65
+    ],
+    "from_frame": 48,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "tag": "market",
+    "frame": 66,
+    "simulation_ms": 6275.0407,
+    "wall_s": 1.661
+  },
+  {
+    "target": [
+      -3.51,
+      1.49
+    ],
+    "from_frame": 66,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "tag": "green",
+    "frame": 86,
+    "simulation_ms": 8187.8781,
+    "wall_s": 1.726
+  },
+  {
+    "target": [
+      -7.92,
+      1.17
+    ],
+    "from_frame": 86,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "tag": "west",
+    "frame": 103,
+    "simulation_ms": 9864.8781,
+    "wall_s": 1.782
+  },
+  {
+    "target": [
+      -14.62,
+      1.99
+    ],
+    "from_frame": 103,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "drag": "approach",
+    "at": 124,
+    "start": [
+      640,
+      327
+    ],
+    "end": [
+      290.9341496011341,
+      368.1111111111111
+    ]
+  },
+  {
+    "tag": "approach",
+    "frame": 130,
+    "simulation_ms": 12322.3351,
+    "wall_s": 1.939,
+    "file": "approach.jpg",
+    "sha256": "328239d9e5f2f52302ad580ebafadab4e8e197f984c64cd86fecb8fd0398b142"
+  },
+  {
+    "target": [
+      -22,
+      2
+    ],
+    "from_frame": 130,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "drag": "arch",
+    "at": 152,
+    "start": [
+      640,
+      327
+    ],
+    "end": [
+      640.0000065347278,
+      335.2222188313802
+    ]
+  },
+  {
+    "tag": "arch",
+    "frame": 158,
+    "simulation_ms": 14878.0247,
+    "wall_s": 2.098,
+    "file": "arch.jpg",
+    "sha256": "c51ceec949273931fb1210c64e6a6446ba67daad2f6c7da4ea2027d24d081456"
+  },
+  {
+    "target": [
+      -29.87,
+      2
+    ],
+    "from_frame": 158,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "drag": "gate",
+    "at": 181,
+    "start": [
+      640,
+      327
+    ],
+    "end": [
+      196,
+      320.3333231608073
+    ]
+  },
+  {
+    "drag": "gate",
+    "at": 182,
+    "start": [
+      640,
+      327
+    ],
+    "end": [
+      385.86830573699604,
+      327.0
+    ]
+  },
+  {
+    "tag": "gate",
+    "frame": 188,
+    "simulation_ms": 17599.519,
+    "wall_s": 2.332,
+    "file": "gate.jpg",
+    "sha256": "0e78da6f5839e4faebaa276c36bfad0fcd8dd50d86124bae2de11a0d576247e1"
+  },
+  {
+    "target": [
+      -31.11,
+      -2.62
+    ],
+    "from_frame": 188,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "tag": "corner",
+    "frame": 207,
+    "simulation_ms": 19455.5428,
+    "wall_s": 2.456
+  },
+  {
+    "target": [
+      -32.18,
+      -5.15
+    ],
+    "from_frame": 207,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "tag": "grass",
+    "frame": 220,
+    "simulation_ms": 20685.2882,
+    "wall_s": 2.531
+  },
+  {
+    "target": [
+      -32.21,
+      -7.2
+    ],
+    "from_frame": 220,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "drag": "view",
+    "at": 226,
+    "start": [
+      640,
+      327
+    ],
+    "end": [
+      639.9999890866055,
+      311.4444546169705
+    ]
+  },
+  {
+    "tag": "view",
+    "frame": 232,
+    "simulation_ms": 21714.2882,
+    "wall_s": 2.661,
+    "file": "view.jpg",
+    "sha256": "249528805d6fc091df9968bf5030bc288425ef70cf2e2b23e0c51167076232ca"
+  },
+  {
+    "target": [
+      -31,
+      -12
+    ],
+    "from_frame": 232,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "tag": "north",
+    "frame": 252,
+    "simulation_ms": 23636.3668,
+    "wall_s": 2.787
+  },
+  {
+    "target": [
+      -28.7,
+      -14
+    ],
+    "from_frame": 252,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "drag": "portal",
+    "at": 261,
+    "start": [
+      640,
+      327
+    ],
+    "end": [
+      639.9999890866055,
+      335.8888854980469
+    ]
+  },
+  {
+    "tag": "portal",
+    "frame": 267,
+    "simulation_ms": 24962.3668,
+    "wall_s": 2.921,
+    "file": "portal.jpg",
+    "sha256": "1c34b03c52b387cdea5f4ae966c52cce4fccdd08eda8a4ed94319e2857096a5f"
+  },
+  {
+    "target": [
+      -22,
+      -14
+    ],
+    "from_frame": 267,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "drag": "middle",
+    "at": 287,
+    "start": [
+      640,
+      327
+    ],
+    "end": [
+      290.9341386877396,
+      335.8888888888889
+    ]
+  },
+  {
+    "tag": "middle",
+    "frame": 293,
+    "simulation_ms": 27324.5451,
+    "wall_s": 3.11,
+    "file": "middle.jpg",
+    "sha256": "eb022d1975a5f78b0cb3672eda486685f9bd9c13d6567dbcbca42ff101d345a1"
+  },
+  {
+    "target": [
+      -15.31,
+      -14
+    ],
+    "from_frame": 293,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "drag": "return",
+    "at": 313,
+    "start": [
+      640,
+      327
+    ],
+    "end": [
+      290.9341452224676,
+      318.1111145019532
+    ]
+  },
+  {
+    "tag": "return",
+    "frame": 319,
+    "simulation_ms": 29681.9589,
+    "wall_s": 3.266,
+    "file": "return.jpg",
+    "sha256": "e0e220cb3a7d80b7264b7a918dba77620595f1a771a0540ae8385b8a1d21c05e"
+  },
+  {
+    "target": [
+      -11.6,
+      -14.73
+    ],
+    "from_frame": 319,
+    "speed": 3.48,
+    "max_step_ms": 99,
+    "keys": []
+  },
+  {
+    "tag": "end",
+    "frame": 335,
+    "simulation_ms": 31225.0402,
+    "wall_s": 3.344
+  }
+]

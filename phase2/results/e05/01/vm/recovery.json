@@ -1,0 +1,27 @@
+{
+  "cause": "Local recorder ran out of disk space",
+  "registration": "03",
+  "slot": "e05",
+  "turn": 1,
+  "arm": "vm",
+  "started": 1797544484.1007721,
+  "limit_s": 1800,
+  "exit": null,
+  "handoff_received": false,
+  "usage_returned": false,
+  "duration_basis": "Lower bound from the end of the last recorded project tool call. The process exit time is unknown.",
+  "elapsed_s": 1582.704,
+  "last_recorded_event_s": 1580.298,
+  "event_rows": 770,
+  "tool_completions_in_stream": 161,
+  "tool_records_on_bridge": 162,
+  "final_tool": {
+    "name": "capture",
+    "started": 1797546064.398607,
+    "duration_s": 2.406,
+    "failed": true
+  },
+  "stream_sha256": "1dba54604ac475f9db13a81d54caddabf9f8c9f366ee3f9210ba9224c0bc926b",
+  "tool_log_sha256": "efcd96b4f46456bf82feb4ebc7e90e198c40cda3e9a0c84f5581b4cfca8ce2a7",
+  "recovery": "The recorder stopped after logging the final tool start. The action table includes only complete events from that stream. The separate tool log records one more response. We preserved the measured files, recovered the request metadata and used the registered summary code. Neither creator ran again for this request."
+}

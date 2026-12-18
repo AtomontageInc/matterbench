@@ -1,0 +1,119 @@
+{
+  "lines": [
+    {
+      "name": "platform1",
+      "begin": [
+        21.64,
+        1.5,
+        -8.68
+      ],
+      "end": [
+        21.64,
+        1.5,
+        -1.3199999999999998
+      ],
+      "count": 15,
+      "delta": [
+        0,
+        -1.4,
+        0
+      ]
+    },
+    {
+      "name": "canopy1",
+      "begin": [
+        21.64,
+        9,
+        -7.9
+      ],
+      "end": [
+        21.64,
+        9,
+        -2.1
+      ],
+      "count": 9,
+      "delta": [
+        0,
+        -6.12,
+        0
+      ]
+    },
+    {
+      "name": "platform2",
+      "begin": [
+        21.64,
+        1.5,
+        -28.68
+      ],
+      "end": [
+        21.64,
+        1.5,
+        -21.32
+      ],
+      "count": 15,
+      "delta": [
+        0,
+        -1.4,
+        0
+      ]
+    },
+    {
+      "name": "canopy2",
+      "begin": [
+        21.64,
+        9,
+        -27.9
+      ],
+      "end": [
+        21.64,
+        9,
+        -22.1
+      ],
+      "count": 9,
+      "delta": [
+        0,
+        -6.12,
+        0
+      ]
+    },
+    {
+      "name": "car",
+      "begin": [
+        26.5,
+        6.4,
+        -8.4
+      ],
+      "end": [
+        26.5,
+        6.4,
+        -1.64
+      ],
+      "count": 19,
+      "delta": [
+        0,
+        -5.94,
+        0
+      ]
+    },
+    {
+      "name": "track",
+      "begin": [
+        26.5,
+        1.13,
+        -19.93
+      ],
+      "end": [
+        26.5,
+        1.13,
+        -10.16
+      ],
+      "count": 19,
+      "delta": [
+        0,
+        -1.79,
+        0
+      ]
+    }
+  ],
+  "method": "src/rail.js places the stops at Z −5 and −25 and the initial motor coach at X 26.5. Sample each platform below its roof and look down from above for the canopy, car and rail bed between the stops."
+}

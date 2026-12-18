@@ -218,6 +218,15 @@ def duration(seconds):
     return f"{s // 60}m {s % 60:02d}s"
 
 
+def recorded(seconds, interrupted=False):
+    """Stop the public timer at the last measured response if the recorder failed."""
+    return ("≥ " + duration(int(seconds))) if interrupted else duration(seconds)
+
+
+def creator_time(r):
+    return recorded(r["session"]["duration"], bool(r.get("interruption")))
+
+
 def number(v):
     return "Unknown" if v is None else f"{int(v):,}"
 
@@ -459,6 +468,234 @@ FEATURES = {
             "The cider press at the south end of the fair and a shelf of cups and jars in Comet Tea Room.",
         ),
     },
+    ("e04", 9): {
+        "partner": (
+            "hunt/peer-1-2.jpg",
+            "hunt/player-2/peer-1.jpg",
+            "The second player stands still on the bridge. In each town, the other player wears a backpack with a Sun on it. Choose Across to watch that player walk away.",
+        ),
+        "across": (
+            "hunt/peer-2-2.jpg",
+            "hunt/player-2/peer-2.jpg",
+            "The same two cameras after the Sun player walked another 1.75 m in Brindle Vale and 1.83 m in Alderbeck. The postman in blue is passing on the right in Alderbeck.",
+        ),
+        "moon": (
+            "hunt/peer-3-1.jpg",
+            "hunt/player-1/peer-3.jpg",
+            "Now the first player watches the Moon visitor. Look along the right edge. The phone controls cover part of the visitor in Brindle Vale, and part of the figure falls outside the frame in Alderbeck.",
+        ),
+        "ahead": (
+            "hunt/peer-4-1.jpg",
+            "hunt/player-1/peer-4.jpg",
+            "The Moon visitor walked another 1.87 m in Brindle Vale and 2.19 m in Alderbeck. The first player stayed in the same place. These four views use two separate phone emulations for each town.",
+        ),
+        "score": (
+            "hunt/collect-2-2.jpg",
+            "hunt/player-2/collect-2.jpg",
+            "The Moon player picked up the second piece. Both screens in each town read 2/2. These landscape views show the completed round from the second player’s side.",
+        ),
+        "trains": (
+            "trains/settled-2.jpg",
+            "wave/player-2/arrive-1.jpg",
+            "Both players boarded and only the first pressed Start train. These are the second players’ screens. One is still at Brindle Station, with Shepherd’s Halt listed as the next stop. The other has arrived at Orchard with the first player.",
+        ),
+    },
+    ("e04", 10): {
+        "day": (
+            "keyboard/desktop-day.jpg",
+            "sunset/day.jpg",
+            "The first daytime check in each desktop player. A resident passes close to the camera in Brindle Vale. Banners for the Sun and Moon hang on opposite sides of the bridge in Alderbeck.",
+        ),
+        "night": (
+            "keyboard/desktop-night.jpg",
+            "sunset/night.jpg",
+            "The same view after pressing N. Brindle Vale lights the bridge and the path to the clock tower. In Alderbeck the moon rises over the rooftops. Both players could return to daylight.",
+        ),
+        "clocks": (
+            "ride/portrait-dark-step.jpg",
+            "phone/portrait-dark-step.jpg",
+            "The players walked toward the fountains in portrait mode after switching to night. Compare the clock faces, paths and shop windows. The hosted player has a smaller game area.",
+        ),
+        "score": (
+            "hunt/collect-2-1.jpg",
+            "hunt/player-1/collect-2.jpg",
+            "Both teams finished the hunt on the revised streets. Each player contributed one pickup. These are the first players’ screens in portrait mode.",
+        ),
+    },
+    ("e05", 1): {
+        "guest": (
+            "walk/desktop-load0.jpg",
+            "walk/arrival.jpg",
+            "Both players start on a bridge. The signed-out guest shows Bellwater’s sky and roof detail more clearly than the editor image under Arrival. Aldersee uses the submitted WebGL player.",
+        ),
+        "square": (
+            "walk/desktop-square-2.jpg",
+            "walk/square.jpg",
+            "Both players walked from the bridge to the fountain. The guest in Bellwater moved 16.05 m from the start. In Aldersee the camera moved 20.37 m.",
+        ),
+        "accelerated": (
+            "accelerated/portrait-walk-turn.jpg",
+            "accelerated/portrait-walk-turn.jpg",
+            "The same two-finger gesture with graphics acceleration moved both players. Compare Portrait, where the host’s app prompt covered Bellwater’s stick. All four views use phone emulation.",
+        ),
+        "first": (
+            "first.jpg",
+            "first.jpg",
+            "The earliest recorded construction in Bellwater was a bridge and a plaza after 159 seconds. Houses appeared by 338 seconds. Aldersee’s first recorded view at 318 seconds already showed a town. The creators chose when to take a picture.",
+        ),
+    },
+    ("e05", 2): {
+        "bridges": (
+            "banks/desktop-centre-1.jpg",
+            "cross/portal.jpg",
+            "Both players reached the covered crossing from the far bank. Bellwater added Apple Bridge to an existing stream. Aldersee added Foxglove Bridge over a new river.",
+        ),
+        "approach": (
+            "banks/desktop-far-bank-2.jpg",
+            "cross/approach.jpg",
+            "The other crossing in each walk. Bellwater kept its original Mill Bridge. Aldersee added the stone Shepherd’s Arch west of the fountain. The original footbridge in Aldersee crosses a different stream.",
+        ),
+        "inside": (
+            "banks/desktop-arch-1.jpg",
+            "cross/middle.jpg",
+            "Inside the two covered bridges. The Bellwater guest looked north toward the village. The Aldersee player turned to face Silverstep Falls.",
+        ),
+        "reset": (
+            "phone/portrait-reset.jpg",
+            "phone/portrait-reset.jpg",
+            "Both players returned to the starting point by touch. An offer to install the native client covers the Bellwater walking pad. It appeared after the first gesture began.",
+        ),
+        "accelerated": (
+            "accelerated/portrait-walk-turn.jpg",
+            "accelerated/portrait-walk-turn.jpg",
+            "A separate replay with graphics acceleration. Both players walked and turned with two simultaneous contacts. These are emulated phones.",
+        ),
+    },
+    ("e05", 3): {
+        "tunnels": (
+            "gold/desktop-vault-1.jpg",
+            "passage/hall.jpg",
+            "A guest looks west from the clockmaker’s stairs along Bellwater’s Salt Road. In Aldersee, Lantern Hall sits below the fountain and marks the way to three houses.",
+        ),
+        "stairs": (
+            "gold/desktop-gold.jpg",
+            "passage/clock.jpg",
+            "The clockmakers’ stairways. A guest entered Bellwater from the street. In Aldersee a keyboard player came up from the bakery through Lantern Hall.",
+        ),
+        "landing": (
+            "gold/desktop-bottom-1.jpg",
+            "passage/gold.jpg",
+            "At the bottom of the gold stairs the Bellwater guest faced a mostly grey view. The camera stopped about 10 cm from the opposite trim. In Aldersee the stairs lead back up to daylight.",
+        ),
+        "turn": (
+            "gold/desktop-toward-west.jpg",
+            "passage/centre.jpg",
+            "After backing up and turning west in Bellwater, the passage came into view. Aldersee’s gold line leads to the clockmaker’s house.",
+        ),
+        "reset": (
+            "phone-resume/landscape-reset.jpg",
+            "phone/landscape-reset.jpg",
+            "Landscape after reset. The host offer covered Walk in Bellwater. This is a separate replay after the first landscape recording stopped at load. All five points on the Aldersee pad were reachable.",
+        ),
+    },
+    ("e05", 4): {
+        "train": (
+            "street/desktop-engine.jpg",
+            "ride/desktop-outside.jpg",
+            "A guest on the south bank looks past Bellwater’s platform at the Marigold engine. In Aldersee the player switched to the outside camera as No. 7 pulled away from the station.",
+        ),
+        "station": (
+            "ride/desktop-toward-station.jpg",
+            "ride/desktop-toward-train.jpg",
+            "Turn around on Mill Bridge to see Bellwater Station. At Aldersee, take the stairs by the jetty to reach the red railcar under the Pine Point sign.",
+        ),
+        "board": (
+            "ride/desktop-board.jpg",
+            "ride/desktop-board.jpg",
+            "After boarding, press E again to start. Bellwater’s open coach faces the town. The driving cab in Aldersee looks along the tracks to Pine Point.",
+        ),
+        "ride": (
+            "ride/desktop-journey-1.jpg",
+            "ride/desktop-journey-1.jpg",
+            "Trees briefly fill the passenger’s view near Apple Bridge. The Aldersee rider selected the outside camera. The longest measured stretches of shared travel were 30.87 m and 20 m.",
+        ),
+        "reset": (
+            "phone/landscape-reset.jpg",
+            "phone/landscape-reset.jpg",
+            "After reset, the host’s app offer covered Bellwater’s walking pad. In Aldersee the pad was clear, though the first swipes overshot the waypoint. Shorter swipes reached the train.",
+        ),
+        "return": (
+            "accelerated/landscape-exit-train.jpg",
+            "accelerated/landscape-exit-train.jpg",
+            "After the return trip on each accelerated phone replay, both players stepped off. Bellwater returned to the south bank. Aldersee stopped next to the jetty.",
+        ),
+    },
+    ("e05", 5): {
+        "people": (
+            "residents/desktop-landing-1.jpg",
+            "residents/landing-1.jpg",
+            "From the bridge, the road leads to the fountain in each town. The independent creators both dressed the baker in white and the post carrier in blue.",
+        ),
+        "later": (
+            "residents/desktop-watch-landing-2.jpg",
+            "residents/landing-4.jpg",
+            "From the same viewpoints as People. About 13 seconds later in Bellwater, Pip passes close to the player. After 4.84 seconds on Aldersee’s animation clock, the baker and post carrier are farther along the road toward the fountain.",
+        ),
+        "bridge": (
+            "residents/desktop-ford-2.jpg",
+            "residents/bridge-2.jpg",
+            "From the bridges, Otto carries bread toward the viewer in Bellwater and Lina brings flowers past the bakery in Aldersee.",
+        ),
+        "square": (
+            "residents/desktop-watch-square-1.jpg",
+            "residents/square.jpg",
+            "Remy carries a clock past Bellwater’s fountain. Mira takes the path beside the duck fountain in Aldersee.",
+        ),
+    },
+    ("e05", 6): {
+        "day": (
+            "ride/desktop-light-day.jpg",
+            "ride/desktop-light-day.jpg",
+            "From each footbridge, look at the paving, clock and trees. These desktop views come just before the first press of N.",
+        ),
+        "night": (
+            "ride/desktop-light-night.jpg",
+            "ride/desktop-light-night.jpg",
+            "One press of N, with the cameras still. Bellwater switched on 83 lamps and lowered the sun below the horizon. Aldersee dimmed the sun and sky and lit the route with lanterns.",
+        ),
+        "walk": (
+            "ride/desktop-light-walk.jpg",
+            "ride/desktop-light-walk.jpg",
+            "After switching back to daylight and then to night again, the visitors walked toward the fountains. The keyboard walk covered 10.84 m in Bellwater and 7.37 m in Aldersee.",
+        ),
+        "above": (
+            "ride/desktop-high-night.jpg",
+            "ride/desktop-high-night.jpg",
+            "From the in-game overview, light picks out the roads through Bellwater’s trees and the bridges, fountain and waterfront in Aldersee.",
+        ),
+    },
+    ("e05", 7): {
+        "roles": (
+            "hunt-b/start-1.jpg",
+            "hunt/player-1/start.jpg",
+            "Both portrait players start on the bridge with the Sun clue. Their partners have the Moon clue.",
+        ),
+        "first": (
+            "hunt-b/collect-1-2.jpg",
+            "hunt/player-2/collect-1.jpg",
+            "The Moon player is still on the bridge when the partner finds the Sun. Look for 1/2 on each screen.",
+        ),
+        "together": (
+            "hunt-b/collect-2-2.jpg",
+            "hunt/player-2/collect-2.jpg",
+            "The Moon player makes the second pickup. The counter reads 2/2 near the weaver in Bellwater and the inn in Aldersee.",
+        ),
+        "again": (
+            "hunt-b/replay-1.jpg",
+            "hunt/player-1/replay.jpg",
+            "Both scores return to 0/2. The Bellwater player now has the Moon clue. The Aldersee player keeps the Sun clue.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -618,8 +855,13 @@ def figure(row, nmax, views):
     a = title
     retained = f"<span><b>{retention_text(row)}</b> retained</span>" if row["turn"] > 1 else ""
     controls = e(row["guide"])
-    if side == "vm" and row["slot"] != "e01":
-        controls += " If the app notice covers the stick, tap its × to close it."
+    has_dismiss_tip = "×" in controls and "close" in controls.lower()
+    if side == "vm" and row["slot"] != "e01" and not has_dismiss_tip:
+        controls += (
+            " Tap its × to close it."
+            if controls.endswith("the app prompt can cover Walk.")
+            else " If the app notice covers the stick, tap its × to close it."
+        )
     if row.get("play"):
         latest = nmax if side == "vm" else row["turn"]
         evolving_live = (
@@ -644,7 +886,7 @@ def figure(row, nmax, views):
     return f'''<figure {paths} data-dir="{root}" data-overview="{a}, overview, request {row["turn"]}" data-arrival="{a}, arrival, request {row["turn"]}">
  <a class="full" target="_blank" rel="noopener" href="{root}/{first}.jpg" aria-label="Open full image. {alt}"><img width="1280" height="720" src="{root}/{first}.jpg" alt="{alt}" loading="lazy"></a>
  <figcaption><h3 data-name hidden>World</h3><div data-identity><div class="row"><div><div class="label">{name}</div><h3>{a}</h3></div>{play}</div>
- <div class="signal"><span><b>{count_text(row)}</b> verified</span><span><b>{duration(row["session"]["duration"])}</b> creator</span>{retained}</div>
+ <div class="signal"><span><b>{count_text(row)}</b> verified</span><span><b>{creator_time(row)}</b> creator</span>{retained}</div>
  <p>{controls}</p><div class="links"><a download href="{root}/source.zip">Source ZIP</a><a href="{root}/prompt.txt">Prompt</a><a download href="{root}/activity.csv">Activity CSV</a><a href="{root}/result.json">Record</a></div></div></figcaption></figure>'''
 
 
@@ -708,6 +950,8 @@ def measurements(duo):
 
     def stop(row):
         session = row["session"]
+        if row.get("interruption"):
+            return "Recorder interrupted · disk full"
         if session["timeout"]:
             return "Time limit"
         if row["slot"] == "e04" and row["turn"] == 6 and session.get("exit") == 1:
@@ -727,7 +971,7 @@ def measurements(duo):
         ),
         metric("Current unverified checks", lambda r: repeated(r, "unverified")),
         metric("Potential passes including unknowns", lambda r: repeated(r, "upper")),
-        metric("Creator time", lambda r: duration(r["session"]["duration"])),
+        metric("Creator time", creator_time),
         metric("How the session ended", stop),
         metric(
             "Token data may be incomplete",
@@ -805,10 +1049,87 @@ def replication(r, folder):
         ("changes.json", "File changes"),
         ("render.json", "Render data"),
         ("usage.json", "Token reconciliation"),
+        ("progress/timing.json", "First views in order"),
+        ("phone/touch-observed.json", "Touch events on the page and in the game"),
+        ("phone/targets.json", "Walking pad after reset"),
+        ("phone-resume/touch.json", "Landscape replay after the interruption"),
+        ("phone-resume/touch-observed.json", "Landscape replay touch events"),
+        ("phone-resume/targets.json", "Landscape walking pad after reset"),
+        ("accelerated/targets.json", "Walking pad after reset with graphics acceleration"),
+        ("passage/positions.csv", "Tunnel route"),
+        ("passage/overhead.csv", "Overhead surfaces"),
+        ("station/lines.json", "Station sample positions"),
+        ("station/initial.csv", "Station, track and carriage"),
+        ("axles/initial.csv", "Wheels from the platform side"),
+        ("precise/touch.json", "Phone route with shorter swipes"),
+        ("summon/touch.json", "First walk toward Pine Point"),
+        ("summon-b/touch.json", "Missed waypoints on the second walk"),
+        ("summon-c/touch.json", "Third walk to the north platform"),
+        ("summon-measure/touch.json", "Repeat to track the moving surfaces"),
+        ("street/touch.json", "Street view approach"),
+        ("station/initial-intersections.json", "First four surfaces on each station probe"),
+        ("ride/touch.json", "Desktop train journey"),
+        ("residents/samples.json", "Character movement"),
+        ("residents-server/samples.json", "Sightlines from the bridge"),
+        ("revisit/plan.json", "Repeated road measurements"),
+        ("syntax/parse-22.json", "Script syntax check"),
+        ("ray-controls/plan.json", "Guest and server controls"),
+        (
+            "landscape-repeat/illumination/landscape.json",
+            "Landscape lighting after the reviewer interruption",
+        ),
+        ("platform/touch.json", "Portrait railway visit with the current controls"),
+        ("notice/touch.json", "Walking before and after closing the notice"),
+        ("notice/targets.json", "Touch targets around the walking pad"),
+        ("notice/touch-observed.json", "Host and game events during the notice check"),
+        ("lamps/plan.json", "Lamppost sample locations"),
+        ("lamps/fixture.csv", "First surfaces on posts and lamps"),
+        ("lamps/identities.json", "Objects at the lamp samples"),
+        ("notice-b/portrait-attempt-2.jpg", "Walking pad behind the app notice"),
+        ("notice-b/portrait-close-offer.jpg", "Walking pad after closing the notice"),
+        ("notice-b/portrait-attempt-3.jpg", "Position after the same swipe"),
+        ("notice-b/touch.json", "Repeat with a verified close button"),
+        ("notice-b/targets.json", "Walking pad during the repeat"),
+        ("notice-b/touch-observed.json", "Host and game events during the repeat"),
+        ("ride/illumination/desktop.json", "Keyboard lighting test"),
+        ("phone/illumination/portrait.json", "Portrait lighting test"),
+        ("phone/illumination/landscape.json", "Landscape lighting test"),
+        ("accelerated/illumination/portrait.json", "Portrait lighting with graphics acceleration"),
+        ("accelerated/illumination/landscape.json", "Landscape lighting with graphics acceleration"),
+        ("accelerated/touch.json", "Accelerated phone replay"),
+        ("accelerated/touch-observed.json", "Touch events with graphics acceleration"),
         ("walk/overhead.depth.npy.gz", "Depth buffer"),
         ("walk/overhead.depth.json", "Depth metadata"),
     ]:
-        if k in evidence:
+        if k in evidence and (
+            r["slot"] == "e05"
+            or not k.startswith(
+                (
+                    "lamps/",
+                    "notice-b/",
+                    "platform/",
+                    "notice/",
+                    "landscape-repeat/",
+                    "accelerated/illumination/",
+                    "phone/illumination/",
+                    "syntax/",
+                    "ray-controls/",
+                    "residents-server/",
+                    "revisit/",
+                    "residents/",
+                    "passage/",
+                    "station/",
+                    "axles/",
+                    "ride/",
+                    "summon/",
+                    "summon-b/",
+                    "summon-c/",
+                    "summon-measure/",
+                    "precise/",
+                    "street/",
+                )
+            )
+        ):
             extra += f'<a href="{root}/{k}">{v}</a>'
     if "phone/touch.json" in evidence:
         extra += f'<a href="{root}/phone/touch.json">Phone gesture log</a>'
@@ -820,6 +1141,67 @@ def replication(r, folder):
         extra += f'<a href="{root}/recovery.json">Development incidents</a>'
     if r["kind"] == "three" and r["slot"] == "e03" and r["turn"] == 7:
         extra += '<a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/README.md#replay-both-sides-of-the-hunt">Replay both players</a>'
+    if r["slot"] == "e05" and r["turn"] >= 7:
+        for log in r["review"]["requirements"]["hunt"]["evidence"]:
+            if log.endswith("/pair.json") and log in evidence:
+                extra += f'<a href="{root}/{e(log)}">Both players’ readings</a>'
+            elif log.endswith(("/player-1/events.json", "/player-2/events.json")) and log in evidence:
+                visitor = 1 if "/player-1/" in log else 2
+                extra += f'<a href="{root}/{e(log)}">Player {visitor} inputs</a>'
+            elif log.endswith("/guest.json") and log in evidence:
+                extra += f'<a href="{root}/{e(log)}">Both guests’ inputs</a>'
+        if r["kind"] == "three" and r["turn"] == 7:
+            extra += '<a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/README.md#replay-the-e05-scavenger-hunt">Replay both players locally</a>'
+            extra += '<a href="https://github.com/AtomontageInc/matterbench/tree/research/phase-2-protocol/phase2/supplements/e05-07">Additional Aldersee frames</a>'
+        for path, label in (
+            ("bells/fixture.csv", "Bells and stands"),
+            ("stands/fixture.csv", "Side views of the stands"),
+        ):
+            if path in evidence:
+                extra += f'<a href="{root}/{path}">{label}</a>'
+        if r["turn"] == 7:
+            for path, label in (
+                ("hunt/collect-1-1.jpg", "First visit, one score recorded"),
+                ("hunt/guest.json", "First visit, interrupted inputs"),
+                (
+                    "accelerated-c/illumination/landscape.json",
+                    "Landscape lighting with graphics acceleration",
+                ),
+                ("accelerated-b/touch.json", "Portrait train and touch controls"),
+                ("accelerated-c/touch.json", "Landscape train and touch controls"),
+                ("walk-b/positions.csv", "Desktop walk after interrupted load"),
+                ("accelerated-b/illumination/portrait.json", "Repeated portrait lighting check"),
+                ("pass-portrait-b/actions.json", "One phone in portrait"),
+                ("pass-landscape-b/actions.json", "One phone in landscape"),
+            ):
+                if path in evidence:
+                    extra += f'<a href="{root}/{path}">{label}</a>'
+    if r["slot"] == "e04" and r["turn"] >= 7:
+        captured = r["review"]["requirements"]["hunt"]["evidence"]
+        pairs = [p for p in captured if p.endswith("/pair.json") and p in evidence]
+        for paired in pairs:
+            label = "Both players’ readings"
+            if paired == "replay/pair.json" and r["turn"] == 9 and r["kind"] == "vm":
+                label = "Interrupted Play again check"
+            extra += f'<a href="{root}/{e(paired)}">{label}</a>'
+        if r["kind"] == "three":
+            anchor = {9: "follow-a-second-player", 10: "repeat-the-two-player-check"}.get(
+                r["turn"], "replay-the-alderbeck-hunt"
+            )
+            extra += f'<a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/README.md#{anchor}">Replay both players locally</a>'
+        if r["turn"] == 10:
+            for path, label in [
+                ("roofs/replay.csv", "Roof and wall samples"),
+                ("interior-check/replay.csv", "Inside the roofs"),
+                ("festival/roofs.json", "Smoke and roof samples"),
+                ("festival/air.json", "Swallows and fireflies"),
+                ("festival/replay.csv", "Clock and paving samples"),
+                ("trains/pair.json", "Interrupted train check"),
+                ("trains-b/pair.json", "Second train check"),
+                ("wave/pair.json", "Shared train and gestures"),
+            ]:
+                if path in evidence:
+                    extra += f'<a href="{root}/{path}">{label}</a>'
     if (folder / "handoff.md").is_file():
         extra += f'<a href="{root}/handoff.md">Creator handoff</a>'
     return (
@@ -894,8 +1276,16 @@ def section(duo, nmax, d):
     prior = ""
     if i > 1:
         prior = "<p>[[comparison.retention]]</p>"
+
+    def guide_link(r):
+        if not r.get("amendment", {}).get("skill_available"):
+            return ""
+        return (
+            f'<a href="/phase2/benchmarks/scene/#guide-{r["slot"]}-{i}">[[comparison.request_guides]]</a>'
+        )
+
     observations = "".join(
-        f'<div><h3>{ARM[r["kind"]]}</h3><p>{e(r["review"]["development_notes"])}</p><p>{e(r["review"]["visual_notes"])}</p><div class="links"><a href="{shots(r)}/session.json">Session metrics</a><a href="{shots(r)}/source.json">Source manifest</a><a href="{shots(r)}/sha256.txt">Checksums</a></div></div>'
+        f'<div><h3>{ARM[r["kind"]]}</h3><p>{e(r["review"]["development_notes"])}</p><p>{e(r["review"]["visual_notes"])}</p><div class="links"><a href="{shots(r)}/session.json">Session metrics</a><a href="{shots(r)}/source.json">Source manifest</a><a href="{shots(r)}/sha256.txt">Checksums</a>{guide_link(r)}</div></div>'
         for r in duo
     )
     original = ""
@@ -919,12 +1309,24 @@ def section(duo, nmax, d):
             + subset(b)
             + "</p>"
         )
+    if a["slot"] == "e05" and i in (1, 7) and all(r.get("interruption") for r in duo):
+        links = "".join(
+            f'<a href="{shots(r)}/recovery.json">{ARM[r["kind"]]} timing record</a>' for r in duo
+        )
+        reason = "comparison.e05_interruption" if i == 1 else "comparison.e05_hunt_interruption"
+        original += (
+            f'<aside class="call"><p>{words.html(reason)}</p><div class="links">{links}</div></aside>'
+        )
     if a["slot"] == "e04" and i == 6:
         original += '<aside class="call"><p>[[comparison.e04_lighting]]</p></aside>'
     if a["slot"] == "e04" and i == 7:
         original += '<aside class="call"><p>[[comparison.e04_hunt]]</p></aside>'
     if a["slot"] == "e04" and i == 8:
         original += '<aside class="call"><p>[[comparison.e04_district]]</p></aside>'
+    if a["slot"] == "e04" and i == 9:
+        original += '<aside class="call"><p>[[comparison.e04_visitors]]</p></aside>'
+    if a["slot"] == "e04" and i == 10:
+        original += '<aside class="call"><p>[[comparison.e04_harvest]]</p></aside>'
     return f'''<article data-stage data-step="{action}" id="stage-{i}">{gallery}{original}
  <p class="brief"><b>Shared request</b> &nbsp; {e(entry["brief"].split(chr(10))[0])}</p>
  <div class="proof"><details><summary>[[comparison.details]]</summary><p class="brief-text">{common}</p><p>[[comparison.intro]]</p></details>
@@ -995,7 +1397,8 @@ def project_totals(slot, directory):
     work = [
         row("First visible result by", timing("visible_by_s")),
         row("First response to controls by", timing("response_by_s")),
-        row("Total creator time", timing("creator_s")),
+        row("Total creator time", lambda r: recorded(r["creator_s"], r.get("creator_s_lower_bound"))),
+        row("Interrupted recordings", lambda r: r.get("recording_interruptions", 0)),
         row("Time with a tool running", timing("tool_wall_s")),
         row("Sessions reaching the limit", lambda r: fraction(r["time_limits"], r["turn"], "versions")),
         row("Failed calls or nonzero exits", lambda r: fraction(r["failure_actions"], r["actions"], "actions")),
@@ -1085,6 +1488,8 @@ def build_pair(slot, directory, start=1):
                 else "The project used its original documentation."
             )
             output += f'<p class="sub">Virtual Matter stills include a two-second wait. {note} <a href="{GH}/indexed">Creator tools and method</a></p>'
+            if indexed:
+                output += '<p class="sub"><a href="/phase2/benchmarks/scene/#guide-use">[[comparison.guide_use]]</a></p>'
             if task in ("lighthouse", "village"):
                 output += '<p class="sub"><a href="/phase2/benchmarks/iterated-scene/#documentation">Compare indexed and original guides on this brief</a></p>'
     if slot == "e04":
@@ -1183,6 +1588,7 @@ def compact(rows):
             regressions=sum(v["changes"].get("regression", 0) for v in by_turn),
             gaps=sum(v["changes"].get("verification gap", 0) for v in by_turn),
             agent_s=round(sum(u["session"]["duration"] for u in side), 3),
+            agent_s_lower_bound=any(u.get("interruption") for u in side),
             requests=len(side),
             tool_actions=sum(u["session"]["actions"] for u in side),
             tool_failures=sum(u["session"]["tool_failures"] for u in side),
@@ -1217,7 +1623,7 @@ def overview(pairs):
 # PURPOSE: show one creator's verified checks with unit and denominator.
 def side(row):
     c = row["final_counts"]
-    return f"<b>{c['verified']} of {c['applicable']} checks</b><span>{duration(row['agent_s'])}</span>"
+    return f"<b>{c['verified']} of {c['applicable']} checks</b><span>{recorded(row['agent_s'], row.get('agent_s_lower_bound'))}</span>"
 
 
 # PURPOSE: render the homepage table of all scored comparison pairs.
@@ -1286,7 +1692,22 @@ def latest_town(pairs):
     names = feature_views(duo[0])
     # Choose a scene only if both worlds supplied it for this request.
     key = next(
-        (name for name in ("together", "district", "partner", "night", "people") if name in names), None
+        (
+            name
+            for name in (
+                "together",
+                "district",
+                "partner",
+                "night",
+                "people",
+                "bridges",
+                "tunnels",
+                "train",
+                "station",
+            )
+            if name in names
+        ),
+        None,
     )
     if key and all(
         feature_asset(r, key) in r["review"]["evidence_digest"]

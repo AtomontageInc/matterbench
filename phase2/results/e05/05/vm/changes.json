@@ -1,0 +1,61 @@
+{
+  "turn": 5,
+  "summary": {
+    "edited_files": 3,
+    "edited_bytes_after": 92062,
+    "bytes_before_edited_or_removed": 81180,
+    "inserted": 412,
+    "deleted": 1,
+    "inserted_in_new_files": 224,
+    "new_files": 1,
+    "new_bytes_after": 9505,
+    "deleted_in_existing": 1,
+    "added_in_existing": 188,
+    "previous_custom_lines": 2370,
+    "previous_custom_bytes": 90160,
+    "current_custom_lines": 2781,
+    "current_custom_bytes": 107579
+  },
+  "group_files": {
+    "document": 2,
+    "code": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 13081,
+      "after_bytes": 15753,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 9505,
+      "path": "Rounds.lua",
+      "added": 224,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 224
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 652,
+      "after_bytes": 948,
+      "path": "Save.txt"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 67447,
+      "after_bytes": 75361,
+      "path": "Vale.lua",
+      "added": 188,
+      "removed": 1,
+      "before_lines": 1798,
+      "after_lines": 1985
+    }
+  ]
+}

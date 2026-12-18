@@ -1,0 +1,73 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.838
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 1.911,
+    "file": "arrival.jpg",
+    "sha256": "e22bfe4e7a04d254bc2afb731c676f75e5ccc05bbb3a5574fdce30dbd76dc039"
+  },
+  {
+    "tag": "later",
+    "frame": 24,
+    "simulation_ms": 1664.6667,
+    "wall_s": 2.533,
+    "file": "later.jpg",
+    "sha256": "da3ab29f13cdbb576dd930498bc2cf1ee57395a1eec73744c1c6ff5ae60f3f1d"
+  },
+  {
+    "press": "o",
+    "after": 24
+  },
+  {
+    "tag": "map",
+    "frame": 32,
+    "simulation_ms": 2214.6667,
+    "wall_s": 2.916,
+    "file": "map.jpg",
+    "sha256": "51170eae184685d07430f5cde681a8d6b2bfe5d6b01f011a7f433a2717f3b095"
+  },
+  {
+    "press": "n",
+    "after": 32
+  },
+  {
+    "tag": "dark",
+    "frame": 88,
+    "simulation_ms": 6514.6667,
+    "wall_s": 3.596,
+    "file": "dark.jpg",
+    "sha256": "fff2d11d939d133c67a62030c8417cec1dfaebe89ea7b368520d4ee6f38f98f4"
+  },
+  {
+    "tag": "still-dark",
+    "frame": 104,
+    "simulation_ms": 7762.6667,
+    "wall_s": 3.81,
+    "file": "still-dark.jpg",
+    "sha256": "79a25e17a7d0a286dab5e8b41df0c703a931302c869e28a745e517d1f3215e6e"
+  },
+  {
+    "press": "n",
+    "after": 104
+  },
+  {
+    "tag": "back",
+    "frame": 160,
+    "simulation_ms": 12062.6667,
+    "wall_s": 4.437,
+    "file": "back.jpg",
+    "sha256": "e844fae3b93cfba86d070c8b444797580cac9e505d0ecd62b7e1d716dffdb762"
+  }
+]
