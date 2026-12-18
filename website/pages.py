@@ -647,6 +647,28 @@ FEATURES = {
             "Remy carries a clock past Bellwater’s fountain. Mira takes the path beside the duck fountain in Aldersee.",
         ),
     },
+    ("e05", 6): {
+        "day": (
+            "ride/desktop-light-day.jpg",
+            "ride/desktop-light-day.jpg",
+            "From each footbridge, look at the paving, clock and trees. These desktop views come just before the first press of N.",
+        ),
+        "night": (
+            "ride/desktop-light-night.jpg",
+            "ride/desktop-light-night.jpg",
+            "One press of N, with the cameras still. Bellwater switched on 83 lamps and lowered the sun below the horizon. Aldersee dimmed the sun and sky and lit the route with lanterns.",
+        ),
+        "walk": (
+            "ride/desktop-light-walk.jpg",
+            "ride/desktop-light-walk.jpg",
+            "After switching back to daylight and then to night again, the visitors walked toward the fountains. The keyboard walk covered 10.84 m in Bellwater and 7.37 m in Aldersee.",
+        ),
+        "above": (
+            "ride/desktop-high-night.jpg",
+            "ride/desktop-high-night.jpg",
+            "From the in-game overview, light picks out the roads through Bellwater’s trees and the bridges, fountain and waterfront in Aldersee.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -1012,6 +1034,28 @@ def replication(r, folder):
         ("revisit/plan.json", "Repeated road measurements"),
         ("syntax/parse-22.json", "Script syntax check"),
         ("ray-controls/plan.json", "Guest and server controls"),
+        (
+            "landscape-repeat/illumination/landscape.json",
+            "Landscape lighting after the reviewer interruption",
+        ),
+        ("platform/touch.json", "Portrait railway visit with the current controls"),
+        ("notice/touch.json", "Walking before and after closing the notice"),
+        ("notice/targets.json", "Touch targets around the walking pad"),
+        ("notice/touch-observed.json", "Host and game events during the notice check"),
+        ("lamps/plan.json", "Lamppost sample locations"),
+        ("lamps/fixture.csv", "First surfaces on posts and lamps"),
+        ("lamps/identities.json", "Objects at the lamp samples"),
+        ("notice-b/portrait-attempt-2.jpg", "Walking pad behind the app notice"),
+        ("notice-b/portrait-close-offer.jpg", "Walking pad after closing the notice"),
+        ("notice-b/portrait-attempt-3.jpg", "Position after the same swipe"),
+        ("notice-b/touch.json", "Repeat with a verified close button"),
+        ("notice-b/targets.json", "Walking pad during the repeat"),
+        ("notice-b/touch-observed.json", "Host and game events during the repeat"),
+        ("ride/illumination/desktop.json", "Keyboard lighting test"),
+        ("phone/illumination/portrait.json", "Portrait lighting test"),
+        ("phone/illumination/landscape.json", "Landscape lighting test"),
+        ("accelerated/illumination/portrait.json", "Portrait lighting with graphics acceleration"),
+        ("accelerated/illumination/landscape.json", "Landscape lighting with graphics acceleration"),
         ("accelerated/touch.json", "Accelerated phone replay"),
         ("accelerated/touch-observed.json", "Touch events with graphics acceleration"),
         ("walk/overhead.depth.npy.gz", "Depth buffer"),
@@ -1021,6 +1065,13 @@ def replication(r, folder):
             r["slot"] == "e05"
             or not k.startswith(
                 (
+                    "lamps/",
+                    "notice-b/",
+                    "platform/",
+                    "notice/",
+                    "landscape-repeat/",
+                    "accelerated/illumination/",
+                    "phone/illumination/",
                     "syntax/",
                     "ray-controls/",
                     "residents-server/",

@@ -1,0 +1,53 @@
+{
+  "file": "Vale.lua",
+  "sha256": "667ed821d768efc8db47d96855a5b196ea2b0d222bca81a8122760fa3c8581c1",
+  "placements": [
+    {
+      "name": "Baker",
+      "x": -9.6,
+      "z": 6.0,
+      "w": 7.8,
+      "d": 6.0,
+      "a": 0.9773843811168246,
+      "base": 2
+    },
+    {
+      "name": "Weaver",
+      "x": 9.25,
+      "z": 5.8,
+      "w": 7.2,
+      "d": 6.0,
+      "a": -1.0471975511965976,
+      "base": 2
+    },
+    {
+      "name": "Orchard",
+      "x": -12.0,
+      "z": -7.65,
+      "w": 8.4,
+      "d": 6.0,
+      "a": 0.5585053606381855,
+      "base": 2
+    },
+    {
+      "name": "Herbalist",
+      "x": 11.6,
+      "z": -7.85,
+      "w": 7.5,
+      "d": 6.6,
+      "a": -0.5585053606381855,
+      "base": 2
+    },
+    {
+      "name": "Clockmaker",
+      "x": 0.0,
+      "z": -14.0,
+      "w": 8.8,
+      "d": 6.0,
+      "a": 0.0,
+      "base": 2
+    }
+  ],
+  "match_first": 5,
+  "method": "Vale.lua uses group(h[11],3,h[1],h[2]) and home(i). Positions are world X,Z in metres. Convert facade angles from degrees to radians around Y. The construction base is two metres. The site array in Ramble.lua matches all five rows."
+}

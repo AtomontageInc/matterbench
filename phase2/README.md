@@ -422,6 +422,51 @@ Aldersee reached the time limit without a handoff. The creator’s separate cons
 
 After adding residents, Bellwater's first road checks found seven eye-level intersections and three high foot readings. The tunnel still had three larger gaps at the stairs. The [repeat plan](results/e05/05/vm/revisit/plan.json) includes all 13 probes. Six rounds at the same coordinates identified the first object each time. The five eye-level segments at the tower met Remy’s head on one round and were clear on the other five. The two near Apple Bridge were clear throughout the repeats. The new readings cannot identify what the original unnamed rays struck. Every repeated stair probe hit the stairs.
 
+### Switch the lights in E05
+
+Open [night on the two bridges](https://bench.virtualmatter.ai/phase2/results/e05/#stage-6-night). The request asks for a real change in illumination, a switch that works both ways and a town you can still explore after dark. The saved views let you judge the appearance for yourself.
+
+```sh
+python3 -I phase2/audit_daylight.py --turn 6
+```
+
+Check the street lamps separately with `python3 -I phase2/audit_daylight.py --turn 6 --fixtures`. At each of the [10 Bellwater](results/e05/06/vm/lamps/plan.json) and [19 Aldersee](results/e05/06/three/lamps/plan.json) lamp sites, two horizontal segments cross a shaft and its lantern. The first surfaces belong to editable voxels or the lighting fixtures’ geometry at all 58 positions. The wider lantern returned a hit before the position where the narrower post would be. These measurements do not count every light source in the scene.
+
+Look at each visit separately. The desktop visitor presses N. For each phone layout the visitor taps the in-game control. Compare the first four frames at the same camera position. The visitor starts in daylight, switches to night, returns to daylight and repeats the switch to night. Next comes an attempt to walk in the dark, then a switch back to day and a reset. The step names describe the attempted actions. Check the recorded mode, amount of light and distance traveled to see what happened.
+
+Bellwater’s `sum_intensity` sums enabled lamps on active objects. Aldersee’s `sunlight` measures its directional light. They use different units and change in opposite directions at dusk. Compare each reading with its own daytime value. The measurements follow the frame, so the two can differ during a transition. A shift in the brightness of a picture alone could come from a moving character, a shadow or a phone notice.
+
+The command checks the input sequence, camera observations and frame hashes against the saved records. The Git checkout contains selected images. To repeat the pixel measurements with Pillow, download just the JPEGs for the lighting sequences into a new temporary directory. The audit checks each file’s SHA-256 before reading the pixels.
+
+```sh
+photos="$(mktemp -d)"
+python3 -I phase2/audit_daylight.py --turn 6 --list-images > "$photos/paths.txt"
+while IFS= read -r frame
+do
+  curl -fsS --create-dirs -o "$photos/$frame" "https://bench.virtualmatter.ai/phase2/results/$frame" || break
+done < "$photos/paths.txt"
+python3 -I phase2/audit_daylight.py --turn 6 --images --image-root "$photos"
+```
+
+The first rectangle spans 15–85% of the image width and 32–67% of its height. The audit checks the means in all four rectangles.
+
+### Check what intercepted the walking gesture
+
+In a separate daylight visit to Bellwater, each of two identical swipes in each orientation sent five moves to the host and zero to the player. The player stayed still. After we closed the app notice with ×, all five moves reached the player. The walk covered 4.97 m in portrait and 6.05 m in landscape.
+
+Run `python3 -I phase2/audit_contacts.py --turn 6 --notice`. In the first visit the observer could not identify the close button and stopped before the tap. The two entries ending in `-follow-up` come from fresh visits. Compare the [touch trace](results/e05/06/vm/notice-b/touch.json), [event counts](results/e05/06/vm/notice-b/touch-observed.json) and [five points on the walking pad](results/e05/06/vm/notice-b/targets.json). In each layout we held the game rectangle, renderer and gesture fixed. The tap came last, so time and order could affect the result. These are emulated phones. The original night walk and its touch score stand.
+
+### Identify the first surface on a path
+
+```sh
+python3 -I phase2/audit_roads.py --turn 6 --json
+python3 -I phase2/audit_houses.py --town e05 --json
+```
+
+Look under `surfaces` for the missed or high and low floor readings and the eye-level contacts. In Bellwater the server named the first object on each cast. In Aldersee an immediate follow-up on the crossing recovered the object hierarchy without advancing the animation. The name is linked to a cast only when its origin, direction, number of intersections, first face and position agree. The additional walks under `repeats` cast the same segments at other times. A hit on a later pass cannot establish the identity of an earlier obstacle.
+
+Compare the [first](results/e05/06/three/facades/turn-1.json) and [sixth](results/e05/06/three/facades/turn-6.json) versions of Aldersee. Five front-wall measurements reached a lantern halo before the house, and two reached farther than before. Each of the ten tested locations still has a matching surface about 55 or 59 cm along the segment. This checks selected points. It leaves the rest of each building unmeasured.
+
 ### Did later edits move the original houses?
 
 Run `python3 -I phase2/audit_houses.py` from the repository root. Add `--town e04 --json` to see the individual changed points. The check pairs identical world-space rays within a town. It matches each submitted house plan to its source file and keeps changes to the queries separate from changes to the intersections. A ray that misses both times is still a miss. The [inspection code](audit_houses.py) flags first intersections that shift by at least 3 cm for review. These flags have no automatic effect on a score.

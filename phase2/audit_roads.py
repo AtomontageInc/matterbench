@@ -69,6 +69,83 @@ def verify_path(points, rays, eye, arm):
     )
 
 
+def flagged(points, rays, report):
+    """Select initial misses, unusually high or low returns and eye-level contacts."""
+    selected = set(report["hits"])
+    for i in report["floor"]["inspect_indices"]:
+        selected.add(f"foot-{int(points[i]['frame'])}")
+    found = {row["group"]: row for row in rays if row["group"] in selected}
+    if set(found) != selected:
+        raise ValueError("Missing surface observation")
+    return found
+
+
+def named_hits(rows, original, *, same_time):
+    """Verify ray identity. A later intersection cannot identify an earlier object."""
+    if len(original) != len(rows) or set(original) != {r["key"] for r in rows}:
+        raise ValueError("Different set of cast segments")
+    hits = {}
+    for row in rows:
+        key = row["key"]
+        source = original[key]
+        start = land["point"](source)
+        delta = land["point"](source, "d")
+        if tuple(row["origin"]) != start or tuple(row["direction"]) != delta:
+            raise ValueError("Different segment")
+        length = math.hypot(*delta)
+        count = row["count"]
+        stack = row["intersections"]
+        if type(count) is not int or count < 0 or len(stack) != min(count, 32) or length <= 0:
+            raise ValueError("Invalid intersection count")
+        previous = 0
+        for obs in stack:
+            distance = obs["distance"]
+            expected = [x + d * distance / length for x, d in zip(start, delta, strict=True)]
+            if not previous <= distance <= length + 1e-5 or not math.dist(obs["point"], expected) <= 1e-4:
+                raise ValueError("Out-of-order intersection or invalid position")
+            previous = distance
+        first = stack[0] if stack else None
+        if same_time:
+            if count != int(source["intersections"]) or (
+                first
+                and (
+                    math.dist(first["point"], land["point"](source, "hit_")) > 1e-5
+                    or first["face"] != int(source["face"])
+                )
+            ):
+                raise ValueError("Original scene and immediate observation disagree")
+        hits[key] = (
+            None
+            if first is None
+            else dict(point=first["point"], object=first["object"], parents=first["parents"])
+        )
+    return hits
+
+
+def surfaces(tag, original, files, load):
+    initial = {
+        k: dict(hit=bool(row["hit_y"]), object=row.get("object") or None) for k, row in original.items()
+    }
+    out = {"initial": initial, "repeats": {}}
+    owner = f"{tag}/owners.json"
+    if owner in files:
+        out["immediate"] = named_hits(load(owner)["rows"], original, same_time=True)
+    for path in sorted(files):
+        if not path.startswith("figures-") or not path.endswith("-" + tag + "/identities.json"):
+            continue
+        extra = load(path)
+        if extra["source"] != tag:
+            raise ValueError("Different road")
+        frames = []
+        for r in extra["samples"]:
+            elapsed = r["seconds"]
+            if not math.isfinite(elapsed) or (elapsed <= frames[-1]["seconds"] if frames else elapsed != 0):
+                raise ValueError("Unexpected cast time")
+            frames.append(dict(seconds=elapsed, first=named_hits(r["rows"], original, same_time=False)))
+        out["repeats"][path] = frames
+    return out
+
+
 def survey(folder, turn, tag, sites):
     arm = folder.name
     load = houses["evidence"](folder, "e05", turn)
@@ -84,6 +161,8 @@ def survey(folder, turn, tag, sites):
     if result["walk"] != load(tag + "/length.json") or result["floor"] != load(tag + "/floor-support.json"):
         raise ValueError(f"Route summary differs at {tag}")
     result["front_doors"] = nearest(points, sites)
+    if turn >= 5:
+        result["surfaces"] = surfaces(tag, flagged(points, rays, result), files, load)
     actor = arm == "vm" and tag in {"lanes", "circuit", "cross", "passage", "passage-b", "passage-c"}
     if actor and load(tag + "/plan.json")["scope"] not in {"guest", "server"}:
         raise ValueError("Missing actor environment")

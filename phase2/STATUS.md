@@ -2,7 +2,7 @@
 
 MatterBench compares how often the same coding agent delivers every requested feature in a hosted Virtual Matter world and a Three.js scene. Atomontage develops Virtual Matter and sponsors the study.
 
-**16 of 18 worlds have reached their final request.** Reviewers have checked [62 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
+**16 of 18 worlds have reached their final request.** Reviewers have checked [64 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
 
 ## Results for each creative brief
 
@@ -18,7 +18,7 @@ The fractions show verified functional requirements out of all applicable requir
 | [V03 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v03/#stage-1) | Capture control | 1/1 | [Skerry](results/v03/01/vm/result.json) 9/10 · review touch | [Brinewick](results/v03/01/three/result.json) 10/10 |
 | [V02 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v02/#stage-1) | Indexed | 1/1 | [Gullhaven](results/v02/01/vm/result.json) 9/10 · review touch | [Gullhaven](results/v02/01/three/result.json) 10/10 |
 | [L03 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l03/#stage-1) | Indexed | 1/1 | [Eider Light](results/l03/01/vm/result.json) 11/11 | [Kestrel Head](results/l03/01/three/result.json) 11/11 |
-| [E05 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e05/#stage-5) | Indexed | 5/10 | [Bellwater](results/e05/05/vm/result.json) 9/10 · review touch | [Aldersee](results/e05/05/three/result.json) 10/10 |
+| [E05 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e05/#stage-6) | Indexed | 6/10 | [Bellwater](results/e05/06/vm/result.json) 10/11 · review touch | [Aldersee](results/e05/06/three/result.json) 11/11 |
 
 ### What the indexed town creators delivered first
 
@@ -39,6 +39,14 @@ Both [trains](https://bench.virtualmatter.ai/phase2/results/e05/#stage-4-train) 
 Both towns added [moving residents](https://bench.virtualmatter.ai/phase2/results/e05/#stage-5-people). Open **Later** to see how far the bakers and post carriers travelled from the first view. On clear sightlines, the distance between two residents changed by 7.23 m in Bellwater and 8.32 m in Aldersee. The [checks](README.md#follow-the-e05-residents) used different clocks and viewpoints. These distances establish movement. They do not rank the towns.
 
 Aldersee reached the ten-minute limit. Its optional check script had a syntax error. Its game still ran. In Bellwater the app offer again blocked walking after Reset on both software-rendered phone layouts. Both accelerated visits reached the station and finished the train ride.
+
+### What changed after dark
+
+At the same camera position the player switched from [day](https://bench.virtualmatter.ai/phase2/results/e05/#stage-6-day) to [night](https://bench.virtualmatter.ai/phase2/results/e05/#stage-6-night) and back. Bellwater enabled 83 lamps and lowered the sun. Aldersee reduced the directional light from 2.50 to 0.638 and the sky fill from 1.57 to 0.602. Compare each town with its own daytime view. The units differ. Recheck the recorded controls, positions and readings with `python3 -I phase2/audit_daylight.py --turn 6`.
+
+Aldersee’s first phone walks after dark covered 6.32 m in portrait and 5.08 m in landscape. Bellwater’s first portrait walk covered zero metres with the app offer over the walking pad. A timeout left the game’s event count unknown. A local disk limit interrupted the landscape review after four lighting readings. Both creator submissions had already been saved. The separate landscape visit leaves the incomplete observation in place.
+
+A separate daylight check in Bellwater used the same swipe twice per layout. With the [app notice over the walking pad](https://bench.virtualmatter.ai/phase2/results/e05/06/vm/notice-b/portrait-attempt-2.jpg), the host registered all five moves on each swipe and the player registered none. After we [closed the notice](https://bench.virtualmatter.ai/phase2/results/e05/06/vm/notice-b/portrait-close-offer.jpg), the player registered all five and walked 4.97 m in portrait and 6.05 m in landscape. The renderer and game rectangle stayed fixed within each layout. The tap came last. Recheck with `python3 -I phase2/audit_contacts.py --turn 6 --notice`.
 
 ### Interrupted lighting request
 

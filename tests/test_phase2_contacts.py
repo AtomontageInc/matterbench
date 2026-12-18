@@ -160,3 +160,104 @@ def test_first_interruption_and_resumed_landscape_are_distinct():
     assert retry["observations"]["landscape-walk-turn"]["player"]["two_contact_moves"] == 7
     assert retry["after_reset"]["reachable"] == 0
     assert "landscape-resume" not in api["inspect"](folder.parent / "three", 3)
+
+
+def example_notice():
+    (x, y) = (82, 602)
+    offsets = [(0, 0), (-24, 0), (24, 0), (0, -24), (0, 24)]
+    swipe = dict(op="swipe", x=x, y=y, to_x=x, to_y=y - 54, steps=6, ms=670, hold_ms=1880)
+    steps = [dict(step="portrait-walk-turn", args=dict(actions=[{**swipe, "x2": 197}]))]
+    targets = []
+    for i, label in enumerate(["reset", "attempt-1", "attempt-2", "close-offer", "attempt-3"]):
+        name = "portrait-" + label
+        action = dict(op="tap", x=318, y=560) if i in (0, 3) else swipe.copy()
+        steps.append(
+            dict(
+                step=name,
+                elapsed=4 * i,
+                reading=dict(x=1, y=4, z=2 if i == 4 else 6),
+                args=dict(wait_ms=2470, actions=[action]),
+            )
+        )
+        targets.append(
+            dict(
+                step=name,
+                centre=[x, y],
+                size=[390, 714],
+                origin=[0, 130],
+                elapsed_s=i * 4 + 0.01,
+                controls="player frame",
+                visible=i < 3,
+                points=[[x + dx, y + dy, i >= 3] for dx, dy in offsets],
+            )
+        )
+    book = dict(
+        arm="vm",
+        steps=steps,
+        portrait=dict(width=390, height=714),
+        additional=dict(portrait=dict(complete=True)),
+    )
+    return book, "portrait", targets, {}
+
+
+def test_missing_touch_events_are_not_silent_players():
+    book, layout, targets, events = example_notice()
+    report = api["notice_trial"](book, layout, targets, events)
+    assert report["same_start"] and report["notice_closed"]
+    assert [r["distance_m"] for r in report["attempts"]] == [0, 0, 4]
+    assert all(r["player"] is None for r in report["attempts"])
+    assert [p["reachable"] for p in report["targets"]] == [0, 0, 0, 5, 5]
+    targets[-1]["visible"] = True
+    assert not api["notice_trial"](book, layout, targets, events)["notice_closed"]
+    book["additional"]["portrait"] = dict(complete=False, error="Not shown")
+    assert api["notice_trial"](book, layout, targets, events) == dict(incomplete="Not shown")
+
+
+@pytest.mark.parametrize("change", ["duration", "origin", "resize", "hit", "order", "wait", "close"])
+def test_notice_comparison_rejects_mismatches(change):
+    book, layout, targets, events = example_notice()
+    if change == "duration":
+        book["steps"][-1]["args"]["actions"][0]["hold_ms"] += 30
+    elif change == "origin":
+        targets[1]["origin"][1] += 12
+    elif change == "resize":
+        targets[-1]["size"][0] += 1
+    elif change == "hit":
+        targets[-1]["points"][1][1] += 1
+    elif change == "order":
+        targets.reverse()
+    elif change == "wait":
+        targets[1]["elapsed_s"] += 4
+    elif change == "close":
+        book["steps"].pop(-2)
+    with pytest.raises(ValueError):
+        api["notice_trial"](book, layout, targets, events)
+
+
+def test_first_dark_walk_has_one_missing_listener_and_a_separate_repeat():
+    folder = api["HERE"] / "results/e05/06/vm"
+    data = api["inspect"](folder, 6)
+    portrait = data["portrait"]["observations"]["portrait-light-walk"]
+    assert portrait["host"]["moves"] == 5 and portrait["player"] is None
+    assert "landscape-light-walk" not in data["landscape"]["observations"]
+    extra = data["landscape-repeat"]["observations"]["landscape-light-walk"]
+    assert extra["host"]["moves"] == 5 and extra["player"]["moves"] == 0
+    assert extra["player"]["starts"] == []
+    replay = api["inspect"](folder, 6, "accelerated")
+    for layout in ("portrait", "landscape"):
+        trial = replay[layout]["observations"][layout + "-light-walk"]
+        assert trial["host"]["starts"] == [] and trial["player"]["moves"] > 0
+
+
+@pytest.mark.parametrize("layout,metres", [("portrait", 4.972), ("landscape", 6.054)])
+def test_close_notice_reaches_game_on_a_separate_daytime_visit(layout, metres):
+    folder = api["HERE"] / "results/e05/06/vm"
+    data = api["inspect"](folder, 6, "notice")
+    assert "Close target unavailable" in data[layout]["notice"]["incomplete"]
+    comparison = data[layout + "-follow-up"]["notice"]
+    assert comparison["same_start"] and comparison["notice_closed"]
+    assert [r["reachable"] for r in comparison["targets"]] == [0, 0, 0, 5, 5]
+    attempts = comparison["attempts"]
+    assert [r["host"]["moves"] for r in attempts] == [5, 5, 0]
+    assert [r["player"]["moves"] for r in attempts] == [0, 0, 5]
+    assert [r["distance_m"] for r in attempts] == pytest.approx([0, 0, metres], abs=0.0005)
