@@ -150,6 +150,13 @@ def test_latest_town_link_goes_to_a_paired_view():
         ]
 
     assert "#stage-4-train" in pages["latest_town"]({"e04": [snapshots(4)]})
+    residents = [
+        json.loads(Path(f"phase2/results/e05/05/{arm}/result.json").read_bytes()) for arm in ("vm", "three")
+    ]
+    linked = pages["latest_town"]({"e04": [snapshots(10)], "e05": [residents]})
+    assert 'href="/phase2/results/e05/#stage-5-people"' in linked and "Moving townspeople" in linked
+    del residents[1]["review"]["evidence_digest"][pages["feature_asset"](residents[1], "people")]
+    assert '#stage-5"' in pages["latest_town"]({"e05": [residents]})
     six, seven = snapshots(6), snapshots(7)
     assert "#stage-6-night" in pages["latest_town"]({"e04": [six]})
     link = pages["latest_town"]({"e04": [six, seven]})

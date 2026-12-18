@@ -125,6 +125,23 @@ The original observer converted a missing data handle and an explicit false flag
 
 Report unavailability separately in the guest inspector. Show which side can answer geometry queries. Test an occupied volume, a genuinely empty one, an absent object and a visible object with no local data handle. Preserve the earlier raw fields. Run `python3 -I phase2/audit_district.py` to compare the names and both readings.
 
+### Check whether a guest can answer a geometry query
+
+In [Bellwater request five](https://bench.virtualmatter.ai/phase2/results/e05/#stage-5-people) we wanted to know whether a player could see the moving residents. The signed-out guest returned no intersections on [285 rays](results/e05/05/vm/residents/samples.json) aimed toward the heads and coats. Movement or occlusion might affect those queries. We tested fixed surfaces as a control.
+
+Run `python3 -I phase2/audit_people.py --turn 5`. The [control plan](results/e05/05/vm/ray-controls/plan.json) reused the first three roof probes for each of five houses, added five through the bridge under the player and sent three into empty sky. The same probe program ran in the guest, twice on the server, then again in the guest.
+
+| Observation | Roof surfaces | Bridge surfaces | Open sky |
+|---|---:|---:|---:|
+| [Guest before](results/e05/05/vm/ray-controls/guest-a.csv) | 0/15 | 0/5 | 0/3 |
+| [Server first](results/e05/05/vm/ray-controls/server-a.csv) | 15/15 | 5/5 | 0/3 |
+| [Server second](results/e05/05/vm/ray-controls/server-b.csv) | 15/15 | 5/5 | 0/3 |
+| [Guest after](results/e05/05/vm/ray-controls/guest-b.csv) | 0/15 | 0/5 | 0/3 |
+
+All 89 named objects and their VoxelData components were present on both sides. The [guest](results/e05/05/vm/ray-controls/fields-guest.csv) returned nil for each data handle and an error when the probe tried to read occupancy through that handle. The [server](results/e05/05/vm/ray-controls/fields-server.csv) exposed all 89 handles and reported voxels in every one. This is one project on one engine version. The observations cannot tell whether the limitation is deliberate or why a particular ray missed.
+
+**Proposed change.** Document which side can inspect streamed voxel data. Give the inspection tool a capability check. Return “geometry unavailable” when a query cannot see the data. A server check can verify the physical build. It cannot reconstruct the exact frame a guest saw. Test the change with the occupied controls and open sky above before changing any grading rule. This would prevent false reports of missing construction. There is no measured effect on play or the model’s score.
+
 ## Capture timing and the documentation comparison
 
 Virtual Matter creators used the developer’s guide in [V02](results/v02/01/vm/result.json) and [L03](results/l03/01/vm/result.json). Controls [V03](results/v03/01/vm/result.json) and [L02](results/l02/01/vm/result.json) had the same longer wait after capture setup. Both indexed creators read the topic list and the voxel guide within 18 seconds. The documentation check covers only two briefs with one attempt per condition on each. The 9/10 versus 9/10 village scores and 11/11 versus 10/11 lighthouse scores give little evidence for a documentation effect. In all four, the native construction requirement passed.

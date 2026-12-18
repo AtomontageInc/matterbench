@@ -625,6 +625,28 @@ FEATURES = {
             "After the return trip on each accelerated phone replay, both players stepped off. Bellwater returned to the south bank. Aldersee stopped next to the jetty.",
         ),
     },
+    ("e05", 5): {
+        "people": (
+            "residents/desktop-landing-1.jpg",
+            "residents/landing-1.jpg",
+            "From the bridge, the road leads to the fountain in each town. The independent creators both dressed the baker in white and the post carrier in blue.",
+        ),
+        "later": (
+            "residents/desktop-watch-landing-2.jpg",
+            "residents/landing-4.jpg",
+            "From the same viewpoints as People. About 13 seconds later in Bellwater, Pip passes close to the player. After 4.84 seconds on Aldersee’s animation clock, the baker and post carrier are farther along the road toward the fountain.",
+        ),
+        "bridge": (
+            "residents/desktop-ford-2.jpg",
+            "residents/bridge-2.jpg",
+            "From the bridges, Otto carries bread toward the viewer in Bellwater and Lina brings flowers past the bakery in Aldersee.",
+        ),
+        "square": (
+            "residents/desktop-watch-square-1.jpg",
+            "residents/square.jpg",
+            "Remy carries a clock past Bellwater’s fountain. Mira takes the path beside the duck fountain in Aldersee.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -985,6 +1007,11 @@ def replication(r, folder):
         ("street/touch.json", "Street view approach"),
         ("station/initial-intersections.json", "First four surfaces on each station probe"),
         ("ride/touch.json", "Desktop train journey"),
+        ("residents/samples.json", "Character movement"),
+        ("residents-server/samples.json", "Sightlines from the bridge"),
+        ("revisit/plan.json", "Repeated road measurements"),
+        ("syntax/parse-22.json", "Script syntax check"),
+        ("ray-controls/plan.json", "Guest and server controls"),
         ("accelerated/touch.json", "Accelerated phone replay"),
         ("accelerated/touch-observed.json", "Touch events with graphics acceleration"),
         ("walk/overhead.depth.npy.gz", "Depth buffer"),
@@ -994,6 +1021,11 @@ def replication(r, folder):
             r["slot"] == "e05"
             or not k.startswith(
                 (
+                    "syntax/",
+                    "ray-controls/",
+                    "residents-server/",
+                    "revisit/",
+                    "residents/",
                     "passage/",
                     "station/",
                     "axles/",

@@ -1,0 +1,199 @@
+{
+  "arm": "vm",
+  "slot": "e05",
+  "turn": 5,
+  "mobile": "Chromium desktop. Keyboard and mouse.",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "desktop-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load0.jpg",
+      "sha256": "91548bd356f277ab6aa4ae5a750983e93b82c3fa4ce791478d0957ca9d513ba5",
+      "reading": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 0.0
+      },
+      "elapsed": 27.617
+    },
+    {
+      "step": "desktop-bridge",
+      "args": {
+        "actions": [
+          {
+            "op": "click",
+            "x": 665.6,
+            "y": 388.8
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-bridge.jpg",
+      "sha256": "6b3d303c6a631083beb71c1fbdedd2cc6b92eac175c4a3226bddcdf893142e12",
+      "reading": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 0.0
+      },
+      "elapsed": 32.05
+    },
+    {
+      "step": "desktop-deck-1",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 713
+          },
+          {
+            "op": "up",
+            "key": "w"
+          },
+          {
+            "op": "down",
+            "key": "a"
+          },
+          {
+            "op": "wait",
+            "ms": 75
+          },
+          {
+            "op": "up",
+            "key": "a"
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-deck-1.jpg",
+      "sha256": "32e424a9d5efde857d1fbf4c3c5805d37bbe1243a407979653ad44519bb7f69c",
+      "reading": {
+        "x": -0.034681,
+        "y": 3.78,
+        "z": 16.608681,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": -0.034681,
+        "actor_y": 3.78,
+        "actor_z": 16.60868,
+        "touched": 0.0
+      },
+      "elapsed": 37.179
+    },
+    {
+      "step": "desktop-after",
+      "args": {
+        "actions": [],
+        "wait_ms": 2140,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-after.jpg",
+      "sha256": "addbffc47994558f7f4e5a979f95f0bde18752a2e815c8e1e428bdb173791a5e",
+      "reading": {
+        "x": -0.034681,
+        "y": 3.78,
+        "z": 16.608681,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": -0.034681,
+        "actor_y": 3.78,
+        "actor_z": 16.60868,
+        "touched": 0.0
+      },
+      "elapsed": 54.76
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation",
+  "additional": {
+    "desktop": {
+      "complete": true
+    }
+  }
+}

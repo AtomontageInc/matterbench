@@ -1,0 +1,134 @@
+{
+  "version": "v22.22.3",
+  "checks": [
+    {
+      "file": "check-rail.js",
+      "command": "node --check --input-type=commonjs < check-rail.js",
+      "sha256": "c4da72f055fbfb2465a8ce96f9f822c170c6a3384bb41935b7e34402baee2586",
+      "exit": 0
+    },
+    {
+      "file": "check-residents.js",
+      "command": "node --check --input-type=commonjs < check-residents.js",
+      "sha256": "4be496aa919a9866defdb88e814422c5f44c4fd4f9925e9ec3303e40fa4ab4ab",
+      "exit": 1,
+      "line": 10,
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    {
+      "file": "check-walks.js",
+      "command": "node --check --input-type=commonjs < check-walks.js",
+      "sha256": "f587a7b21c9edcd9b5934950df77fca47863987aacf4332bf14e4cbb1a847e4d",
+      "exit": 0
+    },
+    {
+      "file": "dist/alder.js",
+      "command": "node --check --input-type=commonjs < dist/alder.js",
+      "sha256": "178c120b8836720ced44cd20404e762d47c980ab00c50c4fbc224a33f54e5a8d",
+      "exit": 0
+    },
+    {
+      "file": "src/banks.js",
+      "command": "node --check --input-type=module < src/banks.js",
+      "sha256": "b114b3f969d0f8f740a2a21b0d0c9bdd138cd48c8fa73527ced614a3647ce971",
+      "exit": 0
+    },
+    {
+      "file": "src/cellars.js",
+      "command": "node --check --input-type=module < src/cellars.js",
+      "sha256": "04f209bfd7fd8c70291ac7d48849d2adb78e23a97a5c85dc99fa71f030435ad2",
+      "exit": 0
+    },
+    {
+      "file": "src/cottages.js",
+      "command": "node --check --input-type=module < src/cottages.js",
+      "sha256": "603de5a5b3bb3be2dd5a20e6c871996fe09a7b94d9753906b1b742c5ba8bea83",
+      "exit": 0
+    },
+    {
+      "file": "src/frontages.js",
+      "command": "node --check --input-type=module < src/frontages.js",
+      "sha256": "60d61f8bf477f20c28b6024b67f051d4608b5ee51f66620705c784684871a7b8",
+      "exit": 0
+    },
+    {
+      "file": "src/gardens.js",
+      "command": "node --check --input-type=module < src/gardens.js",
+      "sha256": "b0b299dd6a0f0e269d1bc818380029994b8a90f44199403972f95eb746e1c129",
+      "exit": 0
+    },
+    {
+      "file": "src/lake.js",
+      "command": "node --check --input-type=module < src/lake.js",
+      "sha256": "fdad83d8f499780cbfba6e58b854bf6bbbccbd8e9cc3f48d90e0b0647880b079",
+      "exit": 0
+    },
+    {
+      "file": "src/light.js",
+      "command": "node --check --input-type=module < src/light.js",
+      "sha256": "dda8cc3cd7b6afc8d456fead5c88914318d035c3ca38cc9834f3ec7ab03e0fec",
+      "exit": 0
+    },
+    {
+      "file": "src/main.js",
+      "command": "node --check --input-type=module < src/main.js",
+      "sha256": "2afe0eb4e84f01dbee2a8673ca072544c73063c105b2640a1f04cf43630af4c6",
+      "exit": 0
+    },
+    {
+      "file": "src/model.js",
+      "command": "node --check --input-type=module < src/model.js",
+      "sha256": "082f997775aa028bef8d4248abb211ad1bfa235dc12a6889b8ecebb7542a3c7b",
+      "exit": 0
+    },
+    {
+      "file": "src/pasture.js",
+      "command": "node --check --input-type=module < src/pasture.js",
+      "sha256": "0c2156db369d1583e51f969d5f35c8f69688716d485af11dda1585a7c83b1f7b",
+      "exit": 0
+    },
+    {
+      "file": "src/rail.js",
+      "command": "node --check --input-type=module < src/rail.js",
+      "sha256": "3be32a6a9728adba60490fa20460cb5c8429eabc96629beaca76baf808077f11",
+      "exit": 0
+    },
+    {
+      "file": "src/residents.js",
+      "command": "node --check --input-type=module < src/residents.js",
+      "sha256": "b2d1059848ab97689cb66b7831eefeacba9714cd760ecf023af123b9ddb9d8a7",
+      "exit": 0
+    },
+    {
+      "file": "src/river.js",
+      "command": "node --check --input-type=module < src/river.js",
+      "sha256": "af9475ba2c644c3a4eae759d0f7d35e0e3e80aff85c4ec6cfdab2b5d85efa417",
+      "exit": 0
+    },
+    {
+      "file": "src/square.js",
+      "command": "node --check --input-type=module < src/square.js",
+      "sha256": "22c8932b5a95bcff432987d38468ebde53b2d59bb15e30f27e849f93960edb55",
+      "exit": 0
+    },
+    {
+      "file": "src/summer.js",
+      "command": "node --check --input-type=module < src/summer.js",
+      "sha256": "feb50b02bee50ff6778edae960ebe10d1865d307b08590537f65b9f95f86a9bc",
+      "exit": 0
+    },
+    {
+      "file": "src/valley.js",
+      "command": "node --check --input-type=module < src/valley.js",
+      "sha256": "f90c437567def8831fbb8fa952a5b57383f66c742ba2095137d208ca05dd5bda",
+      "exit": 0
+    },
+    {
+      "file": "src/workshops.js",
+      "command": "node --check --input-type=module < src/workshops.js",
+      "sha256": "fdb288cd77596c54f5865df0d2e987a87dba671a11b4f71778e3c5c5b9d711aa",
+      "exit": 0
+    }
+  ],
+  "limits": "Syntax only. The standalone console scripts do not run as part of the game."
+}

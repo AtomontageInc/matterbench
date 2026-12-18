@@ -2,7 +2,7 @@
 
 MatterBench compares how often the same coding agent delivers every requested feature in a hosted Virtual Matter world and a Three.js scene. Atomontage develops Virtual Matter and sponsors the study.
 
-**16 of 18 worlds have reached their final request.** Reviewers have checked [60 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
+**16 of 18 worlds have reached their final request.** Reviewers have checked [62 of 72 scheduled requests](https://bench.virtualmatter.ai/phase2/benchmarks/scene/#progress). Each Lighthouse or Fishing Village takes one request per world. An Evolving World takes ten requests in one continuing conversation. [Play the worlds and filter the measurements](https://bench.virtualmatter.ai/phase2/benchmarks/scene/).
 
 ## Results for each creative brief
 
@@ -18,7 +18,7 @@ The fractions show verified functional requirements out of all applicable requir
 | [V03 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v03/#stage-1) | Capture control | 1/1 | [Skerry](results/v03/01/vm/result.json) 9/10 · review touch | [Brinewick](results/v03/01/three/result.json) 10/10 |
 | [V02 · Fishing Village](https://bench.virtualmatter.ai/phase2/results/v02/#stage-1) | Indexed | 1/1 | [Gullhaven](results/v02/01/vm/result.json) 9/10 · review touch | [Gullhaven](results/v02/01/three/result.json) 10/10 |
 | [L03 · Lighthouse](https://bench.virtualmatter.ai/phase2/results/l03/#stage-1) | Indexed | 1/1 | [Eider Light](results/l03/01/vm/result.json) 11/11 | [Kestrel Head](results/l03/01/three/result.json) 11/11 |
-| [E05 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e05/#stage-4) | Indexed | 4/10 | [Bellwater](results/e05/04/vm/result.json) 8/9 · review touch | [Aldersee](results/e05/04/three/result.json) 9/9 |
+| [E05 · Evolving World](https://bench.virtualmatter.ai/phase2/results/e05/#stage-5) | Indexed | 5/10 | [Bellwater](results/e05/05/vm/result.json) 9/10 · review touch | [Aldersee](results/e05/05/three/result.json) 10/10 |
 
 ### What the indexed town creators delivered first
 
@@ -33,6 +33,12 @@ The local recorder stopped during the first landscape check. The new landscape v
 ### A ride in each town
 
 Both [trains](https://bench.virtualmatter.ai/phase2/results/e05/#stage-4-train) carried a player farther than the requested eight metres. On the keyboard runs the passenger travelled 30.87 m with Bellwater’s coach between two readings and 20 m with Aldersee’s railcar to Pine Point. [Boarding](https://bench.virtualmatter.ai/phase2/results/e05/#stage-4-board) and changing cabs move the player even when the train stands still. [Recheck the rides](README.md#recheck-the-e05-train-rides) for the displacement calculation and the separate phone tests.
+
+### Following residents through town
+
+Both towns added [moving residents](https://bench.virtualmatter.ai/phase2/results/e05/#stage-5-people). Open **Later** to see how far the bakers and post carriers travelled from the first view. On clear sightlines, the distance between two residents changed by 7.23 m in Bellwater and 8.32 m in Aldersee. The [checks](README.md#follow-the-e05-residents) used different clocks and viewpoints. These distances establish movement. They do not rank the towns.
+
+Aldersee reached the ten-minute limit. Its optional check script had a syntax error. Its game still ran. In Bellwater the app offer again blocked walking after Reset on both software-rendered phone layouts. Both accelerated visits reached the station and finished the train ride.
 
 ### Interrupted lighting request
 

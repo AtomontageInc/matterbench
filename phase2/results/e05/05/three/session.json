@@ -1,0 +1,78 @@
+{
+  "kind": "three",
+  "task": "evolving",
+  "turn": 5,
+  "start": 1797555008.533908,
+  "ended": 1797555608.742578,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "a423669e337251a100dbf35a23c6d7cbfa6a403e53ae6a931ef1524823fd3e4e",
+  "prompt_sha256": "34042086c8fde65b4af63388fe24437d2dfec7861642c51e885c9b25dd42f655",
+  "duration": 600.209,
+  "timeout": true,
+  "exit": 1,
+  "usage": null,
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 907,
+  "changed_code_bytes": 36902,
+  "docs_and_metadata_lines": 117,
+  "allocated_seconds": 600.0,
+  "actions": 52,
+  "tools": {
+    "time_left": 5,
+    "shell": 12,
+    "preview": 34,
+    "errors": 1
+  },
+  "category": {
+    "budget": 5,
+    "inspect": 39,
+    "implement": 2,
+    "build": 5,
+    "diagnose": 1
+  },
+  "tool_seconds": {
+    "budget": 0.052,
+    "inspect": 353.009,
+    "implement": 0.004,
+    "build": 1.283,
+    "diagnose": 0.007
+  },
+  "tool_failures": 1,
+  "screenshots": 19,
+  "first_screenshot_s": 194.153,
+  "changed_source_files": {
+    "GUIDE.md": {
+      "bytes": 12447,
+      "lines": 117,
+      "sha256": "5a7162ba4313ab51ff126ebd044515a037d5a3bb7532eb856b08f1aceaffc34c"
+    },
+    "check-residents.js": {
+      "bytes": 1021,
+      "lines": 22,
+      "sha256": "4be496aa919a9866defdb88e814422c5f44c4fd4f9925e9ec3303e40fa4ab4ab"
+    },
+    "src/residents.js": {
+      "bytes": 19743,
+      "lines": 521,
+      "sha256": "b2d1059848ab97689cb66b7831eefeacba9714cd760ecf023af123b9ddb9d8a7"
+    },
+    "src/main.js": {
+      "bytes": 11760,
+      "lines": 267,
+      "sha256": "2afe0eb4e84f01dbee2a8673ca072544c73063c105b2640a1f04cf43630af4c6"
+    },
+    "src/model.js": {
+      "bytes": 4378,
+      "lines": 97,
+      "sha256": "082f997775aa028bef8d4248abb211ad1bfa235dc12a6889b8ecebb7542a3c7b"
+    }
+  },
+  "changed_source_lines": 1024,
+  "changed_source_bytes": 49349,
+  "audit_events": [
+    20,
+    42
+  ]
+}

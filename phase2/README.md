@@ -397,6 +397,31 @@ The brief asked for eight metres aboard a moving train. The [calculation](audit_
 - **Above the railcar**, all 19 first intersections met an overhead wire. The [first walk](results/e05/04/three/summon/touch.json) toward Pine Point met a fence. The [second](results/e05/04/three/summon-b/touch.json) stopped at missed waypoints. On the [third](results/e05/04/three/summon-c/touch.json), the player called the empty car to Pine Point from the platform in both layouts. The initial triangle check indexed visible meshes. A change of view changed those indices. We repeated the third route solely for measurement using the full scene order. The [triangle check](audit_coach.py) now distinguishes the wire from the moving car below it. An empty journey adds nothing to the distance ridden.
 - **Phone emulation** covered portrait and landscape in Chromium. A host offer covered Bellwater’s pad after reset and received the swipe toward the station. With graphics acceleration the offer stayed clear on both visits. In Aldersee the first full-strength swipes overshot the reviewer’s bridge waypoint. [Shorter swipes](results/e05/04/three/precise/touch.json) let the player board, start, change views, return and get off in both layouts. [Compare the phone views](https://bench.virtualmatter.ai/phase2/results/e05/#stage-4-reset). No physical phone was used.
 
+### Follow the E05 residents
+
+Start with the paired [street views](https://bench.virtualmatter.ai/phase2/results/e05/#stage-5-people). The brief asks for at least two visible characters moving along paths. Read the [position and sightline checks](audit_people.py) alongside the images. These checks do not assign a grade.
+
+```sh
+python3 -I phase2/audit_people.py --turn 5
+python3 -I phase2/audit_people.py --turn 5 --json
+python3 -I phase2/audit_roads.py --turn 5
+python3 -I phase2/audit_contacts.py --turn 5
+python3 -I phase2/audit_contacts.py --turn 5 --accelerated
+python3 -I phase2/audit_boarding.py --turn 5
+python3 -I phase2/audit_coach.py --turn 5
+```
+
+The check uses horizontal world coordinates of the coat in Bellwater and the torso in Aldersee. A span is the largest distance between two measured positions. It does not measure total path length. Turning the camera cannot increase the distance between two stationary people. Two figures carried together could still move without changing their separation, so the script also checks that distance at shared observation times. Measurements stop before Reset. Fewer than two observations leave a span unavailable.
+
+A sightline counts as clear when a target on the character projects into the camera view and the first intersection belongs to that character. The audit checks the camera basis and whether each reported point lies along its ray. A ray can meet a tiny or distant object. Use the pictures to check the appearance and the route.
+
+- **Bellwater** has [19 guest readings](results/e05/05/vm/residents/samples.json) of eight voxel parts per person. The visitor saw people, but all 285 guest rays missed. Each query came after a picture and took roughly two seconds. The people could move in that time. A [separate editor series](results/e05/05/vm/residents-server/samples.json) used the first camera pose without moving a player. In six of those 22 later samples the paths to both Otto and Pip were clear. Their separation varied by 7.23 m in those six observations. Neither series reconstructs the exact poses in a guest image. A [comparison with fixed roofs and a bridge](ENGINEERING.md#check-whether-a-guest-can-answer-a-geometry-query) found that the guest missed those surfaces too.
+- **Aldersee** uses [world transforms from the running scene](results/e05/05/three/residents/samples.json) at a controlled animation clock. For each of the four people the observer reads the rendered torso and head, projects three targets and checks the first opaque surface. It leaves out the sheepdog. These times measure the simulation. The phone trials use ordinary elapsed time.
+
+Aldersee reached the time limit without a handoff. The creator’s separate console helper `check-residents.js` contains a literal backslash and the letter n after a closing parenthesis on line 10. Run `node --check --input-type=commonjs < check-residents.js` in the archived source. [Node 22](results/e05/05/three/syntax/parse-22.json) and [Node 20](results/e05/05/three/syntax/parse-20.json) both reject that file. The game starts from `src/main.js` and does not import it. The motion check above uses the running scene.
+
+After adding residents, Bellwater's first road checks found seven eye-level intersections and three high foot readings. The tunnel still had three larger gaps at the stairs. The [repeat plan](results/e05/05/vm/revisit/plan.json) includes all 13 probes. Six rounds at the same coordinates identified the first object each time. The five eye-level segments at the tower met Remy’s head on one round and were clear on the other five. The two near Apple Bridge were clear throughout the repeats. The new readings cannot identify what the original unnamed rays struck. Every repeated stair probe hit the stairs.
+
 ### Did later edits move the original houses?
 
 Run `python3 -I phase2/audit_houses.py` from the repository root. Add `--town e04 --json` to see the individual changed points. The check pairs identical world-space rays within a town. It matches each submitted house plan to its source file and keeps changes to the queries separate from changes to the intersections. A ray that misses both times is still a miss. The [inspection code](audit_houses.py) flags first intersections that shift by at least 3 cm for review. These flags have no automatic effect on a score.
