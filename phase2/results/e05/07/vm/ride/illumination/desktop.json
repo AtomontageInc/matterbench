@@ -1,0 +1,645 @@
+{
+  "layout": "desktop",
+  "complete": true,
+  "metric": "sum_intensity",
+  "method": "Original controls of the player. The illumination measurement follows the saved frame. Mean pixel values use the Pillow L conversion on a 0 to 255 scale over four fixed regions. People, shadows, fog, interface and camera movement can affect these means.",
+  "samples": [
+    {
+      "label": "day",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 0.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 577.0,
+        "shown": 0.0,
+        "app_time": 30.945441,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "desktop-light-day.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        91.298,
+        97.625,
+        82.88,
+        63.721
+      ],
+      "sha256": "0845c9fba4414481697aba2425605319032dc5f6a902d781aa696a4202cdc69b",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 0.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 18.0,
+        "button_y": 27.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 38.0
+      }
+    },
+    {
+      "label": "night",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 0.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 577.0,
+        "shown": 0.0,
+        "app_time": 40.19274,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "desktop-light-night.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        85.769,
+        83.932,
+        97.027,
+        66.709
+      ],
+      "sha256": "42c4a52476fb18c8c8397c4eac786ae961b61950f7b971247ca4d21ebb9850d3",
+      "lighting": {
+        "night": 1.0,
+        "blend": 1.0,
+        "lamps": 85.0,
+        "active": 85.0,
+        "sum_intensity": 85.4624,
+        "button_x": 18.0,
+        "button_y": 27.0,
+        "sun_angle_a": -17.0,
+        "sun_angle_b": -25.0
+      }
+    },
+    {
+      "label": "return",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 0.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 577.0,
+        "shown": 0.0,
+        "app_time": 49.374875,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "desktop-light-return.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        92.215,
+        100.678,
+        82.88,
+        63.721
+      ],
+      "sha256": "c58b60ea2146908fcd65c57c2fc08585cc049caa49043e8834675a0c7846ec67",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 85.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 18.0,
+        "button_y": 27.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 38.0
+      }
+    },
+    {
+      "label": "dusk",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 0.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 577.0,
+        "shown": 0.0,
+        "app_time": 58.455855,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "desktop-light-dusk.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        86.167,
+        84.357,
+        97.028,
+        66.709
+      ],
+      "sha256": "bbe599be937fa184e63a3e4674b512cf6fcf4fc2e123dedf31f0bd0fef6f3960",
+      "lighting": {
+        "night": 1.0,
+        "blend": 1.0,
+        "lamps": 85.0,
+        "active": 85.0,
+        "sum_intensity": 85.4624,
+        "button_x": 18.0,
+        "button_y": 27.0,
+        "sun_angle_a": -17.0,
+        "sun_angle_b": -25.0
+      }
+    },
+    {
+      "label": "walk",
+      "eye": {
+        "x": 0.1302,
+        "y": 3.806,
+        "z": 8.626349,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": 0.1302,
+        "actor_y": 3.806,
+        "actor_z": 8.626349,
+        "touched": 0.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 577.0,
+        "shown": 0.0,
+        "app_time": 68.039345,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "desktop-light-walk.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        56.52,
+        71.428,
+        66.149,
+        54.886
+      ],
+      "sha256": "a9b7df3264ca179e006d05962d74c3bdaabc227da23b150da8328d75ed44c519",
+      "lighting": {
+        "night": 1.0,
+        "blend": 1.0,
+        "lamps": 85.0,
+        "active": 85.0,
+        "sum_intensity": 85.4624,
+        "button_x": 18.0,
+        "button_y": 27.0,
+        "sun_angle_a": -17.0,
+        "sun_angle_b": -25.0
+      }
+    },
+    {
+      "label": "dawn",
+      "eye": {
+        "x": 0.1302,
+        "y": 3.806,
+        "z": 8.626349,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": 0.1302,
+        "actor_y": 3.806,
+        "actor_z": 8.626349,
+        "touched": 0.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 577.0,
+        "shown": 0.0,
+        "app_time": 77.31602,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "desktop-light-dawn.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        94.817,
+        97.591,
+        90.751,
+        52.139
+      ],
+      "sha256": "16cd0c9f15d1b82c81f880ec23f75f3630401e7dfb97cdc6f5e79ba0ececdc6b",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 85.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 18.0,
+        "button_y": 27.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 38.0
+      }
+    },
+    {
+      "label": "reset",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 0.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 577.0,
+        "shown": 0.0,
+        "app_time": 84.99982,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "desktop-light-reset.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        101.175,
+        97.956,
+        146.748,
+        42.166
+      ],
+      "sha256": "d0b4d19a17dd03a7451988ff7c4cb4fc63782454ebb45c297b6c5d69772a06ff",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 85.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 18.0,
+        "button_y": 27.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 38.0
+      }
+    }
+  ]
+}

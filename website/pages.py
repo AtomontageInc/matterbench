@@ -669,6 +669,28 @@ FEATURES = {
             "From the in-game overview, light picks out the roads through Bellwater’s trees and the bridges, fountain and waterfront in Aldersee.",
         ),
     },
+    ("e05", 7): {
+        "roles": (
+            "hunt-b/start-1.jpg",
+            "hunt/player-1/start.jpg",
+            "Both portrait players start on the bridge with the Sun clue. Their partners have the Moon clue.",
+        ),
+        "first": (
+            "hunt-b/collect-1-2.jpg",
+            "hunt/player-2/collect-1.jpg",
+            "The Moon player is still on the bridge when the partner finds the Sun. Look for 1/2 on each screen.",
+        ),
+        "together": (
+            "hunt-b/collect-2-2.jpg",
+            "hunt/player-2/collect-2.jpg",
+            "The Moon player makes the second pickup. The counter reads 2/2 near the weaver in Bellwater and the inn in Aldersee.",
+        ),
+        "again": (
+            "hunt-b/replay-1.jpg",
+            "hunt/player-1/replay.jpg",
+            "Both scores return to 0/2. The Bellwater player now has the Moon clue. The Aldersee player keeps the Sun clue.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -1101,6 +1123,41 @@ def replication(r, folder):
         extra += f'<a href="{root}/recovery.json">Development incidents</a>'
     if r["kind"] == "three" and r["slot"] == "e03" and r["turn"] == 7:
         extra += '<a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/README.md#replay-both-sides-of-the-hunt">Replay both players</a>'
+    if r["slot"] == "e05" and r["turn"] >= 7:
+        for log in r["review"]["requirements"]["hunt"]["evidence"]:
+            if log.endswith("/pair.json") and log in evidence:
+                extra += f'<a href="{root}/{e(log)}">Both players’ readings</a>'
+            elif log.endswith(("/player-1/events.json", "/player-2/events.json")) and log in evidence:
+                visitor = 1 if "/player-1/" in log else 2
+                extra += f'<a href="{root}/{e(log)}">Player {visitor} inputs</a>'
+            elif log.endswith("/guest.json") and log in evidence:
+                extra += f'<a href="{root}/{e(log)}">Both guests’ inputs</a>'
+        if r["kind"] == "three" and r["turn"] == 7:
+            extra += '<a href="https://github.com/AtomontageInc/matterbench/blob/research/phase-2-protocol/phase2/README.md#replay-the-e05-scavenger-hunt">Replay both players locally</a>'
+            extra += '<a href="https://github.com/AtomontageInc/matterbench/tree/research/phase-2-protocol/phase2/supplements/e05-07">Additional Aldersee frames</a>'
+        for path, label in (
+            ("bells/fixture.csv", "Bells and stands"),
+            ("stands/fixture.csv", "Side views of the stands"),
+        ):
+            if path in evidence:
+                extra += f'<a href="{root}/{path}">{label}</a>'
+        if r["turn"] == 7:
+            for path, label in (
+                ("hunt/collect-1-1.jpg", "First visit, one score recorded"),
+                ("hunt/guest.json", "First visit, interrupted inputs"),
+                (
+                    "accelerated-c/illumination/landscape.json",
+                    "Landscape lighting with graphics acceleration",
+                ),
+                ("accelerated-b/touch.json", "Portrait train and touch controls"),
+                ("accelerated-c/touch.json", "Landscape train and touch controls"),
+                ("walk-b/positions.csv", "Desktop walk after interrupted load"),
+                ("accelerated-b/illumination/portrait.json", "Repeated portrait lighting check"),
+                ("pass-portrait-b/actions.json", "One phone in portrait"),
+                ("pass-landscape-b/actions.json", "One phone in landscape"),
+            ):
+                if path in evidence:
+                    extra += f'<a href="{root}/{path}">{label}</a>'
     if r["slot"] == "e04" and r["turn"] >= 7:
         captured = r["review"]["requirements"]["hunt"]["evidence"]
         pairs = [p for p in captured if p.endswith("/pair.json") and p in evidence]
@@ -1234,11 +1291,14 @@ def section(duo, nmax, d):
             + subset(b)
             + "</p>"
         )
-    if a["slot"] == "e05" and i == 1 and all(r.get("interruption") for r in duo):
+    if a["slot"] == "e05" and i in (1, 7) and all(r.get("interruption") for r in duo):
         links = "".join(
             f'<a href="{shots(r)}/recovery.json">{ARM[r["kind"]]} timing record</a>' for r in duo
         )
-        original += f'<aside class="call"><p>[[comparison.e05_interruption]]</p><div class="links">{links}</div></aside>'
+        reason = "comparison.e05_interruption" if i == 1 else "comparison.e05_hunt_interruption"
+        original += (
+            f'<aside class="call"><p>{words.html(reason)}</p><div class="links">{links}</div></aside>'
+        )
     if a["slot"] == "e04" and i == 6:
         original += '<aside class="call"><p>[[comparison.e04_lighting]]</p></aside>'
     if a["slot"] == "e04" and i == 7:

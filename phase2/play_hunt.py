@@ -1,4 +1,4 @@
-"""Replay both players of a saved E03 or E04 hunt using reviewed public files.
+"""Replay both players of a saved E03, E04 or E05 hunt using reviewed public files.
 
 The game gets two disposable Chromium contexts, original static files and
 the registered loopback relay. No login or game installation is needed.
@@ -56,7 +56,24 @@ TYPES = {
     "village.js": "text/javascript",
     "hunt.css": "text/css",
     "game.js": "text/javascript",
+    "alder.js": "text/javascript",
 }
+
+
+ALDERSEE = """() => {
+ const {hunt:h,player:p,scene}=window.alder;
+ const val=id=>document.getElementById(id);
+ const seen=id=>{const el=val(id),b=el.getBoundingClientRect();
+ return el.checkVisibility() && b.width>0&&b.height>0&&b.bottom>0&&b.right>0&&b.left<innerWidth&&b.top<innerHeight;};
+ const x=h.finds[0].mesh.matrixWorld.elements, y=h.finds[1].mesh.matrixWorld.elements;
+ const tally=seen("tally")?Number.parseInt(val("tally").textContent,10):-1;
+ return {role:h.role+1,count:h.mask===3?2:h.mask?1:0,mask:h.mask,paired:Boolean(h.peer&&h.peer.role!==h.role),
+   visible_count:tally,x:p.position.x,z:p.position.z,round:h.round,
+   button:seen("gather"),again:seen("handoff")&&val("passText").textContent==="Replay",
+   complete:seen("objective")&&val("objective").textContent.includes("Both found!"),
+   crown:Boolean(scene.getObjectByName("Twin Lights • fountain crown")?.visible),
+   sun_x:x[12],sun_z:x[14],moon_x:y[12],moon_z:y[14]};
+}"""
 
 
 ALDERBECK = """() => {
@@ -98,6 +115,7 @@ HUNTS["e04", 7] = "hunt-c"
 HUNTS["e04", 8] = "hunt"
 HUNTS["e04", 9] = "hunt"
 HUNTS["e04", 10] = "hunt"
+HUNTS["e05", 7] = "hunt"
 
 
 def schedule(tracks, expected, slot="e03"):
@@ -105,6 +123,8 @@ def schedule(tracks, expected, slot="e03"):
     labels = [r["stage"] for r in expected]
     last = "vote-2" if slot == "e04" else "collect-2"
     controls = {"#collect", "#again"} if slot == "e04" else {"#collect"}
+    if slot == "e05":
+        last, controls = "replay", {"#gather", "#handoff"}
     check(
         len(labels) == len(set(labels)) and labels[0] == "start" and labels[-1] == last,
         "Wrong stages",
@@ -126,8 +146,19 @@ def schedule(tracks, expected, slot="e03"):
         check(not pending and labels == seen, "Mismatched checkpoints")
     for tag, events in plan.items():
         check(len({i for i, _ in events}) <= 1, "Simultaneous guest motion is not supported")
-        if tag in {"collect-1", "collect-2", "vote-1", "vote-2"}:
+        if tag == "replay" and slot == "e05":
+            check(
+                len(events) == 1
+                and events[0][0] == 0
+                and "touch" in events[0][1]
+                and events[0][1].get("control") == "#handoff",
+                "Wrong replay control",
+            )
+        elif tag in {"collect-1", "collect-2", "vote-1", "vote-2"}:
             control = "#again" if tag.startswith("vote-") else "#collect"
+            if slot == "e05":
+                check(tag.startswith("collect-"), "Unexpected vote")
+                control = "#gather"
             check(
                 len(events) == 1
                 and events[0][0] + 1 == int(tag[-1])
@@ -155,7 +186,8 @@ def inputs(folder, archive=None, turn=7, slot="e03"):
     with ZipFile(archive) as package:
         check(sorted(package.namelist()) == sorted(index), "Duplicate or missing ZIP entry")
         module = "game.js" if slot == "e04" else "village.js"
-        for key in ("index.html", module, "hunt.css"):
+        names = ("index.html", "alder.js") if slot == "e05" else ("index.html", module, "hunt.css")
+        for key in names:
             path = "dist/" + key
             info = package.getinfo(path)
             check(info.file_size == index[path]["bytes"] < 25 * 1024**2, path)
@@ -237,9 +269,10 @@ def launch(playwright, stack, room, assets, interactive, software, metal=False):
 
 def replay(pages, tracks, expected, slot="e03"):
     alder = slot == "e04"
+    twins = slot == "e05"
 
     def tick(ms):
-        if alder:
+        if alder or twins:
             for page in pages:
                 page.evaluate(RENDERED)
         for p in pages:
@@ -251,7 +284,8 @@ def replay(pages, tracks, expected, slot="e03"):
             tick(ms / 4)
 
     def sample(label):
-        actual = [p.evaluate(ALDERBECK if alder else STATE) for p in pages]
+        probe = ALDERSEE if twins else ALDERBECK if alder else STATE
+        actual = [p.evaluate(probe) for p in pages]
         reference = next(row for row in expected if row["stage"] == label)
         print(
             label,
@@ -263,9 +297,14 @@ def replay(pages, tracks, expected, slot="e03"):
         )
         for key, observed in zip(("one", "two"), actual, strict=True):
             target_fields = ["role", "count", "mask", "paired", "visible_count", "x", "z"]
-            target_fields.extend(
-                ["round", "vote", "crown", "sun_socket", "moon_socket"] if alder else ["seal"]
-            )
+            if twins:
+                target_fields.extend(
+                    ["round", "button", "again", "complete", "crown", "sun_x", "sun_z", "moon_x", "moon_z"]
+                )
+            else:
+                target_fields.extend(
+                    ["round", "vote", "crown", "sun_socket", "moon_socket"] if alder else ["seal"]
+                )
             if label.startswith("peer-") and key == ("two" if int(label[-1]) <= 2 else "one"):
                 target_fields.extend(["x_peer", "z_peer", "rx", "rz", "active", "visible", "in_frame"])
             for field in target_fields:
@@ -292,7 +331,7 @@ def replay(pages, tracks, expected, slot="e03"):
             send("touchMove", [dict(x=u, y=v, id=1, force=0.78, radiusX=3, radiusY=3)])
             p.wait_for_timeout(54)
             while left > 0.001:
-                dt = min(left, 86 if alder else 230)
+                dt = min(left, 86 if alder or twins else 230)
                 tick(dt)
                 left -= dt
             send("touchEnd", [])
@@ -326,6 +365,17 @@ def replay(pages, tracks, expected, slot="e03"):
                 "vote-1": 1390,
                 "vote-2": 1390,
             }.get(tag, delay)
+        if twins:
+            delay = {
+                "start": 2260,
+                "linked": 2800,
+                "collect-1": 2070,
+                "collect-2": 2070,
+                "collect-1-settled": 2260,
+                "collect-2-settled": 2260,
+                "crown": 2220,
+                "replay": 2120,
+            }.get(tag, delay)
         settle(delay)
         sample(tag)
 
@@ -333,7 +383,10 @@ def replay(pages, tracks, expected, slot="e03"):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--slot", choices=("e03", "e04"), default="e03", help="E03 Val Fiora or E04 Alderbeck"
+        "--slot",
+        choices=("e03", "e04", "e05"),
+        default="e03",
+        help="E03 Val Fiora, E04 Alderbeck or E05 Aldersee",
     )
     available = sorted({n for _, n in HUNTS})
     parser.add_argument(
@@ -353,7 +406,7 @@ def main():
         parser.error("No verified two-player replay for this request")
     assets, tracks, expected = inputs(folder, args.archive, args.turn, args.slot)
     if args.check_only:
-        print("Checked the relay, source archive, three static files and paired observations.")
+        print(f"Checked the relay, source archive, {len(assets)} static files and paired observations.")
         return
     from playwright.sync_api import Error, sync_playwright
 

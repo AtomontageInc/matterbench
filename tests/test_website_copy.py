@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import runpy
+import subprocess
 
 import pytest
 
@@ -214,3 +215,32 @@ def test_links_point_to_the_two_player_trace_used_in_the_review(arm, turn):
         for path in files:
             assert f'/{arm}/{path}">' in proof
             assert path in row["review"]["evidence_digest"]
+
+
+def test_gallery_sizes_the_observed_player_in_each_town():
+    checks = {
+        "/phase2/results/e05/07/vm/phone/landscape-reset.jpg": "landscape",
+        "/phase2/results/e05/07/vm/phone/portrait-reset.jpg": "portrait",
+        "/phase2/results/e05/07/vm/overview.jpg": None,
+        "/phase2/results/e05/07/vm/notice/start-2.jpg": None,
+        "/phase2/results/e05/07/three/hunt/frames.jpg": None,
+    }
+    for slot, portraits in (("e04", {"roles", "together"}), ("e05", {"roles", "again"})):
+        for arm in ("vm", "three"):
+            folder = Path(f"phase2/results/{slot}/07/{arm}")
+            row = json.loads((folder / "result.json").read_bytes())
+            for view in ("roles", "first", "together", "again"):
+                frame = pages["feature_asset"](row, view)
+                assert frame in row["review"]["evidence_digest"]
+                checks[f"/{folder}/{frame}"] = "portrait" if view in portraits else "landscape"
+
+    mock = """
+    const location={},addEventListener=()=>{};
+    const document={querySelectorAll:()=>[],documentElement:{classList:{add(){}}}};
+    """
+    script = Path("website/static/study.js").read_text()
+    runner = "console.log(JSON.stringify(JSON.parse(process.argv[2]).map(captureLayout)));"
+    actual = subprocess.check_output(
+        ["node", "-", json.dumps(list(checks))], text=True, input=mock + script + "\n" + runner
+    )
+    assert json.loads(actual) == list(checks.values())

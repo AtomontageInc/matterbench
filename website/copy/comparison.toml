@@ -75,4 +75,6 @@ e04_harvest = "Choose Night to compare the bridge lights or Clocks to see the fo
 guide_use = "See which guides the creator opened and when"
 request_guides = "Guide activity for this request"
 
-e05_interruption = "The test computer ran out of disk space during the first request. Both recordings stopped after about 26 minutes. Neither creator sent a final handoff. We tested the files they had already saved and gave neither creator a second attempt. Times marked ≥ are lower bounds. The action and token counts may be incomplete."
+e05_interruption = "The test computer ran out of disk space during the first request. Both recordings stopped after about 26 minutes. Neither creator sent a final handoff. The reviewer tested the files saved by each creator. Neither creator received a second attempt. Times marked ≥ are lower bounds. The action and token counts may be incomplete."
+
+e05_hunt_interruption = "Local storage filled again during the hunt request. The reviewer tested both saved builds without a second creator attempt. The last event arrived 8 minutes 18 seconds into Bellwater’s recording and 8 minutes 19 seconds into Aldersee’s. The limit was 10 minutes. Both exit times are unknown. Times marked ≥ are lower bounds. The action and token counts may be incomplete."

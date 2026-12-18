@@ -1,0 +1,259 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.217
+  },
+  {
+    "tag": "arrival",
+    "frame": 10,
+    "simulation_ms": 512.6667,
+    "wall_s": 1.269,
+    "file": "arrival.jpg",
+    "sha256": "ad782cffbd7840d116377c856b29a5eaae4da31679011b596a26d1cb3b84d339"
+  },
+  {
+    "tag": "bridge-1",
+    "frame": 36,
+    "simulation_ms": 2124.6667,
+    "wall_s": 1.676,
+    "file": "bridge-1.jpg",
+    "sha256": "63b5e738e3210227f36dba91c3ef90980be6ec14e2eca07f085f46240558776b"
+  },
+  {
+    "tag": "bridge-2",
+    "frame": 62,
+    "simulation_ms": 3736.6667,
+    "wall_s": 1.972,
+    "file": "bridge-2.jpg",
+    "sha256": "c1d36543117c157cd9d3b19d47209b075679dc8e6aa23454cda9b399a54173b9"
+  },
+  {
+    "tag": "bridge-3",
+    "frame": 88,
+    "simulation_ms": 5348.6667,
+    "wall_s": 2.223,
+    "file": "bridge-3.jpg",
+    "sha256": "7fe2ce82d381f0023e8ddc528b703b96f444f53b6bb4786dbfd5b4cde041c915"
+  },
+  {
+    "tag": "bridge-4",
+    "frame": 114,
+    "simulation_ms": 6960.6667,
+    "wall_s": 2.487,
+    "file": "bridge-4.jpg",
+    "sha256": "cce549235ebbf08b4e82e72d104b46edf8835f45b890437a4d49f154c3479c36"
+  },
+  {
+    "tag": "bridge-5",
+    "frame": 140,
+    "simulation_ms": 8572.6667,
+    "wall_s": 2.744,
+    "file": "bridge-5.jpg",
+    "sha256": "34230b416268c38d798e4430f0bb90cbb4317c51562ea1e84af04336faf31055"
+  },
+  {
+    "target": [
+      0,
+      14.4
+    ],
+    "from_frame": 140,
+    "speed": 3.48,
+    "max_step_ms": 62,
+    "keys": []
+  },
+  {
+    "tag": "landing",
+    "frame": 186,
+    "simulation_ms": 11380.6667,
+    "wall_s": 3.107,
+    "file": "landing.jpg",
+    "sha256": "6c7bb00b157ac94eb7fc26e55b481a3fe9d1523ee7847f8f5af4933893aa278e"
+  },
+  {
+    "tag": "landing-1",
+    "frame": 212,
+    "simulation_ms": 12992.6667,
+    "wall_s": 3.387,
+    "file": "landing-1.jpg",
+    "sha256": "a47979754c63fba45e0130cd79aedc549f56d7148a97e549a3cedb0428a44353"
+  },
+  {
+    "tag": "landing-2",
+    "frame": 238,
+    "simulation_ms": 14604.6667,
+    "wall_s": 3.627,
+    "file": "landing-2.jpg",
+    "sha256": "1a45d138219a00cefd7c5ca4308623721c99514344c98f6fe1c3252071d6198e"
+  },
+  {
+    "tag": "landing-3",
+    "frame": 264,
+    "simulation_ms": 16216.6667,
+    "wall_s": 3.876,
+    "file": "landing-3.jpg",
+    "sha256": "d1950f9f42b0fef753e8a8c5afd6fdf943b9b8e942fa4d2a2cdf324fbe5bec64"
+  },
+  {
+    "tag": "landing-4",
+    "frame": 290,
+    "simulation_ms": 17828.6667,
+    "wall_s": 4.12,
+    "file": "landing-4.jpg",
+    "sha256": "1db4816f3c85d169a53fa025a8ac6f5c01a845c949e15692e73043a04bd0d2d8"
+  },
+  {
+    "tag": "landing-5",
+    "frame": 316,
+    "simulation_ms": 19440.6667,
+    "wall_s": 4.373,
+    "file": "landing-5.jpg",
+    "sha256": "0bfba338e22bb63781967a3a7169b08c2d4a5ba9fe9a814f07cfe80fed21e7e9"
+  },
+  {
+    "tag": "landing-6",
+    "frame": 342,
+    "simulation_ms": 21052.6667,
+    "wall_s": 4.624,
+    "file": "landing-6.jpg",
+    "sha256": "56af2f81580b4ab451855443cb32e2cdcd6dc8686d12d220764791153d09bc89"
+  },
+  {
+    "target": [
+      0,
+      10.5
+    ],
+    "from_frame": 342,
+    "speed": 3.48,
+    "max_step_ms": 62,
+    "keys": []
+  },
+  {
+    "tag": "road",
+    "frame": 367,
+    "simulation_ms": 22558.6667,
+    "wall_s": 4.9,
+    "file": "road.jpg",
+    "sha256": "bcf5eae1bc4f9abb650b4ec4f926d93b806db4ed0473a99a6f047ff82174cd11"
+  },
+  {
+    "tag": "road-1",
+    "frame": 393,
+    "simulation_ms": 24170.6667,
+    "wall_s": 5.151,
+    "file": "road-1.jpg",
+    "sha256": "1f126cd8d2813b6b72de3c7ce7e81395a62b9bb5d417d54c1b25bb225076ee21"
+  },
+  {
+    "tag": "road-2",
+    "frame": 419,
+    "simulation_ms": 25782.6667,
+    "wall_s": 5.411,
+    "file": "road-2.jpg",
+    "sha256": "16ed2105e7ef77381448b3e56f5e7d85c7275335050ea1b52c3d4a67ef5a67a0"
+  },
+  {
+    "tag": "road-3",
+    "frame": 445,
+    "simulation_ms": 27394.6667,
+    "wall_s": 5.692,
+    "file": "road-3.jpg",
+    "sha256": "bfe476be8f520190a12d3eadbae7a7ff5ca375f321104c6a7619e30ee4c13298"
+  },
+  {
+    "tag": "road-4",
+    "frame": 471,
+    "simulation_ms": 29006.6667,
+    "wall_s": 5.96,
+    "file": "road-4.jpg",
+    "sha256": "beee3fdc64d9e841b4a27287235de9022b2e9305aa7690dadc8db5f47a6bbf76"
+  },
+  {
+    "target": [
+      0.3,
+      4.52
+    ],
+    "from_frame": 471,
+    "speed": 3.48,
+    "max_step_ms": 62,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 507,
+    "simulation_ms": 31179.9839,
+    "wall_s": 6.287,
+    "file": "square.jpg",
+    "sha256": "21112c4a97c2776745cd786ac165b6a8bb887ad3969b30e1791bea60fdfa8c2e"
+  },
+  {
+    "tag": "square-1",
+    "frame": 533,
+    "simulation_ms": 32791.9839,
+    "wall_s": 6.536,
+    "file": "square-1.jpg",
+    "sha256": "5788ccf8aa88bb722d20204e417a05ba7ad70beed9a6a6a85439e73ca6bf638f"
+  },
+  {
+    "tag": "square-2",
+    "frame": 559,
+    "simulation_ms": 34403.9839,
+    "wall_s": 6.77,
+    "file": "square-2.jpg",
+    "sha256": "94c16a452e0a4447ef1accdf5dbd1757a2b1f7aa770a5b03299ce0fe633175e6"
+  },
+  {
+    "tag": "square-3",
+    "frame": 585,
+    "simulation_ms": 36015.9839,
+    "wall_s": 7.006,
+    "file": "square-3.jpg",
+    "sha256": "acf87a3327b5c6ebf4500ddc53836e7d2c2331e7f51942685358eb59c1feeff3"
+  },
+  {
+    "tag": "square-4",
+    "frame": 611,
+    "simulation_ms": 37627.9839,
+    "wall_s": 7.247,
+    "file": "square-4.jpg",
+    "sha256": "e1a9ebe04fab388afc81cdcb54eb3067b5c855f93414d610c7125d90a73d8447"
+  },
+  {
+    "tag": "square-5",
+    "frame": 637,
+    "simulation_ms": 39239.9839,
+    "wall_s": 7.467,
+    "file": "square-5.jpg",
+    "sha256": "0d3cafbb914730822496a099d3c868b92ff1f1585943cee897e5a84ae59eb71a"
+  },
+  {
+    "press": "o",
+    "after": 637
+  },
+  {
+    "tag": "map",
+    "frame": 647,
+    "simulation_ms": 39859.9839,
+    "wall_s": 7.665,
+    "file": "map.jpg",
+    "sha256": "972ca0345c806b20924b80bb8ca7b34cab1008fe2e15f595c1f80a881a300688"
+  },
+  {
+    "press": "r",
+    "after": 647
+  },
+  {
+    "tag": "reset",
+    "frame": 657,
+    "simulation_ms": 40479.9839,
+    "wall_s": 7.81,
+    "file": "reset.jpg",
+    "sha256": "d1d65f6288e511d0237eae3d06fd8e1fab5aed11e85ac3d789915ca6f5c09582"
+  }
+]

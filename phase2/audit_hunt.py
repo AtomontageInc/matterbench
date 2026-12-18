@@ -15,7 +15,7 @@ number = checks["number"]
 SIDES = ("one", "two")
 
 
-def progress(readings, *, hosted):
+def progress(readings, *, hosted, pickup_panel=False):
     """Match two roles to their own pickups, preserving any transient disagreement."""
     by_stage = {}
     last = -1
@@ -58,7 +58,19 @@ def progress(readings, *, hosted):
                 r = row[side]
                 if number(r["mask"]) != mask or number(r["count"]) != count:
                     raise ValueError("The two clients did not agree on the finds")
-                if number(r["visible_count"]) != count:
+                # The E05 guest temporarily replaces its score with a named action at the pickup.
+                # Still require the score on both screens at the start and after each collection.
+                action_only = (
+                    pickup_panel
+                    and hosted
+                    and row is before
+                    and side == key
+                    and r.get("panel_visible") == 0
+                    and r.get("visible_count") == -1
+                    and r.get("named_action") == 1
+                    and r.get("label_count") == count
+                )
+                if number(r["visible_count"]) != count and not action_only:
                     raise ValueError("The displayed tally disagreed with the inventory")
         if before[key]["button"] != 1 or start[key]["objective"] != 1:
             raise ValueError("Missing objective or action")
@@ -89,11 +101,11 @@ def screen_map(log, name):
     return result
 
 
-def tap_web(events, player, role):
+def tap_web(events, player, role, *, button="#collect"):
     marks = screen_map(events, "tag")
     a = marks[f"reach-{player}"]
     b = marks[f"collect-{player}"]
-    choices = [(i, e) for i, e in enumerate(events) if e.get("control") == "#collect"]
+    choices = [(i, e) for i, e in enumerate(events) if e.get("control") == button]
     if len(choices) != 1:
         raise ValueError("Missing or repeated collection gesture")
     i, tap = choices[0]
@@ -107,11 +119,7 @@ def tap_web(events, player, role):
         raise ValueError("Incorrect touch or control order")
     x, y = map(number, tap["touch"])
     rect = events[i - 1]
-    if (
-        rect.get("name") != "#collect"
-        or rect.get("unobscured") is not True
-        or rect["after"] != tap["after"]
-    ):
+    if rect.get("name") != button or rect.get("unobscured") is not True or rect["after"] != tap["after"]:
         raise ValueError("Missing or covered collection button")
     box = rect["box"]
     for axis, value, dim in (("x", x, "width"), ("y", y, "height")):

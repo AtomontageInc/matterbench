@@ -456,6 +456,33 @@ In a separate daylight visit to Bellwater, each of two identical swipes in each 
 
 Run `python3 -I phase2/audit_contacts.py --turn 6 --notice`. In the first visit the observer could not identify the close button and stopped before the tap. The two entries ending in `-follow-up` come from fresh visits. Compare the [touch trace](results/e05/06/vm/notice-b/touch.json), [event counts](results/e05/06/vm/notice-b/touch-observed.json) and [five points on the walking pad](results/e05/06/vm/notice-b/targets.json). In each layout we held the game rectangle, renderer and gesture fixed. The tap came last, so time and order could affect the result. These are emulated phones. The original night walk and its touch score stand.
 
+### Replay the E05 scavenger hunt
+
+**The recorder stopped during request seven.** The review machine ran out of disk space. The last event gives a lower bound of 498.523 seconds in [Bellwater](results/e05/07/vm/recovery.json) and 499.272 seconds in [Aldersee](results/e05/07/three/recovery.json). Both requests had 600 seconds. We have no exit status or final handoff. Both projects had saved files. We recorded their hashes and reviewed those versions without another creator attempt. The first request had also suffered a recording interruption.
+
+- [Bellwater](results/e05/07/vm/activity.csv) completed 41 actions. Twenty-five were project calls. Three other calls started without a recorded outcome. In the last completed action the creator moved its own character directly and called touch handlers in Lua. That check cannot establish a walk or a browser tap. We tested the saved game with new guests.
+- [Aldersee](results/e05/07/three/activity.csv) completed 40 actions, including 24 project calls. The last preview reported a disk error while saving an image.
+- Both counters include actions that returned errors. The activity tables exclude unfinished actions. We kept partial token counters separate from complete streams. Check the two timing receipts against the session records with `python3 -I phase2/audit_results.py e05 --partial`.
+
+Run `python3 -I phase2/audit_twins.py` for the [paired hunt](https://bench.virtualmatter.ai/phase2/results/e05/#stage-7-together). It matches each tap to the role, reach, two progress displays and the change in location of the collected object. After the Moon pickup both players saw 2/2. In Bellwater the bells moved 10.30 m along the ground plane to the fountain. The charms in Aldersee moved 13.74 m. Replay cleared both counters in both towns. The Bellwater players swapped roles. The Aldersee players kept theirs. The Bellwater screen temporarily replaces the score with the pickup action. The checks require agreement before and after the action.
+
+Our [first Bellwater visit](results/e05/07/vm/hunt/guest.json) stopped on the local space limit after recording the Sun on [one display](https://bench.virtualmatter.ai/phase2/results/e05/07/vm/hunt/collect-1-1.jpg). There is no corresponding second image from that attempt. The [new visit](results/e05/07/vm/hunt-b/pair.json) used two fresh guests. A [separate portrait check](results/e05/07/vm/accelerated/illumination/portrait.json) stopped after six lighting observations. The storage guard stopped the next visit after the portrait train journey, before landscape input. The [repeated portrait check](results/e05/07/vm/accelerated-b/illumination/portrait.json) and the [landscape visit](results/e05/07/vm/accelerated-c/illumination/landscape.json) have separate records.
+
+Aldersee also supports passing one phone between players. We tested the [portrait](results/e05/07/three/pass-portrait-b/actions.json) and [landscape](results/e05/07/three/pass-landscape-b/actions.json) controls in single emulated browsers. One reviewer took both roles. Pass handed the hunt to the Moon player. Reset moved the player back to the bridge and kept the Sun. Replay cleared both finds. The first one-phone test script expected a second page and stopped before sending input. We corrected the test script and left both games alone. The verification checks all five taps and eight image references per orientation separately from the two-client test.
+
+We found 21 nested Aldersee images missing from the first export. The [supplement](supplements/e05-07) includes those exact files. Their hashes were already present in the original event logs. The recorded review and scores are unchanged.
+
+For the two-player test we used one portrait and one landscape browser, each with its own inputs and connection. The hosted player used its normal server. The Three.js game used the [registered local relay](registration-voxel/relay.py). The archived public player has no relay. To play the networked version locally, run the following from the repository root with the project environment active.
+
+```sh
+session=$(mktemp -d)
+curl -fSs -o "$session/aldersee.zip" https://bench.virtualmatter.ai/phase2/results/e05/07/three/source.zip
+python3 -I phase2/play_hunt.py --slot e05 --turn 7 --archive "$session/aldersee.zip" --check-only
+python3 -I phase2/play_hunt.py --slot e05 --turn 7 --archive "$session/aldersee.zip"
+```
+
+The first command after the download verifies the source archive, relay and paired inputs. The second runs the archived game in two disposable Chromium contexts. It advances the animation clock on both screens and uses real network messages. Append `--interactive` for two windows with the normal game clock. See the [earlier replay notes](#replay-the-alderbeck-hunt) for renderer options.
+
 ### Identify the first surface on a path
 
 ```sh

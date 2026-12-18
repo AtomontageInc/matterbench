@@ -1,4 +1,4 @@
-"""Reproduce the two interrupted first requests, including unsuccessful observations."""
+"""Reproduce original E05 requests, including the two recording interruptions."""
 
 from copy import deepcopy
 import json
@@ -129,3 +129,55 @@ def test_tunnel_release_includes_landing_and_interruption():
         assert f'href="/phase2/results/e05/03/vm/{name}"' in stage
     assert 'href="/phase2/benchmarks/scene/#guide-e05-3"' in stage
     assert 'data-path-landscape="phone-resume/landscape-walk-turn.jpg"' in stage
+
+
+@pytest.mark.parametrize(
+    "arm,floor,actions,calls,pending",
+    [("vm", 498.523, 41, 25, 3), ("three", 499.272, 40, 24, 0)],
+)
+def test_hunt_recording_uses_last_event_without_inventing_completions(arm, floor, actions, calls, pending):
+    folder = root / "e05/07" / arm
+    doc = json.loads((folder / "result.json").read_bytes())
+    audit["verify_activity"](folder, doc)
+    row = compare["request"](folder)
+    receipt = doc["interruption"]
+    assert row["creator_s_lower_bound"] and row["creator_s"] == floor
+    assert row["exit"] is None and not row["deadline"] and row["partial_usage"]
+    assert row["actions"] == actions
+    assert receipt["last_recorded_event_s"] == floor
+    assert receipt["tool_completions_in_stream"] == receipt["tool_records_on_bridge"] == calls
+    assert len(receipt["pending_tool_starts"]) == pending
+    assert receipt["final_tool"]["failed"] == (arm == "three")
+    assert receipt["final_event"]["type"] == ("item.started" if arm == "vm" else "item.completed")
+    last = receipt["final_tool"]
+    changed = deepcopy(doc)
+    changed["session"]["ended"] = last["started"] + last["duration_s"]
+    with pytest.raises(ValueError, match="Last stream time"):
+        audit["verify_interruption"](folder, changed)
+    changed = deepcopy(doc)
+    changed["session"]["actions"] += 1
+    with pytest.raises(ValueError, match="Completed project calls"):
+        audit["verify_interruption"](folder, changed)
+    changed = deepcopy(doc)
+    changed["session"]["timeout"] = True
+    with pytest.raises(ValueError, match="final status"):
+        audit["verify_interruption"](folder, changed)
+
+
+def test_hunt_recording_notice_links_both_sources():
+    html, _ = runpy.run_path("website/preview.py")["build"]()
+    page = html["phase2/results/e05/index.html"].decode().split('id="stage-7"', 1)[1]
+    episode = page.split("</article>", 1)[0]
+    assert "Local storage filled again" in episode
+    assert "≥ 8m 18s" in episode and "≥ 8m 19s" in episode
+    for arm in ("three", "vm"):
+        assert f"07/{arm}/recovery.json" in episode
+    for link in (
+        "07/vm/hunt/collect-1-1.jpg",
+        "07/vm/hunt/guest.json",
+        "07/vm/accelerated/illumination/portrait.json",
+        "07/vm/accelerated-b/illumination/portrait.json",
+        "07/three/pass-portrait-b/actions.json",
+        "07/three/pass-landscape-b/actions.json",
+    ):
+        assert link in episode

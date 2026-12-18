@@ -1,0 +1,91 @@
+{
+  "turn": 7,
+  "summary": {
+    "edited_files": 4,
+    "edited_bytes_after": 60110,
+    "bytes_before_edited_or_removed": 54099,
+    "inserted": 285,
+    "deleted": 2,
+    "inserted_in_new_files": 219,
+    "new_files": 1,
+    "new_bytes_after": 8462,
+    "deleted_in_existing": 2,
+    "added_in_existing": 66,
+    "previous_custom_lines": 4213,
+    "previous_custom_bytes": 164191,
+    "current_custom_lines": 4496,
+    "current_custom_bytes": 175662
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 2,
+    "code": 4
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 14461,
+      "after_bytes": 17463,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 870630,
+      "after_bytes": 877416,
+      "path": "dist/alder.js"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 7810,
+      "after_bytes": 9813,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 8462,
+      "path": "src/hunt.js",
+      "added": 219,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 219
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7810,
+      "after_bytes": 9813,
+      "path": "src/index.html",
+      "added": 36,
+      "removed": 0,
+      "before_lines": 92,
+      "after_lines": 128
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 12085,
+      "after_bytes": 12176,
+      "path": "src/main.js",
+      "added": 4,
+      "removed": 2,
+      "before_lines": 272,
+      "after_lines": 274
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 19743,
+      "after_bytes": 20658,
+      "path": "src/residents.js",
+      "added": 26,
+      "removed": 0,
+      "before_lines": 521,
+      "after_lines": 547
+    }
+  ]
+}

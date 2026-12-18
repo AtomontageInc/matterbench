@@ -184,6 +184,7 @@ def inspect(root, turn):
             tag: survey(folder, turn, tag, sites)
             for tag in (
                 "walk",
+                "walk-b",
                 "circuit",
                 "lanes",
                 "network",

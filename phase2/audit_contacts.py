@@ -285,6 +285,11 @@ def inspect(folder, turn, tag="phone"):
         if folder.name != "vm" or "unavailable" not in repeated["portrait"]:
             raise ValueError("Unexpected additional dark walk")
         report["landscape-repeat"] = repeated["landscape"]
+    if tag == "accelerated" and turn >= 7:
+        for attempt in ("accelerated-b", "accelerated-c"):
+            if attempt + "/touch.json" in files:
+                for layout, info in inspect(folder, turn, attempt).items():
+                    report[attempt + "/" + layout] = info
     if tag == "notice" and "notice-b/touch.json" in files:
         extra = inspect(folder, turn, "notice-b")
         for layout, info in extra.items():
