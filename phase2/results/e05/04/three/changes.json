@@ -1,0 +1,124 @@
+{
+  "turn": 4,
+  "summary": {
+    "edited_files": 6,
+    "edited_bytes_after": 47745,
+    "bytes_before_edited_or_removed": 42449,
+    "inserted": 585,
+    "deleted": 14,
+    "inserted_in_new_files": 527,
+    "new_files": 2,
+    "new_bytes_after": 19007,
+    "deleted_in_existing": 14,
+    "added_in_existing": 58,
+    "previous_custom_lines": 2695,
+    "previous_custom_bytes": 105211,
+    "current_custom_lines": 3266,
+    "current_custom_bytes": 127119
+  },
+  "group_files": {
+    "document": 1,
+    "code": 7,
+    "bundle": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 7992,
+      "after_bytes": 10387,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1872,
+      "path": "check-rail.js",
+      "added": 53,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 53
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 827390,
+      "after_bytes": 843143,
+      "path": "dist/alder.js"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 5320,
+      "after_bytes": 6381,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5213,
+      "after_bytes": 5250,
+      "path": "src/gardens.js",
+      "added": 3,
+      "removed": 2,
+      "before_lines": 137,
+      "after_lines": 138
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5320,
+      "after_bytes": 6381,
+      "path": "src/index.html",
+      "added": 11,
+      "removed": 0,
+      "before_lines": 56,
+      "after_lines": 67
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6514,
+      "after_bytes": 6829,
+      "path": "src/lake.js",
+      "added": 6,
+      "removed": 2,
+      "before_lines": 167,
+      "after_lines": 171
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 9638,
+      "after_bytes": 10966,
+      "path": "src/main.js",
+      "added": 36,
+      "removed": 10,
+      "before_lines": 225,
+      "after_lines": 251
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 17135,
+      "path": "src/rail.js",
+      "added": 474,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 474
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7772,
+      "after_bytes": 7932,
+      "path": "src/valley.js",
+      "added": 2,
+      "removed": 0,
+      "before_lines": 176,
+      "after_lines": 178
+    }
+  ]
+}

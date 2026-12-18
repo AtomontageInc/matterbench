@@ -376,6 +376,27 @@ The [route check](audit_passages.py) counts a room visit inside the surveyed hou
 - **Aldersee** connects the bakery, clockmaker and inn. A [keyboard walk](results/e05/03/three/passage/positions.csv) recorded 985 positions. The sections below grade ran 57.30 and 58.27 m and had overhead cover at 46 of 48 points. All foot probes met geometry within 30 cm.
 - In the **phone checks** the Bellwater portrait gesture turned without walking. The reviewer ran out of disk space after the landscape player loaded. Keep the [first recording](results/e05/03/vm/phone/touch.json) and [new landscape visit](results/e05/03/vm/phone-resume/touch.json) separate. The second visit moved and turned. In both layouts, five post-reset test points on the walking pad missed the player frame. The accelerated repeats worked. Aldersee worked in both layouts on both renderers. These observations use emulation.
 
+### Recheck the E05 train rides
+
+Open [both railways](https://bench.virtualmatter.ai/phase2/results/e05/#stage-4-train) and try the controls. In Bellwater, turn around on the bridge and climb the station steps. In Aldersee, walk to the fountain, turn right, follow the signs to the jetty and take the stairs on the left. In either town use **E** to board and **E** again to depart, or use the labelled buttons on a phone.
+
+Run the following offline from a repository checkout.
+
+```sh
+python3 -I phase2/audit_boarding.py --turn 4
+python3 -I phase2/audit_boarding.py --turn 4 --json
+python3 -I phase2/audit_coach.py --turn 4
+python3 -I phase2/audit_contacts.py --turn 4
+python3 -I phase2/audit_contacts.py --turn 4 --accelerated
+```
+
+The brief asked for eight metres aboard a moving train. The [calculation](audit_boarding.py) starts after boarding. It breaks a sequence at a missing observation or an exit. For each pair of readings with at least one moving state in the interval, it measures the passenger’s displacement in the train’s direction. It bounds that distance by how far the train moved between the readings. The report shows the largest such distance, the input events and the positions relative to the car. A bend or an unobserved interruption between readings limits what this method can establish.
+
+- **Bellwater** gave a [keyboard guest](results/e05/04/vm/ride/touch.json) a 30.87 m stretch of shared travel. The passenger stayed 58 cm from the coach centre. Ten of the first 14 [wheel probes](results/e05/04/vm/station/initial.csv) hit pines. The [view from the platform side](results/e05/04/vm/axles/initial.csv) found three wheels and the connecting rod. The guest readings include the direction of a driving wheel and the position of the moving rod.
+- **Aldersee** carried a [keyboard player](results/e05/04/three/ride/touch.json) 20 m north and 20 m back. Changing cabs at Pine Point shifted the passenger by 4.634 m while the car was stationary. The train supplied no distance for that shift. The external camera also moved independently.
+- **Above the railcar**, all 19 first intersections met an overhead wire. The [first walk](results/e05/04/three/summon/touch.json) toward Pine Point met a fence. The [second](results/e05/04/three/summon-b/touch.json) stopped at missed waypoints. On the [third](results/e05/04/three/summon-c/touch.json), the player called the empty car to Pine Point from the platform in both layouts. The initial triangle check indexed visible meshes. A change of view changed those indices. We repeated the third route solely for measurement using the full scene order. The [triangle check](audit_coach.py) now distinguishes the wire from the moving car below it. An empty journey adds nothing to the distance ridden.
+- **Phone emulation** covered portrait and landscape in Chromium. A host offer covered Bellwater’s pad after reset and received the swipe toward the station. With graphics acceleration the offer stayed clear on both visits. In Aldersee the first full-strength swipes overshot the reviewer’s bridge waypoint. [Shorter swipes](results/e05/04/three/precise/touch.json) let the player board, start, change views, return and get off in both layouts. [Compare the phone views](https://bench.virtualmatter.ai/phase2/results/e05/#stage-4-reset). No physical phone was used.
+
 ### Did later edits move the original houses?
 
 Run `python3 -I phase2/audit_houses.py` from the repository root. Add `--town e04 --json` to see the individual changed points. The check pairs identical world-space rays within a town. It matches each submitted house plan to its source file and keeps changes to the queries separate from changes to the intersections. A ray that misses both times is still a miss. The [inspection code](audit_houses.py) flags first intersections that shift by at least 3 cm for review. These flags have no automatic effect on a score.

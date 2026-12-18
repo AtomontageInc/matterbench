@@ -1,0 +1,82 @@
+[
+  {
+    "step": "portrait-reset",
+    "centre": [
+      89.0,
+      595.0
+    ],
+    "controls": "player frame",
+    "reading": "After the reset image, ask what would receive a touch at the original walking point and at four offsets of 24 CSS pixels. This is a hit test, not a second gesture.",
+    "origin": [
+      0,
+      130
+    ],
+    "points": [
+      [
+        89,
+        595,
+        true
+      ],
+      [
+        65,
+        595,
+        true
+      ],
+      [
+        113,
+        595,
+        true
+      ],
+      [
+        89,
+        571,
+        true
+      ],
+      [
+        89,
+        619,
+        true
+      ]
+    ]
+  },
+  {
+    "step": "landscape-reset",
+    "centre": [
+      102.0,
+      225.0
+    ],
+    "controls": "player frame",
+    "reading": "After the reset image, ask what would receive a touch at the original walking point and at four offsets of 24 CSS pixels. This is a hit test, not a second gesture.",
+    "origin": [
+      385,
+      52
+    ],
+    "points": [
+      [
+        102,
+        225,
+        true
+      ],
+      [
+        78,
+        225,
+        true
+      ],
+      [
+        126,
+        225,
+        true
+      ],
+      [
+        102,
+        201,
+        true
+      ],
+      [
+        102,
+        249,
+        true
+      ]
+    ]
+  }
+]

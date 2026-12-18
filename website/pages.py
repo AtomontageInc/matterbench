@@ -593,6 +593,38 @@ FEATURES = {
             "Landscape after reset. The host offer covered Walk in Bellwater. This is a separate replay after the first landscape recording stopped at load. All five points on the Aldersee pad were reachable.",
         ),
     },
+    ("e05", 4): {
+        "train": (
+            "street/desktop-engine.jpg",
+            "ride/desktop-outside.jpg",
+            "A guest on the south bank looks past Bellwater’s platform at the Marigold engine. In Aldersee the player switched to the outside camera as No. 7 pulled away from the station.",
+        ),
+        "station": (
+            "ride/desktop-toward-station.jpg",
+            "ride/desktop-toward-train.jpg",
+            "Turn around on Mill Bridge to see Bellwater Station. At Aldersee, take the stairs by the jetty to reach the red railcar under the Pine Point sign.",
+        ),
+        "board": (
+            "ride/desktop-board.jpg",
+            "ride/desktop-board.jpg",
+            "After boarding, press E again to start. Bellwater’s open coach faces the town. The driving cab in Aldersee looks along the tracks to Pine Point.",
+        ),
+        "ride": (
+            "ride/desktop-journey-1.jpg",
+            "ride/desktop-journey-1.jpg",
+            "Trees briefly fill the passenger’s view near Apple Bridge. The Aldersee rider selected the outside camera. The longest measured stretches of shared travel were 30.87 m and 20 m.",
+        ),
+        "reset": (
+            "phone/landscape-reset.jpg",
+            "phone/landscape-reset.jpg",
+            "After reset, the host’s app offer covered Bellwater’s walking pad. In Aldersee the pad was clear, though the first swipes overshot the waypoint. Shorter swipes reached the train.",
+        ),
+        "return": (
+            "accelerated/landscape-exit-train.jpg",
+            "accelerated/landscape-exit-train.jpg",
+            "After the return trip on each accelerated phone replay, both players stepped off. Bellwater returned to the south bank. Aldersee stopped next to the jetty.",
+        ),
+    },
     ("l01", 1): {
         "guest": (
             "action/landscape-overview.jpg",
@@ -942,12 +974,39 @@ def replication(r, folder):
         ("accelerated/targets.json", "Walking pad after reset with graphics acceleration"),
         ("passage/positions.csv", "Tunnel route"),
         ("passage/overhead.csv", "Overhead surfaces"),
+        ("station/lines.json", "Station sample positions"),
+        ("station/initial.csv", "Station, track and carriage"),
+        ("axles/initial.csv", "Wheels from the platform side"),
+        ("precise/touch.json", "Phone route with shorter swipes"),
+        ("summon/touch.json", "First walk toward Pine Point"),
+        ("summon-b/touch.json", "Missed waypoints on the second walk"),
+        ("summon-c/touch.json", "Third walk to the north platform"),
+        ("summon-measure/touch.json", "Repeat to track the moving surfaces"),
+        ("street/touch.json", "Street view approach"),
+        ("station/initial-intersections.json", "First four surfaces on each station probe"),
+        ("ride/touch.json", "Desktop train journey"),
         ("accelerated/touch.json", "Accelerated phone replay"),
         ("accelerated/touch-observed.json", "Touch events with graphics acceleration"),
         ("walk/overhead.depth.npy.gz", "Depth buffer"),
         ("walk/overhead.depth.json", "Depth metadata"),
     ]:
-        if k in evidence and (r["slot"] == "e05" or not k.startswith("passage/")):
+        if k in evidence and (
+            r["slot"] == "e05"
+            or not k.startswith(
+                (
+                    "passage/",
+                    "station/",
+                    "axles/",
+                    "ride/",
+                    "summon/",
+                    "summon-b/",
+                    "summon-c/",
+                    "summon-measure/",
+                    "precise/",
+                    "street/",
+                )
+            )
+        ):
             extra += f'<a href="{root}/{k}">{v}</a>'
     if "phone/touch.json" in evidence:
         extra += f'<a href="{root}/phone/touch.json">Phone gesture log</a>'
@@ -1468,7 +1527,17 @@ def latest_town(pairs):
     key = next(
         (
             name
-            for name in ("together", "district", "partner", "night", "people", "bridges", "tunnels")
+            for name in (
+                "together",
+                "district",
+                "partner",
+                "night",
+                "people",
+                "bridges",
+                "tunnels",
+                "train",
+                "station",
+            )
             if name in names
         ),
         None,

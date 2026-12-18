@@ -149,6 +149,7 @@ def test_latest_town_link_goes_to_a_paired_view():
             for arm in ("vm", "three")
         ]
 
+    assert "#stage-4-train" in pages["latest_town"]({"e04": [snapshots(4)]})
     six, seven = snapshots(6), snapshots(7)
     assert "#stage-6-night" in pages["latest_town"]({"e04": [six]})
     link = pages["latest_town"]({"e04": [six, seven]})
