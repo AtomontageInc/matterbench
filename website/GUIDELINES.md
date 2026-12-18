@@ -174,3 +174,17 @@ towns and keep their original history links.
   live game-like WebGL2 scene at `/phase2/supersample-test/` and on recorded
   showcase renders with a before/after toggle. Recorded evidence images are
   never modified.
+
+## 7. SUPER-SAMPLING TECHNIQUE GRID (2026-12-18)
+
+- The live game-like WebGL2 scene is re-rendered at 16× linear resolution
+  (1280×720 pixels for an 80×45 target) and read back from the GPU; the
+  technique grid is computed from that high-resolution buffer, not from a
+  screenshot. The recorded showcase render is sampled from its full
+  resolution (960×720 for a 60×45 target).
+- Grid cells compare: before (1 centre sample); progressive 16→8→4→2→1
+  averaging stages (2×2 average at each stage); random 16 texels from each
+  16×16 block; 4×4 jittered average; 4×4 median; tent filter; Gaussian filter.
+- Every cell caption states the technique and pixel resolution. The test page
+  `/phase2/supersample-test/` shows both grids; the showcase page shows the
+  recorded-render grid. Example screenshots live in `supersample-examples/`.

@@ -761,21 +761,42 @@ def supersample_scene_demo():
 </div>'''
 
 
+# PURPOSE: markup for the technique comparison grid containers. The scene grid
+# is filled from a 16× linear resolution WebGL2 re-render; the image grid is
+# filled by sampling the recorded render at its full resolution.
+def supersample_grid_scene():
+    return '''<div class="ss-grid" data-supersample-grid-scene data-target-w="80" data-target-h="45"></div>
+  <p class="sub" data-supersample-grid-scene-status aria-live="polite">Rendering the scene at 16× linear resolution (1280×720 for 80×45 output)…</p>'''
+
+
+# PURPOSE: markup for the recorded-render comparison grid container.
+def supersample_grid_image(image_src):
+    return f'''<div class="ss-grid" data-supersample-grid-image data-src="{esc(image_src)}"></div>
+  <p class="sub" data-supersample-grid-image-status aria-live="polite">Sampling the recorded render at 16× lower target resolution…</p>'''
+
+
 # PURPOSE: standalone test page that renders the live game-like WebGL2 scene
-# and the recorded showcase image with the 16-sample average/median shader.
+# and the recorded showcase image with the 16-sample average/median shader,
+# plus the full technique comparison grid for both sources.
 def supersample_page(words, page):
     records = showcase_records()
     image_src = records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg"
     body = f'''<div class="bench-view">
   <section class="intro"><p class="eyebrow">MatterBench · render test</p>
-  <h1>Super-sampling test: 16 samples per pixel</h1>
-  <p class="lede">Compare a single-sample render with 16 samples per output pixel downsampled by average or median. Test in the live game-like WebGL2 scene and on a recorded showcase render.</p></section>
+  <h1>Super-sampling test: 16× linear resolution and technique grid</h1>
+  <p class="lede">Compare a single-sample render with 16 samples per output pixel downsampled by average or median. Then compare the 16× linear resolution re-render across progressive 16→8→4→2→1 averaging stages, random 16-texel sampling, 4×4 jittered average, 4×4 median, tent and Gaussian filters in the labeled grid.</p></section>
   <section class="block"><h2>Game-like WebGL2 scene</h2>
   <p class="sub">A procedural village scene. Before uses one centre sample per pixel; after renders 16 jittered samples and downsamples with average or median.</p>
   {supersample_scene_demo()}</section>
+  <section class="block"><h2>Technique comparison grid: live scene (re-rendered at 16× linear resolution)</h2>
+  <p class="sub">The scene is re-rendered at 16× linear resolution (1280×720 pixels for an 80×45 target), then each technique is computed from that high-resolution buffer.</p>
+  {supersample_grid_scene()}</section>
   <section class="block"><h2>Recorded showcase render</h2>
   {supersample_image_demo(image_src, "Recorded image: " + image_src)}
-  </section></div>'''
+  </section>
+  <section class="block"><h2>Technique comparison grid: recorded showcase render</h2>
+  <p class="sub">The recorded render is sampled at its full resolution (1280×720 pixels for an 80×45 target, 16× linear) across the same technique set.</p>
+  {supersample_grid_image(image_src)}</section></div>'''
     doc = page(
         "/phase2/supersample-test/",
         "Super-sampling test",
@@ -820,7 +841,9 @@ def showcase_page(words, page):
   <p class="sub">Cards start in order of the fraction of checks passed. The requirements vary across tasks and requests. Several images can come from the same trial.</p></section>
   <section class="block" id="supersample"><h2>Super-sampling render test</h2>
   <p class="sub">Before vs 16-sample after on a recorded render. <a href="/phase2/supersample-test/">Open the game-like WebGL2 scene test</a>.</p>
-  {supersample_image_demo(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg", "Recorded showcase render with 16-sample average/median downsampling.")}</section>
+  {supersample_image_demo(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg", "Recorded showcase render with 16-sample average/median downsampling.")}
+  <h3>Technique comparison grid (recorded showcase render)</h3>
+  {supersample_grid_image(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg")}</section>
   {controls}
   <p class="sub" data-showcase-count>{len(records)} recorded assets</p>
   <div class="showcase-grid">{cards}</div>
