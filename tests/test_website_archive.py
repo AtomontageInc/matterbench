@@ -1,5 +1,8 @@
 """The offline project guide links to the editorial sources in the public snapshot."""
 
+from pathlib import Path
+import re
+from urllib.parse import unquote, urlparse
 from zipfile import ZipFile
 
 from matterbench import snapshot
@@ -58,3 +61,15 @@ def test_gallery_can_open_supplement_folders_without_a_trailing_slash(tmp_path):
         assert f"]({path})" in text and frame in (root / path).read_text()
     assert "[input](hunt/pair.json)" in text and (root / "hunt/pair.json").is_file()
     assert not list(tmp_path.rglob("*.jpg"))
+
+
+def test_research_guides_link_only_to_available_local_sources():
+    """Some observation scripts are published solely on the evidence website."""
+    root = Path.cwd().resolve()
+    for guide in (root / "phase2").glob("*.md"):
+        for href in re.findall(r"\]\(([^)]+)\)", guide.read_text()):
+            ref = urlparse(href)
+            if ref.scheme or not ref.path or ref.path.startswith("/"):
+                continue
+            target = (guide.parent / unquote(ref.path)).resolve()
+            assert target.is_relative_to(root) and target.exists(), (guide.name, href)
