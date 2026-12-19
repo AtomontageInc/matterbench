@@ -188,3 +188,25 @@ towns and keep their original history links.
 - Every cell caption states the technique and pixel resolution. The test page
   `/phase2/supersample-test/` shows both grids; the showcase page shows the
   recorded-render grid. Example screenshots live in `supersample-examples/`.
+
+## 8. LUMINANCE AND COLOR POLICIES (2026-12-19)
+
+- Physical luminance is the linear-light quantity Y = 0.2126 R + 0.7152 G +
+  0.0722 B (BT.709 weights) on decoded values. Scene pixels are decoded with
+  `pow(c, 2.2)`, the inverse of the scene shader's encode `pow(c, 0.4545)`
+  (1/2.2 rounded to 4 decimals; the round trip changes no 8-bit code); the
+  recorded render is decoded with the sRGB transfer function.
+- `website/static/supersample.js` computes six policies, each from all 256
+  texels of a 16×16 block: A RGB average in gamma scale; B RGB average in
+  linear light, gamma at end; C luminance average in linear light with chroma
+  averaged in gamma scale; D as C with the chroma of the centre texel;
+  E luminance average in gamma scale; F luminance median in linear light.
+  Chroma is the color divided by its luminance in the same domain. B, C, D
+  and F build a linear-light color from the averaged luminance and a
+  unit-luminance chroma, then apply the source gamma once, at the end. A
+  black texel counts in no chroma average.
+- Every policy cell caption states the policy, the luminance domain, the
+  resolution, the mean linear luminance of the cell as a share of the
+  256-texel linear-light reference, and the count of output pixels within 1%
+  of the reference luminance. Each grid has a color, a luminance and a
+  luminance error view.

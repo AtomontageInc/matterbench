@@ -286,3 +286,33 @@ def test_gallery_uses_registered_worlds_and_orders_by_pass_fraction():
     scene = pages["phase2/benchmarks/iterated-scene/index.html"].decode()
     assert "one project and one creator conversation" in scene
     assert "one model run that answers one prompt" not in scene
+
+
+def test_supersample_pages_state_the_luminance_policies():
+    site = runpy.run_path("website/pages.py")
+    page = site["benchmarks"]["supersample_page"](None, site["page"])
+    for text in (
+        "A · RGB average in gamma scale",
+        "B · RGB average in linear light",
+        "C · Luminance average in linear light",
+        "D · Luminance average in linear light",
+        "E · Luminance average in gamma scale",
+        "F · Luminance median in linear light",
+        "0.2126 R + 0.7152 G + 0.0722 B",
+        "pow(c, 2.2)",
+        "sRGB transfer function",
+        'data-supersample-policy-scene',
+        'data-supersample-policy-image',
+        'data-supersample-policy-view="luminance"',
+        'data-supersample-policy-view="error"',
+        "The recorded render is sampled at its full resolution (960×720 pixels for a 60×45 target, 16× linear)",
+    ):
+        assert text in page
+    # The recorded render is 960×720, so no sentence may describe it as 1280×720.
+    assert "1280×720 pixels for an 80×45 target, 16× linear" not in page
+    showcase = site["benchmarks"]["showcase_page"](None, site["page"])
+    for text in ("data-supersample-policy-image", "A RGB average in gamma scale", "F luminance median in linear light"):
+        assert text in showcase
+    script = Path("website/static/supersample.js").read_text()
+    for text in ("Math.pow(c, 2.2)", "1.055", "0.2126", "0.7152", "0.0722", "blockLuma[127] + blockLuma[128]"):
+        assert text in script

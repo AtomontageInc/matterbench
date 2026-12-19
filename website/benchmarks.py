@@ -775,16 +775,56 @@ def supersample_grid_image(image_src):
   <p class="sub" data-supersample-grid-image-status aria-live="polite">Sampling the recorded render at 16× lower target resolution…</p>'''
 
 
+# PURPOSE: the six luminance and color policies in words. The test page states
+# these definitions beside its policy grids.
+POLICY_COPY = """<ol class="sub" data-supersample-policy-list>
+  <li>A · RGB average in gamma scale: the 256 gamma-coded texels of the block are averaged per channel. This is the current behaviour of the technique grid.</li>
+  <li>B · RGB average in linear light: each texel is decoded, the 256 linear-light values are averaged per channel, and gamma is applied at the end.</li>
+  <li>C · Luminance average in linear light: the 256 linear luminances are averaged. Chroma (each texel's linear-light RGB divided by its linear luminance) is encoded to gamma scale, averaged over the texels that have a chroma, decoded, and multiplied by the averaged luminance; gamma is applied at the end.</li>
+  <li>D · Luminance average in linear light, chroma from the centre texel: as C, with the chroma of the texel at offset (8, 8) in the block in place of the averaged chroma.</li>
+  <li>E · Luminance average in gamma scale: no decode. Gamma-coded luma and gamma-coded chroma (gamma-coded RGB divided by gamma-coded luma) are averaged in gamma scale and multiplied back.</li>
+  <li>F · Luminance median in linear light: as C, with the median of the 256 linear luminances in place of the mean.</li>
+</ol>"""
+
+
+# PURPOSE: markup for the luminance and color policy grid of the live scene.
+def supersample_policy_scene():
+    return policy_grid_markup("scene", "")
+
+
+# PURPOSE: markup for the luminance and color policy grid of a recorded render.
+def supersample_policy_image(image_src):
+    return policy_grid_markup("image", f' data-src="{esc(image_src)}"')
+
+
+# PURPOSE: shared markup of one policy grid: the view buttons, the grid that
+# supersample.js fills with one reference cell and six policy cells, and a
+# status line. The buttons switch every cell between the color view, the
+# luminance view (encoded linear luminance as gray) and the luminance error view.
+def policy_grid_markup(source, extra_attributes):
+    return f'''<div class="supersample-policy" data-supersample-policy data-view="color">
+  <div class="supersample-controls">
+    <span class="label">View:</span>
+    <button type="button" data-supersample-policy-view="color" class="active">Color</button>
+    <button type="button" data-supersample-policy-view="luminance">Luminance only</button>
+    <button type="button" data-supersample-policy-view="error">Luminance error</button>
+  </div>
+  <div class="ss-grid" data-supersample-policy-{source}{extra_attributes}></div>
+  <p class="sub" data-supersample-policy-{source}-status aria-live="polite">Computing the six luminance and color policies from all 256 texels of each 16×16 block…</p>
+</div>'''
+
+
 # PURPOSE: standalone test page that renders the live game-like WebGL2 scene
 # and the recorded showcase image with the 16-sample average/median shader,
-# plus the full technique comparison grid for both sources.
+# plus the technique comparison grid and the luminance and color policy grid
+# for both sources.
 def supersample_page(words, page):
     records = showcase_records()
     image_src = records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg"
     body = f'''<div class="bench-view">
   <section class="intro"><p class="eyebrow">MatterBench · render test</p>
   <h1>Super-sampling test: 16× linear resolution and technique grid</h1>
-  <p class="lede">Compare a single-sample render with 16 samples per output pixel downsampled by average or median. Then compare the 16× linear resolution re-render across progressive 16→8→4→2→1 averaging stages, random 16-texel sampling, 4×4 jittered average, 4×4 median, tent and Gaussian filters in the labeled grid.</p></section>
+  <p class="lede">Compare a single-sample render with 16 samples per output pixel downsampled by average or median. Then compare the 16× linear resolution re-render across progressive 16→8→4→2→1 averaging stages, random 16-texel sampling, 4×4 jittered average, 4×4 median, tent and Gaussian filters in the labeled grid. Then compare six luminance and color policies that average physical luminance in gamma scale or in linear light.</p></section>
   <section class="block"><h2>Game-like WebGL2 scene</h2>
   <p class="sub">A procedural village scene. Before uses one centre sample per pixel; after renders 16 jittered samples and downsamples with average or median.</p>
   {supersample_scene_demo()}</section>
@@ -795,12 +835,20 @@ def supersample_page(words, page):
   {supersample_image_demo(image_src, "Recorded image: " + image_src)}
   </section>
   <section class="block"><h2>Technique comparison grid: recorded showcase render</h2>
-  <p class="sub">The recorded render is sampled at its full resolution (1280×720 pixels for an 80×45 target, 16× linear) across the same technique set.</p>
-  {supersample_grid_image(image_src)}</section></div>'''
+  <p class="sub">The recorded render is sampled at its full resolution (960×720 pixels for a 60×45 target, 16× linear) across the same technique set.</p>
+  {supersample_grid_image(image_src)}</section>
+  <section class="block" id="policies"><h2>Luminance and color policies: live scene</h2>
+  <p class="sub">Physical luminance is the linear-light quantity Y = 0.2126 R + 0.7152 G + 0.0722 B (BT.709 weights) computed on decoded values. Scene pixels are decoded with pow(c, 2.2), the inverse of the scene shader's encode pow(c, 0.4545): a round trip through both changes no 8-bit code and stays within 0.0094 of one code for all 256 codes. The recorded render is decoded with the sRGB transfer function. Every policy uses all 256 texels of each 16×16 block and writes one gamma-coded output pixel. Policies B, C, D and F build a linear-light color and apply the source gamma once, at the end, so the luminance of each written pixel equals the averaged luminance up to 8-bit rounding and clamping to the 0–255 range. A black texel has no chroma and counts in no chroma average.</p>
+  {POLICY_COPY}
+  <p class="sub">Each caption states the mean linear luminance of the cell as a share of the 256-texel linear-light reference, and the count of output pixels within 1% of the reference luminance; both are measured on the written 8-bit output pixels. The luminance view shows the output luminance as gray. In the luminance error view 50% gray is a match and a luminance error of −25% or +25% is black or white.</p>
+  {supersample_policy_scene()}</section>
+  <section class="block"><h2>Luminance and color policies: recorded showcase render</h2>
+  <p class="sub">The recorded render (960×720 pixels, sRGB-coded) is downsampled to 60×45 with the same six policies.</p>
+  {supersample_policy_image(image_src)}</section></div>'''
     doc = page(
         "/phase2/supersample-test/",
         "Super-sampling test",
-        "16-sample average/median super-sampling test for a live WebGL2 scene and a recorded showcase render.",
+        "16-sample average/median super-sampling, a technique grid and six luminance and color policies for a live WebGL2 scene and a recorded showcase render.",
         body,
     )
     return doc.replace("</head>", '<script defer src="/phase2/supersample.js"></script></head>')
@@ -843,7 +891,10 @@ def showcase_page(words, page):
   <p class="sub">Before vs 16-sample after on a recorded render. <a href="/phase2/supersample-test/">Open the game-like WebGL2 scene test</a>.</p>
   {supersample_image_demo(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg", "Recorded showcase render with 16-sample average/median downsampling.")}
   <h3>Technique comparison grid (recorded showcase render)</h3>
-  {supersample_grid_image(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg")}</section>
+  {supersample_grid_image(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg")}
+  <h3>Luminance and color policies (recorded showcase render)</h3>
+  <p class="sub">Six policies downsample the recorded render (960×720 pixels, sRGB-coded) to 60×45 from all 256 texels of each 16×16 block: A RGB average in gamma scale · B RGB average in linear light · C luminance average in linear light · D luminance average in linear light with the chroma of the centre texel · E luminance average in gamma scale · F luminance median in linear light. The <a href="/phase2/supersample-test/#policies">test page</a> defines each policy.</p>
+  {supersample_policy_image(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg")}</section>
   {controls}
   <p class="sub" data-showcase-count>{len(records)} recorded assets</p>
   <div class="showcase-grid">{cards}</div>

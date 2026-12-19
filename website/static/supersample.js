@@ -302,7 +302,8 @@
 // 16× linear resolution (16x16 pixels per final pixel) and samples the
 // recorded showcase render at its full resolution, then builds labeled grid
 // cells for progressive 16→8→4→2→1 averaging stages, random 16-texel sampling,
-// 4x4 jittered average, 4x4 median, tent and Gaussian filters.
+// 4x4 jittered average, 4x4 median, tent and Gaussian filters. The same two
+// sources feed the luminance and color policy grid (policies A to F).
 (function () {
   "use strict";
 
@@ -468,6 +469,253 @@
     return cells;
   }
 
+  // PURPOSE: gamma-aware downsample policies. Physical luminance is the
+  // linear-light quantity Y = 0.2126 R + 0.7152 G + 0.0722 B (BT.709 weights)
+  // computed on decoded, pre-gamma values. Each policy uses all 256 texels of
+  // one 16×16 block and differs in the domain where luminance is averaged
+  // (gamma scale or linear light) and in how color is chosen. Chroma is the
+  // color divided by its luminance in the same domain. Every policy writes one
+  // gamma-coded output pixel, so the cells compare in one grid.
+  const LUM_R = 0.2126, LUM_G = 0.7152, LUM_B = 0.0722;
+  const VIEW_INDEX = { color: 0, luminance: 1, error: 2 };
+  // PURPOSE: the view named in the URL (?policy=color|luminance|error) opens
+  // every policy grid in that view, so a link or a screenshot can start there.
+  const initialPolicyView = new URLSearchParams(window.location.search).get("policy");
+
+  // PURPOSE: decode tables for the two sources. The scene shader encodes with
+  // pow(c, 0.4545), which is 1/2.2 rounded to 4 decimals, so pow(c, 2.2) is
+  // its inverse to within 0.01 of one 8-bit code (measured over the 256
+  // codes). The recorded render is an sRGB-coded image.
+  function decodeTable(kind) {
+    const table = new Float64Array(256);
+    for (let i = 0; i < 256; i++) table[i] = decodeValue(kind, i / 255);
+    return table;
+  }
+
+  // PURPOSE: the decode of decodeTable as one formula, also for values above
+  // 1 such as a mean chroma. pow(c, 2.2) is the inverse of the scene shader's
+  // encode pow(c, 0.4545); the sRGB transfer function decodes the recorded
+  // render.
+  function decodeValue(kind, c) {
+    if (kind === "power22") return Math.pow(c, 2.2);
+    return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+  }
+
+  // PURPOSE: inverse of decodeValue for one linear-light value. Values above
+  // 1 stay above 1; the output array clamps when the pixel is written.
+  function encodeValue(kind, v) {
+    if (kind === "power22") return Math.pow(v, 1 / 2.2);
+    return v <= 0.0031308 ? v * 12.92 : 1.055 * Math.pow(v, 1 / 2.4) - 0.055;
+  }
+
+  // PURPOSE: write one gamma-coded output pixel. Uint8ClampedArray rounds to
+  // the nearest code and clamps to 0..255.
+  function putPixel(out, o, r, g, b) {
+    const i = o * 4;
+    out[i] = r; out[i + 1] = g; out[i + 2] = b; out[i + 3] = 255;
+  }
+
+  // PURPOSE: write one linear-light color with the gamma of the source. This
+  // is the "gamma at end" step of every linear-light policy.
+  function putLinear(out, o, kind, r, g, b) {
+    putPixel(out, o, 255 * encodeValue(kind, r), 255 * encodeValue(kind, g), 255 * encodeValue(kind, b));
+  }
+
+  // PURPOSE: compute the six policies for every output pixel of one source.
+  // Returns the gamma-coded output bytes of each policy, the linear luminance
+  // of each output pixel measured on its written 8-bit codes, and the
+  // reference luminance (the mean linear luminance of the 256 texels of the
+  // block). Policies B, C, D and F build a linear-light color and apply the
+  // source gamma once at the end, so the luminance of their output pixel
+  // equals the averaged luminance up to 8-bit rounding and clamping.
+  function computePolicies(src, sw, sh, W, H, kind) {
+    const dec = decodeTable(kind);
+    const count = W * H;
+    const outs = [], lums = [];
+    for (let p = 0; p < 6; p++) {
+      outs.push(new Uint8ClampedArray(count * 4));
+      lums.push(new Float32Array(count));
+    }
+    const reference = new Float32Array(count);
+    const blockLuma = new Float32Array(256);
+    for (let y = 0; y < H; y++) {
+      for (let x = 0; x < W; x++) {
+        const o = y * W + x;
+        const bx = x * 16, by = y * 16;
+        let sumR = 0, sumG = 0, sumB = 0;         // policy A: gamma-coded sums
+        let sumLr = 0, sumLg = 0, sumLb = 0;      // policy B: linear-light sums
+        let sumY = 0;                             // policies C, D, F: linear luminance
+        let sumYg = 0;                            // policy E: gamma-coded luma
+        let sumKr = 0, sumKg = 0, sumKb = 0;      // policy E: gamma-coded chroma ratios
+        let sumCr = 0, sumCg = 0, sumCb = 0;      // policies C, F: gamma-coded chroma
+        let chromaCount = 0;                      // texels that have a chroma
+        let ur = 1, ug = 1, ub = 1;               // policy D: centre-texel chroma
+        for (let dy = 0; dy < 16; dy++) {
+          for (let dx = 0; dx < 16; dx++) {
+            const i = ((by + dy) * sw + (bx + dx)) * 4;
+            const r = src[i], g = src[i + 1], b = src[i + 2];
+            const lr = dec[r], lg = dec[g], lb = dec[b];
+            const lum = LUM_R * lr + LUM_G * lg + LUM_B * lb;
+            const yg = LUM_R * r + LUM_G * g + LUM_B * b;
+            sumR += r; sumG += g; sumB += b;
+            sumLr += lr; sumLg += lg; sumLb += lb;
+            sumY += lum; sumYg += yg;
+            blockLuma[dy * 16 + dx] = lum;
+            // A black texel has no chroma. It counts in every luminance and
+            // in policies A and B, and in no chroma average.
+            if (yg > 0) {
+              chromaCount++;
+              const cr = lr / lum, cg = lg / lum, cb = lb / lum;
+              sumCr += encodeValue(kind, cr); sumCg += encodeValue(kind, cg); sumCb += encodeValue(kind, cb);
+              sumKr += r / yg; sumKg += g / yg; sumKb += b / yg;
+              if (dx === 8 && dy === 8) { ur = cr; ug = cg; ub = cb; }
+            }
+          }
+        }
+        const meanY = sumY / 256;
+        reference[o] = meanY;
+        putPixel(outs[0], o, sumR / 256, sumG / 256, sumB / 256);
+        putLinear(outs[1], o, kind, sumLr / 256, sumLg / 256, sumLb / 256);
+        blockLuma.sort();
+        const median = (blockLuma[127] + blockLuma[128]) / 2;
+        // Policies C and F: the mean gamma-coded chroma of the texels that
+        // have one, decoded and scaled to unit luminance.
+        let cr = 1, cg = 1, cb = 1;
+        if (chromaCount > 0) {
+          cr = decodeValue(kind, sumCr / chromaCount);
+          cg = decodeValue(kind, sumCg / chromaCount);
+          cb = decodeValue(kind, sumCb / chromaCount);
+        }
+        const chromaLum = LUM_R * cr + LUM_G * cg + LUM_B * cb;
+        cr /= chromaLum; cg /= chromaLum; cb /= chromaLum;
+        putLinear(outs[2], o, kind, meanY * cr, meanY * cg, meanY * cb);
+        putLinear(outs[3], o, kind, meanY * ur, meanY * ug, meanY * ub);
+        putLinear(outs[5], o, kind, median * cr, median * cg, median * cb);
+        // Policy E: mean gamma-coded chroma ratios times mean gamma-coded
+        // luma, written without a decode.
+        if (chromaCount > 0) { cr = sumKr / chromaCount; cg = sumKg / chromaCount; cb = sumKb / chromaCount; }
+        const meanYg = sumYg / 256;
+        putPixel(outs[4], o, cr * meanYg, cg * meanYg, cb * meanYg);
+      }
+    }
+    for (let p = 0; p < 6; p++) {
+      for (let o = 0; o < count; o++) {
+        const i = o * 4;
+        lums[p][o] = LUM_R * dec[outs[p][i]] + LUM_G * dec[outs[p][i + 1]] + LUM_B * dec[outs[p][i + 2]];
+      }
+    }
+    return { reference: reference, outs: outs, lums: lums, W: W, H: H };
+  }
+
+  // PURPOSE: gray bytes for the luminance view: the linear luminance of each
+  // output pixel, encoded with the gamma of the source.
+  function luminanceBytes(lum, kind) {
+    const out = new Uint8ClampedArray(lum.length * 4);
+    for (let o = 0; o < lum.length; o++) {
+      const g = 255 * encodeValue(kind, lum[o]);
+      putPixel(out, o, g, g, g);
+    }
+    return out;
+  }
+
+  // PURPOSE: gray bytes for the luminance error view. 50% gray is a match to
+  // the reference luminance; -25% or +25% luminance error is black or white.
+  function errorBytes(lum, reference) {
+    const out = new Uint8ClampedArray(lum.length * 4);
+    for (let o = 0; o < lum.length; o++) {
+      const ratio = reference[o] > 0.000001 ? lum[o] / reference[o] : (lum[o] > 0.000001 ? 2 : 1);
+      const v = Math.min(1, Math.max(0, 0.5 + (ratio - 1) * 2)) * 255;
+      putPixel(out, o, v, v, v);
+    }
+    return out;
+  }
+
+  // PURPOSE: name, luminance domain and color rule of each policy, in the
+  // order of computePolicies.
+  const POLICIES = [
+    ["A", "RGB average in gamma scale", "gamma scale", "color averaged in gamma scale"],
+    ["B", "RGB average in linear light", "linear light, gamma at end", "color averaged in linear light"],
+    ["C", "Luminance average in linear light", "linear light, gamma at end", "chroma averaged in gamma scale"],
+    ["D", "Luminance average in linear light", "linear light, gamma at end", "chroma from the centre texel"],
+    ["E", "Luminance average in gamma scale", "gamma scale, no decode", "chroma averaged in gamma scale"],
+    ["F", "Luminance median in linear light", "linear light, gamma at end", "chroma averaged in gamma scale"],
+  ];
+
+  // PURPOSE: mean linear luminance of a cell as a share of the reference
+  // luminance, and the count of output pixels within 1% of the reference.
+  function luminanceReadout(lum, reference) {
+    let sumOut = 0, sumRef = 0, within = 0;
+    for (let o = 0; o < lum.length; o++) {
+      sumOut += lum[o];
+      sumRef += reference[o];
+      const close = reference[o] > 0.000001 ? Math.abs(lum[o] / reference[o] - 1) <= 0.01 : lum[o] <= 0.000001;
+      if (close) within++;
+    }
+    return { share: 100 * sumOut / sumRef, within: within };
+  }
+
+  // PURPOSE: one grid cell with its caption, a checksum of its color canvas
+  // and its three canvases (color, luminance, luminance error).
+  function makePolicyCell(label, canvases, isReference) {
+    const figure = document.createElement("figure");
+    figure.className = isReference ? "ss-cell ss-reference" : "ss-cell";
+    figure.appendChild(canvases[0]);
+    const cap = document.createElement("figcaption");
+    cap.textContent = label;
+    figure.appendChild(cap);
+    const d = canvases[0].getContext("2d").getImageData(0, 0, canvases[0].width, canvases[0].height).data;
+    let hash = 2166136261;
+    for (let i = 0; i < d.length; i += 7) { hash ^= d[i]; hash = Math.imul(hash, 16777619); }
+    figure.dataset.checksum = (hash >>> 0).toString(16);
+    figure.dataset.policyView = "color";
+    return { figure: figure, views: canvases };
+  }
+
+  // PURPOSE: build one policy grid: a reference cell and the six policy cells.
+  function buildPolicyGrid(container, result, kind, note) {
+    const W = result.W, H = result.H, count = W * H;
+    const displayW = 320, displayH = Math.round(displayW * H / W);
+    const refBytes = luminanceBytes(result.reference, kind);
+    const cells = [];
+    container.replaceChildren();
+    cells.push(makePolicyCell(
+      "Reference · mean linear luminance of the 256 texels per output pixel, shown as gray · " + W + "×" + H + " · 100% of itself",
+      [
+        pixelsToCanvas(refBytes, W, H, displayW, displayH),
+        pixelsToCanvas(refBytes, W, H, displayW, displayH),
+        pixelsToCanvas(errorBytes(result.reference, result.reference), W, H, displayW, displayH),
+      ], true));
+    for (let p = 0; p < 6; p++) {
+      const info = POLICIES[p];
+      const readout = luminanceReadout(result.lums[p], result.reference);
+      const label = info[0] + " · " + info[1] + " · luminance domain: " + info[2] + " · " + info[3] +
+        " · " + W + "×" + H + " from 256 texels per output pixel" +
+        " · mean linear luminance " + readout.share.toFixed(1) + "% of the 256-texel linear-light reference" +
+        " · " + readout.within.toLocaleString("en-US") + " of " + count.toLocaleString("en-US") +
+        " output pixels within 1% of the reference luminance";
+      cells.push(makePolicyCell(label, [
+        pixelsToCanvas(result.outs[p], W, H, displayW, displayH),
+        pixelsToCanvas(luminanceBytes(result.lums[p], kind), W, H, displayW, displayH),
+        pixelsToCanvas(errorBytes(result.lums[p], result.reference), W, H, displayW, displayH),
+      ], false));
+      cells[cells.length - 1].figure.dataset.luminanceShare = readout.share.toFixed(1);
+    }
+    for (const cell of cells) container.appendChild(cell.figure);
+    container.mbPolicyCells = cells;
+    applyPolicyView(container.closest("[data-supersample-policy]"), initialPolicyView);
+    if (note) note.textContent = "6 policy cells and 1 reference cell rendered from all 256 texels of each 16×16 block.";
+  }
+
+  // PURPOSE: switch every cell of one policy grid to its color, luminance or
+  // luminance error canvas.
+  function setPolicyView(container, view) {
+    const cells = container.mbPolicyCells || [];
+    for (const cell of cells) {
+      cell.figure.replaceChild(cell.views[VIEW_INDEX[view]], cell.figure.firstChild);
+      cell.figure.dataset.policyView = view;
+    }
+  }
+
   // Live game-like scene: render at 16× linear resolution into an offscreen
   // framebuffer, read pixels, then build the technique grid.
   const sceneGrid = document.querySelector("[data-supersample-grid-scene]");
@@ -476,11 +724,13 @@
     const H = Number(sceneGrid.dataset.targetH || 45);
     const SW = W * 16, SH = H * 16;
     const status = document.querySelector("[data-supersample-grid-scene-status]");
+    const policyStatus = document.querySelector("[data-supersample-policy-scene-status]");
     const canvas = document.createElement("canvas");
     canvas.width = SW; canvas.height = SH;
     const gl = canvas.getContext("webgl2", { antialias: false, preserveDrawingBuffer: true });
     if (!gl) {
       if (status) status.textContent = "WebGL2 is not available for the 16× scene render.";
+      if (policyStatus) policyStatus.textContent = "WebGL2 is not available for the 16× scene render.";
     } else {
       const vs = `#version 300 es
       in vec2 aPos; out vec2 vUv;
@@ -587,14 +837,19 @@
         }
         const cells = makeTechniqueCells(flipped, SW, SH, W, H);
         buildGrid(sceneGrid, cells, status);
+        const policyScene = document.querySelector("[data-supersample-policy-scene]");
+        if (policyScene) {
+          buildPolicyGrid(policyScene, computePolicies(flipped, SW, SH, W, H, "power22"), "power22", policyStatus);
+        }
       } catch (err) {
         if (status) status.textContent = "16× scene render failed: " + err.message;
+        if (policyStatus) policyStatus.textContent = "16× scene render failed: " + err.message;
       }
     }
   }
 
   // Recorded showcase render: sample its full-resolution pixels at 16× lower
-  // target resolution (1280x720 -> 80x45) and build the same technique grid.
+  // target resolution (960x720 -> 60x45) and build the same technique grid.
   const imageGrid = document.querySelector("[data-supersample-grid-image]");
   if (imageGrid) {
     const status = document.querySelector("[data-supersample-grid-image-status]");
@@ -610,10 +865,35 @@
       const pixels = ctx.getImageData(0, 0, sw, sh).data;
       const cells = makeTechniqueCells(pixels, sw, sh, W, H);
       buildGrid(imageGrid, cells, status);
+      const policyImage = document.querySelector("[data-supersample-policy-image]");
+      if (policyImage) {
+        buildPolicyGrid(policyImage, computePolicies(pixels, sw, sh, W, H, "srgb"), "srgb",
+          document.querySelector("[data-supersample-policy-image-status]"));
+      }
     };
     img.onerror = function () {
       if (status) status.textContent = "Recorded showcase image could not be loaded.";
+      const policyStatus = document.querySelector("[data-supersample-policy-image-status]");
+      if (policyStatus) policyStatus.textContent = "Recorded showcase image could not be loaded.";
     };
     img.src = imageGrid.dataset.src;
+  }
+
+  // PURPOSE: show one view in every cell of one policy grid and mark its button.
+  function applyPolicyView(wrap, view) {
+    if (!(view in VIEW_INDEX)) view = "color";
+    const grid = wrap.querySelector(".ss-grid");
+    wrap.dataset.view = view;
+    for (const b of wrap.querySelectorAll("[data-supersample-policy-view]")) {
+      b.classList.toggle("active", b.dataset.supersamplePolicyView === view);
+    }
+    if (grid.mbPolicyCells) setPolicyView(grid, view);
+  }
+
+  // PURPOSE: the view buttons of each policy grid switch all of its cells.
+  for (const btn of document.querySelectorAll("[data-supersample-policy-view]")) {
+    btn.addEventListener("click", function () {
+      applyPolicyView(btn.closest("[data-supersample-policy]"), btn.dataset.supersamplePolicyView);
+    });
   }
 })();

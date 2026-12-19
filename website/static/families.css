@@ -168,3 +168,6 @@
 .ss-cell{margin:0;border:1px solid rgba(120,200,255,.25);border-radius:6px;overflow:hidden;background:rgba(4,10,16,.7)}
 .ss-cell canvas{display:block;width:100%;height:auto;image-rendering:pixelated}
 .ss-cell figcaption{padding:7px 9px;font-size:12px;line-height:1.35;color:#b9d6e8;border-top:1px solid rgba(120,200,255,.18)}
+/* PURPOSE: luminance and color policy grid: the reference cell is marked and long captions wrap. */
+.supersample-policy .ss-cell.ss-reference{border-color:rgba(120,255,180,.6)}
+[data-supersample-policy] .ss-cell figcaption{overflow-wrap:anywhere}
