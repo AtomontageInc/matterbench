@@ -94,7 +94,7 @@ def has_image(arm, image):
 logo = '<a class="logo" href="/"><img src="/mark.svg" width="40" height="40" alt="">MatterBench</a>'
 nav = f'''<a href="#main" class="skip">[[navigation.skip]]</a>
 <header class="top"><div class="wrap bar">{logo}<nav aria-label="Primary">
-<a href="/#experiments">[[navigation.worlds]]</a><a href="/phase2/showcase/">[[navigation.showcase]]</a><a href="/phase2/tasks/">[[navigation.tasks]]</a><a href="/phase2/voxel/">[[navigation.protocol]]</a><a href="/archive.html">[[navigation.archive]]</a></nav>
+<a href="/phase2/showcase/">[[navigation.showcase]]</a><a href="/#experiments">[[navigation.worlds]]</a><a href="/phase2/tasks/">[[navigation.tasks]]</a><a href="/phase2/voxel/">[[navigation.protocol]]</a><a href="/archive.html">[[navigation.archive]]</a></nav>
 <a class="mail" href="mailto:bench@atomontage.com">bench@atomontage.com</a>\n<a class="github" href="{git}"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .8a11.5 11.5 0 0 0-3.63 22.4c.58.1.79-.25.79-.55v-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.24 3.36.95.1-.74.4-1.24.74-1.53-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05a4.46 4.46 0 0 1 1.19 3.09c0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.14c0 .31.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"/></svg>GitHub</a></div></header>'''
 foot = f'''<footer class="wrap foot">{logo}<p>Research by <a href="https://atomontage.com">Atomontage</a>, maker of Virtual Matter.</p><div class="links"><a href="{git}/issues">[[navigation.research]]</a><a href="/release.json">Release</a><a href="/release-sha256.txt">Checksums</a></div></footer>'''
 
@@ -109,7 +109,7 @@ def page(path, title, description, content, cover="/phase2/calibration/vm/overvi
 <link rel="canonical" href="{host + path}"><meta property="og:url" content="{host + path}"><meta property="og:site_name" content="MatterBench by Atomontage">
 <meta property="og:title" content="{e(title)} · MatterBench"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website">
 <meta property="og:image" content="{host + cover}"><meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/phase2/study.css"><link rel="stylesheet" href="/phase2/benchmarks/families.css"><script defer src="/phase2/study.js"></script></head>
 <body>{nav}{benchmarks["nav"](path)}<main id="main" class="wrap">{content}</main>{foot}</body></html>'''
 
@@ -1774,8 +1774,11 @@ def homepage(pairs, data, progress):
         '<p class="sub">[[home.ranking_intro]]</p>'
         '<p><a href="/phase2/rankings/">[[home.ranking_all]]</a></p></section>'
     )
+    # PURPOSE: evidence closes the homepage flow: findings first, then the
+    # recorded world cards and comparison table.
     content += (
-        '<section class="block" id="findings"><h2>Current findings</h2>'
+        '<section class="block" id="findings"><h2>[[home.evidence_title]]</h2>'
+        '<p class="sub">[[home.evidence_intro]]</p>'
         f'<p>{text}</p>'
         '<div class="meta">' + "".join("<span>" + x + "</span>" for x in meta) + "</div></section>"
     )
@@ -1849,6 +1852,7 @@ def render():
     for asset in ("filters.js", "families.css"):
         yield "phase2/benchmarks/" + asset, (HERE / "static" / asset).read_bytes()
     yield "phase2/showcase.js", (HERE / "static" / "showcase.js").read_bytes()
+    yield "phase2/supersample.js", (HERE / "static" / "supersample.js").read_bytes()
     for slug, cover in REFERENCE.items():
         path = f"/phase2/{slug}/"
         content = read(HERE / f"templates/{slug}.html")
@@ -1881,4 +1885,6 @@ def render():
     for name in ("study.css", "study.js", "timeline.css", "timeline.js"):
         yield "phase2/" + name, (HERE / "static" / name).read_bytes()
     yield "public-sans.woff2", (HERE / "static/public-sans.woff2").read_bytes()
+    yield "jetbrains-mono.woff2", (HERE / "static/JetBrainsMono-Regular.woff2").read_bytes()
+    yield "jetbrains-mono-bold.woff2", (HERE / "static/JetBrainsMono-Bold.woff2").read_bytes()
     yield "mark.svg", (PROJECT / "matterbench/web/mark.svg").read_bytes()

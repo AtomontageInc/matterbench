@@ -89,7 +89,7 @@ why_eyebrow = "MatterBench · AI production readiness benchmark for the video-ga
 
 why_exists = "MatterBench tests how well coding agents build 3D assets and playable worlds for games. Each trial follows one project through one or more requests. The published records include failed attempts."
 
-showcase_title = "3D asset showcase"
+showcase_title = "Showcase · best of generation"
 
 showcase_intro = "These six recorded views have the highest fraction of checks passed among available images from registered worlds and the object pilot. Checks differ across tasks and requests. The early E01 and E02 trials are excluded."
 
@@ -99,8 +99,12 @@ benchmarks_title = "Individual benchmarks"
 
 benchmarks_intro = "Each benchmark isolates one production workflow. Every score states the checks passed out of the checks due."
 
-ranking_title = "Model, harness and combined rankings"
+ranking_title = "Rankings · settings (model, context, harness, workflow)"
 
-ranking_intro = "Explore recorded model and harness combinations. Visual preference ratings are calculated within each matched comparison."
+ranking_intro = "Each ranking row is a recorded setting: model, context window, harness and workflow. Inference settings are not fixed per model. Unrecorded values stay visible and labeled. Elo values are placeholders until pairwise votes are recorded."
 
 ranking_all = "Open the ranking page"
+
+evidence_title = "Recorded evidence"
+
+evidence_intro = "Raw trials, check counts and world comparisons behind the showcase, benchmarks and rankings."

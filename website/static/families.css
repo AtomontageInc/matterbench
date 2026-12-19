@@ -152,3 +152,22 @@
  .guide-row:not([hidden]){grid-template-columns:1fr}
  .guide-row .links{gap:16px}
 }
+
+/* PURPOSE: 16-sample super-sampling test controls and canvases (before/after image and live WebGL2 scene). */
+.supersample-controls{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:12px 0}
+.supersample-controls button{border:1px solid #536466;background:#181f21;color:var(--bright);padding:6px 10px;border-radius:6px;font:inherit;font-size:.82rem;cursor:pointer}
+.supersample-controls button.active{border-color:var(--accent);color:var(--accent)}
+.supersample-canvases{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.supersample-canvases figure{margin:0}
+.supersample-canvases canvas,.supersample-scene canvas{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid var(--edge);border-radius:6px;background:#0b1012}
+.supersample-image[data-view="before"] [data-supersample-figure="after"]{display:none}
+.supersample-image[data-view="after"] [data-supersample-figure="before"]{display:none}
+.supersample-image[data-view="before"] .supersample-canvases,.supersample-image[data-view="after"] .supersample-canvases{grid-template-columns:1fr}
+.supersample-canvases figcaption{font-size:.78rem;color:var(--dim);margin-top:4px}
+.ss-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:18px 0}
+.ss-cell{margin:0;border:1px solid rgba(120,200,255,.25);border-radius:6px;overflow:hidden;background:rgba(4,10,16,.7)}
+.ss-cell canvas{display:block;width:100%;height:auto;image-rendering:pixelated}
+.ss-cell figcaption{padding:7px 9px;font-size:12px;line-height:1.35;color:#b9d6e8;border-top:1px solid rgba(120,200,255,.18)}
+/* PURPOSE: luminance and color policy grid: the reference cell is marked and long captions wrap. */
+.supersample-policy .ss-cell.ss-reference{border-color:rgba(120,255,180,.6)}
+[data-supersample-policy] .ss-cell figcaption{overflow-wrap:anywhere}

@@ -722,6 +722,138 @@ def showcase_section(limit=6):
 
 # PURPOSE: full 3D asset showcase page with tag filters and sorting controls.
 # Reads only recorded overview renders; controls live in static/showcase.js.
+# PURPOSE: 16-sample super-sampling demo markup. The image demo shows a
+# recorded showcase render before (1 sample) and after (16-texel average or
+# median downsample). The scene demo renders a live game-like WebGL2 scene with
+# the same 16-sample shader and before/average/median buttons.
+def supersample_image_demo(image_src, caption):
+    return f'''<div class="supersample-image" data-supersample-image data-src="{esc(image_src)}">
+  <div class="supersample-controls">
+    <span class="label">View:</span>
+    <button type="button" data-supersample-view="both" class="active">Before + after</button>
+    <button type="button" data-supersample-view="before">Before only</button>
+    <button type="button" data-supersample-view="after">After only</button>
+    <span class="label">16-sample filter:</span>
+    <button type="button" data-supersample-method="average" class="active">Average</button>
+    <button type="button" data-supersample-method="median">Median</button>
+  </div>
+  <div class="supersample-canvases">
+    <figure data-supersample-figure="before"><canvas data-supersample-before></canvas><figcaption>Before: 1 sample per output pixel (nearest)</figcaption></figure>
+    <figure data-supersample-figure="after"><canvas data-supersample-after></canvas><figcaption>After: 16 samples per output pixel (average or median)</figcaption></figure>
+  </div>
+  <p class="sub">{esc(caption)}</p>
+  <p class="sub" data-supersample-status aria-live="polite">Loading recorded image…</p>
+</div>'''
+
+
+# PURPOSE: live game-like WebGL2 scene markup for the 16-sample super-sampling
+# shader test. The scene is procedural; it uses no recorded asset.
+def supersample_scene_demo():
+    return '''<div class="supersample-scene">
+  <div class="supersample-controls">
+    <span class="label">Render mode:</span>
+    <button type="button" data-supersample-scene-mode="before">Before: 1 sample</button>
+    <button type="button" data-supersample-scene-mode="average" class="active">After: 16-sample average</button>
+    <button type="button" data-supersample-scene-mode="median">After: 16-sample median</button>
+  </div>
+  <canvas data-supersample-scene width="640" height="360"></canvas>
+  <p class="sub" data-supersample-scene-status aria-live="polite">Starting WebGL2 scene…</p>
+</div>'''
+
+
+# PURPOSE: markup for the technique comparison grid containers. The scene grid
+# is filled from a 16× linear resolution WebGL2 re-render; the image grid is
+# filled by sampling the recorded render at its full resolution.
+def supersample_grid_scene():
+    return '''<div class="ss-grid" data-supersample-grid-scene data-target-w="80" data-target-h="45"></div>
+  <p class="sub" data-supersample-grid-scene-status aria-live="polite">Rendering the scene at 16× linear resolution (1280×720 for 80×45 output)…</p>'''
+
+
+# PURPOSE: markup for the recorded-render comparison grid container.
+def supersample_grid_image(image_src):
+    return f'''<div class="ss-grid" data-supersample-grid-image data-src="{esc(image_src)}"></div>
+  <p class="sub" data-supersample-grid-image-status aria-live="polite">Sampling the recorded render at 16× lower target resolution…</p>'''
+
+
+# PURPOSE: the six luminance and color policies in words. The test page states
+# these definitions beside its policy grids.
+POLICY_COPY = """<ol class="sub" data-supersample-policy-list>
+  <li>A · RGB average in gamma scale: the 256 gamma-coded texels of the block are averaged per channel. This is the current behaviour of the technique grid.</li>
+  <li>B · RGB average in linear light: each texel is decoded, the 256 linear-light values are averaged per channel, and gamma is applied at the end.</li>
+  <li>C · Luminance average in linear light: the 256 linear luminances are averaged. Chroma (each texel's linear-light RGB divided by its linear luminance) is encoded to gamma scale, averaged over the texels that have a chroma, decoded, and multiplied by the averaged luminance; gamma is applied at the end.</li>
+  <li>D · Luminance average in linear light, chroma from the centre texel: as C, with the chroma of the texel at offset (8, 8) in the block in place of the averaged chroma.</li>
+  <li>E · Luminance average in gamma scale: no decode. Gamma-coded luma and gamma-coded chroma (gamma-coded RGB divided by gamma-coded luma) are averaged in gamma scale and multiplied back.</li>
+  <li>F · Luminance median in linear light: as C, with the median of the 256 linear luminances in place of the mean.</li>
+</ol>"""
+
+
+# PURPOSE: markup for the luminance and color policy grid of the live scene.
+def supersample_policy_scene():
+    return policy_grid_markup("scene", "")
+
+
+# PURPOSE: markup for the luminance and color policy grid of a recorded render.
+def supersample_policy_image(image_src):
+    return policy_grid_markup("image", f' data-src="{esc(image_src)}"')
+
+
+# PURPOSE: shared markup of one policy grid: the view buttons, the grid that
+# supersample.js fills with one reference cell and six policy cells, and a
+# status line. The buttons switch every cell between the color view, the
+# luminance view (encoded linear luminance as gray) and the luminance error view.
+def policy_grid_markup(source, extra_attributes):
+    return f'''<div class="supersample-policy" data-supersample-policy data-view="color">
+  <div class="supersample-controls">
+    <span class="label">View:</span>
+    <button type="button" data-supersample-policy-view="color" class="active">Color</button>
+    <button type="button" data-supersample-policy-view="luminance">Luminance only</button>
+    <button type="button" data-supersample-policy-view="error">Luminance error</button>
+  </div>
+  <div class="ss-grid" data-supersample-policy-{source}{extra_attributes}></div>
+  <p class="sub" data-supersample-policy-{source}-status aria-live="polite">Computing the six luminance and color policies from all 256 texels of each 16×16 block…</p>
+</div>'''
+
+
+# PURPOSE: standalone test page that renders the live game-like WebGL2 scene
+# and the recorded showcase image with the 16-sample average/median shader,
+# plus the technique comparison grid and the luminance and color policy grid
+# for both sources.
+def supersample_page(words, page):
+    records = showcase_records()
+    image_src = records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg"
+    body = f'''<div class="bench-view">
+  <section class="intro"><p class="eyebrow">MatterBench · render test</p>
+  <h1>Super-sampling test: 16× linear resolution and technique grid</h1>
+  <p class="lede">Compare a single-sample render with 16 samples per output pixel downsampled by average or median. Then compare the 16× linear resolution re-render across progressive 16→8→4→2→1 averaging stages, random 16-texel sampling, 4×4 jittered average, 4×4 median, tent and Gaussian filters in the labeled grid. Then compare six luminance and color policies that average physical luminance in gamma scale or in linear light.</p></section>
+  <section class="block"><h2>Game-like WebGL2 scene</h2>
+  <p class="sub">A procedural village scene. Before uses one centre sample per pixel; after renders 16 jittered samples and downsamples with average or median.</p>
+  {supersample_scene_demo()}</section>
+  <section class="block"><h2>Technique comparison grid: live scene (re-rendered at 16× linear resolution)</h2>
+  <p class="sub">The scene is re-rendered at 16× linear resolution (1280×720 pixels for an 80×45 target), then each technique is computed from that high-resolution buffer.</p>
+  {supersample_grid_scene()}</section>
+  <section class="block"><h2>Recorded showcase render</h2>
+  {supersample_image_demo(image_src, "Recorded image: " + image_src)}
+  </section>
+  <section class="block"><h2>Technique comparison grid: recorded showcase render</h2>
+  <p class="sub">The recorded render is sampled at its full resolution (960×720 pixels for a 60×45 target, 16× linear) across the same technique set.</p>
+  {supersample_grid_image(image_src)}</section>
+  <section class="block" id="policies"><h2>Luminance and color policies: live scene</h2>
+  <p class="sub">Physical luminance is the linear-light quantity Y = 0.2126 R + 0.7152 G + 0.0722 B (BT.709 weights) computed on decoded values. Scene pixels are decoded with pow(c, 2.2), the inverse of the scene shader's encode pow(c, 0.4545): a round trip through both changes no 8-bit code and stays within 0.0094 of one code for all 256 codes. The recorded render is decoded with the sRGB transfer function. Every policy uses all 256 texels of each 16×16 block and writes one gamma-coded output pixel. Policies B, C, D and F build a linear-light color and apply the source gamma once, at the end, so the luminance of each written pixel equals the averaged luminance up to 8-bit rounding and clamping to the 0–255 range. A black texel has no chroma and counts in no chroma average.</p>
+  {POLICY_COPY}
+  <p class="sub">Each caption states the mean linear luminance of the cell as a share of the 256-texel linear-light reference, and the count of output pixels within 1% of the reference luminance; both are measured on the written 8-bit output pixels. The luminance view shows the output luminance as gray. In the luminance error view 50% gray is a match and a luminance error of −25% or +25% is black or white.</p>
+  {supersample_policy_scene()}</section>
+  <section class="block"><h2>Luminance and color policies: recorded showcase render</h2>
+  <p class="sub">The recorded render (960×720 pixels, sRGB-coded) is downsampled to 60×45 with the same six policies.</p>
+  {supersample_policy_image(image_src)}</section></div>'''
+    doc = page(
+        "/phase2/supersample-test/",
+        "Super-sampling test",
+        "16-sample average/median super-sampling, a technique grid and six luminance and color policies for a live WebGL2 scene and a recorded showcase render.",
+        body,
+    )
+    return doc.replace("</head>", '<script defer src="/phase2/supersample.js"></script></head>')
+
+
 def showcase_page(words, page):
     records = showcase_records()
     cards = "".join(showcase_card(r) for r in records)
@@ -755,6 +887,14 @@ def showcase_page(words, page):
   <h1>3D asset showcase</h1>
   <p class="lede">Each image shows a recorded request from a registered world or the controlled object pilot. The gallery excludes the early E01 and E02 town studies.</p>
   <p class="sub">Cards start in order of the fraction of checks passed. The requirements vary across tasks and requests. Several images can come from the same trial.</p></section>
+  <section class="block" id="supersample"><h2>Super-sampling render test</h2>
+  <p class="sub">Before vs 16-sample after on a recorded render. <a href="/phase2/supersample-test/">Open the game-like WebGL2 scene test</a>.</p>
+  {supersample_image_demo(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg", "Recorded showcase render with 16-sample average/median downsampling.")}
+  <h3>Technique comparison grid (recorded showcase render)</h3>
+  {supersample_grid_image(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg")}
+  <h3>Luminance and color policies (recorded showcase render)</h3>
+  <p class="sub">Six policies downsample the recorded render (960×720 pixels, sRGB-coded) to 60×45 from all 256 texels of each 16×16 block: A RGB average in gamma scale · B RGB average in linear light · C luminance average in linear light · D luminance average in linear light with the chroma of the centre texel · E luminance average in gamma scale · F luminance median in linear light. The <a href="/phase2/supersample-test/#policies">test page</a> defines each policy.</p>
+  {supersample_policy_image(records[0]["image"] if records else "/phase2/calibration/vm/overview.jpg")}</section>
   {controls}
   <p class="sub" data-showcase-count>{len(records)} recorded assets</p>
   <div class="showcase-grid">{cards}</div>
@@ -765,52 +905,122 @@ def showcase_page(words, page):
         "Recorded 3D assets from MatterBench runs with model, harness, task, environment and render tags.",
         body,
     )
-    return doc.replace("</head>", '<script defer src="/phase2/showcase.js"></script></head>')
+    return doc.replace("</head>", '<script defer src="/phase2/showcase.js"></script><script defer src="/phase2/supersample.js"></script></head>')
 
 
-def ranking_page(info, page):
-    """Show observed settings and link to ratings in their original matched pools."""
+# PURPOSE: rankings page with the three categories (model, harness, model +
+# harness). Every row is a recorded setting (model, context window, harness,
+# workflow); inference settings are not fixed per model, unrecorded values stay
+# visible, and Elo values are labeled placeholders until votes are recorded.
+def ranking_page(info, page, words=None):
+    fallback_names = {
+        "object": "Small object benchmark",
+        "iteration": "Iterated small object",
+        "scene": "Iterated scene",
+        "photo": "Photo matching",
+        "changes": "Diff / instruction following",
+    }
+    family_names = {
+        key: (words.plain(f"families.{key}_name") if words else fallback_names[key])
+        for key in API["FAMILIES"]
+    }
+
+    def workflow_label(trial):
+        family = trial.get("family")
+        name = family_names.get(family, str(family) if family else "unrecorded")
+        start = trial.get("scaffold_mode") or "unrecorded"
+        return f"{name} · {start} starting code"
+
+    def setting_key(trial):
+        return (
+            trial.get("model_id") or "unrecorded",
+            context_label(trial.get("max_context_tokens")),
+            trial.get("harness_id") or "unrecorded",
+            workflow_label(trial),
+        )
+
+    def elo_chart(title, labels):
+        bars = "".join(
+            f'<div class="elo-row"><b>{esc(label)}</b>'
+            '<div class="elo-track"><span class="elo-bar" style="width:50.0%"></span></div>'
+            '<span class="elo-score">1,500 Elo <small>placeholder</small></span></div>'
+            for label in labels
+        )
+        return (
+            f'<h3>{esc(title)}</h3>'
+            '<div class="elo-axis"><span>1,000</span><span>1,250</span><span>1,500</span><span>1,750</span><span>2,000</span></div>'
+            + bars
+        )
+
     sections = []
-    for key, title, fields in (
-        ("model", "Model", ("model_id",)),
-        ("harness", "Harness", ("harness_id",)),
-        ("combined", "Model and harness", ("model_id", "harness_id")),
+    for key, title, headers, fields in (
+        (
+            "model",
+            "Model ranking",
+            ("Model", "Context window", "Harness", "Workflow", "Trials"),
+            ("model_id", "context", "harness_id", "workflow"),
+        ),
+        (
+            "harness",
+            "Harness ranking",
+            ("Harness", "Model", "Context window", "Workflow", "Trials"),
+            ("harness_id", "model_id", "context", "workflow"),
+        ),
+        (
+            "combined",
+            "Harness and model ranking",
+            ("Model", "Harness", "Context window", "Workflow", "Trials"),
+            ("model_id", "harness_id", "context", "workflow"),
+        ),
     ):
         settings = defaultdict(int)
         for trial in info["trials"]:
-            name = " · ".join(trial[field] for field in fields)
-            settings[name, context_label(trial["max_context_tokens"])] += 1
+            model, context, harness, workflow = setting_key(trial)
+            values = {
+                "model_id": model,
+                "context": context,
+                "harness_id": harness,
+                "workflow": workflow,
+            }
+            settings[tuple(values[f] for f in fields)] += 1
         rows = "".join(
-            f'<tr><th scope="row">{esc(name)}</th><td>{context}</td><td>{count}</td></tr>'
-            for (name, context), count in sorted(settings.items())
+            '<tr><th scope="row">' + esc(values[0]) + "</th>"
+            + "".join(f"<td>{esc(v)}</td>" for v in values[1:-1])
+            + f"<td>{values[-1]}</td></tr>"
+            for values in sorted(settings)
         )
+        labels = [" · ".join(values[:-1]) for values in sorted(settings)]
+        head = "".join(f'<th scope="col">{esc(h)}</th>' for h in headers)
         sections.append(
-            f'<section class="block" id="{key}"><h2>{title} coverage</h2>'
-            f'<div class="bench-scroll"><table><thead><tr><th scope="col">{title}</th>'
-            '<th scope="col">Context window</th><th scope="col">Trials</th></tr></thead>'
+            f'<section class="block bench-elo" id="{key}" data-elo-chart="linear" data-setting="model-context-harness-workflow">'
+            f'<h2>{title}</h2>'
+            '<p class="sub">Linear Elo scale 1,000 to 2,000 Elo. Bars are placeholder 1,500 Elo until eligible pairwise votes are recorded.</p>'
+            + elo_chart(f"{title} Elo (placeholder)", labels)
+            + f'<div class="bench-scroll"><table class="elo-table"><thead><tr>{head}</tr></thead>'
             f'<tbody>{rows}</tbody></table></div></section>'
         )
-    links = "".join(
-        f'<a href="{family_url(key)}#preference">[[families.{key}_name]]</a>'
-        for key in API["FAMILIES"]
-    )
     status = (
         "Reviewed ratings are available within matched comparisons."
         if info["ratings"]
-        else "No eligible preference votes yet."
+        else "No eligible preference votes yet. Elo values are placeholders."
     )
-    title = "Preference rankings and recorded configurations"
+    title = "Rankings · settings (model, context, harness, workflow)"
     body = (
         '<div class="bench-view"><section class="intro"><p class="eyebrow">MatterBench</p>'
         f'<h1>{title}</h1><p class="lede">{status} Each comparison rates builds on the same brief. '
-        'The results cannot establish an overall model or harness ranking.</p>'
-        f'<div class="links">{links}</div></section>'
-        '<p>The tables count projects, including incomplete trials. Each project counts once per table. '
-        'An unrecorded context window means the run did not specify a limit.</p>'
+        'A setting is one recorded combination of model, context window, harness and workflow. '
+        'Inference settings are not fixed per model; unrecorded values stay visible and labeled.</p></section>'
+        '<p>The tables count trials, including incomplete trials. Each trial counts once per table. '
+        'An unrecorded value means the run did not specify it.</p>'
         + "".join(sections)
         + "</div>"
     )
-    return page("/phase2/rankings/", title, "Recorded settings and links to matched comparisons.", body)
+    return page(
+        "/phase2/rankings/",
+        title,
+        "Rankings by setting (model, context window, harness, workflow) from recorded trials.",
+        body,
+    )
 
 
 # PURPOSE: render the five benchmark pages, redirects, object trial pages,
@@ -826,7 +1036,8 @@ def render(words, page):
             doc = object_page(row, words, page)
             pages[row["url"][1:] + "index.html"] = doc
     pages["phase2/showcase/index.html"] = showcase_page(words, page)
-    pages["phase2/rankings/index.html"] = ranking_page(report, page)
+    pages["phase2/rankings/index.html"] = ranking_page(report, page, words)
+    pages["phase2/supersample-test/index.html"] = supersample_page(words, page)
     return pages, (json.dumps(report, indent=2, ensure_ascii=False) + "\n").encode()
 
 

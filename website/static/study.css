@@ -1,9 +1,11 @@
 @font-face{font-family:Public;src:url('/public-sans.woff2') format('woff2');font-weight:100 900;font-display:swap}
-:root{color-scheme:dark;--bg:#101416;--surface:#181f21;--bright:#f3f6f5;--dim:#b3bfc4;--edge:#303b40;--accent:#74ddc1;--amber:#f5c382;--soft:#203834;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+@font-face{font-family:JetBrainsMono;src:url('/jetbrains-mono.woff2') format('woff2');font-weight:400 600;font-display:swap}
+@font-face{font-family:JetBrainsMono;src:url('/jetbrains-mono-bold.woff2') format('woff2');font-weight:700 900;font-display:swap}
+:root{color-scheme:dark;--bg:#101416;--surface:#181f21;--bright:#f3f6f5;--dim:#b3bfc4;--edge:#303b40;--accent:#74ddc1;--amber:#f5c382;--soft:#203834;--mono:JetBrainsMono,ui-monospace,SFMono-Regular,Consolas,monospace}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-padding-top:22px}
-body{margin:0;background:var(--bg);color:var(--bright);font:17px/1.53 Public,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+body{margin:0;background:var(--bg);color:var(--bright);font:16px/1.55 JetBrainsMono,ui-monospace,SFMono-Regular,Consolas,monospace;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .wrap{width:min(92%,1520px);margin-inline:auto}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
 a:hover{color:white}
@@ -13,7 +15,7 @@ a:hover{color:white}
 .top{border-bottom:1px solid var(--edge)}
 .bar,.logo,nav,.links,.row,.switch,.foot,.meta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .bar{min-height:74px;padding:12px 0;justify-content:space-between}
-.logo{gap:10px;font-size:23px;font-weight:720;letter-spacing:-.65px;color:var(--bright);text-decoration:none}
+.logo{gap:10px;font-size:21px;font-weight:700;letter-spacing:-.02em;color:var(--bright);text-decoration:none}
 .logo img{display:block;width:40px;height:40px}
 nav{gap:clamp(14px,2.1vw,36px);margin-left:auto}
 nav a,.foot a,.links a{font-size:.92em;font-weight:550;text-decoration:none}
@@ -26,8 +28,8 @@ nav a:hover,.foot a:hover,.links a:hover{text-decoration:underline}
 main{min-height:72vh}
 .intro{padding:clamp(32px,3.8vw,64px) 0 clamp(16px,2.1vw,32px)}
 h1,h2,h3,p{margin:0}
-h1,h2,h3{text-wrap:balance;font-weight:660;letter-spacing:-.03em}
-h1{font-size:clamp(34px,4.4vw,70px);line-height:1.04;max-width:23em;letter-spacing:-.041em;margin:12px 0 17px}
+h1,h2,h3{text-wrap:balance;font-weight:700;letter-spacing:-.02em}
+h1{font-size:clamp(32px,4.1vw,64px);line-height:1.06;max-width:26em;letter-spacing:-.03em;margin:12px 0 17px}
 h2{font-size:clamp(24px,2.35vw,37px);line-height:1.16;margin-bottom:.6em}
 h3{font-size:clamp(20px,1.6vw,27px);line-height:1.22}
 h3+p{margin-top:9px}
