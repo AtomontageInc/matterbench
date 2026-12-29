@@ -60,3 +60,7 @@ For local inference, [run Qwen on Signal Rock](REPRODUCIBILITY.md#check-local-in
 ## Research history
 
 The [Phase 2 records](phase2/README.md) retain their original conditions, including earlier comparisons with other environments. The guide and harness comparisons use six Virtual Matter builds. Platforms reuses L02 and V03 from that group and the two Astra builds from the new [model study](website/bench/data/models.json). The original door-knocker trial remains the Astra reference. Run `python3.12 -IB phase2/verify.py` to check frozen material offline. The earlier [experiments](examples/README.md) and [sampling packages](docs/sampling-packages.json) remain historical evidence. Commit `0206211` preserves the superseded scene study and its former website.
+
+## License
+
+The benchmark is available under the [Apache License 2.0](LICENSE). MatterFactory and MatterLibrary are [all rights reserved](matterfactory/LICENSE). The Virtual Matter engine, the names and the logos are not licensed here. See [NOTICE](NOTICE) and [third-party components](THIRD_PARTY.md).

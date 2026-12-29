@@ -44,4 +44,10 @@ After committing, run `python scripts/cleanroom.py` from a checkout. Include the
 4. Have a second person verify the inventory, rerun supported probes in a separate checkout and inspect disagreements. A reviewer can withhold an artifact or flag irreproducibility without removing the outcome from the denominator.
 5. Start with a **Reproduction report** issue containing the public experiment ID, exact command, conditions, counts, discrepancies and SHA-256. A restricted ZIP is a local deliverable. Arrange transfer with a maintainer after both sides have reviewed what is safe to share. For a curated result, use a separate evidence PR with a reviewed package, provenance, all allocated sessions, verification commands and an explanation of every change to generated tables. Never commit raw runs or private judging data.
 
-The project has no chosen redistribution license yet. Do not copy private implementation details, internal prompts, customer assets or code of uncertain provenance into contributions. Resolve distribution terms with the project owner before accepting outside code or publishing a fork.
+## License
+
+MatterBench uses the [Apache License 2.0](LICENSE). Under section 5 of that license, a contribution you submit is licensed on the same terms unless you clearly say otherwise. Submit only work you have the right to license. Name the source and license of anything you did not write.
+
+[NOTICE](NOTICE) lists what the license leaves out. MatterFactory and MatterLibrary are [all rights reserved](matterfactory/LICENSE), so ask a maintainer before you work on them.
+
+Do not submit private implementation details, internal prompts, customer assets or code of uncertain provenance. Virtual Matter engine code and descriptions of its unpublished internals do not belong in this repository. This applies to Atomontage staff too.
