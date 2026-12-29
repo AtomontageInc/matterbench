@@ -1,0 +1,119 @@
+{
+  "lines": [
+    {
+      "name": "platform",
+      "begin": [
+        -6,
+        3.55,
+        28.28
+      ],
+      "end": [
+        6,
+        3.55,
+        28.28
+      ],
+      "count": 19,
+      "delta": [
+        0,
+        -1.42,
+        0
+      ]
+    },
+    {
+      "name": "canopy",
+      "begin": [
+        -2.87,
+        10,
+        28
+      ],
+      "end": [
+        2.87,
+        10,
+        28
+      ],
+      "count": 13,
+      "delta": [
+        0,
+        -4.85,
+        0
+      ]
+    },
+    {
+      "name": "coach",
+      "begin": [
+        -1.95,
+        8,
+        31
+      ],
+      "end": [
+        1.95,
+        8,
+        31
+      ],
+      "count": 13,
+      "delta": [
+        0,
+        -5.75,
+        0
+      ]
+    },
+    {
+      "name": "engine",
+      "begin": [
+        -6.19,
+        7.89,
+        31
+      ],
+      "end": [
+        -2.54,
+        7.89,
+        31
+      ],
+      "count": 13,
+      "delta": [
+        0,
+        -5.42,
+        0
+      ]
+    },
+    {
+      "name": "track",
+      "begin": [
+        7.1,
+        3.68,
+        31.79
+      ],
+      "end": [
+        14.8,
+        3.68,
+        31.79
+      ],
+      "count": 21,
+      "delta": [
+        0,
+        -1.7,
+        0
+      ]
+    },
+    {
+      "name": "wheel",
+      "begin": [
+        -5.84,
+        2.88,
+        33
+      ],
+      "end": [
+        -3.03,
+        2.88,
+        33
+      ],
+      "count": 14,
+      "delta": [
+        0,
+        0,
+        -1.47
+      ]
+    }
+  ],
+  "method": "Vale.lua places the platform by Z 28.15 and the steam train at Z 31. Probe the track in the meadow and the platform from beneath its canopy. Look back at the three south wheels. The reported initial car positions are those of a stopped train at the station."
+}

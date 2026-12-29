@@ -1,0 +1,249 @@
+{
+  "arm": "vm",
+  "slot": "l01",
+  "turn": 1,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "portrait"
+      },
+      "capture_error": "Hosted player has no game surface",
+      "capture_retry": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "capture_retry_error": "Hosted player has no game surface",
+      "reading": null,
+      "elapsed": 77.843
+    },
+    {
+      "step": "portrait-load1",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "portrait"
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 101.654
+    },
+    {
+      "step": "portrait-load2",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "portrait"
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 135.275
+    },
+    {
+      "step": "portrait-load3",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "portrait"
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 167.952
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "landscape"
+      },
+      "capture_error": "Hosted player has no game surface",
+      "capture_retry": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 234.267
+    },
+    {
+      "step": "landscape-load1",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "landscape"
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 251.778
+    },
+    {
+      "step": "landscape-load2",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "landscape"
+      },
+      "capture_error": "Hosted player has no game surface",
+      "capture_retry": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "capture_retry_error": "Hosted player has no game surface",
+      "reading": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 32.0,
+        "yaw": 0.0,
+        "pitch": 16.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 303.886
+    },
+    {
+      "step": "landscape-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 78.86666666666667,
+            "y": 254.8,
+            "to_x": 78.86666666666667,
+            "to_y": 200.8,
+            "x2": 252.45000000000002,
+            "y2": 172.38,
+            "to_x2": 320.45000000000005,
+            "to_y2": 184.38,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-walk-turn.jpg",
+      "sha256": "4adc29e38efe4015ae7d1aeb001d88ad2b87854fa8099bbb06e9a0f08b81d503",
+      "reading": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 32.0,
+        "yaw": 0.0,
+        "pitch": 16.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 291.0,
+        "enabled": 1.0
+      },
+      "elapsed": 408.559
+    },
+    {
+      "step": "landscape-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "canvas": [
+        459,
+        291
+      ],
+      "device": "landscape",
+      "reading": null,
+      "elapsed": 422.759
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 394.0,
+            "y": 108.333
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "capture_error": "Hosted player has no game surface",
+      "capture_retry": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "capture_retry_error": "Hosted player has no game surface",
+      "reading": {
+        "x": 25.0,
+        "y": 26.0,
+        "z": 40.0,
+        "yaw": 0.0,
+        "pitch": 16.0,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 291.0,
+        "enabled": 1.0
+      },
+      "elapsed": 505.102
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 394.0,
+            "y": 166.4
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "surface_waits": [
+        "Loading the hosted player. Retry without reload.",
+        "Loading the hosted player. Retry without reload.",
+        "Loading the hosted player. Retry without reload."
+      ],
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 539.698
+    }
+  ],
+  "browser": "Chromium with the original preview flags",
+  "portrait": {
+    "error": "No initial pose available"
+  },
+  "landscape": {
+    "width": 459.0,
+    "height": 338.0,
+    "net_change_m": 0.0,
+    "turn_degrees": 0.0,
+    "post_release_m": null,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 26.0,
+    "reset_error_m": null,
+    "final_overview": null,
+    "inputs_enabled": 1.0
+  }
+}

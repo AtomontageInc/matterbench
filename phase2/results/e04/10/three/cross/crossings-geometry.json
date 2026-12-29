@@ -1,0 +1,15 @@
+{
+  "mesh_objects": 635,
+  "instanced": 121,
+  "unique_geometries": 635,
+  "geometry_triangles": 678264,
+  "visible_sprites": 0,
+  "shader_materials": 2,
+  "by_type": {
+    "Mesh / BufferGeometry": 632,
+    "Mesh / SphereGeometry": 1,
+    "Mesh / OctahedronGeometry": 1,
+    "Mesh / IcosahedronGeometry": 1
+  },
+  "note": "Visible scene objects and distinct geometry buffers after rendering. Triangle count covers each buffer once and does not multiply by instance count. Rays consider visible meshes with opaque or near-opaque materials. All positions are in world metres. Inspect the source to interpret hits."
+}

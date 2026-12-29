@@ -1,0 +1,228 @@
+{
+  "issued": "2026-12-17T08:08:08.355186+00:00",
+  "steps": [
+    {
+      "name": "load-0-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 8200,
+        "image": false,
+        "device": "portrait"
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 21.731
+    },
+    {
+      "name": "load-0-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 8200,
+        "image": false,
+        "device": "landscape"
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "seconds": 57.907
+    },
+    {
+      "name": "start-1",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 600,
+        "image": true
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "image_sha256": "b16a821eec254496e4d462c2397b3fe4a228ac1b42f31780498b3fc9dc49c013",
+      "seconds": 138.591
+    },
+    {
+      "name": "start-2",
+      "request": {
+        "player": 2,
+        "actions": [],
+        "wait_ms": 280,
+        "image": true
+      },
+      "result": {
+        "player": 2,
+        "device": "landscape",
+        "canvas": [
+          459,
+          338
+        ]
+      },
+      "image_sha256": "3be8041ab55311e7bdf1c5f7dbf87f26705ee4dfd4af945ac2ce4d76f47944ff",
+      "seconds": 147.72
+    },
+    {
+      "name": "peer-1-0-1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 85.40945294549132,
+            "to_y": 558.5361468334605,
+            "steps": 6,
+            "ms": 322,
+            "hold_ms": 707
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 172.693
+    },
+    {
+      "name": "peer-1-1-1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 100.29482917740674,
+            "to_y": 665.505004133001,
+            "steps": 6,
+            "ms": 342,
+            "hold_ms": 1023
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 192.835
+    },
+    {
+      "name": "peer-1-2-1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 85.43129342998141,
+            "to_y": 558.5330505746124,
+            "steps": 6,
+            "ms": 342,
+            "hold_ms": 1790
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 216.2
+    },
+    {
+      "name": "peer-1-3-1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 100.34272407250278,
+            "to_y": 665.4984523439239,
+            "steps": 6,
+            "ms": 342,
+            "hold_ms": 2330
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 228.325
+    },
+    {
+      "name": "peer-1-4-1",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 84.90456619376259,
+            "to_y": 558.6102636128551,
+            "steps": 6,
+            "ms": 193,
+            "hold_ms": 406
+          }
+        ],
+        "wait_ms": 624,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "device": "portrait",
+        "canvas": [
+          390,
+          714
+        ]
+      },
+      "seconds": 242.788
+    }
+  ],
+  "method": "Two signed-out browser contexts in Chromium with ordinary hosted player input. Each connection is associated with its newly joined guest. Session identifiers are omitted. The resulting client readings are sequential and can differ slightly in time.",
+  "observer": "Chromium with ANGLE Metal enabled for additional observation"
+}

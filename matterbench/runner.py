@@ -8,7 +8,7 @@ import tempfile
 import traceback
 
 from . import VERSION
-from .adapters import GUIDES, VM, filename, isolated_parse, syntax_check, web
+from .adapters import GUIDES, IMAGE, SYNTAX_IMAGE, VM, filename, isolated_parse, syntax_check, web
 from .budget import Clock, Halt, Ledger
 from .core import append, digest, encode, ident, lines, now, provenance, read, write
 from .fixtures import generate
@@ -50,7 +50,13 @@ def source_for(c, turn, old, correction):
 def assess(raw, c, step, folder, clock, vm=None):
     if filename(c) == "World.lua":
         if c.get("vm_source_only"):
-            parsed = isolated_parse(raw, "lua", clock)
+            # Archived jobs used the full worker and did not declare a parser image.
+            if c.get("parser_image", IMAGE) == IMAGE:
+                parsed = isolated_parse(raw, "lua", clock)
+            elif c["parser_image"] == SYNTAX_IMAGE:
+                parsed = isolated_parse(raw, "lua", clock, parser_only=True)
+            else:
+                raise Halt("blocked", "Unknown Lua parser image")
             if not parsed["syntax"]:
                 return {**parsed, "build": False}
             return {
@@ -214,8 +220,18 @@ def run_trial(p, c, root, trial, workspace):
         provider = c["model_config"]["provider"]
         if c.get("vm_source_only") and (c["vm_test"] or name != "World.lua" or provider != "llama.cpp"):
             raise Halt("blocked", "Source-only requests must use offline inference without an editor.")
+        if c.get("vm_source_only") and "parser_image" in c and not p["host"].get("worker_image_id"):
+            raise Halt(
+                "infrastructure_error",
+                f"No local Lua worker. Run docker build --file Dockerfile.syntax --tag {SYNTAX_IMAGE} . "
+                "before starting a new experiment.",
+            )
         if c["vm_test"] and provider in KEYS and not os.getenv(KEYS[provider]):
             raise Halt("credentials_missing", f"Set {KEYS[provider]} before creating an editor")
+        if c.get("local_device") == "metal" and "MTL0:" not in (p["host"].get("llama_devices") or ""):
+            raise Halt(
+                "infrastructure_error", "llama-completion did not list the requested Metal device MTL0"
+            )
         if c["vm_test"] and provider == "llama.cpp":
             from .offline import checked_weights
 
@@ -223,7 +239,7 @@ def run_trial(p, c, root, trial, workspace):
                 raise Halt("infrastructure_error", "llama-completion missing")
             checked_weights(c)
         if c["vm_test"]:
-            vm = VM(workspace, clock, run)
+            vm = VM(workspace, clock, run, iteration=c.get("iteration"))
             vm.start(events)
         if (
             name == "World.lua"
@@ -231,7 +247,10 @@ def run_trial(p, c, root, trial, workspace):
             and not c.get("vm_source_only")
             and c["agent"] != "fixture"
         ):
-            raise Halt("blocked", "No VM test editor requested. Provider not called.")
+            hint = ""
+            if provider == "llama.cpp" and c["workflow"] == "direct" and len(task["turns"]) == 1:
+                hint = " Use --vm-source-only for local inference and isolated Lua parsing."
+            raise Halt("blocked", "No VM test editor requested. Provider not called." + hint)
         for n, turn in enumerate(task["turns"], 1):
             t0 = clock.elapsed()
             usd0 = attempts_usage(root, c)["inference_usd"]
@@ -622,5 +641,9 @@ def regression(a, b):
         "gains": [k for k in new if old.get(k) != "pass" and new[k] == "pass"],
         "seconds_delta": round(b["metrics"]["wall_seconds"] - a["metrics"]["wall_seconds"], 4),
         "inference_usd": [a["metrics"]["inference_usd"], b["metrics"]["inference_usd"]],
-        "changed_factors": [k for k in ca if ca[k] != cb[k] and k not in ("run", "repetition")],
+        "changed_factors": sorted(
+            k
+            for k in (ca.keys() | cb.keys()) - {"run", "repetition"}
+            if k not in ca or k not in cb or ca[k] != cb[k]
+        ),
     }

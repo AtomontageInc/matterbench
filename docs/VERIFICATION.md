@@ -4,7 +4,7 @@
 
 All [39 control worlds](probe-controls.json) matched their predictions in Chromium with the [revised movement check](PEER_REVIEW.md). The 37 previous cases kept the same scene hashes, expected results, observations, runtime and rendering decisions, and overview PNG hashes. The added island with no floor failed the movement check. With a barrier on the left, both players could move to the right and each page received the other player's update. This passed the movement check even though the treasure route remained blocked. The source bundle includes both new scenes in `docs/probe-worlds/cases.json.gz`.
 
-The [farm walkthrough](https://bench.virtualmatter.ai/farm/watch) runs for 82 seconds. An authored Three.js reference, a scripted sequence of keys, clicks and drags, and a 20 fps capture clock produced 1,640 frames at 1024 × 640. We checked the barn entrance and exit, the two distinct refill actions, both completed meals and 24 synthesized sounds. There are captions for each sound. This demonstrates the review procedure. The footage is excluded from model results.
+The [farm walkthrough](farm-reference/walkthrough.json) runs for 82 seconds. An authored Three.js reference, a scripted sequence of keys, clicks and drags, and a 20 fps capture clock produced 1,640 frames at 1024 × 640. We checked the barn entrance and exit, the two distinct refill actions, both completed meals and 24 synthesized sounds. There are captions for each sound. This demonstrates the review procedure. The footage is excluded from model results.
 
 After revising the two-client test we repeated the floor experiment on all 60 original records. Every movement observation, decision and recorded frame hash matched. We compared all 41 published PNGs byte for byte. Only the recorded input hash of the shared browser driver changed.
 
@@ -37,7 +37,7 @@ The [descent review](RAILWAY_REVIEW.md) repeated all fifteen railway trials and 
 
 ## Public pilot release · 16 December 2026
 
-A [source-only reproduction over HTTPS](https-pilots.json) downloaded the source from [the public gallery](https://bench.virtualmatter.ai/) at `7ce72f0` and fetched all 15 archives with their SHA-256 digests. A fresh Python and npm installation reproduced all 65 records, 35 groups, study notes, transition evidence, validation and camera diagnostics. It passed the three smoke checks and the five-width layout test. There was no repository history, model account or API credential in the extracted environment. The check reused the installed Chromium binary on the same host. An independent researcher has yet to replicate it. A separate check compared 85 deployed objects including all 18 ZIPs with the local release manifest.
+A [source-only reproduction over HTTPS](https-pilots.json) downloaded the source from the former public gallery at `7ce72f0` and fetched all 15 archives with their SHA-256 digests. A fresh Python and npm installation reproduced all 65 records, 35 groups, study notes, transition evidence, validation and camera diagnostics. It passed the three smoke checks and the five-width layout test. There was no repository history, model account or API credential in the extracted environment. The check reused the installed Chromium binary on the same host. An independent researcher has yet to replicate it. A separate check compared 85 deployed objects including all 18 ZIPs with the local release manifest.
 
 ## Gallery checks · 16 December 2026
 

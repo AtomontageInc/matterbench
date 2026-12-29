@@ -5,10 +5,10 @@ from pathlib import Path
 
 import pytest
 
-from matterbench import offline, runner
+from matterbench import adapters, offline, runner
 from matterbench.adapters import parse_evidence, practical_evidence
-from matterbench.budget import Halt
-from matterbench.cli import parser
+from matterbench.budget import Clock, Halt
+from matterbench.cli import historical_parser as parser
 from matterbench.core import lines, read
 from matterbench.plan import allocate, plan
 from matterbench.raw import parse_source
@@ -36,6 +36,36 @@ def test_parse_only_does_not_evaluate_javascript(checkout):
     # This is an authored test. The CLI only parses model source in Docker.
     assert parse_source(b"import './missing.js'; throw new Error('inert');", "javascript")["syntax"]
     assert not parse_source(b"function broken(", "javascript")["syntax"]
+
+
+def test_syntax_worker_keeps_the_offline_boundary(monkeypatch):
+    seen = []
+
+    def fake(cmd, seconds, *, data):
+        seen.append((cmd, data))
+        return 0, b'{"syntax":true,"compiler":"Lua 5.4.4","errors":[]}', b""
+
+    monkeypatch.setattr(adapters.shutil, "which", lambda _: "docker")
+    monkeypatch.setattr(adapters, "limited", fake)
+    for parser_only, image in ((True, adapters.SYNTAX_IMAGE), (False, adapters.IMAGE)):
+        result = adapters.isolated_parse("return 1", "lua", Clock(30), parser_only=parser_only)
+        assert result["syntax"]
+        cmd, content = seen[-1]
+        assert content == b"return 1"
+        assert cmd[-5:] == [image, "-m", "matterbench.raw", "--syntax-only", "lua"]
+        assert {"--network=none", "--read-only", "--cap-drop=ALL", "--pull=never"} <= set(cmd)
+        assert not any(part in cmd for part in ("--mount", "-v", "-e", "--env"))
+    with pytest.raises(ValueError, match="requires a source language"):
+        adapters.offline_worker("", Clock(1), parser_only=True)
+    assert len(seen) == 2
+
+
+def test_parser_only_image_cannot_enter_the_browser_path(monkeypatch):
+    from matterbench.raw import inspect
+
+    monkeypatch.setenv("MB_PARSER_ONLY", "1")
+    with pytest.raises(ValueError, match="only accepts syntax checks"):
+        inspect(b"throw new Error('inert')")
 
 
 @pytest.mark.parametrize(
@@ -124,6 +154,71 @@ def test_default_editor_guard_still_precedes_generation(checkout, monkeypatch):
     monkeypatch.setattr(offline, "infer", lambda *a: pytest.fail("No provider expected"))
     (r,) = runner.execute(allocate(plan(cfg)))
     assert r["status"] == "blocked" and r["metrics"]["model_calls"] == 0 and not r["steps"]
+    assert "--vm-source-only" in r["grade"]["errors"][0]
+
+
+@pytest.mark.parametrize(
+    "available,selected",
+    [
+        ([adapters.SYNTAX_IMAGE], adapters.SYNTAX_IMAGE),
+        ([adapters.SYNTAX_IMAGE, adapters.IMAGE], adapters.SYNTAX_IMAGE),
+        ([adapters.IMAGE], adapters.IMAGE),
+        ([], None),
+    ],
+)
+def test_native_local_generation_uses_the_planned_lua_worker(checkout, monkeypatch, available, selected):
+    from matterbench.cli import parser as current_parser
+
+    def inspect(args, **kwargs):
+        if args[0] == "docker" and args[-1] in available:
+            return "id-" + args[-1]
+
+    def parse(raw, language, clock, *, parser_only=False):
+        assert raw == "return {}" and language == "lua"
+        assert parser_only == (selected == adapters.SYNTAX_IMAGE)
+        return dict(syntax=True, compiler="Lua 5.4.4", errors=[])
+
+    calls = []
+
+    def infer(*args):
+        calls.append("generate")
+        return "return {}"
+
+    monkeypatch.setattr("matterbench.plan.tool_output", inspect)
+    monkeypatch.setattr(offline, "infer", infer)
+    monkeypatch.setattr(runner, "isolated_parse", parse)
+    args = current_parser().parse_args(
+        ["run", "--task", "signal", "--model", "qwen3-4b", "--vm-source-only"]
+    )
+    matrix = plan(args)
+    assert matrix["host"]["worker_image_id"] == ("id-" + selected if selected else None)
+    root = allocate(matrix)
+    (result,) = runner.execute(root)
+    if not selected:
+        assert not calls and not result["steps"]
+        assert result["status"] == "infrastructure_error"
+        assert "Dockerfile.syntax" in result["grade"]["errors"][0]
+        return
+    assert result["configuration"]["parser_image"] == selected
+    assert result["status"] == "blocked" and result["grade"]["execution"]["syntax"]
+    assert runner.reevaluate(root / result["id"])[1] == [result["grade"]]
+    assert calls == ["generate"]
+
+
+def test_archived_and_new_local_conditions_compare_in_either_order(checkout, monkeypatch):
+    from matterbench.grading import aggregate
+
+    original = prepared("--environment", "virtualmatter")
+    monkeypatch.setattr(offline, "infer", lambda *args: "return {}")
+    monkeypatch.setattr(
+        runner, "isolated_parse", lambda *args: dict(syntax=True, compiler="Lua 5.4.4", errors=[])
+    )
+    (old,) = runner.execute(allocate(original))
+    changed = dict(old["configuration"], local_device="metal", parser_image=adapters.SYNTAX_IMAGE)
+    new = dict(old, configuration=changed)
+    assert len(aggregate([old, new])) == 2
+    for one, two in ((old, new), (new, old)):
+        assert set(runner.regression(one, two)["changed_factors"]) == {"local_device", "parser_image"}
 
 
 def test_parser_never_supplies_a_grade_or_capture(checkout):
@@ -216,6 +311,7 @@ def test_source_guides_isolate_the_documentation_change(checkout, target, varian
             assert digest(d["instructions"][row["guide_key"]]) == row["documentation"]
 
 
+@pytest.mark.archived_renderer
 def test_public_source_appears_only_as_opt_in_text(checkout, monkeypatch):
     from matterbench.publish import build_site
     from playwright.sync_api import sync_playwright

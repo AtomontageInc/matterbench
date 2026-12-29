@@ -1,0 +1,109 @@
+{
+  "turn": 9,
+  "summary": {
+    "inserted": 214,
+    "deleted": 17,
+    "deleted_in_existing": 17,
+    "added_in_existing": 214,
+    "edited_files": 9,
+    "edited_bytes_after": 277053,
+    "bytes_before_edited_or_removed": 255174,
+    "new_files": 2,
+    "new_bytes_after": 6198,
+    "previous_custom_lines": 3651,
+    "previous_custom_bytes": 163253,
+    "current_custom_lines": 3848,
+    "current_custom_bytes": 172484
+  },
+  "group_files": {
+    "code": 2,
+    "document": 9
+  },
+  "files": [
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 162845,
+      "after_bytes": 172053,
+      "path": "Bellwater.lua",
+      "added": 213,
+      "removed": 16,
+      "before_lines": 3648,
+      "after_lines": 3845
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 7809,
+      "after_bytes": 8253,
+      "path": "Bellwater/Base.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 992,
+      "after_bytes": 1070,
+      "path": "Bellwater/Finish.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 9671,
+      "after_bytes": 11965,
+      "path": "Bellwater/Folk.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 7138,
+      "after_bytes": 7296,
+      "path": "Bellwater/Hunt.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1030,
+      "path": "Bellwater/VisitorCheck.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5168,
+      "path": "Bellwater/Visitors.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 30820,
+      "after_bytes": 31964,
+      "path": "Bellwater/Walk.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 33316,
+      "after_bytes": 41546,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 2175,
+      "after_bytes": 2475,
+      "path": "NOTES.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 408,
+      "after_bytes": 431,
+      "path": "assemble.sh",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 3,
+      "after_lines": 3
+    }
+  ]
+}

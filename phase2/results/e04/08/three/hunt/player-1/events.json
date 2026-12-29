@@ -1,0 +1,180 @@
+[
+  {
+    "player": 1,
+    "clock": "Controlled requestAnimationFrame",
+    "device": "portrait",
+    "observer": "Chromium with ANGLE Metal enabled for additional observation"
+  },
+  {
+    "tag": "start",
+    "frame": 10,
+    "simulation_ms": 2116.6667,
+    "wall_s": 2.953,
+    "file": "start.jpg",
+    "sha256": "cc69fdb869ce76767a9d393db046787be087bfabf91db94c450c38b9a3482f97"
+  },
+  {
+    "after": 10,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 10,
+    "stick": [
+      81.0,
+      740.0,
+      84.60561751396436,
+      692.0152740724405
+    ],
+    "held_ms": 2671.232876712329
+  },
+  {
+    "after": 43,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 43,
+    "stick": [
+      81.0,
+      740.0,
+      46.59907873218089,
+      706.3531425549828
+    ],
+    "held_ms": 766.1243846750058
+  },
+  {
+    "after": 53,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 53,
+    "stick": [
+      81.0,
+      740.0,
+      32.95042887128492,
+      742.6025207677461
+    ],
+    "held_ms": 63.069033133042296
+  },
+  {
+    "tag": "reach-1",
+    "frame": 59,
+    "simulation_ms": 6570.093,
+    "wall_s": 4.907,
+    "file": "reach-1.jpg",
+    "sha256": "24e66b4d6349347be70a79abfceecb30134074d53836a179d2121e17dbd12a3b"
+  },
+  {
+    "after": 59,
+    "name": "#collect",
+    "box": {
+      "x": 58.5,
+      "y": 600,
+      "width": 273,
+      "height": 52
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 59,
+    "touch": [
+      195.0,
+      626.0
+    ],
+    "control": "#collect",
+    "label": "Collect Sun"
+  },
+  {
+    "tag": "collect-1",
+    "frame": 63,
+    "simulation_ms": 8640.093,
+    "wall_s": 5.411,
+    "file": "collect-1.jpg",
+    "sha256": "ed5cb8ba13546a3f096aba6293874b0e7a654946a3664aa1ff8031cbf6cf64aa"
+  },
+  {
+    "tag": "reach-2",
+    "frame": 112,
+    "simulation_ms": 13093.5193,
+    "wall_s": 7.188,
+    "file": "reach-2.jpg",
+    "sha256": "05d51c50dc1e2448b3f98b1629107831432372fb5fc12e8c0ea2b3a50bea3fca"
+  },
+  {
+    "tag": "collect-2",
+    "frame": 116,
+    "simulation_ms": 15163.5193,
+    "wall_s": 7.681,
+    "file": "collect-2.jpg",
+    "sha256": "25033912271af0d9e81b46f151863bd447880f5127b750ed65fbc0d4c88e471c"
+  },
+  {
+    "tag": "crown",
+    "frame": 120,
+    "simulation_ms": 16023.5193,
+    "wall_s": 8.164,
+    "file": "crown.jpg",
+    "sha256": "a6dbab07e644696804f67d9c9cff83d1730e29b4561fdbbc564bec0c2033e1d3"
+  },
+  {
+    "after": 120,
+    "name": "#again",
+    "box": {
+      "x": 58.5,
+      "y": 600,
+      "width": 273,
+      "height": 52
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 120,
+    "touch": [
+      195.0,
+      626.0
+    ],
+    "control": "#again",
+    "label": "Hunt again"
+  },
+  {
+    "tag": "vote-1",
+    "frame": 124,
+    "simulation_ms": 17413.5193,
+    "wall_s": 8.658,
+    "file": "vote-1.jpg",
+    "sha256": "7654834e0f06c4cc0479b3bf44a254780e84adccd75a2cc76b654f9582bb49b8"
+  },
+  {
+    "tag": "vote-2",
+    "frame": 128,
+    "simulation_ms": 18803.5193,
+    "wall_s": 9.159,
+    "file": "vote-2.jpg",
+    "sha256": "683f301a2195b9e2986e8b15ddaaa7051340150503095f6474da135470c55738"
+  }
+]

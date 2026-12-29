@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "index": 8,
+      "by_seconds": 928.092,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-8.jpg",
+      "sha256": "0568faa91eb974040dd5f4349e84dd1489aeaa76b1825b8c1aee10f00a9216ce"
+    },
+    {
+      "index": 9,
+      "by_seconds": 943.541,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "swipe",
+          "x": 90,
+          "y": 756,
+          "to_x": 91,
+          "to_y": 698,
+          "x2": 316,
+          "y2": 739,
+          "to_x2": 241,
+          "to_y2": 749,
+          "ms": 600,
+          "hold_ms": 700
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-9.jpg",
+      "sha256": "195091977fa5e2af30525feb0e0cf417f68bb88598f1392853b227d7e5743a7b"
+    }
+  ],
+  "by_seconds": 943.541,
+  "observation": "A two-finger gesture advanced from an open lane to a numbered house wall, changing the angle of view. The optional JavaScript only read state before the gesture. This bounds the first observed walk, not when it became possible."
+}

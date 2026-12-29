@@ -1,0 +1,39 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 4.769
+  },
+  {
+    "tag": "arrival",
+    "frame": 6,
+    "simulation_ms": 351.6667,
+    "wall_s": 4.789,
+    "file": "arrival.jpg",
+    "sha256": "4270b766bab5b84fb7a0fdc172f36f7acb1ce986d19741d024dd4adf607cdf3d"
+  },
+  {
+    "target": [
+      0,
+      13
+    ],
+    "from_frame": 6,
+    "speed": 3.65,
+    "max_step_ms": 102,
+    "keys": []
+  },
+  {
+    "tag": "missed-10",
+    "frame": 10,
+    "simulation_ms": 759.6667,
+    "wall_s": 5.598,
+    "file": "missed-10.jpg",
+    "sha256": "53ed9b21732a973f9a652ba4a55eee13f90ad501471dc78cfefe27b53526f65e"
+  }
+]

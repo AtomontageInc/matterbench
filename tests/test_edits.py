@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 from matterbench import offline, runner
 from matterbench.browser import inspect
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import digest, encode, lines, read, write
 from matterbench.edits import apply_edits
 from matterbench.plan import allocate, plan
@@ -44,9 +44,14 @@ def test_bad_commands(bad):
         apply_edits(None, json.dumps(bad))
 
 
-def test_edit_kit_does_not_supply_signal_by_default(checkout):
+def test_edit_kit_does_not_supply_signal_by_default():
     base = apply_edits(None, encode([["spawn", 0, 0, 5], FLOOR]))
     assert len(base["parts"]) == 1 and not base["features"]
+
+
+@pytest.mark.archived_renderer
+def test_archived_edit_kit_signal_playback(checkout):
+    base = apply_edits(None, encode([["spawn", 0, 0, 5], FLOOR]))
     world = apply_edits(base, encode([BEAM, ["enable", "toggle"]]))
     result = inspect(world, checkout / "evidence", "signal", 1)
     assert result["runtime"] and all(p["status"] == "pass" for p in result["probes"].values())

@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 274.486,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "ff34358a5db0b5b9d2c3baa11d6b8f8fca3db1e964bbe1b79a642fddca203b10"
+    },
+    {
+      "index": 1,
+      "by_seconds": 289.491,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "o"
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-1.jpg",
+      "sha256": "4426a6a16857da39e6c108ff35d2dcec5136098cbfe44c4d85f1b8a1d5da442f"
+    }
+  ],
+  "by_seconds": 289.491,
+  "observation": "The creator pressed O. The pier view changed to a map of the harbour, with a Return control. The accompanying expression read renderer statistics."
+}

@@ -5,7 +5,8 @@ import math
 import random
 import shlex
 from . import VERSION
-from .adapters import ENVS, WORKFLOWS, TRACKS, GUIDES, IMAGE, guide
+from .virtual_matter import REVISIONS
+from .adapters import ENVS, WORKFLOWS, TRACKS, GUIDES, IMAGE, SYNTAX_IMAGE, guide
 from .budget import ceiling
 from .core import RUNS, catalog, command as tool_output, digest, ident, now, provenance, read, suite, write
 from .offline import WEIGHTS, context_tokens, pinned
@@ -76,6 +77,11 @@ def plan(a):
                     "Paid mode requires --allow-paid and positive --max-cost and --experiment-cost"
                 )
     envs = csv(a.environment)
+    iteration = getattr(a, "iteration", None)
+    if iteration is not None and (
+        envs != ["virtualmatter"] or iteration not in REVISIONS or a.track != "practical"
+    ):
+        raise ValueError("A platform is a pinned Virtual Matter iteration")
     flows = csv(a.workflow)
     docs = csv(a.documentation)
     if set(envs) - set(ENVS) or set(flows) - set(WORKFLOWS) or a.track not in TRACKS:
@@ -88,6 +94,9 @@ def plan(a):
     if a.max_time == 0:
         raise ValueError("max-time must be positive")
     offline = any(r["provider"] == "llama.cpp" for r in providers.values())
+    device = getattr(a, "local_device", None)
+    if device and not all(r["provider"] == "llama.cpp" for r in providers.values()):
+        raise ValueError("--local-device is only available for pinned llama.cpp experiments")
     if a.local_context is not None and not all(r["provider"] == "llama.cpp" for r in providers.values()):
         raise ValueError("--local-context is only available for pinned llama.cpp experiments")
     if a.vm_source_only and (
@@ -120,12 +129,25 @@ def plan(a):
         if task["assets"] == "assisted" and not a.dry_run:
             raise ValueError("Asset-assisted tasks require a registered asset adapter")
     host = provenance()
-    if a.track == "practical" and ("threejs" in envs or a.vm_source_only):
-        host["worker_image_id"] = tool_output(["docker", "image", "inspect", "--format", "{{.Id}}", IMAGE])
+    if iteration is not None:
+        host.pop("three", None)
+    parser_image = None
+    inspect_image = ["docker", "image", "inspect", "--format", "{{.Id}}"]
+    if iteration is not None and a.vm_source_only:
+        # Native source checks need only the parser. Keep full-worker installations usable.
+        parser_image = SYNTAX_IMAGE
+        image_id = tool_output([*inspect_image, parser_image])
+        if not image_id and (full := tool_output([*inspect_image, IMAGE])):
+            parser_image, image_id = IMAGE, full
+        host["worker_image_id"] = image_id
+    elif a.track == "practical" and ("threejs" in envs or a.vm_source_only):
+        host["worker_image_id"] = tool_output([*inspect_image, IMAGE])
     if offline:
         host["llama_cpp"] = (
             tool_output(["llama-completion", "--version"], include_stderr=True) or "unavailable"
         ).splitlines()[-2:]
+        if device == "metal":
+            host["llama_devices"] = tool_output(["llama-completion", "--list-devices"], include_stderr=True)
     jobs = []
     instructions = {}
     for tid, env, model, flow, doc, rep in itertools.product(
@@ -133,6 +155,10 @@ def plan(a):
     ):
         t = tasks[tid]
         key, technical = technical_guide(env, a.track, flow, doc)
+        if iteration is not None:
+            technical = technical.replace(
+                "Target iteration076 or later.", f"Target Virtual Matter release/iteration{iteration:03}."
+            )
         instructions[key] = technical
         grammar = {"structured": "world.gbnf", "edits": "edits.gbnf", "assembly": "assembly.gbnf"}.get(flow)
         local = providers[model]["provider"] == "local"
@@ -156,6 +182,11 @@ def plan(a):
                 "agent": "fixture" if local else "source-agent-v1",
                 "harness": VERSION,
                 "environment": env,
+                **(
+                    {"iteration": iteration, "engine_revision": REVISIONS[iteration]}
+                    if iteration is not None
+                    else {}
+                ),
                 "track": a.track,
                 "assets": t["assets"],
                 "domain": t["domain"],
@@ -186,6 +217,8 @@ def plan(a):
                 else t["budget"]["usd"],
                 "vm_test": a.vm_test and env == "virtualmatter",
                 **({"vm_source_only": True} if env == "virtualmatter" and a.vm_source_only else {}),
+                **({"parser_image": parser_image} if parser_image else {}),
+                **({"local_device": device} if device else {}),
             }
         )
         if providers[model]["provider"] == "llama.cpp" and (
@@ -218,6 +251,10 @@ def plan(a):
     for k in ("max_time", "max_cost", "experiment_cost", "local_context"):
         if (v := getattr(a, k)) is not None:
             command += ["--" + k.replace("_", "-"), str(v)]
+    if iteration is not None:
+        command += ["--iteration", str(iteration)]
+    if device:
+        command += ["--local-device", device]
     if docs != ["base"]:
         command += ["--documentation", a.documentation]
     if a.models_file != "models.json":

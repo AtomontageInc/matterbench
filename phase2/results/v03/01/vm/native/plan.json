@@ -1,0 +1,110 @@
+{
+  "units": "metres, radians about Y",
+  "ground": 8,
+  "eye_height": 1.68,
+  "water": 7.1,
+  "sites": [
+    {
+      "key": "inn",
+      "name": "The Marigold Inn",
+      "x": -10,
+      "z": -14,
+      "yaw": 0,
+      "width": 7.1,
+      "depth": 6,
+      "open": true,
+      "door": [
+        -10.0,
+        -11.0
+      ],
+      "base_y": 8
+    },
+    {
+      "key": "hall",
+      "name": "Tide Hall",
+      "x": 0,
+      "z": -15.5,
+      "yaw": 0,
+      "width": 7.7,
+      "depth": 6,
+      "open": true,
+      "door": [
+        0.0,
+        -12.5
+      ],
+      "base_y": 8
+    },
+    {
+      "key": "pilot",
+      "name": "The Pilot’s House",
+      "x": 9.5,
+      "z": -14,
+      "yaw": 0,
+      "width": 6.7,
+      "depth": 6,
+      "open": true,
+      "door": [
+        9.5,
+        -11.0
+      ],
+      "base_y": 8
+    },
+    {
+      "key": "fish",
+      "name": "Bluefin Fishery",
+      "x": -11.5,
+      "z": -4,
+      "yaw": 1.5707963267948966,
+      "width": 6.8,
+      "depth": 6,
+      "open": true,
+      "door": [
+        -8.5,
+        -4.0
+      ],
+      "base_y": 8
+    },
+    {
+      "key": "light",
+      "name": "East Light",
+      "x": 14,
+      "z": -2,
+      "yaw": -1.5707963267948966,
+      "width": 4.62,
+      "depth": 4.54,
+      "open": false,
+      "door": [
+        11.73,
+        -2.0
+      ],
+      "base_y": 8
+    }
+  ],
+  "boats": [
+    {
+      "x": -4.46,
+      "z": 8.48,
+      "yaw": 0.24434609527920614
+    },
+    {
+      "x": 4.56,
+      "z": 10.48,
+      "yaw": -0.2792526803190927
+    },
+    {
+      "x": 6.91,
+      "z": 2.81,
+      "yaw": -1.3439035240356338
+    }
+  ],
+  "square": [
+    0,
+    -5.65
+  ],
+  "pier": [
+    0,
+    17.35
+  ],
+  "source": "Harbour.lua and Walk.lua",
+  "method": "Locations and dimensions from the submitted construction code. Door axes bound the front face. Compare them with the independent close-range rays and recorded input routes. An open door in this plan means designed as an opening and requires a separate traversal check."
+}

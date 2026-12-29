@@ -1,0 +1,645 @@
+{
+  "layout": "portrait",
+  "complete": true,
+  "metric": "sum_intensity",
+  "method": "Original controls of the player. The illumination measurement follows the saved frame. Mean pixel values use the Pillow L conversion on a 0 to 255 scale over four fixed regions. People, shadows, fog, interface and camera movement can affect these means.",
+  "samples": [
+    {
+      "label": "day",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 89.0,
+        "pad_y": 595.0,
+        "map_x": 46.0,
+        "map_y": 77.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 1.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 151.0,
+        "shown": 0.0,
+        "app_time": 108.79905,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "portrait-light-day.jpg",
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        108.648,
+        97.075,
+        101.917,
+        79.805
+      ],
+      "sha256": "97b2fde7773db0c2fa41c0a85140b5e462989f83f8d1ad3b3c53c53b6610f7b5",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 0.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 301.5,
+        "button_y": 104.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 38.0
+      }
+    },
+    {
+      "label": "night",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 89.0,
+        "pad_y": 595.0,
+        "map_x": 46.0,
+        "map_y": 77.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 1.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 151.0,
+        "shown": 0.0,
+        "app_time": 129.88885,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "portrait-light-night.jpg",
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        96.567,
+        82.758,
+        89.819,
+        89.964
+      ],
+      "sha256": "264f84f254c76ec65a8cfbc35a742a4376b34d05c0f73925e6566e6d1a3821f8",
+      "lighting": {
+        "night": 1.0,
+        "blend": 1.0,
+        "lamps": 83.0,
+        "active": 83.0,
+        "sum_intensity": 83.5856,
+        "button_x": 301.5,
+        "button_y": 104.0,
+        "sun_angle_a": -17.0,
+        "sun_angle_b": -25.0
+      }
+    },
+    {
+      "label": "return",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 89.0,
+        "pad_y": 595.0,
+        "map_x": 46.0,
+        "map_y": 77.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 1.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 151.0,
+        "shown": 0.0,
+        "app_time": 151.18911,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "portrait-light-return.jpg",
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        108.614,
+        96.989,
+        101.999,
+        79.805
+      ],
+      "sha256": "6f536b386e83882e6927413de97023c16deb55a6269ae1d25e39b4a32e828e38",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 83.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 301.5,
+        "button_y": 104.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 38.0
+      }
+    },
+    {
+      "label": "dusk",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 89.0,
+        "pad_y": 595.0,
+        "map_x": 46.0,
+        "map_y": 77.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 1.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 151.0,
+        "shown": 0.0,
+        "app_time": 171.77885,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "portrait-light-dusk.jpg",
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        96.654,
+        83.22,
+        89.881,
+        88.759
+      ],
+      "sha256": "224898ea973c0ff0ef1315d20313cdc9396e63695e1ced4844ec70cfc23c466f",
+      "lighting": {
+        "night": 1.0,
+        "blend": 1.0,
+        "lamps": 83.0,
+        "active": 83.0,
+        "sum_intensity": 83.5856,
+        "button_x": 301.5,
+        "button_y": 104.0,
+        "sun_angle_a": -17.0,
+        "sun_angle_b": -25.0
+      }
+    },
+    {
+      "label": "walk",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 89.0,
+        "pad_y": 595.0,
+        "map_x": 46.0,
+        "map_y": 77.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 1.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 151.0,
+        "shown": 0.0,
+        "app_time": 202.534845,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "portrait-light-walk.jpg",
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        100.305,
+        88.21,
+        89.559,
+        92.757
+      ],
+      "sha256": "479fee54954bb12b04771004fa8e1f21450e5844ae51cc5f9618c901c2415a7b",
+      "lighting": {
+        "night": 1.0,
+        "blend": 1.0,
+        "lamps": 83.0,
+        "active": 83.0,
+        "sum_intensity": 83.5856,
+        "button_x": 301.5,
+        "button_y": 104.0,
+        "sun_angle_a": -17.0,
+        "sun_angle_b": -25.0
+      }
+    },
+    {
+      "label": "dawn",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 89.0,
+        "pad_y": 595.0,
+        "map_x": 46.0,
+        "map_y": 77.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 1.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 151.0,
+        "shown": 0.0,
+        "app_time": 224.569885,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "portrait-light-dawn.jpg",
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        88.479,
+        104.742,
+        95.91,
+        79.807
+      ],
+      "sha256": "d255aebb338d287d092d130fd950723ef22c4f1ec68e7cdd7285030ae7cd4a04",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 83.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 301.5,
+        "button_y": 104.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 38.0
+      }
+    },
+    {
+      "label": "reset",
+      "eye": {
+        "x": 0.32,
+        "y": 3.78,
+        "z": 19.5,
+        "yaw": 1.0,
+        "pitch": 2.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0,
+        "ui_scale": 0.7,
+        "pad_x": 89.0,
+        "pad_y": 595.0,
+        "map_x": 46.0,
+        "map_y": 77.0,
+        "actor_x": 0.32,
+        "actor_y": 3.78,
+        "actor_z": 19.5,
+        "touched": 1.0,
+        "car_x": 0.0,
+        "car_y": 2.0,
+        "car_z": 31.0,
+        "aboard": 0.0,
+        "running": 0.0,
+        "journey_time": 0.0,
+        "mode": 0.0,
+        "service": 0.0,
+        "rail_top": 151.0,
+        "shown": 0.0,
+        "app_time": 243.186975,
+        "wheel_x": -5.67,
+        "wheel_right_x": 1.0,
+        "wheel_right_y": 0.0,
+        "linkage_x": 0.292,
+        "linkage_y": 2.0,
+        "linkage_z": 31.0
+      },
+      "frame": "portrait-light-reset.jpg",
+      "size": [
+        390,
+        714
+      ],
+      "regions": [
+        [
+          58,
+          228,
+          332,
+          478
+        ],
+        [
+          121,
+          293,
+          269,
+          464
+        ],
+        [
+          16,
+          286,
+          98,
+          486
+        ],
+        [
+          292,
+          286,
+          374,
+          486
+        ]
+      ],
+      "mean_8bit": [
+        86.117,
+        100.095,
+        95.538,
+        79.804
+      ],
+      "sha256": "d18731a0bd6ef026494375009c992cf7224442ea6b6215bc5ccb784742c4f9ce",
+      "lighting": {
+        "night": 0.0,
+        "blend": 0.0,
+        "lamps": 83.0,
+        "active": 0.0,
+        "sum_intensity": 0.0,
+        "button_x": 301.5,
+        "button_y": 104.0,
+        "sun_angle_a": 32.0,
+        "sun_angle_b": 38.0
+      }
+    }
+  ]
+}

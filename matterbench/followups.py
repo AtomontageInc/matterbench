@@ -5,7 +5,7 @@ from pathlib import Path
 import tempfile
 
 from matterbench.bundles import open_example
-from matterbench.core import catalog, digest, read
+from matterbench.core import archive_catalog, digest, read
 
 
 def regenerate(study):
@@ -24,7 +24,7 @@ def regenerate(study):
             for key in meta["runs"]:
                 runs.append(read(bundle / key / "result.json"))
                 (bundle / key).rename(folder / key)
-        return study.calculate(experiments, runs, catalog(), folder)
+        return study.calculate(experiments, runs, archive_catalog(), folder)
 
 
 def rebuild(study, description):

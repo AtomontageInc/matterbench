@@ -1,0 +1,79 @@
+<div class="narrow">
+  <div class="section-title">
+    <p class="kicker">Method · Virtual Matter</p>
+    <h1>How we test each build</h1>
+    <p>Can a coding agent build a playable world from a short brief? We check its native editable voxels, then test what the player can do.</p>
+  </div>
+  <div class="steps">
+    <section>
+      <h2>What changed?</h2>
+      <dl class="conditions">
+        <div><dt><a href="/instructions/">Instructions</a></dt><dd>Project guides alone or with an index, a lookup tool and directions to use it. Both indexed creators made two lookups.</dd></div>
+        <div><dt><a href="/harness/">Harnesses</a></dt><dd>Compare capture timing or the <a href="/harness/context/">amount of history</a> the agent could keep. The capture test also changed the tool instructions.</dd></div>
+        <div><dt><a href="/platform/">Platforms</a></dt><dd>Astra built the same two worlds on Virtual Matter 79 and 80. A separate <a href="/platform/tools/">ring test</a> compares voxel tools.</dd></div>
+        <div><dt><a href="/model/">Models</a></dt><dd>Five models received the same three briefs on Virtual Matter 80. Select two Claude models to keep the coding tool fixed. A <a href="/model/farm/">farm</a> compares three models, and <a href="/model/props/">six props</a> compare Astra, Opus, Sonnet and Fable.</dd></div>
+        <div><dt><a href="/effort/">Effort</a></dt><dd>GPT-6.3 Astra at medium and high effort on two world briefs. Both medium sessions stopped about four minutes early. We checked their saved builds.</dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>Five models, three briefs</h2>
+      <p>Each model had one attempt per brief, with 30 minutes for each world and 35 for the door knocker. We kept failed attempts and tested submissions without repairs.</p>
+      <details class="fold"><summary>What the comparison can show $more</summary>
+        <p>GPT-6.3 Astra used Codex CLI. Opus 5.6, Sonnet 5.6 and Fable 5.2 used Claude Code 2.1.357. NemoChonk-Nano used a text-only tool loop on the team server. These results describe each model with its tools.</p>
+        <p><a class="text-link" href="/data/nemo.json">NemoChonk-Nano</a> hit the 160-action limit on each brief without writing a file. The tool loop targeted 24K tokens. For 303 of 308 repeated requests, the previous answer had already left the conversation. The <a class="text-link" href="/data/models.json">earlier local Qwen3 4B trials</a> remain in the data.</p>
+        <p>In a separate <a href="/harness/context/">128K context test</a>, NemoChonk repeated 13 of 330 tool calls. It shaped terrain in both editors and submitted no knocker recipe. No earlier answer had left the window on those 13 repeats. One run per setting limits what we can conclude.</p>
+        <p>All ten hosted runs shared 573 Lua and Markdown files. Sonnet and Fable used North America for Lighthouse and Asia for Fishing Village. The others used Europe. The two patches of iteration 80 exposed the same 49 voxel tools. The door knockers shared one Studio build, the same nine starter files and the same player.</p>
+        <p>Sonnet’s Lighthouse host recovered on a newer patch. All 169 voxel probes agreed on hits and misses. The <a href="/data/sonnet-lighthouse-cameras.csv">hosted player</a> supplied the views and score. The <a href="/data/cinder-replay.json">local Studio replay</a> remains unscored.</p>
+        <p>We checked construction code and sampled walls, roofs and moving objects in the live scene. Static voxels appear in the terrain layer. Boats, lenses and other moving parts have their own editable volumes.</p>
+        <p>A quota limit stopped the first Fable request before generation. The <a href="/data/fable.json">24 December follow-up</a> used three fresh sessions. Its two world editors lacked the glove model. We excluded all <a href="/data/starter-80.csv">starter objects</a> from construction counts.</p>
+        <a class="text-link" href="/model/">Compare the builds $arrow</a>
+      </details>
+    </section>
+    <section>
+      <h2>Farm and prop interiors</h2>
+      <p>Astra, Opus and Sonnet each had one attempt and 30 minutes to build the same farm. We played each farm signed out and checked 13 requirements. In a separate test, Astra, Opus, Sonnet and Fable each wrote six props from text alone.</p>
+      <details class="fold"><summary>How these differ from the other tests $more</summary>
+        <p>Astra’s farm ran a day after the other two, in Codex CLI. Its result was planned after we had seen the others. The request matched apart from the clock.</p>
+        <p>Claude Opus 5.5 and GPT-6.2 Astra judged the props from unlabelled drawings, each pair twice with the order swapped. Neither competed. Fable judged a first round without Astra, then joined the contest, so every pair was judged again. One answer per prop cannot rank the models.</p>
+        <p>Opus made all 222 props in the <a href="/model/catalogue/">Slab prop catalogue</a>. Astra made 54 of them again from the same request, a day later in Codex CLI. They are shown side by side without a score.</p>
+        <a class="text-link" href="/data/farm.json">Farm evidence $arrow</a>
+      </details>
+    </section>
+    <section>
+      <h2>Same Astra, two releases</h2>
+      <p>We repeated Lighthouse and Fishing Village with GPT-6.3 Astra at high effort, Codex CLI 0.178.0, project guides, two-pass capture and 30 minutes per world. Only the time windows in the requests changed.</p>
+      <details class="fold"><summary>What differs between runs $more</summary>
+        <p>Iteration 79 ran first. Each release supplied its own editor, tools and starter project. A new check on 80 screens for mesh construction and unbounded Lua. One attempt per release cannot separate a version effect from run-to-run variation.</p>
+        <p>The 79 results also appear in Instructions and Harnesses. The 80 results appear in Models and Effort. Each represents one session wherever it appears.</p>
+        <p>For <a href="/effort/">Effort</a>, only the reasoning setting changed in Astra’s command. The two medium launchers stopped unexpectedly after about 26 minutes. Both saved projects were tested unchanged. Starter assets differed. The cause of the interruption is unknown.</p>
+      </details>
+    </section>
+    <section>
+      <h2>Six builds on iteration 79</h2>
+      <p>Each isolated creator had 30 minutes, Codex CLI 0.178.0 and GPT-6.3 Astra at high effort. A separate sponsor-run review checked the source, editable volumes, landmark positions and player actions.</p>
+      <p>One run per setting and brief. We count only verified requirements. A partial touch result stays in the denominator. The registered guide comparison found all checks verified for one of two indexed builds and neither of the two project-guide builds.</p>
+      <details class="fold"><summary>Sampling and limits $more</summary>
+        <p>The guide and capture comparisons reuse two runs. Order was fixed. New capture instructions arrived with the new tool. Timing, chance and tool failures can affect results. Skerry timed out and its saved output remains included.</p>
+        <p>Each final view uses its saved camera after at least two seconds at that pose. The first creator image is shown separately. Phone controls used emulated touch in both orientations. No physical phone was tested.</p>
+        <p>Project parts contain no mesh components. The 11 meshes in each server inventory belong to editor and inspection helpers. A polyhedron brush writes editable voxels. Water effects and starter tools do not count as project construction.</p>
+      </details>
+    </section>
+    <section>
+      <h2>Door knocker on iteration 80</h2>
+      <p>Sonnet’s ring reached 60.08° and struck the plate. Its recording failed the timing check. Astra, Opus and Fable stopped at the starting-position check. Nemo submitted no recipe. No trial qualified for the 35° edit.</p>
+      <details class="fold"><summary>Motion checks $more</summary>
+        <p>The fixed plate and moving ring must be separate, editable voxel bodies. The tester holds the lift control for 1.6 seconds and samples motion at 60 Hz. A strike needs contact within 5° of vertical at 0.15 m/s or faster.</p>
+        <p>Four hand-built cases check the tester. The Astra, Opus and Fable measurements come from unscored playbacks. The Sonnet trace is from the original test. We withheld three clips that failed timing checks.</p>
+        <p>The first Studio missed Fable’s recipe file before construction. A fresh Studio loaded the identical file. After reload, the ring was 21.86 mm from its specified position. The limit was 6 mm.</p>
+        <p>Server $server · Player $player. All player inputs and checks refer to this Virtual Matter build.</p>
+        <a class="text-link" href="/controls/">Control tests $arrow</a>
+      </details>
+      <a class="text-link" href="/model/knocker/">Compare the door knockers $arrow</a>
+    </section>
+    <section>
+      <h2>Check the evidence</h2>
+      <p>The download includes the recorded positions, native inventory, SDK function names, motion traces and three offline Python checks. Atomontage owns Virtual Matter and sponsored these trials.</p>
+      <a class="primary" href="/matterbench-data.zip" download>$download Download data</a>
+    </section>
+  </div>
+</div>

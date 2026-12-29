@@ -1,0 +1,105 @@
+{
+  "units": "metres, radians about Y",
+  "ground": -2,
+  "eye_height": 1.62,
+  "water": -3,
+  "sites": [
+    {
+      "key": "inn",
+      "name": "Lantern Inn",
+      "x": 0,
+      "z": -11,
+      "yaw": 0,
+      "width": 7.6,
+      "depth": 6,
+      "open": true,
+      "door": [
+        0.0,
+        -8.0
+      ]
+    },
+    {
+      "key": "loft",
+      "name": "Net Loft",
+      "x": -9,
+      "z": -10,
+      "yaw": 0,
+      "width": 6.4,
+      "depth": 6,
+      "open": true,
+      "door": [
+        -9.0,
+        -7.0
+      ]
+    },
+    {
+      "key": "bakery",
+      "name": "Hearth Bakery",
+      "x": 9,
+      "z": -10,
+      "yaw": 0,
+      "width": 6.4,
+      "depth": 6,
+      "open": true,
+      "door": [
+        9.0,
+        -7.0
+      ]
+    },
+    {
+      "key": "fish",
+      "name": "Fish Hall",
+      "x": -11,
+      "z": 0,
+      "yaw": 1.5707963267948966,
+      "width": 6.5,
+      "depth": 6,
+      "open": true,
+      "door": [
+        -8.0,
+        0.0
+      ]
+    },
+    {
+      "key": "chart",
+      "name": "Chart House",
+      "x": 11,
+      "z": 0,
+      "yaw": -1.5707963267948966,
+      "width": 6.5,
+      "depth": 6,
+      "open": true,
+      "door": [
+        8.0,
+        0.0
+      ]
+    }
+  ],
+  "boats": [
+    {
+      "x": -3.82,
+      "z": 13.3,
+      "yaw": -0.20943951023931956
+    },
+    {
+      "x": 4.1,
+      "z": 11.38,
+      "yaw": 0.2617993877991494
+    },
+    {
+      "x": -6.68,
+      "z": 8.28,
+      "yaw": 1.8151424220741028
+    }
+  ],
+  "square": [
+    0,
+    -1
+  ],
+  "pier": [
+    0,
+    17.6
+  ],
+  "source": "Harbor Works.lua, Harbor Walk.lua, Construction.txt and Tide.lua",
+  "method": "Locations and dimensions from the submitted construction code. Door axes bound the front face. Compare them with the independent close-range rays and recorded input routes. An open door in this plan means designed as an opening and requires a separate traversal check."
+}

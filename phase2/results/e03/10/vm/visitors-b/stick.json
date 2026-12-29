@@ -1,0 +1,212 @@
+{
+  "method": "Real touch events with two intermediate joystick positions. Stick displacement and hold time depend on distance left and measured travel. The submitted controller moves each guest. Corrections on the same walk stay in this trace.",
+  "steps": [
+    {
+      "player": 1,
+      "stage": "peer-1",
+      "move": 0,
+      "from_x": 0.0,
+      "from_z": 17.1,
+      "to_x": -0.328221,
+      "to_z": 14.710561,
+      "target_x": -0.46,
+      "target_z": 13.86,
+      "hold_ms": 1279,
+      "stick": {
+        "op": "swipe",
+        "x": 93.0,
+        "y": 612.0,
+        "to_x": 89.33274824043347,
+        "to_y": 586.1697919543575,
+        "steps": 2,
+        "ms": 90,
+        "hold_ms": 1279
+      },
+      "travel_m": 2.4118763980689404
+    },
+    {
+      "player": 1,
+      "stage": "peer-1",
+      "move": 1,
+      "from_x": -0.328221,
+      "from_z": 14.710561,
+      "to_x": -0.427122,
+      "to_z": 14.023803,
+      "target_x": -0.46,
+      "target_z": 13.86,
+      "hold_ms": 1610,
+      "stick": {
+        "op": "swipe",
+        "x": 93.0,
+        "y": 612.0,
+        "to_x": 91.39087943041675,
+        "to_y": 601.6140113312038,
+        "steps": 2,
+        "ms": 90,
+        "hold_ms": 1610
+      },
+      "travel_m": 0.6938428917017176
+    },
+    {
+      "player": 1,
+      "stage": "peer-2",
+      "move": 0,
+      "from_x": -0.427122,
+      "from_z": 14.023803,
+      "to_x": -0.452474,
+      "to_z": 11.957959,
+      "target_x": -0.48,
+      "target_z": 11.86,
+      "hold_ms": 1719,
+      "stick": {
+        "op": "swipe",
+        "x": 93.0,
+        "y": 612.0,
+        "to_x": 92.53749550935903,
+        "to_y": 593.0740080116042,
+        "steps": 2,
+        "ms": 90,
+        "hold_ms": 1719
+      },
+      "travel_m": 2.0659995537850424
+    },
+    {
+      "player": 2,
+      "stage": "peer-3",
+      "move": 0,
+      "from_x": 0.0,
+      "from_z": 17.1,
+      "to_x": 0.467541,
+      "to_z": 9.900878,
+      "target_x": 0.43,
+      "target_z": 9.81,
+      "hold_ms": 2063,
+      "stick": {
+        "op": "swipe",
+        "x": 80.6,
+        "y": 249.6,
+        "to_x": 82.82523109269732,
+        "to_y": 211.8745705447361,
+        "steps": 2,
+        "ms": 90,
+        "hold_ms": 2063
+      },
+      "travel_m": 7.214288056181636
+    },
+    {
+      "player": 2,
+      "stage": "peer-4",
+      "move": 0,
+      "from_x": 0.467541,
+      "from_z": 9.900878,
+      "to_x": 0.45088,
+      "to_z": 8.192242,
+      "target_x": 0.43,
+      "target_z": 7.99,
+      "hold_ms": 1301,
+      "stick": {
+        "op": "swipe",
+        "x": 80.6,
+        "y": 249.6,
+        "to_x": 80.26026859436922,
+        "to_y": 232.3072995144264,
+        "steps": 2,
+        "ms": 90,
+        "hold_ms": 1301
+      },
+      "travel_m": 1.7087172292152382
+    },
+    {
+      "player": 1,
+      "stage": "approach-0",
+      "move": 0,
+      "from_x": -0.452474,
+      "from_z": 11.957959,
+      "to_x": 0.032722,
+      "to_z": 9.004608,
+      "target_x": 0,
+      "target_z": 8.91,
+      "hold_ms": 1719,
+      "stick": {
+        "op": "swipe",
+        "x": 93.0,
+        "y": 612.0,
+        "to_x": 96.64970520163651,
+        "to_y": 587.4148264504153,
+        "steps": 2,
+        "ms": 90,
+        "hold_ms": 1719
+      },
+      "travel_m": 2.992941243595839
+    },
+    {
+      "player": 1,
+      "stage": "approach-1",
+      "move": 0,
+      "from_x": 0.032722,
+      "from_z": 9.004608,
+      "to_x": -2.886493,
+      "to_z": 9.069379,
+      "target_x": -2.83,
+      "target_z": 8.96,
+      "hold_ms": 1719,
+      "stick": {
+        "op": "swipe",
+        "x": 93.0,
+        "y": 612.0,
+        "to_x": 69.55834018485135,
+        "to_y": 611.6347233293927,
+        "steps": 2,
+        "ms": 90,
+        "hold_ms": 1719
+      },
+      "travel_m": 2.91993347504117
+    },
+    {
+      "player": 2,
+      "stage": "approach-0",
+      "move": 0,
+      "from_x": 0.45088,
+      "from_z": 8.192242,
+      "to_x": -0.04907,
+      "to_z": 9.084542,
+      "target_x": 0,
+      "target_z": 8.91,
+      "hold_ms": 1434,
+      "stick": {
+        "op": "swipe",
+        "x": 80.6,
+        "y": 249.6,
+        "to_x": 75.05439275936942,
+        "to_y": 258.42807833973677,
+        "steps": 2,
+        "ms": 90,
+        "hold_ms": 1434
+      },
+      "travel_m": 1.0228143978748054
+    },
+    {
+      "player": 2,
+      "stage": "approach-1",
+      "move": 0,
+      "from_x": -0.04907,
+      "from_z": 9.084542,
+      "to_x": 2.424388,
+      "to_z": 9.057063,
+      "target_x": 2.83,
+      "target_z": 8.96,
+      "hold_ms": 1174,
+      "stick": {
+        "op": "swipe",
+        "x": 80.6,
+        "y": 249.6,
+        "to_x": 104.14323866248834,
+        "to_y": 248.58157320610349,
+        "steps": 2,
+        "ms": 90,
+        "hold_ms": 1174
+      },
+      "travel_m": 2.473610634923168
+    }
+  ]
+}

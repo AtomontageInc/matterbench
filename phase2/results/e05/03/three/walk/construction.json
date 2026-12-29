@@ -1,0 +1,94 @@
+{
+  "search": {
+    "geometry": "Geometry|Mesh|Instanced|setAttribute",
+    "shader": "ShaderMaterial|onBeforeCompile|fragShader|vertexShader",
+    "other": "Billboard|Sprite|Impostor|PointsMaterial|loadModel|GLTFLoader|TextureLoader|createElementNS|backgroundImage|createImageBitmap"
+  },
+  "changed_files": {
+    "src/cellars.js": {
+      "sha256": "04f209bfd7fd8c70291ac7d48849d2adb78e23a97a5c85dc99fa71f030435ad2",
+      "lines": {
+        "geometry": [
+          101,
+          139
+        ],
+        "shader": [
+          103,
+          105
+        ]
+      }
+    },
+    "src/lake.js": {
+      "sha256": "eb7706574bc9480abd6baa2d9bc7788a4646cec0df7f243e50278220c75459c6",
+      "lines": {
+        "shader": [
+          94,
+          95
+        ]
+      }
+    },
+    "src/light.js": {
+      "sha256": "dda8cc3cd7b6afc8d456fead5c88914318d035c3ca38cc9834f3ec7ab03e0fec",
+      "lines": {
+        "geometry": [
+          71
+        ],
+        "shader": [
+          10,
+          16
+        ]
+      }
+    },
+    "src/main.js": {
+      "sha256": "5841f67c0ce692c390b0b4f965bbe580b6975094f394242ac800175dde5e1c4e",
+      "lines": {
+        "geometry": [
+          31
+        ],
+        "shader": [
+          31,
+          33
+        ]
+      }
+    },
+    "src/model.js": {
+      "sha256": "a92ee175c44fbf03f9684ff5b0621b67f688e8e1b98c1ebc722cf5eec4e1ccf3",
+      "lines": {
+        "geometry": [
+          31,
+          43,
+          44,
+          46,
+          66,
+          76
+        ]
+      }
+    },
+    "src/summer.js": {
+      "sha256": "feb50b02bee50ff6778edae960ebe10d1865d307b08590537f65b9f95f86a9bc",
+      "lines": {
+        "geometry": [
+          36,
+          38,
+          39
+        ]
+      }
+    },
+    "src/valley.js": {
+      "sha256": "fd7b9ed7097fc0fee40f63d982e1a54f37366542f146db67cc76568a8085e2a8",
+      "lines": {
+        "geometry": [
+          59,
+          78,
+          82,
+          89,
+          90,
+          91,
+          92,
+          175
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

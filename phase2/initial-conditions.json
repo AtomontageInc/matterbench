@@ -1,0 +1,299 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "observations": [
+    {
+      "slot": "e03",
+      "starter": {
+        "all": {
+          "files": 2291,
+          "sha256": "3ad084cf9d0914c7fe621564b4125926896595ce5c1381024b708cc32439f0ad"
+        },
+        "project_text": {
+          "files": 581,
+          "sha256": "5d278f9ef5ba49c5c4ad490281022a3499ee779208d03650abe19396f6f9b349"
+        },
+        "voxel_guide": {
+          "files": 1,
+          "sha256": "fdce259b6a425ba0bbde7d885914826bb2eef7b5a4d38680a7af78907c59285b"
+        }
+      },
+      "engine": {
+        "pinned": "release/iteration079",
+        "running_branch": "release/iteration079",
+        "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+        "running_iteration": "iteration079",
+        "live": true,
+        "follows_default": false,
+        "restart_pending": false
+      }
+    },
+    {
+      "slot": "l01",
+      "starter": {
+        "all": {
+          "files": 2291,
+          "sha256": "2c50db7016eb6842f411db0218a2566fe3afa6356f9c0a3dfb61ae716935aa88"
+        },
+        "project_text": {
+          "files": 581,
+          "sha256": "5d278f9ef5ba49c5c4ad490281022a3499ee779208d03650abe19396f6f9b349"
+        },
+        "voxel_guide": {
+          "files": 1,
+          "sha256": "fdce259b6a425ba0bbde7d885914826bb2eef7b5a4d38680a7af78907c59285b"
+        }
+      },
+      "engine": {
+        "pinned": "release/iteration079",
+        "running_branch": "release/iteration079",
+        "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+        "running_iteration": "iteration079",
+        "live": true,
+        "follows_default": false,
+        "restart_pending": false
+      }
+    },
+    {
+      "slot": "v01",
+      "starter": {
+        "all": {
+          "files": 2291,
+          "sha256": "7b5c15314b48c34fdcdbef11ff88ea700ceeb545eacae45ba79cfcd1e9b1bbd5"
+        },
+        "project_text": {
+          "files": 581,
+          "sha256": "5d278f9ef5ba49c5c4ad490281022a3499ee779208d03650abe19396f6f9b349"
+        },
+        "voxel_guide": {
+          "files": 1,
+          "sha256": "fdce259b6a425ba0bbde7d885914826bb2eef7b5a4d38680a7af78907c59285b"
+        }
+      },
+      "engine": {
+        "pinned": "release/iteration079",
+        "running_branch": "release/iteration079",
+        "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+        "running_iteration": "iteration079",
+        "live": true,
+        "follows_default": false,
+        "restart_pending": false
+      }
+    },
+    {
+      "slot": "e04",
+      "starter": {
+        "all": {
+          "files": 2291,
+          "sha256": "401c587a1723fb93ca891bf0b711acd4ff37549094b9f7883951fe9fb274a43c"
+        },
+        "project_text": {
+          "files": 581,
+          "sha256": "5d278f9ef5ba49c5c4ad490281022a3499ee779208d03650abe19396f6f9b349"
+        },
+        "voxel_guide": {
+          "files": 1,
+          "sha256": "fdce259b6a425ba0bbde7d885914826bb2eef7b5a4d38680a7af78907c59285b"
+        }
+      },
+      "engine": {
+        "pinned": "release/iteration079",
+        "running_branch": "release/iteration079",
+        "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+        "running_iteration": "iteration079",
+        "live": true,
+        "follows_default": false,
+        "restart_pending": false
+      },
+      "retry": {
+        "reason": "A successful pull omitted stock files which appeared on the same editor in a later pull before creator exposure. Kept the original locally. The standard setup duration includes the gap between downloads.",
+        "initial_files": 2260,
+        "complete_files": 2291,
+        "original_setup_s": 37.922,
+        "setup_elapsed_s": 608.697,
+        "added": 31,
+        "source_bytes_identical": true,
+        "tag": "pull-check"
+      }
+    },
+    {
+      "slot": "v02",
+      "starter": {
+        "all": {
+          "files": 2291,
+          "sha256": "c901a7892a90c3ee15204be0dd9dd2f620fc0d6c0f8df413eae4397e107d1495"
+        },
+        "project_text": {
+          "files": 581,
+          "sha256": "5d278f9ef5ba49c5c4ad490281022a3499ee779208d03650abe19396f6f9b349"
+        },
+        "voxel_guide": {
+          "files": 1,
+          "sha256": "fdce259b6a425ba0bbde7d885914826bb2eef7b5a4d38680a7af78907c59285b"
+        }
+      },
+      "engine": {
+        "pinned": "release/iteration079",
+        "running_branch": "release/iteration079",
+        "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+        "running_iteration": "iteration079",
+        "live": true,
+        "follows_default": false,
+        "restart_pending": false
+      },
+      "retry": {
+        "reason": "A successful pull omitted stock files which appeared on the same editor in a later pull before creator exposure. Kept the original locally. The standard setup duration includes the gap between downloads.",
+        "initial_files": 2221,
+        "complete_files": 2291,
+        "original_setup_s": 50.469,
+        "setup_elapsed_s": 594.107,
+        "added": 70,
+        "source_bytes_identical": true,
+        "tag": "pull-check"
+      }
+    },
+    {
+      "slot": "l02",
+      "starter": {
+        "all": {
+          "files": 2291,
+          "sha256": "3b9f5fb0b06a60306a03e9d5967688d457dd4f94becae505862c4384b13aed3e"
+        },
+        "project_text": {
+          "files": 581,
+          "sha256": "5d278f9ef5ba49c5c4ad490281022a3499ee779208d03650abe19396f6f9b349"
+        },
+        "voxel_guide": {
+          "files": 1,
+          "sha256": "fdce259b6a425ba0bbde7d885914826bb2eef7b5a4d38680a7af78907c59285b"
+        }
+      },
+      "engine": {
+        "pinned": "release/iteration079",
+        "running_branch": "release/iteration079",
+        "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+        "running_iteration": "iteration079",
+        "live": true,
+        "follows_default": false,
+        "restart_pending": false
+      },
+      "retry": {
+        "reason": "A successful pull omitted stock files which appeared on the same editor in a later pull before creator exposure. Kept the original locally. The standard setup duration includes the gap between downloads.",
+        "initial_files": 1705,
+        "complete_files": 2291,
+        "original_setup_s": 37.153,
+        "setup_elapsed_s": 479.196,
+        "added": 586,
+        "source_bytes_identical": true,
+        "tag": "pull-check"
+      }
+    },
+    {
+      "slot": "e05",
+      "starter": {
+        "all": {
+          "files": 2291,
+          "sha256": "7b90fe5152890fc6ca9545504c193419b177102f089e0daade9a50e3e1d32a76"
+        },
+        "project_text": {
+          "files": 581,
+          "sha256": "5d278f9ef5ba49c5c4ad490281022a3499ee779208d03650abe19396f6f9b349"
+        },
+        "voxel_guide": {
+          "files": 1,
+          "sha256": "fdce259b6a425ba0bbde7d885914826bb2eef7b5a4d38680a7af78907c59285b"
+        }
+      },
+      "engine": {
+        "pinned": "release/iteration079",
+        "running_branch": "release/iteration079",
+        "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+        "running_iteration": "iteration079",
+        "live": true,
+        "follows_default": false,
+        "restart_pending": false
+      },
+      "retry": {
+        "reason": "A successful pull omitted stock files which appeared on the same editor in a later pull before creator exposure. Kept the original locally. The standard setup duration includes the gap between downloads.",
+        "initial_files": 2289,
+        "complete_files": 2291,
+        "original_setup_s": 55.096,
+        "setup_elapsed_s": 525.276,
+        "added": 2,
+        "source_bytes_identical": true,
+        "tag": "pull-check"
+      }
+    },
+    {
+      "slot": "l03",
+      "starter": {
+        "all": {
+          "files": 2291,
+          "sha256": "b289290edf322bc170c153dddfa0aec0aeb2cd148932633001089276ab99abd0"
+        },
+        "project_text": {
+          "files": 581,
+          "sha256": "5d278f9ef5ba49c5c4ad490281022a3499ee779208d03650abe19396f6f9b349"
+        },
+        "voxel_guide": {
+          "files": 1,
+          "sha256": "fdce259b6a425ba0bbde7d885914826bb2eef7b5a4d38680a7af78907c59285b"
+        }
+      },
+      "engine": {
+        "pinned": "release/iteration079",
+        "running_branch": "release/iteration079",
+        "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+        "running_iteration": "iteration079",
+        "live": true,
+        "follows_default": false,
+        "restart_pending": false
+      },
+      "retry": {
+        "reason": "A successful pull omitted stock files which appeared on the same editor in a later pull before creator exposure. Kept the original locally. The standard setup duration includes the gap between downloads.",
+        "initial_files": 1705,
+        "complete_files": 2291,
+        "original_setup_s": 40.585,
+        "setup_elapsed_s": 490.133,
+        "added": 586,
+        "source_bytes_identical": true,
+        "tag": "pull-recheck"
+      }
+    },
+    {
+      "slot": "v03",
+      "starter": {
+        "all": {
+          "files": 2291,
+          "sha256": "c24bb0a8c9f80fec38fdb7f6b437d3226435e120df448fbf7fc717e74d3e5acb"
+        },
+        "project_text": {
+          "files": 581,
+          "sha256": "5d278f9ef5ba49c5c4ad490281022a3499ee779208d03650abe19396f6f9b349"
+        },
+        "voxel_guide": {
+          "files": 1,
+          "sha256": "fdce259b6a425ba0bbde7d885914826bb2eef7b5a4d38680a7af78907c59285b"
+        }
+      },
+      "engine": {
+        "pinned": "release/iteration079",
+        "running_branch": "release/iteration079",
+        "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+        "running_iteration": "iteration079",
+        "live": true,
+        "follows_default": false,
+        "restart_pending": false
+      },
+      "retry": {
+        "reason": "A successful pull omitted stock files which appeared on the same editor in a later pull before creator exposure. Kept the original locally. The standard setup duration includes the gap between downloads.",
+        "initial_files": 2228,
+        "complete_files": 2291,
+        "original_setup_s": 59.733,
+        "setup_elapsed_s": 467.031,
+        "added": 63,
+        "source_bytes_identical": true,
+        "tag": "pull-check"
+      }
+    }
+  ]
+}

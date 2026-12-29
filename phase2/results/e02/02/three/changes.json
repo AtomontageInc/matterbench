@@ -1,0 +1,139 @@
+{
+  "turn": 2,
+  "summary": {
+    "edited_files": 8,
+    "edited_bytes_after": 61101,
+    "bytes_before_edited_or_removed": 57555,
+    "inserted": 395,
+    "deleted": 22,
+    "inserted_in_new_files": 341,
+    "new_files": 2,
+    "new_bytes_after": 12318,
+    "deleted_in_existing": 22,
+    "added_in_existing": 54,
+    "previous_custom_lines": 1804,
+    "previous_custom_bytes": 74132,
+    "current_custom_lines": 2177,
+    "current_custom_bytes": 88313
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 1,
+    "code": 9
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 4298,
+      "after_bytes": 5981,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 601282,
+      "after_bytes": 611802,
+      "path": "dist/bellacqua.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1919,
+      "path": "src/channel.js",
+      "added": 51,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 51
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 10569,
+      "after_bytes": 11575,
+      "path": "src/details.js",
+      "added": 17,
+      "removed": 0,
+      "before_lines": 275,
+      "after_lines": 292
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7610,
+      "after_bytes": 7730,
+      "path": "src/garden.js",
+      "added": 7,
+      "removed": 6,
+      "before_lines": 183,
+      "after_lines": 184
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6279,
+      "after_bytes": 6627,
+      "path": "src/ground.js",
+      "added": 15,
+      "removed": 8,
+      "before_lines": 146,
+      "after_lines": 153
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7322,
+      "after_bytes": 7355,
+      "path": "src/landscape.js",
+      "added": 2,
+      "removed": 2,
+      "before_lines": 179,
+      "after_lines": 179
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6899,
+      "after_bytes": 7055,
+      "path": "src/main.js",
+      "added": 4,
+      "removed": 2,
+      "before_lines": 179,
+      "after_lines": 181
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 10399,
+      "path": "src/river.js",
+      "added": 290,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 290
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 8664,
+      "after_bytes": 8680,
+      "path": "src/street.js",
+      "added": 2,
+      "removed": 2,
+      "before_lines": 244,
+      "after_lines": 244
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5914,
+      "after_bytes": 6098,
+      "path": "src/world.js",
+      "added": 7,
+      "removed": 2,
+      "before_lines": 126,
+      "after_lines": 131
+    }
+  ]
+}

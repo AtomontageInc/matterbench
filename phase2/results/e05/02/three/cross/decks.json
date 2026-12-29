@@ -1,0 +1,194 @@
+{
+  "decks": [
+    {
+      "name": "Shepherd’s Arch",
+      "bank_a": [
+        -16,
+        2
+      ],
+      "bank_b": [
+        -28,
+        2
+      ],
+      "half_width_m": 1.51,
+      "foot_y_range_m": [
+        -0.3,
+        1.16
+      ],
+      "beside_m": 2.74
+    },
+    {
+      "name": "Foxglove Bridge",
+      "bank_a": [
+        -28,
+        -14
+      ],
+      "bank_b": [
+        -16,
+        -14
+      ],
+      "half_width_m": 1.36,
+      "foot_y_range_m": [
+        -0.3,
+        0.75
+      ],
+      "beside_m": 2.47
+    }
+  ],
+  "channel": [
+    [
+      -22.59158860633701,
+      -0.33,
+      -20
+    ],
+    [
+      -23.073305376436593,
+      -0.33,
+      -19
+    ],
+    [
+      -23.387757483994925,
+      -0.33,
+      -18
+    ],
+    [
+      -23.391156649320536,
+      -0.33,
+      -17
+    ],
+    [
+      -23.040947874059437,
+      -0.33,
+      -16
+    ],
+    [
+      -22.424533667931257,
+      -0.33,
+      -15
+    ],
+    [
+      -21.72765869861901,
+      -0.33,
+      -14
+    ],
+    [
+      -21.157023961538076,
+      -0.33,
+      -13
+    ],
+    [
+      -20.85504074462209,
+      -0.33,
+      -12
+    ],
+    [
+      -21.071918549487954,
+      -0.33,
+      -11
+    ],
+    [
+      -21.81042469948285,
+      -0.33,
+      -10
+    ],
+    [
+      -22.72833224013455,
+      -0.33,
+      -9
+    ],
+    [
+      -23.506989326998646,
+      -0.33,
+      -8
+    ],
+    [
+      -23.905346541503476,
+      -0.33,
+      -7
+    ],
+    [
+      -24.056384683798246,
+      -0.33,
+      -6
+    ],
+    [
+      -24.26636276836783,
+      -0.33,
+      -5
+    ],
+    [
+      -24.249310872425962,
+      -0.33,
+      -4
+    ],
+    [
+      -23.90452085226855,
+      -0.33,
+      -3
+    ],
+    [
+      -23.515509863354914,
+      -0.33,
+      -2
+    ],
+    [
+      -23.32975159942746,
+      -0.33,
+      -1
+    ],
+    [
+      -23.166493876140347,
+      -0.33,
+      0
+    ],
+    [
+      -22.683719517452825,
+      -0.33,
+      1
+    ],
+    [
+      -22.0,
+      -0.33,
+      2
+    ],
+    [
+      -21.316280482547175,
+      -0.33,
+      3
+    ],
+    [
+      -20.833506123859653,
+      -0.33,
+      4
+    ],
+    [
+      -20.67024840057254,
+      -0.33,
+      5
+    ],
+    [
+      -20.820427636645086,
+      -0.33,
+      6
+    ],
+    [
+      -21.17047914773145,
+      -0.33,
+      7
+    ],
+    [
+      -21.564751627574037,
+      -0.33,
+      8
+    ],
+    [
+      -21.883637231632168,
+      -0.33,
+      9
+    ]
+  ],
+  "construction": "src/river.js places two new spans across Alder Run at Z 2 and -14. The original north-south arrival bridge crosses a different stream. riverX supplies the water sampling line.",
+  "scope": "Start on Millbrook, turn west by the fountain, cross the stone arch, take the pasture road north and walk back under the covered roof. Use keyboard input and mouse drags. Channel observations start below the decks. The raycaster samples geometry without animated shader displacement.",
+  "geometry": "Each pair of X,Z coordinates defines two banks. We also cast down 13 times along each crossing and five times along either side. The first hit may be a plant, railing or moving object. The surface grid is distinct from the controller samples.",
+  "movement": "Observe consecutive controller positions within the marked width and height band with at most half a metre between samples. Record missed support and possible eye obstructions separately."
+}

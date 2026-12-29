@@ -1,0 +1,139 @@
+{
+  "turn": 10,
+  "summary": {
+    "edited_files": 7,
+    "edited_bytes_after": 83874,
+    "bytes_before_edited_or_removed": 78500,
+    "inserted": 509,
+    "deleted": 20,
+    "inserted_in_new_files": 415,
+    "new_files": 3,
+    "new_bytes_after": 15464,
+    "deleted_in_existing": 20,
+    "added_in_existing": 94,
+    "previous_custom_lines": 5036,
+    "previous_custom_bytes": 197548,
+    "current_custom_lines": 5525,
+    "current_custom_bytes": 216575
+  },
+  "group_files": {
+    "document": 1,
+    "code": 9,
+    "bundle": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 21905,
+      "after_bytes": 23716,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 8869,
+      "path": "autumn.js",
+      "added": 246,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 246
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5102,
+      "path": "breeze.js",
+      "added": 132,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 132
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 11477,
+      "after_bytes": 11638,
+      "path": "check.js",
+      "added": 4,
+      "removed": 2,
+      "before_lines": 257,
+      "after_lines": 259
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 671598,
+      "after_bytes": 684826,
+      "path": "dist/game.js"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 4987,
+      "after_bytes": 6452,
+      "path": "light.js",
+      "added": 40,
+      "removed": 8,
+      "before_lines": 127,
+      "after_lines": 159
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 16099,
+      "after_bytes": 16189,
+      "path": "main.js",
+      "added": 6,
+      "removed": 4,
+      "before_lines": 389,
+      "after_lines": 391
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6966,
+      "after_bytes": 7293,
+      "path": "nature.js",
+      "added": 12,
+      "removed": 3,
+      "before_lines": 181,
+      "after_lines": 190
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1493,
+      "path": "pigments.js",
+      "added": 37,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 37
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6092,
+      "after_bytes": 6595,
+      "path": "river.js",
+      "added": 8,
+      "removed": 0,
+      "before_lines": 155,
+      "after_lines": 163
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 10974,
+      "after_bytes": 11991,
+      "path": "world.js",
+      "added": 24,
+      "removed": 3,
+      "before_lines": 268,
+      "after_lines": 289
+    }
+  ]
+}

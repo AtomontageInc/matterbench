@@ -4,7 +4,7 @@ import argparse
 import shutil
 import sys
 from pathlib import Path
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import read
 from matterbench.plan import plan, allocate
 from matterbench.publish import report
@@ -13,7 +13,7 @@ from matterbench.offline import checked_weights
 
 COMMAND = (
     "compare --task farm --environments virtualmatter,threejs --model qwen3-4b-long "
-    "--workflow direct --track practical --variant farm-source-v1 --vm-source-only "
+    "--workflow direct --track practical --variant farm-source-touch-v2 --vm-source-only "
     "--trials 5 --seed 811 --max-time 2100"
 )
 

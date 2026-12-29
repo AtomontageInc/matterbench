@@ -1,0 +1,190 @@
+{
+  "arm": "vm",
+  "slot": "e02",
+  "turn": 1,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "desktop-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load0.jpg",
+      "sha256": "8ee2b11b9b70bf44687e9adc2de8d060d27a3657fa28409ee23e4654ba976934",
+      "reading": {
+        "x": 0.0,
+        "y": 91.620003,
+        "z": 18.549999,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0
+      },
+      "elapsed": 27.216
+    },
+    {
+      "step": "desktop-focus",
+      "args": {
+        "actions": [
+          {
+            "op": "click",
+            "x": 640.0,
+            "y": 381.6
+          }
+        ],
+        "wait_ms": 740,
+        "image": false
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "reading": {
+        "x": 0.0,
+        "y": 91.620003,
+        "z": 18.549999,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0
+      },
+      "elapsed": 31.034
+    },
+    {
+      "step": "desktop-arrival",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          }
+        ],
+        "wait_ms": 1400,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-arrival.jpg",
+      "sha256": "a252eb4f774b29a52c158d656ef19cc0e1be01eb39a88183c438055bcacfc04c",
+      "reading": {
+        "x": 0.0,
+        "y": 91.620003,
+        "z": 18.549999,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0
+      },
+      "elapsed": 37.55
+    },
+    {
+      "step": "desktop-footbridge",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 1750
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 740,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-footbridge.jpg",
+      "sha256": "d6280e286501cfdb035ddc3e63cee6abd039387816252021d823ec6966d0b78c",
+      "reading": {
+        "x": 0.0,
+        "y": 91.682793,
+        "z": 12.347684,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0
+      },
+      "elapsed": 46.181
+    },
+    {
+      "step": "desktop-green",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 3200
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 740,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-green.jpg",
+      "sha256": "cea97e1cdc198d191e19645589c0384ec07e57edc2e962b011f35910544895ac",
+      "reading": {
+        "x": 0.0,
+        "y": 91.620003,
+        "z": -0.562732,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0
+      },
+      "elapsed": 55.208
+    }
+  ]
+}

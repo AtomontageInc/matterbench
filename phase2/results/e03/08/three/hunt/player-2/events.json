@@ -1,0 +1,113 @@
+[
+  {
+    "player": 2,
+    "clock": "Controlled requestAnimationFrame",
+    "device": "landscape",
+    "observer": "Chromium with ANGLE Metal enabled for additional observation"
+  },
+  {
+    "tag": "start",
+    "frame": 10,
+    "simulation_ms": 1376.6667,
+    "wall_s": 3.515,
+    "file": "start.jpg",
+    "sha256": "43839f2dd3f7b9e61c3919a0e9a62a76fab4dbdd05dc7559d9e35ee9df1a699e"
+  },
+  {
+    "tag": "reach-1",
+    "frame": 41,
+    "simulation_ms": 7816.4501,
+    "wall_s": 5.561,
+    "file": "reach-1.jpg",
+    "sha256": "0eed62adf8550fe388e05a90f8493f3e121b66843439365e7ce6f078f176b007"
+  },
+  {
+    "tag": "collect-1",
+    "frame": 45,
+    "simulation_ms": 9306.4501,
+    "wall_s": 6.348,
+    "file": "collect-1.jpg",
+    "sha256": "d86af737d6a9714ec56fec59f8135a356a0a78476be6e7a83e3815dc989aedc7"
+  },
+  {
+    "after": 45,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 239,
+      "width": 110,
+      "height": 110
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 45,
+    "stick": [
+      79.0,
+      294.0,
+      79.0,
+      249.89
+    ],
+    "held_ms": 4698.717948717949
+  },
+  {
+    "after": 67,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 239,
+      "width": 110,
+      "height": 110
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 67,
+    "stick": [
+      79.0,
+      294.0,
+      122.4474876844406,
+      286.38370733818726
+    ],
+    "held_ms": 816.7544633400678
+  },
+  {
+    "tag": "reach-2",
+    "frame": 76,
+    "simulation_ms": 15743.9225,
+    "wall_s": 7.972,
+    "file": "reach-2.jpg",
+    "sha256": "f7b62e21a7e49e5d7bb0abc55bff6659d2f7f9e20ac506eb66dd4ebd786995c2"
+  },
+  {
+    "after": 76,
+    "name": "#collect",
+    "box": {
+      "x": 699.765625,
+      "y": 254,
+      "width": 128.234375,
+      "height": 60
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 76,
+    "touch": [
+      763.8828125,
+      284.0
+    ],
+    "control": "#collect",
+    "label": "Collect Moon"
+  },
+  {
+    "tag": "collect-2",
+    "frame": 80,
+    "simulation_ms": 17233.9225,
+    "wall_s": 8.707,
+    "file": "collect-2.jpg",
+    "sha256": "0264043b3841f51648aecd289d268af3c5b5b9e53c02acc3ffd81130533c5a31"
+  }
+]

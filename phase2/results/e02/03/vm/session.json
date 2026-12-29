@@ -1,0 +1,74 @@
+{
+  "kind": "vm",
+  "task": "evolving",
+  "turn": 3,
+  "start": 1797478474.530713,
+  "ended": 1797479064.259299,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "916c386f568439aca5b625815d803497a57a4f711a072f56cfbf60bbc1eee3be",
+  "prompt_sha256": "b0af3308d9c87ec508d7c57b0c41d08e3fc8bbcfd6cefbda37f2c1187a73ddff",
+  "duration": 589.729,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 28300542,
+    "cached_input_tokens": 28004362,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 67417,
+    "reasoning_output_tokens": 9097
+  },
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 2013,
+  "changed_code_bytes": 78566,
+  "docs_and_metadata_lines": 70,
+  "allocated_seconds": 600.0,
+  "actions": 76,
+  "tools": {
+    "shell": 21,
+    "time_left": 4,
+    "push": 6,
+    "errors": 8,
+    "capture": 14,
+    "guest": 16,
+    "run_lua": 7
+  },
+  "category": {
+    "inspect": 46,
+    "docs": 2,
+    "budget": 4,
+    "implement": 10,
+    "deploy": 6,
+    "diagnose": 8
+  },
+  "tool_seconds": {
+    "inspect": 175.861,
+    "docs": 0.005,
+    "budget": 0.045,
+    "implement": 0.084,
+    "deploy": 16.112,
+    "diagnose": 25.363
+  },
+  "tool_failures": 0,
+  "screenshots": 29,
+  "first_screenshot_s": 244.278,
+  "changed_source_files": {
+    "GUIDE.md": {
+      "bytes": 6300,
+      "lines": 70,
+      "sha256": "b068571e5e6b7856c34dfe655fe864ce3ab8eb61305e04abfd1831fb06f6e9d4"
+    },
+    "Vale.lua": {
+      "bytes": 78566,
+      "lines": 2013,
+      "sha256": "f107e4f579421f2088179ed2775fb40c839ea39796822b549201b60bcd507c8b"
+    }
+  },
+  "changed_source_lines": 2083,
+  "changed_source_bytes": 84866,
+  "audit_events": [
+    11,
+    50
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "plan": [
+    {
+      "leg": "quay",
+      "axis": "z",
+      "target": 5.04,
+      "after": 1
+    },
+    {
+      "leg": "square",
+      "axis": "z",
+      "target": 0,
+      "after": 2
+    },
+    {
+      "leg": "lane",
+      "axis": "z",
+      "target": 3.3,
+      "after": 5
+    },
+    {
+      "leg": "east",
+      "axis": "x",
+      "target": 4.39,
+      "after": 6
+    },
+    {
+      "leg": "inland",
+      "axis": "z",
+      "target": 1,
+      "after": 7
+    },
+    {
+      "leg": "tree-side",
+      "axis": "x",
+      "target": 13.59,
+      "after": 8
+    },
+    {
+      "leg": "tree-past",
+      "axis": "z",
+      "target": 4.74,
+      "after": 9
+    }
+  ],
+  "mode": "Signed-out guest. Each row points to an observed input endpoint in touch.json by zero-based index. Floor probes between observations are separate. A destination is a steering target only. The visitor is moved by the submitted controls.",
+  "renderer": "Chromium with ANGLE Metal enabled for additional observation"
+}

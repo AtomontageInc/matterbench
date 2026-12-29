@@ -1,0 +1,55 @@
+{
+  "steps": [
+    [
+      "south",
+      0,
+      21.33
+    ],
+    [
+      "alder",
+      0,
+      12.27
+    ],
+    [
+      "inland",
+      0,
+      10
+    ],
+    [
+      "fork",
+      -5.8,
+      7.5
+    ],
+    [
+      "lane",
+      -8.7,
+      9.58
+    ],
+    [
+      "west-bank",
+      -10.3,
+      11.38
+    ],
+    [
+      "honeystone",
+      -10.3,
+      22.07
+    ],
+    [
+      "farm",
+      -8,
+      22.07
+    ],
+    [
+      "turn",
+      -5,
+      21.06
+    ],
+    [
+      "complete",
+      0,
+      21.33
+    ]
+  ],
+  "mode": "Drive the loaded guest using the submitted travel method with steering inputs at 60 Hz. Do not assign player state. Record at six-step intervals and endpoints. Elapsed time counts simulated movement only. The guest runs normally while waiting for the next command. Matching labels have settled guest photographs."
+}

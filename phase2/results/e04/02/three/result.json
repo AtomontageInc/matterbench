@@ -1,0 +1,419 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "slot": "e04",
+  "title": "Alderbeck",
+  "kind": "three",
+  "turn": 2,
+  "task": "evolving",
+  "created_at": 1797506199.34147,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 2,
+    "start": 1797505642.8394392,
+    "ended": 1797506199.34147,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "2d4a50e7277c475cfe36a69fd75cd2c10fae9634a891418d0a64a7f650435fc2",
+    "prompt_sha256": "51bc0ce4454022bccc0dc87746dcc632c6c624e2184f8457067441bb502e87e4",
+    "duration": 556.502,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 22327036,
+      "cached_input_tokens": 22144198,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 66024,
+      "reasoning_output_tokens": 11539
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1197,
+    "changed_code_bytes": 45792,
+    "docs_and_metadata_lines": 51,
+    "allocated_seconds": 600.0,
+    "actions": 46,
+    "tools": {
+      "shell": 14,
+      "time_left": 2,
+      "preview": 28,
+      "errors": 2
+    },
+    "category": {
+      "inspect": 33,
+      "diagnose": 4,
+      "budget": 2,
+      "build": 6,
+      "implement": 1
+    },
+    "tool_seconds": {
+      "inspect": 194.38,
+      "diagnose": 6.098,
+      "budget": 0.022,
+      "build": 15.39,
+      "implement": 5.937
+    },
+    "tool_failures": 0,
+    "screenshots": 18,
+    "first_screenshot_s": 119.019,
+    "changed_source_files": {
+      "world.js": {
+        "bytes": 9419,
+        "lines": 234,
+        "sha256": "3853c2a4c70b779e0f4aa12635110bc2f5401b8c2999c44d1cc71186d34c4590"
+      },
+      "check.js": {
+        "bytes": 3352,
+        "lines": 79,
+        "sha256": "1152b08237ce09c23a27bd3dffe6f8391e0576b47199ccf6240086d64d91ee48"
+      },
+      "main.js": {
+        "bytes": 8407,
+        "lines": 217,
+        "sha256": "ab43aef7ca4ae1d20cbd2c5901499de394c01b7890493ab681aef441015d1f05"
+      },
+      "river.js": {
+        "bytes": 4171,
+        "lines": 117,
+        "sha256": "070cdccbbd70108d366f4d2c85f7db10bfe079292d8ea61ca94634e63292c07b"
+      },
+      "GUIDE.md": {
+        "bytes": 6460,
+        "lines": 51,
+        "sha256": "172e98f922ef4b07499b3cae662a6f71999c1b03de80b04916e9a4d6b565ed8f"
+      },
+      "nature.js": {
+        "bytes": 6468,
+        "lines": 172,
+        "sha256": "e667ffc5f78679ebce8a46ed4d1a791b2034e122f3b2f4355f2b466ff6edf429"
+      },
+      "country.js": {
+        "bytes": 5333,
+        "lines": 147,
+        "sha256": "2f7649acef3c937cf833469a948c0e560d86b5c6fb48f2e046294906010aa830"
+      },
+      "banks.js": {
+        "bytes": 3754,
+        "lines": 101,
+        "sha256": "ac35aecf38e34ae042ab30123643d7dd6b656e23668e7f5d4a402f7582e39acb"
+      },
+      "crossings.js": {
+        "bytes": 4888,
+        "lines": 130,
+        "sha256": "6bdc167a51519e1ff0d4662ab4f898d370bda5de833c2a59812342f89f441511"
+      }
+    },
+    "changed_source_lines": 1248,
+    "changed_source_bytes": 52252,
+    "audit_events": [
+      15,
+      41
+    ]
+  },
+  "prompt_sha256": "51bc0ce4454022bccc0dc87746dcc632c6c624e2184f8457067441bb502e87e4",
+  "guide": "Back up to the south bank and turn west. Follow the towpath to the red covered bridge and cross into the orchard. Use the Walk stick or WASD and drag to turn. Overview or O shows the town. Reset or R returns to Stone Bridge.",
+  "review": {
+    "slot": "e04",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 2,
+    "title": "Alderbeck",
+    "reviewed_utc": "2026-12-17T11:22:56.845352+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "2d4a50e7277c475cfe36a69fd75cd2c10fae9634a891418d0a64a7f650435fc2",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The mill, inn, bakery, clock house and honey cottage still face the network of roads around the fountain. The western route runs through the orchard and connects to the towpath.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "cross/lane.jpg",
+          "cross/square.jpg",
+          "cross/end.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "After backing onto the near bank, the keyboard player crossed the stone span into the square. The complete route covered 71.73 m. All 302 camera samples found support within 30 cm and all 263 head segments were clear.",
+        "evidence": [
+          "cross/events.json",
+          "cross/positions.csv",
+          "cross/route.csv",
+          "cross/square.jpg",
+          "cross/length.json",
+          "cross/floor-support.csv",
+          "cross/route-rays.csv"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 844) changed position by 10.82 m and turned 29.2°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (844 × 390) changed position by 15.50 m and turned 29.2°. Post-release change 0.00 m. Reset error 0.00 m. Both layouts supported simultaneous walking and turning, overview and reset. The portrait map crops the western approach. The landscape view includes both crossings.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "interaction"
+      },
+      "medium": {
+        "id": "medium",
+        "introduced": 1,
+        "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+        "outcome": "verified",
+        "observation": "Editable sources build the masonry, timber trusses, planks, banks and skiff. The river is indexed geometry with animated ripples. Both sets of 13 deck samples and all 27 water probes found visible geometry. The entrance view contained 414 mesh objects and no visible sprites. The boat moved in four readings and all 15 boat probes hit above the water surface.",
+        "evidence": [
+          "cross/construction.json",
+          "cross/landmarks.csv",
+          "cross/landmarks-geometry.json",
+          "cross/crossings.csv",
+          "cross/parts.csv",
+          "banks/boat.csv",
+          "banks/details.csv",
+          "overview.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The same river passes under both spans. The player crossed Stone Bridge in both directions at x 0 m, walked the towpath, then crossed the covered Orchard Bridge at x −16.7 m into the orchard. The three bank-to-bank passages span frames 22–71, 124–168 and 248–296.",
+        "evidence": [
+          "cross/plan.json",
+          "cross/route.csv",
+          "cross/positions.csv",
+          "cross/draws.csv",
+          "cross/floor-support.csv",
+          "cross/west.jpg",
+          "cross/stone.jpg",
+          "cross/orchard.jpg",
+          "cross/end.jpg",
+          "cross/crossings.csv",
+          "overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "The five names, centres, orientations and declared house dimensions match the first version. All five are visible. Heights at the same 25 roof and 30 wall probes agree to within 3 cm.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "cross/landmarks.csv"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "persistence"
+      }
+    },
+    "counts": {
+      "applicable": 6,
+      "verified": 6,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 6,
+      "prior_verified": 4,
+      "retained": 4,
+      "changes": {
+        "retained": 4,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 556.502,
+      "actions": 46,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 9382281,
+        "cached_input_tokens": 9320704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13696,
+        "reasoning_output_tokens": 2514
+      },
+      "usage_updates": 56,
+      "source_diff": {
+        "edited_files": 6,
+        "edited_bytes_after": 39439,
+        "bytes_before_edited_or_removed": 35926,
+        "inserted": 412,
+        "deleted": 25,
+        "inserted_in_new_files": 348,
+        "new_files": 3,
+        "new_bytes_after": 12813,
+        "deleted_in_existing": 25,
+        "added_in_existing": 64,
+        "previous_custom_lines": 1808,
+        "previous_custom_bytes": 68797,
+        "current_custom_lines": 2195,
+        "current_custom_bytes": 83487
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 15,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "mixed",
+        "description": "Sets the player position on the new bridge to examine it. This preview cannot show a walk to the bridge."
+      },
+      {
+        "action": 41,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "mixed",
+        "description": "Sets a position and heading, then holds S to check motion. The initial pose was assigned by script."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "a8f4d187b232c8c217291958005ac7b1c9dafb0b3eaff1c105aa8f9fd86f43a5",
+      "banks/boat.csv": "3325b5b04366bd10bc6346966981d543915addcfe56bc3c748b7a9f2ac4ed74e",
+      "banks/boat.js": "e7b654556694596e3bc83ab705d132d2b01f0c837f6b4711eeb674c23411e413",
+      "banks/details-geometry.json": "2f809a5091a01d7847d5da4cb27cf6e0d6fff9761ac5a2fbd8fb7bafd714007d",
+      "banks/details.csv": "e8d0d21d84b95ee03329193ac5cced9b5e73a8877e3e340a488bf9a53da6d0e0",
+      "banks/draws.csv": "32f81091e2568ace39c1717f080e38b73bdf7a5fb1a7b3a65b1f876c4658d2d8",
+      "banks/events.json": "7198f07e41f6a258e23fc0ebbec6e959f836404b8c190a61963bb7986d1256ea",
+      "banks/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "banks/observer.js": "2b1a814760e509c4e697941a4764c9e8154403e3e623369b2729d44b4b83f66d",
+      "banks/route.csv": "97ae1878240e4e67be41bbd9a9a186a43a9026e12c71e9e216d77f3df711037c",
+      "banks/wait-for-render.js": "e5eb370cf4f301c6dde651b132dfd565f810ed923a304253caf9eee9a3489d13",
+      "changes.json": "f1f659c7a3d00cc4966187b42832fa66632b3aabb15ae857fa3365d874a36b27",
+      "cross/arrival.jpg": "cbc13cd7ba5d264ca8839f5d64c7611af4da575ea507b9ba0f51867011ff0099",
+      "cross/construction.json": "8010de30cfb1a96ddde1518925a5427f528903dd370cd0d131510cbd4e9bf8cf",
+      "cross/crossings-geometry.json": "2f809a5091a01d7847d5da4cb27cf6e0d6fff9761ac5a2fbd8fb7bafd714007d",
+      "cross/crossings.csv": "6a9947a393b867d7c12e12745964037e49bf1176c0112044d4310f1102dbbda8",
+      "cross/draws.csv": "fc66cd58fa1503f92ee535494ebe3dc910c2da670e88308dcb9c0eaeba111cdf",
+      "cross/end.jpg": "12ae4b3e71d6a30aff55b91345c4ac2e953231f89f8720b351d7f13116aad845",
+      "cross/events.json": "3660298a4f15b35694ffa6f7bb69615f407cc5c51919c0f1aa0c826fefa7653c",
+      "cross/floor-support.csv": "dc36ce36d2c6e1da0ee2e574b1fe1659cc3da0d6a10186bec16f792622abf2e2",
+      "cross/floor-support.json": "48e27103981edb521bfc4c09933080ba32c84e580d5af1332aaa7642c7bb61de",
+      "cross/landmarks-geometry.json": "2f809a5091a01d7847d5da4cb27cf6e0d6fff9761ac5a2fbd8fb7bafd714007d",
+      "cross/landmarks.csv": "fe5d0033f2c879517585aff6ac22d3a049d58fde4061b753f6542e768a4b8209",
+      "cross/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "cross/lane.jpg": "93b36eac1aaa2c66ecb6052b8311de5cf6aa10290ed36f9d769448f3c9956b78",
+      "cross/length.json": "f1e76eedbdf1c1464cf810c06357ee90025b94dc0e2a2a48e2e7dd54facc7559",
+      "cross/map.jpg": "a40727b249e043406708730b03c9289b6f3e5853ce765a6a6747a2651c6223ec",
+      "cross/observer.js": "2b1a814760e509c4e697941a4764c9e8154403e3e623369b2729d44b4b83f66d",
+      "cross/orchard.jpg": "6ee6c7e70ed53ee4521a49c880186daff6f3f0dd39dfbfe9f50e1382e1bd05c0",
+      "cross/parts.csv": "3d89d71d7339fa566e08b7e0d2707305c97b0d13f0661a5f968b599693aae32d",
+      "cross/parts.js": "6676aeee59b4c18bcb3ce062a251f56f86f965d8def5abf681332505bb482e17",
+      "cross/plan.json": "6039a176083280551f9637cbcde1c7a50c61a75c654ee4f6a080a25357a6c9e4",
+      "cross/positions.csv": "1c27ca552df92a6fbd9f99b7ce4d159c979e3aca2d407eeb978b958911ccd90b",
+      "cross/reset.jpg": "0a7461dfbc264af785d4695755c63ebd0224bd44c88daf67443e8d9f4dba368d",
+      "cross/route-rays-geometry.json": "74ee5b090b614da7412fc02cf86ce6e64b9f7589ca51f0d07d35b7d3baa8fbd0",
+      "cross/route-rays.csv": "146a202678c54459fcbbeecb7dd4e5e3dfb7e62cc9582fa8db57efb9cdba6eec",
+      "cross/route.csv": "3fa35f727f5ffb881a2d89633918beeb6da72577e20fcfbfaf9416e12c45df8f",
+      "cross/south.jpg": "e939bdfc96bec0634cd6d42ca080cfbd23a25987fa23e8c0040fdede7c8e43b3",
+      "cross/square.jpg": "76eb846ac29dd3ed83b8b64f848d7d1388ec4458aaf505238813183a6afabaf1",
+      "cross/stone.jpg": "b3e14d40bb8cb9b0668d8410a77b8beb1b5153603f78566975e35f80b43a2b7f",
+      "cross/wait-for-render.js": "e5eb370cf4f301c6dde651b132dfd565f810ed923a304253caf9eee9a3489d13",
+      "cross/west.jpg": "12642014a2ece4d16b58ded351748c72af76fb502737cfb9757c10c2115bed83",
+      "forward.jpg": "ac0051712b91e0acfe8346c67ef4e83aac329dcf16878ec7363a6843ed7378e4",
+      "homes.json": "a0dd151e483480e5fa9649e77379775470ac4e8cd1aeb9009f2fa71535be380e",
+      "overview.jpg": "9375bf20e47a31b0027b19c59f01a52df16c2b8a2aba119ff2127debe0c0c7cc",
+      "phone/landscape-load0.jpg": "20beb9d7c2fde6b955967366da2764a1db3003bcd5730f12c2fbf3bd8ad2832b",
+      "phone/landscape-overview.jpg": "8c0b36505e6e013f5830cbd574d95ac0c9cc05e9edb887f2fe46be009503fad8",
+      "phone/landscape-reset.jpg": "2a90a494a047fcb5c8f0b882b65ba98fa637f6a47f6d72b4db6c710a2aaf62e2",
+      "phone/landscape-walk-turn.jpg": "7f50c8d395d7ebecdd2a1ea6ea3413d29cec9749c4373e83ef6577f3e225fae7",
+      "phone/observer.js": "bb2d9df90904cbef711d160950c8ff968c5b654a5e4e2569d7e89a2965a76f9c",
+      "phone/portrait-load0.jpg": "9af65f9aa1c63c910a9d80aebfe3af85624b43ddce22141684fd355710a74001",
+      "phone/portrait-overview.jpg": "683e1e408bbce875f823f25d9c1ef7e79ea375a9460c69100c022f4a198fd715",
+      "phone/portrait-reset.jpg": "3f0867e5500e2d0bee3f5eccd082afcfdb6f7ad4807b59f2328b2cf42b150960",
+      "phone/portrait-walk-turn.jpg": "b17aa61ae1595e163606094d496f9b24a40a38fc96bac9ba788862444527f024",
+      "phone/touch.json": "296bb76c160145b39a7283e65b7f86b15d6ade2b07f95fcdf6554e50056b9a9d",
+      "render.json": "d6b004161ea9eb303f141cc915a9383300699222c0dd1536be2b8cf85f913520",
+      "usage.json": "7d0fa1022ef6bab48177bf2252c756b9198290d505e613f016bca99693e29362",
+      "web-summary.json": "e1eafe4bbea379cf1016417b375b33aabc29aaaaf0ad50e877cc84f6bb9b0593"
+    },
+    "visual_notes": "The creator kept the stone crossing, reshaped the riverbanks and added a covered timber bridge. Red trusses, lights and flower boxes line the walk to the orchard. The mill wheel faces a small skiff.",
+    "development_notes": "Both sampled creator previews set positions directly. For the independent test the player began at spawn, backed up and used movement keys. The observer waited for rendering as in the previous review. Its second Three.js import produced a warning. The creator returned with a runnable build.",
+    "limits": "The desktop keyboard walk used controlled animation time. The gestures used normal playback in two emulated Chromium layouts. Physical phones were not tested. The town already had water and a stone bridge in the first version. The requirement concerns two usable spans over the same river.",
+    "technical_notes": [],
+    "issues": [
+      {
+        "category": "renderer",
+        "description": "The portrait overview crops part of Orchard Bridge on the western edge."
+      }
+    ]
+  },
+  "source_sha256": "33131f015a3d329146e3b73c0a5c13f640b9a33cc9806ed524d0eaecf7ebc86b",
+  "setup_seconds": 2.412,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 22327036,
+      "cached_input_tokens": 22144198,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 66024,
+      "reasoning_output_tokens": 11539
+    },
+    "increment": {
+      "input_tokens": 9382281,
+      "cached_input_tokens": 9320704,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13696,
+      "reasoning_output_tokens": 2514
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 56,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 22327036,
+      "cached_input_tokens": 22144198,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 66024,
+      "reasoning_output_tokens": 11539
+    },
+    "thread_start": {
+      "input_tokens": 12944755,
+      "cached_input_tokens": 12823494,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 52328,
+      "reasoning_output_tokens": 9025
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 9382281,
+      "cached_input_tokens": 9320704,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13696,
+      "reasoning_output_tokens": 2514
+    },
+    "counters_reconcile": true
+  },
+  "play": "/generated/e04-02/"
+}

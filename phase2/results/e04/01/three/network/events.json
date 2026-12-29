@@ -1,0 +1,31 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 2.646
+  },
+  {
+    "target": [
+      0,
+      4.4
+    ],
+    "from_frame": 2,
+    "speed": 3.65,
+    "max_step_ms": 102,
+    "keys": []
+  },
+  {
+    "tag": "missed-16",
+    "frame": 16,
+    "simulation_ms": 1444.6667,
+    "wall_s": 2.816,
+    "file": "missed-16.jpg",
+    "sha256": "53fbaa66c5733d7e0de8aa34fe40b9f5c927007de7113fc3a3ea05e9dd8ae7b6"
+  }
+]

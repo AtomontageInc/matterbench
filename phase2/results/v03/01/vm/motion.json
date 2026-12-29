@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "index": 6,
+      "by_seconds": 485.157,
+      "via": "guest",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-6.jpg",
+      "sha256": "8e7857055fa3039038395b0935a91f477f61cffb012cdc28943e8c6364cd3003"
+    },
+    {
+      "index": 7,
+      "by_seconds": 505.455,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "swipe",
+          "x": 90,
+          "y": 626,
+          "to_x": 91,
+          "to_y": 558,
+          "x2": 278,
+          "y2": 387,
+          "to_x2": 357,
+          "to_y2": 366,
+          "ms": 750,
+          "hold_ms": 1200
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-7.jpg",
+      "sha256": "f673012fb7b48a7a9b48025bfc29da0e9bdbf93257d037ad6f9bb0fab597b16e"
+    }
+  ],
+  "by_seconds": 505.455,
+  "observation": "The creator used the walking pad and a second contact in the portrait guest. The view turned from the pier toward the lighthouse. A host offer then covered part of the controls."
+}

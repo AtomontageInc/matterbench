@@ -2,14 +2,18 @@
 
 from pathlib import Path
 
-from .core import digest, ident, read, write
+from .core import ARCHIVE_PATH, digest, ident, read, write
 from .world import assets
 
 
 def validate_report(log, living, archives):
     if (
         archives.get(Path(log["archive"]).stem) != log["archive_sha256"]
-        or digest(Path("scripts/inspect_village.py").read_bytes()) != log["script_sha256"]
+        or log["script_sha256"]
+        not in {
+            digest((ARCHIVE_PATH / "scripts/inspect_village.py.txt").read_bytes()),
+            digest(Path("scripts/inspect_village.py").read_bytes()),
+        }
         or log["assets"] != {k: digest(v) for k, v in assets().items()}
     ):
         raise ValueError("Walking evidence needs its original archive, script and player.")

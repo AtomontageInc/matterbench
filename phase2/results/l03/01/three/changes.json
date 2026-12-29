@@ -1,0 +1,86 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 5,
+    "new_bytes_after": 58086,
+    "inserted": 1163,
+    "deleted": 0,
+    "inserted_in_new_files": 1163,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1163,
+    "current_custom_bytes": 52557
+  },
+  "group_files": {
+    "document": 1,
+    "code": 4,
+    "bundle": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5529,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 118,
+      "path": "build.sh",
+      "added": 4,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 4
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4271,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 583039,
+      "path": "dist/isle.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4271,
+      "path": "index.html",
+      "added": 39,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 39
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 45542,
+      "path": "main.js",
+      "added": 1049,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 1049
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2626,
+      "path": "verify.js",
+      "added": 71,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 71
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "slot": "e03",
+  "title": "Val Fiora",
+  "kind": "three",
+  "turn": 1,
+  "task": "evolving",
+  "created_at": 1797481965.2353642,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 1,
+    "start": 1797480211.7422998,
+    "ended": 1797481965.2353642,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+    "prompt_sha256": "39bec6055c4da0815afeb82a1fcd48a52f5663da8c68a0687303c9dccba61cd8",
+    "duration": 1753.493,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 14479265,
+      "cached_input_tokens": 14322138,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56943,
+      "reasoning_output_tokens": 9904
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1960,
+    "changed_code_bytes": 74730,
+    "docs_and_metadata_lines": 58,
+    "allocated_seconds": 1800.0,
+    "actions": 172,
+    "tools": {
+      "shell": 41,
+      "time_left": 17,
+      "preview": 104,
+      "errors": 8,
+      "edit": 2
+    },
+    "category": {
+      "inspect": 112,
+      "docs": 2,
+      "budget": 17,
+      "build": 23,
+      "implement": 9,
+      "diagnose": 9
+    },
+    "tool_seconds": {
+      "inspect": 388.023,
+      "docs": 0.004,
+      "budget": 5.973,
+      "build": 18.821,
+      "implement": 2.618,
+      "diagnose": 0.022
+    },
+    "tool_failures": 1,
+    "screenshots": 60,
+    "first_screenshot_s": 273.594,
+    "changed_source_files": {
+      "build.sh": {
+        "bytes": 155,
+        "lines": 5,
+        "sha256": "20f5de0d7d0186854011996f1b0e690460b814bfb37da0ae6f2f5ec2fdd1af63"
+      },
+      "GUIDE.md": {
+        "bytes": 5264,
+        "lines": 58,
+        "sha256": "c9b3c5cc07c78bab1923bb7726f8cf650acb4fca28175e708117fc4ce9374a41"
+      },
+      "test.sh": {
+        "bytes": 143,
+        "lines": 5,
+        "sha256": "b78470284af6c9083b32758cddb0d66ed96880663615685e9d466d03fab3c0d7"
+      },
+      "test/routes.js": {
+        "bytes": 2891,
+        "lines": 63,
+        "sha256": "153ec5758334fe12e905f7743546798b76a0a3e2d6c11f810fa2941553ddca80"
+      },
+      "src/farm.js": {
+        "bytes": 5063,
+        "lines": 144,
+        "sha256": "051d7766ed0c532275a88e925eacda2a88ed8418266ef64586badee44f70b444"
+      },
+      "src/index.html": {
+        "bytes": 5848,
+        "lines": 66,
+        "sha256": "8b52b67b979c4b9413e5c850a1373c0932df3ae7afa28835316d5906391c840b"
+      },
+      "src/world.js": {
+        "bytes": 5363,
+        "lines": 148,
+        "sha256": "72987caa762d941e14d7bb1a737996fbdde772e1d959faa1abc1e521accd9003"
+      },
+      "src/kit.js": {
+        "bytes": 6892,
+        "lines": 166,
+        "sha256": "2b2f4770166fe85f9170d5fa6be0afb8596c5e94b2459c457e9af73bc7a79914"
+      },
+      "src/rooms.js": {
+        "bytes": 7853,
+        "lines": 224,
+        "sha256": "c503d16d2382774b341373c08784928393b4e1c893380ca5f2a866527b2a7eb0"
+      },
+      "src/garden.js": {
+        "bytes": 6062,
+        "lines": 172,
+        "sha256": "0aa3e2e10edf7c6179c7a0ca76f4d312e40c943901146ef5b1f001b029e7b04f"
+      },
+      "src/light.js": {
+        "bytes": 2527,
+        "lines": 64,
+        "sha256": "062dc04efa0b7c0fc85d64de539b944b3a344b4ba65a38594311a396633d434c"
+      },
+      "src/houses.js": {
+        "bytes": 9712,
+        "lines": 287,
+        "sha256": "e6e538d0f497b2eb5963ac36e93ce8915da9c6f5ab9b2a81613a50515f76feea"
+      },
+      "src/decor.js": {
+        "bytes": 2743,
+        "lines": 85,
+        "sha256": "2444ce2b780261cd73d1ab96bc88e52dcbfd2e14f6186c3baadedd4a36cebd66"
+      },
+      "src/main.js": {
+        "bytes": 6569,
+        "lines": 160,
+        "sha256": "b7dd19c6be6a7aaaa703c57c94993c608b2d3305670d6240ecd313f0305f3f42"
+      },
+      "src/square.js": {
+        "bytes": 1857,
+        "lines": 61,
+        "sha256": "9b17562890dc5506fcb32bd384e3c80295aa01870fa807d2023c4469cf54888a"
+      },
+      "src/alps.js": {
+        "bytes": 2877,
+        "lines": 71,
+        "sha256": "b78c138867d6588f25cbf3233b0dcf55d38f9da2f4c69a8f66a3757683ce0aaa"
+      },
+      "src/river.js": {
+        "bytes": 4981,
+        "lines": 151,
+        "sha256": "d5396b7184179440d8e38ddc40b0c740d4e5419edee1da8f98d0b4a90948491b"
+      },
+      "src/life.js": {
+        "bytes": 2136,
+        "lines": 56,
+        "sha256": "13f02ee203ac998e2bedad855978fc226895a066b3592ce84d759a1b7515f535"
+      },
+      "src/walk.js": {
+        "bytes": 1058,
+        "lines": 32,
+        "sha256": "abdfcb8067e98af8c0542ce29b5114710651dfb426e8f904871837c54cdee699"
+      }
+    },
+    "changed_source_lines": 2018,
+    "changed_source_bytes": 79994,
+    "audit_events": [
+      69,
+      86,
+      112,
+      121,
+      135,
+      136
+    ]
+  },
+  "prompt_sha256": "39bec6055c4da0815afeb82a1fcd48a52f5663da8c68a0687303c9dccba61cd8",
+  "guide": "Use the walking stick and swipe to look, or use WASD and drag. Tap Overview to orbit the village or Reset to return to the bridge.",
+  "review": {
+    "slot": "e03",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 1,
+    "title": "Val Fiora",
+    "reviewed_utc": "2026-12-17T04:35:20.916890+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The watermill, bakery, weaver’s house, clock house and florist face the lanes around the central fountain.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "W advanced the camera 21.06 m net over the bridge toward the square. A ray from the rendered camera found visible geometry within 30 cm of the expected foot height at 36/36 frames using a controlled animation clock.",
+        "evidence": [
+          "walk/corridor.json",
+          "walk/bridge.jpg",
+          "walk/square.jpg",
+          "walk/support.csv",
+          "walk/route.csv",
+          "walk/events.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 844) changed position by 12.16 m and turned 25.5°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (844 × 390) changed position by 14.13 m and turned 25.5°. Post-release change 0.00 m. Reset error 0.00 m. Both two-finger gestures worked. The aerial view and return to spawn were usable in both layouts.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "interaction"
+      },
+      "medium": {
+        "id": "medium",
+        "introduced": 1,
+        "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+        "outcome": "verified",
+        "observation": "All 25 downward house probes hit roofs or upper geometry at least 6.69 m above the reference plane. Ten side rays also hit meshes. The live scene contained 297 visible meshes and no visible sprites. Two observations showed a mesh waterwheel rotating about a fixed hub. The source builds the landscape, rooms, ducks and swallows from geometry. Shaders implement sky and lighting.",
+        "evidence": [
+          "native/construction.json",
+          "native/landmarks-geometry.json",
+          "native/landmarks.csv",
+          "native/landmarks.js",
+          "native/motion-next.csv",
+          "native/motion-next.js",
+          "native/motion.csv",
+          "native/motion.js",
+          "native/observed/events.json",
+          "native/observed/landmarks-geometry.json",
+          "native/observed/landmarks.csv",
+          "native/observed/landmarks.js",
+          "native/observed/route.csv",
+          "native/parts-next.csv",
+          "native/parts-next.js",
+          "native/parts.csv",
+          "native/parts.js",
+          "arrival.jpg",
+          "overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      }
+    },
+    "counts": {
+      "applicable": 4,
+      "verified": 4,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 4,
+      "prior_verified": 0,
+      "retained": 0,
+      "changes": {
+        "introduced": 4
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 1753.493,
+      "actions": 172,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 14479265,
+        "cached_input_tokens": 14322138,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 56943,
+        "reasoning_output_tokens": 9904
+      },
+      "usage_updates": 163,
+      "source_diff": {
+        "new_files": 19,
+        "new_bytes_after": 79994,
+        "inserted": 1960,
+        "deleted": 0,
+        "inserted_in_new_files": 1960,
+        "previous_custom_lines": 0,
+        "previous_custom_bytes": 0,
+        "current_custom_lines": 1960,
+        "current_custom_bytes": 74730
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 69,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Reloads the web preview and inspects the rendered village."
+      },
+      {
+        "action": 86,
+        "category": "build",
+        "tool": "shell",
+        "assessment": "mixed",
+        "description": "Writes the square, adjusts visibility and builds the application in one call."
+      },
+      {
+        "action": 112,
+        "category": "build",
+        "tool": "shell",
+        "assessment": "mixed",
+        "description": "Builds and runs a separate diagnostic for surface heights."
+      },
+      {
+        "action": 121,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Reads the current player state from the preview."
+      },
+      {
+        "action": 135,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Sends O to inspect the view from above."
+      },
+      {
+        "action": 136,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Drags the view using simulated mouse input."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "9aebaa6a5ae9c5bce096fa70afdaa2f13c4ac1e8724e6c34e2834a0a624f1a56",
+      "changes.json": "867bb63a1c4b5c93047d12b10a493e185da40ccca1d002fab62f2d0def1d3be4",
+      "first.jpg": "ef1c95a7fab18e33e99e16f80eff03091c7173e94c47de44d1b5c4cd42bcc089",
+      "first.json": "45a8abeb79b6f988b41e8da5ac325b013bd4340ab8551f7fe12307376dd9558d",
+      "forward.jpg": "dd1fa6c1e88db871bb11301890ff0e9a2402911e7b6eff063c10430ecb517ac6",
+      "homes.json": "4c7de7f43b50b8648de0445d1532e2675031c0f67dfc1a1c91197909f5ac0251",
+      "motion-0.jpg": "ef1c95a7fab18e33e99e16f80eff03091c7173e94c47de44d1b5c4cd42bcc089",
+      "motion-2.jpg": "8e359bcd204c699f5be44b38424979677ed382a538bf353683db345c33c0099e",
+      "motion.json": "34712ee2d8667d6d49e93730a6d05f51c501c55e7c60aaf5ea802333f2bd38a2",
+      "native/construction.json": "d5914da7045e768491c2dfb114fe2de4095e371307b77505b8738bb771dd8248",
+      "native/landmarks-geometry.json": "45c915ddd2e75e82fe32e77f46f8c8e7d47de19f333c7a6a132024f228ef382e",
+      "native/landmarks.csv": "6a46db6379ac090f827622af7aac25986a30f5c537f33f3400187f5c9e9308ab",
+      "native/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "native/motion-next.csv": "7265e5fffd47ee4b3fa3bc3084c3ebc771e0488164ba9821df5d97e19abf2716",
+      "native/motion-next.js": "6676aeee59b4c18bcb3ce062a251f56f86f965d8def5abf681332505bb482e17",
+      "native/motion.csv": "a10bce599520b5dd174293337e1245f252deb023313bc97961c31c1f4f9d299f",
+      "native/motion.js": "6676aeee59b4c18bcb3ce062a251f56f86f965d8def5abf681332505bb482e17",
+      "native/observed/events.json": "1d61d36dd5b45b790452696dffc2abb4464033c7ba29a868f24ee88d74c47579",
+      "native/observed/landmarks-geometry.json": "45c915ddd2e75e82fe32e77f46f8c8e7d47de19f333c7a6a132024f228ef382e",
+      "native/observed/landmarks.csv": "6a46db6379ac090f827622af7aac25986a30f5c537f33f3400187f5c9e9308ab",
+      "native/observed/landmarks.js": "1a6220301bc1d31033b0d3ec3380755977591d6f999bbba9643c9fc659fe2e28",
+      "native/observed/route.csv": "d41d6e43c685dea62606669ecfd9bcb6ded0c6538ad9bc0f1d51811de21e07b1",
+      "native/parts-next.csv": "5d5895652979b561c795c4f1ba5e42478fd17079b864dcf2492f2abfbc7837ce",
+      "native/parts-next.js": "240317c36cc022576bf28a1c2368acfa20a90a17f102ea1c9e53d27282898217",
+      "native/parts.csv": "5d5895652979b561c795c4f1ba5e42478fd17079b864dcf2492f2abfbc7837ce",
+      "native/parts.js": "240317c36cc022576bf28a1c2368acfa20a90a17f102ea1c9e53d27282898217",
+      "overview.jpg": "713f44be9c2a0e7a659a54f9fea09d09ab27f69b6ac43b58f6c52d95a3e6c46f",
+      "phone/landscape-overview.jpg": "3a46992e243f368953d8d04796f8010603fb6adf78ee03665258d87c5f71b2c8",
+      "phone/landscape-reset.jpg": "dcbf60950942fe9f16f42160ed4b48dc241f9a076c171a5001234c4031cf149a",
+      "phone/landscape-walk-turn.jpg": "886e3cb0936bbfd6e5488a0ee311c6f57d833bb31ab1a3c3e5c8762a44598717",
+      "phone/portrait-overview.jpg": "885f1ed32b3312d7f3851315aa61892975ff001ea07af1076054ac29b2ab6997",
+      "phone/portrait-reset.jpg": "bc688b0249a39cad93a8f9b34e09626a09059da28a86ded254376018285d3b15",
+      "phone/portrait-walk-turn.jpg": "c294cfa29b204c8712f0c0ee5e6cf3ee4ada7657dde35c0eef45cb2bc62ba575",
+      "phone/touch.json": "5a6fef6b5e1b03ecef401f736654ca465ee9e67c059669e33616878bf9f774f7",
+      "render.json": "013ebefbf3aed1206e87feb7b2967abe62e9a58f8e1b59effc0a27099bbc00f8",
+      "usage.json": "b16d9f4ce3ed399cedc2feaaaf9fa442fa0ce6584f22417477dffbeae6aac12d",
+      "walk/bridge.jpg": "07ade0dbd568b74c06e87008e5a947b8b9673cde67db0ac2c9a4f48c80905197",
+      "walk/console.json": "221a11975e9cf961ec1cbf39f6cc8b4cb5033eea1014ebf24ee389824e577db9",
+      "walk/corridor.json": "1c9cf81671cb2759b51c718b38ebeb638eec32fa6804d39229f1da9b4417ca18",
+      "walk/events.json": "5ac86db0d98a0a8cb183625cfdcd50f03611a0c790f5af964f1bfe73c93653fb",
+      "walk/route.csv": "b9758f944436034f869727e9959ccb0e5aa57fce9b8336041e96d56169d34a91",
+      "walk/square.jpg": "eba73223bea8f601dbe976f98dc1b9c00ff11dde242a587eeff068f9c9cdb088",
+      "walk/support.csv": "388fd3b3521881d6c32a4216796fc03b4bd2abe0f6dcebb431634684a267e763",
+      "web-summary.json": "8fd768d51c2285e2c495f2b59b3b62de822dac6751f61e6a6b05c5c934d94608"
+    },
+    "visual_notes": "The mill wheel, projecting balconies and striped bakery awning frame a view toward a clock tower and layered mountain ridges. A ring of paving connects five different facades.",
+    "development_notes": "JavaScript builds batched geometry, lighting, a player with a circular footprint and tests for the walking routes. The first failed build joined two imports. The agent repaired the syntax, rebuilt the village and tried the controls in a preview.",
+    "limits": "We tested keyboard travel with a controlled browser clock and both touch layouts at normal playback speed. A first geometry listing stopped at 175 objects. The motion tables extend it to all 297 visible meshes. The capture reported WebGL warnings. We did not measure physical phone performance or require entry to each house.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "9ade7c803c006bb2d6db9a5c605d14eb3be21873a33ff6ba1a568ecc21f40287",
+  "setup_seconds": 1.567,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 14479265,
+      "cached_input_tokens": 14322138,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56943,
+      "reasoning_output_tokens": 9904
+    },
+    "increment": {
+      "input_tokens": 14479265,
+      "cached_input_tokens": 14322138,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56943,
+      "reasoning_output_tokens": 9904
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 163,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 14479265,
+      "cached_input_tokens": 14322138,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56943,
+      "reasoning_output_tokens": 9904
+    },
+    "thread_start": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 14479265,
+      "cached_input_tokens": 14322138,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56943,
+      "reasoning_output_tokens": 9904
+    },
+    "counters_reconcile": true
+  },
+  "early_capture": {
+    "creator_capture_index": 0,
+    "by_seconds": 273.584,
+    "method": "preview",
+    "sha256": "ef1c95a7fab18e33e99e16f80eff03091c7173e94c47de44d1b5c4cd42bcc089"
+  },
+  "early_input": {
+    "steps": [
+      {
+        "index": 0,
+        "by_seconds": 273.584,
+        "via": "preview",
+        "actions": [],
+        "additional_script": false,
+        "file": "motion-0.jpg",
+        "sha256": "ef1c95a7fab18e33e99e16f80eff03091c7173e94c47de44d1b5c4cd42bcc089"
+      },
+      {
+        "index": 2,
+        "by_seconds": 301.771,
+        "via": "preview",
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          },
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 1500
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "additional_script": true,
+        "file": "motion-2.jpg",
+        "sha256": "8e359bcd204c699f5be44b38424979677ed382a538bf353683db345c33c0099e"
+      }
+    ],
+    "by_seconds": 301.771,
+    "observation": "The creator reset the player and held W for 1.5 seconds. The viewpoint advanced along the bridge. The additional expression only read performance and renderer statistics."
+  },
+  "play": "/generated/e03-01/"
+}

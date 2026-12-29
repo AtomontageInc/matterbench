@@ -1,0 +1,779 @@
+{
+  "arm": "vm",
+  "slot": "e04",
+  "turn": 8,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "desktop-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load0.jpg",
+      "sha256": "2cf390eb521393cc4a6f6346cfe1e1ec3c92170700d36c875bfdb8cc32c78e87",
+      "reading": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 27.199
+    },
+    {
+      "step": "desktop-click",
+      "args": {
+        "actions": [
+          {
+            "op": "click",
+            "x": 665.6,
+            "y": 388.8
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-click.jpg",
+      "sha256": "37f79f1a4cf3ac1b9db0e0dfcaa4a31f7d3373f00a468b0bb005e2c1e6e15c37",
+      "reading": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 32.016
+    },
+    {
+      "step": "desktop-district-start",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-start.jpg",
+      "sha256": "618e307668ab51075cc23259aa712be442bec813e91710293736cb218cdc3324",
+      "reading": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 36.778
+    },
+    {
+      "step": "desktop-district-turn",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-turn.jpg",
+      "sha256": "85c40e5f8d6ed80c18b8435994dd79dde01a878790be9a70131aea1e8a2b0fc9",
+      "reading": {
+        "x": -6.779003,
+        "y": 81.669998,
+        "z": -1.594522,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 61.386
+    },
+    {
+      "step": "desktop-district-turn-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "ArrowLeft"
+          },
+          {
+            "op": "wait",
+            "ms": 947
+          },
+          {
+            "op": "up",
+            "key": "ArrowLeft"
+          },
+          {
+            "op": "down",
+            "key": "ArrowUp"
+          },
+          {
+            "op": "wait",
+            "ms": 100
+          },
+          {
+            "op": "up",
+            "key": "ArrowUp"
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-turn-turn.jpg",
+      "sha256": "37f3639ac1a31a773253d22b342444695b9a4745499f0e7920e774b2ccebbc5e",
+      "reading": {
+        "x": -6.779003,
+        "y": 81.669998,
+        "z": -1.594522,
+        "yaw": 90.316154,
+        "pitch": 10.781725,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 66.908
+    },
+    {
+      "step": "desktop-district-bend",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-bend.jpg",
+      "sha256": "0d8dadc655d92faf620569383dd9f30cfae3a9605e914885f1efe17b40a1297e",
+      "reading": {
+        "x": -13.464126,
+        "y": 81.736,
+        "z": -3.016725,
+        "yaw": 90.316154,
+        "pitch": 10.781725,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 79.006
+    },
+    {
+      "step": "desktop-district-gate",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-gate.jpg",
+      "sha256": "288c7649f15b5bb3f330f1e00eb04454b59702d5f74b050948d42c9ef9ae5725",
+      "reading": {
+        "x": -19.955645,
+        "y": 81.736,
+        "z": -1.700275,
+        "yaw": 90.316154,
+        "pitch": 10.781725,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 88.424
+    },
+    {
+      "step": "desktop-district-compass",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-compass.jpg",
+      "sha256": "4ac0306d94acfcc52e7c7184469899f9e430eb9b5306f36ba9a349b9ccb0c643",
+      "reading": {
+        "x": -27.559813,
+        "y": 81.790001,
+        "z": -1.700001,
+        "yaw": 90.316154,
+        "pitch": 10.781725,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 95.224
+    },
+    {
+      "step": "desktop-district-mill-door",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-mill-door.jpg",
+      "sha256": "4629a413dd38bf672b1f343f3d9fad8d2847b0b868e6b79737303ee9fed6a303",
+      "reading": {
+        "x": -31.696478,
+        "y": 81.790001,
+        "z": -1.7,
+        "yaw": 90.316154,
+        "pitch": 10.781725,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 102.11
+    },
+    {
+      "step": "desktop-district-mill",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-mill.jpg",
+      "sha256": "d5debd165e8f16f62e9ab873e75056d24759ca6db818e59bf33d1caaf5919128",
+      "reading": {
+        "x": -35.285645,
+        "y": 81.790001,
+        "z": -1.7,
+        "yaw": 90.316154,
+        "pitch": 10.781725,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 108.906
+    },
+    {
+      "step": "desktop-district-kite-door",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-kite-door.jpg",
+      "sha256": "497d07a80f1575f2ec7b584019134b1ed8cfc6065836804f2b5a42a0a0d6834b",
+      "reading": {
+        "x": -27.600237,
+        "y": 81.790001,
+        "z": -5.654114,
+        "yaw": 90.316154,
+        "pitch": 10.781725,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 118.208
+    },
+    {
+      "step": "desktop-district-kite-door-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "ArrowRight"
+          },
+          {
+            "op": "wait",
+            "ms": 951
+          },
+          {
+            "op": "up",
+            "key": "ArrowRight"
+          },
+          {
+            "op": "down",
+            "key": "ArrowDown"
+          },
+          {
+            "op": "wait",
+            "ms": 47
+          },
+          {
+            "op": "up",
+            "key": "ArrowDown"
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-kite-door-turn.jpg",
+      "sha256": "d5d0e058ed159ac8d127500bf8af59476df5d9b0deb96d53be65d6fce03087f8",
+      "reading": {
+        "x": -27.600237,
+        "y": 81.790001,
+        "z": -5.654114,
+        "yaw": -1.014468,
+        "pitch": 7.995708,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 123.754
+    },
+    {
+      "step": "desktop-district-kite",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-kite.jpg",
+      "sha256": "5419be27bc8c9ac3d748f8176476789ef6116231aa16effaf30c927aff7e44c2",
+      "reading": {
+        "x": -27.600002,
+        "y": 81.849998,
+        "z": -9.547447,
+        "yaw": -1.014468,
+        "pitch": 7.995708,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 130.57
+    },
+    {
+      "step": "desktop-district-press-door",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-press-door.jpg",
+      "sha256": "6e00de3beb89c0e1ca1c6d6a612ab25d216e058ea5243c2c936cdfea87d04e42",
+      "reading": {
+        "x": -27.6,
+        "y": 81.790001,
+        "z": 2.254219,
+        "yaw": -1.014468,
+        "pitch": 7.995708,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 140.243
+    },
+    {
+      "step": "desktop-district-press-door-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "ArrowRight"
+          },
+          {
+            "op": "wait",
+            "ms": 1884
+          },
+          {
+            "op": "up",
+            "key": "ArrowRight"
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-press-door-turn.jpg",
+      "sha256": "3487dbe9d365eafba067671a6dd9fe732dd02794b1933d3e0f4e59efee78eb95",
+      "reading": {
+        "x": -27.6,
+        "y": 81.790001,
+        "z": 2.254219,
+        "yaw": -181.807646,
+        "pitch": 7.995708,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 146.57
+    },
+    {
+      "step": "desktop-district-press",
+      "args": {
+        "actions": [],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-district-press.jpg",
+      "sha256": "1ae0873ea542b41c62ebeba62801bdc246bc52d5e4cec69dd6809da9769bac53",
+      "reading": {
+        "x": -27.6,
+        "y": 81.849998,
+        "z": 5.965053,
+        "yaw": -181.807646,
+        "pitch": 7.995708,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 153.352
+    },
+    {
+      "step": "desktop-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "o"
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-overview.jpg",
+      "sha256": "248a80031c1d5d71f31c3193bb5fc0b6553beb3b80195d61e04778ed7c8202e2",
+      "reading": {
+        "x": 10.0,
+        "y": 110.0,
+        "z": 30.0,
+        "yaw": -181.807646,
+        "pitch": 7.995708,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 175.565
+    },
+    {
+      "step": "desktop-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-reset.jpg",
+      "sha256": "05d9bd57077a0f877bc46bcfcf6e3ec9c5d7ce3bb2691cdbc9f2fe2815e8d23d",
+      "reading": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0
+      },
+      "elapsed": 180.704
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation"
+}

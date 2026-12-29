@@ -2,6 +2,10 @@
 
 The central comparison is the same creative problem under different development conditions. Evidence that contradicts the sponsor's expectations is useful. Competing adapters, stronger tests, reproducible failures and simpler onboarding are welcome.
 
+## Edit the live website
+
+For a copy-only PR use the [website instructions](website/README.md). The pages at [bench.virtualmatter.ai](https://bench.virtualmatter.ai/) are built from `website/bench/`. Target `main` and run `python3.12 -IB website/preview.py --check`. The deployment is separate. The original Phase 2 pages and their open PRs stay on the `research/phase-2-protocol` branch.
+
 ## Open a pull request from a fork
 
 1. Read [AGENTS.md](AGENTS.md) and [SECURITY.md](SECURITY.md). Pick a small, testable issue. Use the research proposal form for a new adapter, task, grader or comparison. A reproducibility report is useful on its own, including when you get the same answer.
@@ -17,6 +21,7 @@ Start with the [quickstart](README.md) and [protocol](METHODOLOGY.md). Run from 
 - **Task.** Follow [task authoring](TASKS.md). Keep a stable ID, version the specification and pin the suite. State the observable outcome, resource allowance, technical constraints and review-only cases. Declare ownership and provenance of any references.
 - **Grader.** Add a positive example and an attractive or plausible counterexample. Exercise missing evidence, failures and alternative valid solutions. Measure behavior outside generated code. Keep unverified criteria pending. Explain how the probes might overfit the example.
 - **Environment.** Follow the [adapter contract](ADAPTERS.md). Publish the starting template, documentation and permissions. Disclose features supplied by the platform and by the harness. Include credential-free tests, specific failure categories and disposal instructions.
+- **Harness.** The [harness pages](https://bench.virtualmatter.ai/harness/) compare trials that differ only in the harness and its directions. Their records are [worlds.json](website/bench/data/worlds.json) and [context.json](website/bench/data/context.json), checked by [virtual_matter.py](matterbench/virtual_matter.py) and [model_trials.py](matterbench/model_trials.py) and shown by [native.py](website/bench/native.py) and [context_pages.py](website/bench/context_pages.py). To bring your own coding agent, start with [issue 2](https://github.com/AtomontageInc/matterbench/issues/2) and send an interface sketch first. Record its version, directions, tools, budget and every attempt.
 - **Workflow or model.** Pin the model revision where possible, record rates and limits, add local canned transport tests and protect against duplicate billing. Never enable paid calls or world creation in general CI.
 
 ```sh

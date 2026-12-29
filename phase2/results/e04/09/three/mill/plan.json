@@ -1,0 +1,31 @@
+{
+  "steps": [
+    [
+      "bank",
+      0,
+      6.2
+    ],
+    [
+      "turn-west",
+      0,
+      2.95
+    ],
+    [
+      "cart",
+      -5.73,
+      2.95
+    ],
+    [
+      "lane",
+      -5.97,
+      4.35
+    ],
+    [
+      "mill",
+      -8,
+      4.35
+    ]
+  ],
+  "source": "gallery/route-rays.csv",
+  "mode": "Replay to the mill entrance. Recast the two head segments that hit after walking away. Do this before walking and after approaching the door with movement keys."
+}

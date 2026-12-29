@@ -9,7 +9,18 @@ from pathlib import Path
 
 from .budget import Clock
 from .bundles import open_example
-from .core import catalog, check_task, digest, ident, now, provenance, read, write
+from .core import (
+    ARCHIVE_REVISION,
+    archive_catalog,
+    catalog,
+    check_task,
+    digest,
+    ident,
+    now,
+    provenance,
+    read,
+    write,
+)
 from .grading import grade
 from .runner import evaluate_attempt
 
@@ -33,6 +44,11 @@ def historical_task(revision, name):
     """Load pinned data from the release, or JSON from an explicitly selected local commit."""
     if not re.fullmatch(r"[a-f0-9]{40}", revision):
         raise ValueError("Provide the full 40-character local commit ID for --task-revision")
+    if revision == ARCHIVE_REVISION:
+        task = archive_catalog().get(ident(name))
+        if not task or task["id"] != name:
+            raise ValueError("Task missing from the historical catalog")
+        return task
     saved = Path("docs/history") / f"{revision}.json"
     if revision == PILOT_REVISION and saved.is_file():
         if saved.is_symlink() or saved.stat().st_size > 100_000:
@@ -127,6 +143,7 @@ def audit(archive, run=None, step=None, task_revision=None, transitions=False, *
     if step is not None and (not run or step < 1):
         raise ValueError("--step requires one --run and a positive turn")
     tasks = catalog()
+    archived = None
     root = Path("exports/audits") if evidence_dir is None else Path(evidence_dir)
     output = root / now().replace(":", "").replace("+", "-")
     result = {"host": provenance(), "snapshots": [], "skipped": []}
@@ -147,6 +164,14 @@ def audit(archive, run=None, step=None, task_revision=None, transitions=False, *
             config = r["configuration"]
             name = config["task"]
             task = historical_task(task_revision, name) if task_revision else tasks.get(name)
+            if not task_revision and task and digest(task) != config["task_sha256"]:
+                # Select only a trusted local specification. The submitted task still has to match.
+                if archived is None:
+                    archived = archive_catalog()
+                old = archived.get(name)
+                if old and digest(old) == config["task_sha256"]:
+                    task = old
+                    result.setdefault("archived_tasks", {})[name] = ARCHIVE_REVISION
             reason = None
             if config["environment"] != "threejs" or config["track"] != "controlled":
                 reason = "Requires unsupported external execution"

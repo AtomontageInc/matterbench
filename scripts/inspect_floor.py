@@ -8,7 +8,7 @@ from matterbench import floor_replay as floor
 from matterbench import study
 from matterbench.budget import Clock
 from matterbench.bundles import open_example
-from matterbench.core import catalog, digest, encode, read, write
+from matterbench.core import archive_catalog, digest, encode, read, write
 from matterbench.grading import grade
 from matterbench.runner import evaluate_attempt
 
@@ -73,7 +73,7 @@ def measure(row, task, directory, out):
 
 def run(out):
     files = floor.inputs()
-    tasks = catalog()
+    tasks = archive_catalog()
     summary = []
     archives = {}
     for block in floor.blocks():

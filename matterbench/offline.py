@@ -4,6 +4,7 @@ import hashlib
 import os
 import re
 import shutil
+import subprocess
 import tempfile
 import time
 from pathlib import Path
@@ -26,12 +27,33 @@ def pinned(alias, rule):
     }
 
 
+def weight_path(source):
+    return Path(os.environ.get("MB_WEIGHTS_DIR", ".cache")) / source["filename"]
+
+
+def weight_status():
+    """Inspect local file sizes for doctor. Inference still checks each digest."""
+    status = {}
+    for alias, source in WEIGHTS.items():
+        path = weight_path(source)
+        try:
+            if not path.is_file():
+                status[alias] = "missing"
+            elif path.stat().st_size != source["length"]:
+                status[alias] = "wrong size"
+            else:
+                status[alias] = "present, hash unchecked"
+        except OSError:
+            status[alias] = "inaccessible"
+    return status
+
+
 def checked_weights(c):
     alias = c["model"]
     if not pinned(alias, c["model_config"]):
         raise Halt("blocked", "Unexpected model configuration")
     source = WEIGHTS[alias]
-    path = Path(os.environ.get("MB_WEIGHTS_DIR", ".cache")) / source["filename"]
+    path = weight_path(source)
     if not path.is_file():
         raise Halt(
             "infrastructure_error", f"Run python scripts/fetch_model.py {alias} to download the pinned GGUF"
@@ -66,6 +88,9 @@ def infer(c, system, prompt, turn, revision, clock, path):
     if not exe:
         raise Halt("infrastructure_error", "llama-completion missing")
     rule = c["model_config"]
+    device = c.get("local_device", "cpu")
+    if device not in ("cpu", "metal"):
+        raise Halt("blocked", "Unexpected llama.cpp device")
     model = checked_weights(c)
     seed = (c["sample_seed"] + 1009 * (turn - 1) + revision - 1) % (2**31)
     formatted = f"<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{prompt}<|im_end|>\n<|im_start|>assistant\n"
@@ -81,8 +106,7 @@ def infer(c, system, prompt, turn, revision, clock, path):
             "--no-conversation",
             "--no-warmup",
             "--no-context-shift",
-            "-ngl",
-            "0",
+            *(["--device", "MTL0", "-ngl", "99"] if device == "metal" else ["-ngl", "0"]),
             "--threads",
             "4",
             "-m",
@@ -113,9 +137,29 @@ def infer(c, system, prompt, turn, revision, clock, path):
                 .replace(str(GUIDES), "matterbench/guides")
             ),
         )
-        rc, out, err = limited(
-            args, clock.left(), cwd=td, env={"HOME": td, "PATH": "/usr/bin:/bin", "TMPDIR": td}
-        )
+        try:
+            rc, out, err = limited(
+                args, clock.left(), cwd=td, env={"HOME": td, "PATH": "/usr/bin:/bin", "TMPDIR": td}
+            )
+        except Halt as exc:
+            if exc.status == "timeout":
+                # The worker may already have emitted tokens. Retain them only as inert failure evidence.
+                cause = exc.__cause__
+                partial = cause.stdout if isinstance(cause, subprocess.TimeoutExpired) else None
+                if partial:
+                    write(path / "partial-response.txt", redact(partial.decode(errors="replace")))
+                append(
+                    log,
+                    event="timeout",
+                    seconds=round(time.monotonic() - start, 4),
+                    bytes=len(partial or b""),
+                )
+                raise Halt(
+                    "timeout",
+                    f"Local llama.cpp generation on {device} exceeded the trial time limit. "
+                    "Use --max-time to plan a separate run with more time.",
+                ) from exc
+            raise
     text = out.decode(errors="replace")
     stats = err.decode(errors="replace")
     write(path / "response.txt", redact(text))
@@ -128,6 +172,13 @@ def infer(c, system, prompt, turn, revision, clock, path):
 
     n = metric(r"prompt eval time\s*=[^\n]+?/\s*(\d+) tokens")
     predicted = metric(r"\s+eval time\s*=[^\n]+?/\s*(\d+) runs")
+    # llama-completion can sample one token more than it evaluates. Its
+    # performance counters alone do not provide an authoritative stop reason.
+    capped = (
+        predicted is not None
+        and predicted + 1 >= rule["max_output"]
+        and not text.rstrip().endswith("[end of text]")
+    )
     append(
         log,
         event="response",
@@ -135,6 +186,12 @@ def infer(c, system, prompt, turn, revision, clock, path):
         input_tokens=n,
         output_tokens=predicted,
         cached_tokens=0,
+        possible_output_limit=capped,
         accounting="llama.cpp prompt tokens and evaluation runs, excludes unsampled terminal tokens",
     )
-    return strip_wrapping(text)
+    if capped:
+        print(f"  Local output may have hit the {rule['max_output']}-token limit. Check response.txt.")
+    source = strip_wrapping(text)
+    if not source:
+        raise Halt("generation_error", "Local llama.cpp returned an empty completion")
+    return source

@@ -1,0 +1,78 @@
+{
+  "turn": 2,
+  "summary": {
+    "new_files": 5,
+    "new_bytes_after": 898932,
+    "edited_files": 2,
+    "edited_bytes_after": 83602,
+    "bytes_before_edited_or_removed": 67626,
+    "inserted": 393,
+    "deleted": 41,
+    "deleted_in_existing": 41,
+    "added_in_existing": 393,
+    "previous_custom_lines": 1780,
+    "previous_custom_bytes": 65574,
+    "current_custom_lines": 2132,
+    "current_custom_bytes": 79599
+  },
+  "group_files": {
+    "document": 2,
+    "code": 1,
+    "content": 4
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 865,
+      "path": "CheckBridges.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 4602,
+      "after_bytes": 6553,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 63024,
+      "after_bytes": 77049,
+      "path": "Larkwater.lua",
+      "added": 393,
+      "removed": 41,
+      "before_lines": 1719,
+      "after_lines": 2071
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 232907,
+      "path": "Postcards/Arrival.jpg"
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 254956,
+      "path": "Postcards/Overview.jpg"
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 160148,
+      "path": "Postcards/River.jpg"
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 250056,
+      "path": "Postcards/TwoBridges.jpg"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+# Edit the text inside the quotes. Keep the keys and {placeholders}. Plain text only.
+# The changing results paragraph lives in findings.toml.
+
+title = "Is AI ready for production for 3D worlds and 3D assets?"
+
+browser_title = "MatterBench · AI production readiness for 3D worlds and assets"
+
+description = "MatterBench evaluates whether AI models are ready for production 3D worlds and 3D assets in video-game art workflows. Compare recorded builds, checks and rankings."
+
+devices = "Desktop and emulated phones"
+
+pilot = "In the Claude Code pilot, Sonnet produced {loaded} readable objects in {attempts} responses. All {trials} trials used the same Three.js player. The pilot has separate scores for building, editing, photo matching and following instructions."
+
+all_scores = "All scores"
+
+pair_count = "{count} of {total} requests published"
+
+world_count = "{count} of {total} worlds at their final request"
+
+selection = "Featured worlds · first scheduled attempt per task, including failures."
+
+calibration_label = "Lighthouse calibration · excluded from scoring"
+
+calibration_intro = "The two original Lighthouse builds tested the route and rotation checks before scoring began."
+
+lighthouse_note = "Play opens editions with touch controls added later. The original source, images and measurements are available in the calibration record."
+
+lighthouse_heading = "Two routes up 96 steps"
+
+climb = "Both beacons rotated. Each staircase had support at all 48 sampled positions. Virtual Matter used the submitted Lua movement controller. Three.js recorded a complete climb with keyboard input in the browser."
+
+comparison_time = "The two creators finished four seconds apart. Neither recorded the earliest moment all requirements worked."
+
+calibration_table = "Original calibration builds"
+
+selection_lighthouse = "The beacon had to rotate at least 15° per second."
+
+history_label = "Earlier town trials · excluded from scoring"
+
+history_title = "Why the construction rule changed"
+
+history = "Larkwater E01 and Bellwater E02 used polygon meshes for houses in Virtual Matter. Their briefs allowed that choice. All 50 probes at the house sites missed voxel surfaces."
+
+history_exclusion = "Earlier rules and results"
+
+keyboard = "E01 · Keyboard. Four requests took Larkwater from five houses to a working railway."
+
+mobile = "E02 · Touch and desktop. Phone emulation confirmed that players could board and start both trains."
+
+research_title = "What counts as a working world?"
+
+research_question = "The evaluator checks each submitted build on desktop and in portrait and landscape phone emulation. The two environments use different languages, libraries and starting files."
+
+research_method = "The study assigns three comparisons to each of three tasks. Each full pass requires the requested features, phone controls and editable construction. The evaluator checks voxels in Virtual Matter and scene geometry in Three.js."
+
+archive_title = "Earlier studies and controls"
+
+archive_summary = "The linked archive lists 65 records, including 19 authored controls. Earlier small-model trials and grader tests have separate scores."
+
+table_label = "Scored comparisons"
+
+table_title = "Verified features by environment"
+
+table_intro = "Each comparison uses the same brief in Virtual Matter and Three.js. One trial is one independently built world."
+
+table_note = "Each row reports the latest checks and total creator time. A complete town has one initial build and nine changes."
+
+table_legend = "Verified requirements divided by requirements due, followed by total creator time. Partial, failed and unverified checks earn no credit."
+
+evolving = "Both towns started with five houses and a connected road. Both kept every previously verified feature through nine changes."
+
+inspect = "Compare the towns"
+
+retention = "Feature retention"
+
+latest = "Latest checks"
+
+latest_town = "Latest town test · {slot} · {feature}"
+
+download = "Download results"
+
+prompts = "All prompts"
+
+lighthouse = "Both lighthouses had a working climb and a rotating beacon. Gannet Rock uses the walking pad for the stairs. Kestrel Head has a climb button."
+
+village = "The player entered five buildings in Brinewick Bay and four in Brinebell. Both villages had three fishing boats. A host prompt blocked Reset in the first Brinewick Bay portrait test."
+
+why_eyebrow = "MatterBench · AI production readiness benchmark for the video-game industry"
+
+why_exists = "MatterBench tests how well coding agents build 3D assets and playable worlds for games. Each trial follows one project through one or more requests. The published records include failed attempts."
+
+showcase_title = "3D asset showcase"
+
+showcase_intro = "These six recorded views have the highest fraction of checks passed among available images from registered worlds and the object pilot. Checks differ across tasks and requests. The early E01 and E02 trials are excluded."
+
+showcase_all = "Open the full 3D asset showcase"
+
+benchmarks_title = "Individual benchmarks"
+
+benchmarks_intro = "Each benchmark isolates one production workflow. Every score states the checks passed out of the checks due."
+
+ranking_title = "Model, harness and combined rankings"
+
+ranking_intro = "Explore recorded model and harness combinations. Visual preference ratings are calculated within each matched comparison."
+
+ranking_all = "Open the ranking page"

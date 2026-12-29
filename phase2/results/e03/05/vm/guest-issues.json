@@ -1,0 +1,68 @@
+{
+  "scope": "Selected creator observations on E03 request five. Match action numbers to activity.csv. The reported crash timestamp is the same one as in request four. The response to a client test timed out. Its execution state cannot be inferred. After closing the preview, a tap without a named device used the desktop default. This is a tooling failure.",
+  "events": [
+    {
+      "action": 51,
+      "elapsed_s": 352.961,
+      "tool": "guest",
+      "status": "failed",
+      "observation": "Hosted player has no game surface"
+    },
+    {
+      "action": 58,
+      "elapsed_s": 407.167,
+      "tool": "run_lua",
+      "status": "completed",
+      "observation": "run-lua timed out: HTTP 504"
+    },
+    {
+      "action": 63,
+      "elapsed_s": 472.128,
+      "tool": "guest",
+      "status": "completed",
+      "observation": "Loading the hosted player. Retry without reload."
+    },
+    {
+      "action": 64,
+      "elapsed_s": 474.837,
+      "tool": "errors",
+      "status": "completed",
+      "observation": "2026-12-17T05:13:06Z"
+    },
+    {
+      "action": 67,
+      "elapsed_s": 551.103,
+      "tool": "guest",
+      "status": "failed",
+      "observation": "Hosted player has no game surface"
+    },
+    {
+      "action": 69,
+      "elapsed_s": 560.315,
+      "tool": "guest",
+      "status": "completed",
+      "observation": "Loading the hosted player. Retry without reload."
+    },
+    {
+      "action": 71,
+      "elapsed_s": 575.055,
+      "tool": "guest",
+      "status": "completed",
+      "observation": "Loading the hosted player. Retry without reload."
+    },
+    {
+      "action": 73,
+      "elapsed_s": 585.195,
+      "tool": "guest",
+      "status": "completed",
+      "observation": "Preview closed"
+    },
+    {
+      "action": 74,
+      "elapsed_s": 586.559,
+      "tool": "guest",
+      "status": "failed",
+      "observation": "hasTouch must be enabled on the browser context"
+    }
+  ]
+}

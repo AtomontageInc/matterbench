@@ -1,0 +1,178 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 2.51
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 2.597,
+    "file": "arrival.jpg",
+    "sha256": "da2340b4cabd548edabb0b458f92a9ffa49e9ae2db78898721e00380e84b25ca"
+  },
+  {
+    "target": [
+      0,
+      8.7
+    ],
+    "from_frame": 8,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 126,
+    "simulation_ms": 7057.8192,
+    "wall_s": 4.866
+  },
+  {
+    "target": [
+      0,
+      5.35
+    ],
+    "from_frame": 126,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "north",
+    "frame": 141,
+    "simulation_ms": 8205.8192,
+    "wall_s": 5.082
+  },
+  {
+    "target": [
+      2.01,
+      2.52
+    ],
+    "from_frame": 141,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "east",
+    "frame": 158,
+    "simulation_ms": 9509.8192,
+    "wall_s": 5.414
+  },
+  {
+    "target": [
+      2.01,
+      1.22
+    ],
+    "from_frame": 158,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "sign",
+    "frame": 167,
+    "simulation_ms": 10166.5736,
+    "wall_s": 5.587,
+    "file": "sign.jpg",
+    "sha256": "46c5821d41a9282cd82fe2b2158efe6e4e2587a5689519753bf45309406957a1"
+  },
+  {
+    "after": 167,
+    "mouse_drag": [
+      320,
+      346,
+      686,
+      325
+    ]
+  },
+  {
+    "target": [
+      2.01,
+      -2.86
+    ],
+    "from_frame": 168,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 186,
+    "simulation_ms": 11626.5736,
+    "wall_s": 6.008,
+    "file": "lane.jpg",
+    "sha256": "efa23bdf8bb80dac4893394e0baaf28a7e8fa413490f756e850f736d8db0bac7"
+  },
+  {
+    "target": [
+      6.3,
+      -2.86
+    ],
+    "from_frame": 186,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "paving",
+    "frame": 206,
+    "simulation_ms": 13104.2646,
+    "wall_s": 6.347
+  },
+  {
+    "target": [
+      8,
+      -2.31
+    ],
+    "from_frame": 206,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "beehives",
+    "frame": 217,
+    "simulation_ms": 13918.5723,
+    "wall_s": 6.529
+  },
+  {
+    "target": [
+      17.31,
+      -2.31
+    ],
+    "from_frame": 217,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "crossroads",
+    "frame": 254,
+    "simulation_ms": 16763.0657,
+    "wall_s": 7.064
+  },
+  {
+    "target": [
+      21.4,
+      -2.31
+    ],
+    "from_frame": 254,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "district",
+    "frame": 272,
+    "simulation_ms": 18145.0657,
+    "wall_s": 7.302
+  }
+]

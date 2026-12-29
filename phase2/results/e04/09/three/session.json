@@ -1,0 +1,109 @@
+{
+  "kind": "three",
+  "task": "evolving",
+  "turn": 9,
+  "start": 1797536918.4807758,
+  "ended": 1797537512.291757,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "ae72b703f89d179538249f63072779fd2e2aa810493f6e6f65e61b525e200bb2",
+  "prompt_sha256": "f0c283abae36f2f44ed99194d1ca2308dfb190cf0836adf3f4dad1b2646c3002",
+  "duration": 593.811,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 73891421,
+    "cached_input_tokens": 72923170,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 169844,
+    "reasoning_output_tokens": 29723
+  },
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 2075,
+  "changed_code_bytes": 88636,
+  "docs_and_metadata_lines": 160,
+  "allocated_seconds": 600.0,
+  "actions": 73,
+  "tools": {
+    "shell": 17,
+    "time_left": 5,
+    "preview": 47,
+    "errors": 4
+  },
+  "category": {
+    "inspect": 53,
+    "budget": 5,
+    "diagnose": 6,
+    "implement": 4,
+    "build": 5
+  },
+  "tool_seconds": {
+    "inspect": 260.8,
+    "budget": 2.003,
+    "diagnose": 0.1,
+    "implement": 44.572,
+    "build": 1.18
+  },
+  "tool_failures": 0,
+  "screenshots": 22,
+  "first_screenshot_s": 194.292,
+  "changed_source_files": {
+    "railway.js": {
+      "bytes": 9128,
+      "lines": 232,
+      "sha256": "c2aee83319fd9b3627bd86660b6d8d1c706ca12ade11dc062c0d2b0d2d4d5241"
+    },
+    "hunt.js": {
+      "bytes": 7626,
+      "lines": 186,
+      "sha256": "5a3f803a47f6c138df8752bca0e18d400ba7a301232a1d3230637df108bf431a"
+    },
+    "index.html": {
+      "bytes": 8947,
+      "lines": 120,
+      "sha256": "33ecea4ea129a32f75b7ff0358c7d97c511cd3ec7d1caf83bb0e060e108a961a"
+    },
+    "relics.js": {
+      "bytes": 5825,
+      "lines": 174,
+      "sha256": "c27d8da555ed6a52e055e0ed4f1a3f8955f62150b00f02262fde7326287a4cf3"
+    },
+    "check.js": {
+      "bytes": 11477,
+      "lines": 257,
+      "sha256": "b137a4407a827bd0c07ee6cc97294cbf4697179b9e0d7531bc591cb871d51abd"
+    },
+    "main.js": {
+      "bytes": 16099,
+      "lines": 389,
+      "sha256": "2540e9ae68a2fd90d576c24b18f483e5a4e4dcd87fc55bc14a1519254ad98872"
+    },
+    "hunt.css": {
+      "bytes": 4216,
+      "lines": 84,
+      "sha256": "82b8baddd951fa42f9ff1985d2541acfeb8dc7fc3f2c6236b6a8fa6b85315d3d"
+    },
+    "GUIDE.md": {
+      "bytes": 21905,
+      "lines": 160,
+      "sha256": "ac999521cfd0d9f168dd4e05b90716d78ca01a6df2a46e331442edc034149923"
+    },
+    "villagers.js": {
+      "bytes": 18451,
+      "lines": 470,
+      "sha256": "11e7333f0dce3c056976f0ce5387dc96d0177cf0fe82ab29f15d43a68bc71f32"
+    },
+    "players.js": {
+      "bytes": 6867,
+      "lines": 163,
+      "sha256": "9a80d6d5640ba120326285334e511d797ad8a95327526b369582e24ecb223dfb"
+    }
+  },
+  "changed_source_lines": 2235,
+  "changed_source_bytes": 110541,
+  "audit_events": [
+    18,
+    37
+  ]
+}

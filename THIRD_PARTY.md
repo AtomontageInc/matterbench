@@ -25,6 +25,8 @@ Hosted inference is opt-in. Use your own provider accounts. For local generation
 
 ## Evidence and branding
 
+The MatterBench mark uses [the Virtual Matter symbol](https://virtualmatter.ai/assets/virtual-matter-symbol-BMTo9a_9.webp) rotated a quarter turn counterclockwise, with the site’s teal accent. The artwork and brand remain Atomontage’s. No trademark license is granted.
+
 `examples/` contains selected, reviewed records including model responses. Generated programs are evidence to inspect in isolation. They are not dependencies. Information about a model, image or service does not grant rights to the underlying model, artwork, service or brand. Document the provenance and distribution permission of every external asset proposed for inclusion. Keep authorship, software versions and evaluation conditions with reused results.
 
 `runners/` contains historical sampling snapshots, including historical dependency declarations. Use [the replication procedure](REPRODUCIBILITY.md#repeat-a-fixed-design) to prepare a working copy with the current Python dependency fixes. The original snapshots stay unchanged so their checksums can be compared.

@@ -1,0 +1,146 @@
+[
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 6.196
+  },
+  {
+    "target": [
+      0,
+      9
+    ],
+    "from_frame": 2,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "tag": "town",
+    "frame": 25,
+    "simulation_ms": 4913.7737,
+    "wall_s": 10.646,
+    "file": "town.jpg",
+    "sha256": "3d5cbb43dfe69fd1253a4f1752544bdfa4e49e8b72d13bc9525ce881190b939e"
+  },
+  {
+    "target": [
+      0,
+      21.82
+    ],
+    "from_frame": 25,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "tag": "begin-west",
+    "frame": 50,
+    "simulation_ms": 10161.5417,
+    "wall_s": 15.645
+  },
+  {
+    "target": [
+      -3.63,
+      21.58
+    ],
+    "from_frame": 54,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "target": [
+      -6.12,
+      19.36
+    ],
+    "from_frame": 61,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "target": [
+      -9.23,
+      17.92
+    ],
+    "from_frame": 67,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "target": [
+      -13.66,
+      16.76
+    ],
+    "from_frame": 74,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "target": [
+      -16.65,
+      17.51
+    ],
+    "from_frame": 83,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "target": [
+      -17.9,
+      17.51
+    ],
+    "from_frame": 89,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "tag": "willow",
+    "frame": 98,
+    "simulation_ms": 19886.5036,
+    "wall_s": 22.36,
+    "file": "willow.jpg",
+    "sha256": "44c6f61e8d04b3675d9ce6d5110d214f62f90f70a1624a2a80fc8e9ec6246ca0"
+  },
+  {
+    "target": [
+      -17.9,
+      10.85
+    ],
+    "from_frame": 98,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "tag": "crown",
+    "frame": 112,
+    "simulation_ms": 22846.064,
+    "wall_s": 25.721,
+    "file": "crown.jpg",
+    "sha256": "d17f7820890c51da0a9c060694c809ee016d8c5a4949e3784ef1d32047c76c82"
+  },
+  {
+    "target": [
+      -17.9,
+      4.35
+    ],
+    "from_frame": 112,
+    "speed": 2.73,
+    "max_step_ms": 225,
+    "keys": []
+  },
+  {
+    "tag": "far",
+    "frame": 126,
+    "simulation_ms": 25747.0164,
+    "wall_s": 29.221,
+    "file": "far.jpg",
+    "sha256": "f68d11fd1bfa039d9208b2fc67aaa23791baae1455126d7539809fa113e69a29"
+  }
+]

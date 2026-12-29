@@ -1,0 +1,393 @@
+{
+  "arm": "vm",
+  "slot": "e03",
+  "turn": 8,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "portrait"
+      },
+      "status": "Loading the hosted player. Retry without reload.",
+      "elapsed": 15.777
+    },
+    {
+      "step": "portrait-load1",
+      "args": {
+        "actions": [],
+        "wait_ms": 3100,
+        "image": true,
+        "device": "portrait"
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-load1.jpg",
+      "sha256": "890150bb6f74729428d0152bfd6b2ae749ac1f9ecf95dbfe2deccdcab33d1dfe",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 43.523
+    },
+    {
+      "step": "portrait-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 93.0,
+            "to_y": 558.0,
+            "x2": 234.0,
+            "y2": 435.53999999999996,
+            "to_x2": 302.0,
+            "to_y2": 447.53999999999996,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-walk-turn.jpg",
+      "sha256": "90ec6dfd912abb69d81b6eca30fb7ccb87cbb3409993c8ab893ad4997fd830c4",
+      "reading": {
+        "x": 0.949372,
+        "y": 3.24,
+        "z": 14.204244,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 64.496
+    },
+    {
+      "step": "portrait-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "reading": {
+        "x": 0.949372,
+        "y": 3.24,
+        "z": 14.204244,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 68.753
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 195.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "3496625588eba9cd263f1ee022ca4450c57994c3a043ae584aed6eaf93550bf7",
+      "reading": {
+        "x": 0.0,
+        "y": 50.0,
+        "z": 27.0,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 82.51
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 90.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "946277ddb404709d0f35860a34d21e0071ba8788a25189de2563dbe7cf510b8d",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 93.838
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "landscape"
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "3f5ecaf9430eccdcb05de9881f48b7392ff3d83b86e71cb8810cf8540d861382",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 124.406
+    },
+    {
+      "step": "landscape-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 80.60000000000001,
+            "y": 249.6,
+            "to_x": 80.60000000000001,
+            "to_y": 195.6,
+            "x2": 275.4,
+            "y2": 206.18,
+            "to_x2": 343.4,
+            "to_y2": 218.18,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-walk-turn.jpg",
+      "sha256": "c5f5ae2ba5abff4b8c03bde44d4d3444af1ae8f8cd0d995e5072665173e4b3b5",
+      "reading": {
+        "x": 1.31085,
+        "y": 3.24,
+        "z": 13.692269,
+        "yaw": -24.3762,
+        "pitch": -0.332936,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 140.774
+    },
+    {
+      "step": "landscape-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "reading": {
+        "x": 1.31085,
+        "y": 3.24,
+        "z": 13.692269,
+        "yaw": -24.3762,
+        "pitch": -0.332936,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 147.79
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 217.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-overview.jpg",
+      "sha256": "c512073d86ea544254e2d5c041246a310fcf9b833753cf341747ca0fd6c577c5",
+      "reading": {
+        "x": 9.0,
+        "y": 30.0,
+        "z": 27.0,
+        "yaw": -24.3762,
+        "pitch": -0.332936,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 156.187
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 126.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "capture_error": "Hosted player has no game surface",
+      "capture_retry": {
+        "actions": [],
+        "wait_ms": 1200,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "c010e80cddc689ce52cffd7ee770e1a85ac515ed3cdc4aa99afedad4aa8e2ae8",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 171.165
+    }
+  ],
+  "browser": "Chromium with the original preview flags",
+  "portrait": {
+    "width": 390,
+    "height": 714,
+    "net_change_m": 3.0474,
+    "turn_degrees": 21.134,
+    "post_release_m": 0.0,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 46.76,
+    "reset_error_m": 0.0,
+    "final_overview": 0.0,
+    "inputs_enabled": 1.0
+  },
+  "landscape": {
+    "width": 459,
+    "height": 338,
+    "net_change_m": 3.6512,
+    "turn_degrees": 24.376,
+    "post_release_m": 0.0,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 26.76,
+    "reset_error_m": 0.0,
+    "final_overview": 0.0,
+    "inputs_enabled": 1.0
+  }
+}

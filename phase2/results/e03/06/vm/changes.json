@@ -1,0 +1,95 @@
+{
+  "turn": 6,
+  "summary": {
+    "inserted": 150,
+    "deleted": 7,
+    "deleted_in_existing": 7,
+    "added_in_existing": 150,
+    "edited_files": 6,
+    "edited_bytes_after": 194084,
+    "bytes_before_edited_or_removed": 183670,
+    "new_files": 3,
+    "new_bytes_after": 6208,
+    "previous_custom_lines": 2831,
+    "previous_custom_bytes": 124915,
+    "current_custom_lines": 2974,
+    "current_custom_bytes": 131078
+  },
+  "group_files": {
+    "code": 2,
+    "document": 7
+  },
+  "files": [
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 124634,
+      "after_bytes": 130751,
+      "path": "Bellwater.lua",
+      "added": 149,
+      "removed": 6,
+      "before_lines": 2828,
+      "after_lines": 2971
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 7153,
+      "after_bytes": 7588,
+      "path": "Bellwater/Base.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 834,
+      "after_bytes": 849,
+      "path": "Bellwater/Finish.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1383,
+      "path": "Bellwater/Lanterns.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1037,
+      "path": "Bellwater/LightCheck.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3788,
+      "path": "Bellwater/Lighting.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 28504,
+      "after_bytes": 29015,
+      "path": "Bellwater/Walk.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 22264,
+      "after_bytes": 25554,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 281,
+      "after_bytes": 327,
+      "path": "assemble.sh",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 3,
+      "after_lines": 3
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 6,
+    "new_bytes_after": 71142,
+    "inserted": 1715,
+    "deleted": 0,
+    "inserted_in_new_files": 1715,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1715,
+    "current_custom_bytes": 66359
+  },
+  "group_files": {
+    "document": 1,
+    "code": 5,
+    "bundle": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4783,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 121,
+      "path": "build.sh",
+      "added": 4,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 4
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4622,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 585334,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4622,
+      "path": "index.html",
+      "added": 36,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 36
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6147,
+      "path": "lighting.js",
+      "added": 171,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 171
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 53984,
+      "path": "main.js",
+      "added": 1464,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 1464
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1485,
+      "path": "verify.js",
+      "added": 40,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 40
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "within": 10,
+  "n": 10,
+  "observations": [
+    {
+      "frame": 41,
+      "x": -6.984515532949138,
+      "foot_y": -0.44919619310896963,
+      "z": 5.932773449646248,
+      "first_y": "0",
+      "second_y": -0.5200000000000012,
+      "covered": true
+    },
+    {
+      "frame": 42,
+      "x": -7.422940324480709,
+      "foot_y": -0.8807695264423019,
+      "z": 5.692807322514731,
+      "first_y": "-0.5200000000000012",
+      "second_y": -0.9154999852180481,
+      "covered": true
+    },
+    {
+      "frame": 173,
+      "x": 7.670608036582696,
+      "foot_y": -0.9249803238728254,
+      "z": 4.882726239356405,
+      "first_y": "-0.5200000000000011",
+      "second_y": -0.8999999761581421,
+      "covered": true
+    },
+    {
+      "frame": 174,
+      "x": 7.214408574834452,
+      "foot_y": -0.493406990539504,
+      "z": 5.086888163085122,
+      "first_y": "0",
+      "second_y": -0.5200000000000011,
+      "covered": true
+    },
+    {
+      "frame": 203,
+      "x": 7.1676746065370525,
+      "foot_y": -0.44919618890550184,
+      "z": 5.107801726987171,
+      "first_y": "0",
+      "second_y": -0.5200000000000012,
+      "covered": true
+    },
+    {
+      "frame": 204,
+      "x": 7.623874013002868,
+      "foot_y": -0.880769522238835,
+      "z": 4.903639679730005,
+      "first_y": "-0.520000000000001",
+      "second_y": -0.9154999852180481,
+      "covered": true
+    },
+    {
+      "frame": 337,
+      "x": -5.731141975560742,
+      "foot_y": -0.9249803174603768,
+      "z": -9.75663944276354,
+      "first_y": "-0.5199999999999978",
+      "second_y": -0.8999999761581421,
+      "covered": true
+    },
+    {
+      "frame": 338,
+      "x": -5.631847096755786,
+      "foot_y": -0.4934069841270501,
+      "z": -9.266802156470321,
+      "first_y": "0",
+      "second_y": -0.519999999999998,
+      "covered": true
+    },
+    {
+      "frame": 367,
+      "x": -5.621676291856496,
+      "foot_y": -0.4491961904759487,
+      "z": -9.216622531831256,
+      "first_y": "0",
+      "second_y": -0.519999999999998,
+      "covered": true
+    },
+    {
+      "frame": 368,
+      "x": -5.720971303298263,
+      "foot_y": -0.8807695238092721,
+      "z": -9.706459791237657,
+      "first_y": "-0.5199999999999979",
+      "second_y": -0.9154999852180481,
+      "covered": true
+    }
+  ],
+  "method": "Original top hit retained for every camera reading. Additional ray on the mismatches only, launched 30 cm above foot height to distinguish an overlapping surface above the steps from an absent tread. Compare returned y to foot_y here, not the shifted origin argument in the diagnostic CSV."
+}

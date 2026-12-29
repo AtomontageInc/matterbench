@@ -1,0 +1,98 @@
+{
+  "arm": "vm",
+  "slot": "e02",
+  "turn": 3,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "portrait"
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "aba748e40823fd4d771a7cf486579d1dda57b32d4d0588fcc39258b2d419ad18",
+      "reading": {
+        "x": 0.0,
+        "y": 91.620003,
+        "z": 18.549999,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 30.775
+    },
+    {
+      "step": "portrait-idle",
+      "args": {
+        "actions": [],
+        "wait_ms": 10500,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-idle.jpg",
+      "sha256": "dfa6d0aafc5642e781f61e891633550d5953fb77485d88457a72bb2782a65059",
+      "reading": {
+        "x": 0.0,
+        "y": 91.620003,
+        "z": 18.549999,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 45.797
+    },
+    {
+      "step": "portrait-idle2",
+      "args": {
+        "actions": [],
+        "wait_ms": 10000,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-idle2.jpg",
+      "sha256": "bedc0bd4808d8f3e6d073eddaac128ad857faa15b680bf085c2b8a0269b2171f",
+      "reading": {
+        "x": 0.0,
+        "y": 91.620003,
+        "z": 18.549999,
+        "yaw": 0.0,
+        "pitch": 6.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 61.016
+    }
+  ],
+  "notice_visible": false
+}

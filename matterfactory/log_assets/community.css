@@ -1,0 +1,111 @@
+/* Account controls stay in the collection toolbar, below the shared masthead. */
+.collection-line {display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px}
+.collection-line #latest {margin:0}
+#account {font-size:.91rem;min-height:34px;color:var(--accent);font-weight:550;overflow-wrap:anywhere}
+#account:before {content:"";border-left:1px solid var(--control);margin-right:14px}
+.by-maker {max-width:205px}
+.by-maker select {max-width:205px}
+.card-meta .by {text-overflow:ellipsis;overflow:hidden;white-space:nowrap;max-width:100%}
+.card-meta .rating, .filled, #community summary strong {color:#ffd580}
+.source-tag {position:absolute;bottom:7px;left:8px;display:inline-block;font-size:.73rem;padding:3px 7px;border-radius:6px;color:white;background:#101215d9}
+.row .source-tag {display:none}
+#byline {color:var(--muted);font-size:.925rem;margin:-4px 0 15px}
+.maker-link, .item-link {color:var(--sky);font-weight:530}
+.maker-link:hover,.item-link:hover {text-decoration:underline;text-underline-offset:3px}
+#source-preview,.mini,.history-row time {font-size:.84rem;color:var(--muted)}
+#source-preview {margin-top:8px}
+#story {margin-bottom:13px}
+#git {display:inline-flex;align-items:center;gap:6px}
+.share #git {color:var(--ink)}
+#git svg {width:17px;height:17px}
+#community summary, #fork summary {gap:8px;min-height:45px}
+#community summary span,#fork summary span {flex:1}
+#community summary strong,#fork summary strong {font-size:.87rem;font-weight:550;text-align:right}
+#fork summary strong {color:var(--sky)}
+#metadata {border-top:1px solid var(--control)}
+.info .mini {line-height:1.45;padding:5px 0 8px}
+.info .small-action,#identity .small-action {
+  display:inline-flex;align-items:center;justify-content:center;min-height:39px;font-size:.9rem;font-weight:560;
+  padding:7px 12px;border:1px solid var(--control);border-radius:8px;margin:4px 7px 8px 0;line-height:1.3
+}
+.info .small-action:hover,#identity .small-action:hover {border-color:var(--accent)}
+.info .primary,#identity .primary {background:var(--accent);color:#211114;border-color:transparent}
+.info .primary:hover,#identity .primary:hover {background:#ffa1a5;color:#211114}
+.feedback,.editor {padding-bottom:10px;font-size:.915rem}
+.stars {display:flex;align-items:center;gap:1px;margin:-6px 0 8px}
+.star,.zero {font-size:1.55rem;min-width:0;width:39px;height:43px;line-height:1;color:#8b96a2}
+.zero {font-size:.97rem;font-weight:600;color:var(--ink);border:1px solid var(--control);height:32px;width:32px;border-radius:50%;margin-right:5px}
+.stars .filled {color:#ffd580}
+.zero.filled {border-color:#ffd580}
+.clear-vote,.remove {color:var(--muted);font-size:.84rem;min-height:32px}
+.clear-vote {margin-left:auto}
+.feedback textarea,.feedback select,.editor input,.editor select,.editor textarea,.key-output input {
+  font:inherit;display:block;width:100%;padding:8px 10px;min-height:40px;height:auto;resize:vertical;min-width:0;
+  color:var(--ink);background:var(--bg);border:1px solid var(--control);border-radius:8px;line-height:1.45
+}
+.feedback select,.editor select {appearance:auto}
+.feedback :is(textarea,select):focus,.editor :is(input,textarea,select):focus,.key-output input:focus {border-color:var(--accent)}
+.comment-tools {display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:10px 0}
+.comment-tools select {flex:1;min-width:120px}
+.comment-tools .small-action {margin:0;min-height:40px}
+.post-meta {display:flex;flex-wrap:wrap;gap:5px 9px;align-items:center}
+.post-meta time {color:var(--muted);font-size:.815rem}
+.posts article {border-top:1px solid var(--line);margin-top:7px;padding:13px 0 6px}
+.posts article p {padding:8px 0 3px;white-space:pre-wrap;overflow-wrap:anywhere}
+.post-meta .worked {color:var(--green)}
+.post-meta .problem {color:var(--warn)}
+.agent-tag {color:var(--ink);font-weight:550;border-radius:5px;background:var(--control);font-size:.76rem;padding:1px 5px}
+.editor label {display:block;margin-bottom:12px;min-width:0}
+.editor label span {display:block;font-size:.855rem;color:var(--muted);margin-bottom:4px}
+.editor label span::first-letter {text-transform:uppercase}
+.adjust {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;align-items:end}
+.adjust input[type=color] {padding:3px 5px;cursor:pointer;height:42px}
+.editor details {margin-top:12px}
+#social-error,.response,#account-status {font-size:.895rem;margin:10px 0;color:var(--warn);padding:0}
+#identity {width:min(92vw,450px)}
+#identity .topline {justify-content:space-between}
+#identity h2 {font-size:1.22rem}
+#account-content {padding:20px;overflow-wrap:anywhere}
+#account-content section {margin:17px 0}
+#account-content details {margin:12px 0}
+#account-content p {color:#cdd1d6;font-size:.94rem}
+#account-status {margin:0 20px 20px}
+.login-code {display:block;font-size:1.6rem;letter-spacing:.085em;margin-block:17px;user-select:all}
+.key-output input {font-family:monospace;font-size:.9rem}
+.edition-link {display:block;padding:9px 0;border-bottom:1px solid var(--line)}
+.edition-link small {display:block;color:var(--muted)}
+#account-content h3,#branches h3 {margin:10px 0;font-size:1rem}
+#timeline .history-row {padding:12px 0;border-bottom:1px solid var(--line);font-size:.91rem}
+#timeline .history-row a {display:inline;font-size:inherit}
+#timeline .diff {margin-top:7px;border:0}
+#timeline .diff summary {font-size:.86rem;color:var(--sky);padding:5px 0}
+#timeline .diff p {padding:4px 0;font-size:.865rem}
+#timeline p.unchanged {color:var(--muted);font-size:.85rem}
+@media (max-width:900px) {
+  .tools {display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tools .search {grid-column:1/-1}
+  .tools .select,.by-maker select {max-width:100%;width:100%;overflow:hidden}
+}
+@media(max-width:580px) {
+  .tools {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tools .by-maker {grid-column:1/-1;order:4}
+  #account {max-width:100%;font-size:.86rem}
+  .collection-line {gap:0 10px}
+  .collection-line #latest {font-size:.84rem}
+  #account:before {margin-right:10px}
+  .card-meta .by {font-size:.795rem}
+  .source-tag {font-size:.665rem;bottom:5px;left:5px}
+}
+@media(max-width:420px) {
+  .share #git {padding-inline:10px;font-size:.86rem}
+  .comment-tools {gap:7px}
+  .comment-tools .small-action {padding-inline:9px}
+  .feedback select,.editor select,.editor input,.editor textarea,.feedback textarea {font-size:1rem}
+}
+@media(max-width:350px) {
+  .star {width:32px}
+  .adjust {grid-template-columns:1fr}
+}
+#clone {color:var(--sky);font-weight:550;min-height:32px}
+#clone:hover {color:var(--accent)}
+#message {overflow-wrap:anywhere}

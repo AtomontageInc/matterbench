@@ -1,0 +1,92 @@
+{
+  "kind": "vm",
+  "task": "lighthouse",
+  "turn": 1,
+  "start": 1797496606.658396,
+  "ended": 1797498386.119757,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+  "prompt_sha256": "700350c75ee76569167e00bd664e4a6eadd10ebd4300153c923ea4ec226319a8",
+  "duration": 1779.461,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 28181568,
+    "cached_input_tokens": 28041049,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 34650,
+    "reasoning_output_tokens": 4376
+  },
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 926,
+  "changed_code_bytes": 35295,
+  "docs_and_metadata_lines": 68,
+  "allocated_seconds": 1800.0,
+  "actions": 200,
+  "tools": {
+    "shell": 47,
+    "run_lua": 68,
+    "errors": 22,
+    "push": 7,
+    "capture": 8,
+    "guest": 46,
+    "logs": 1,
+    "fetch": 1
+  },
+  "category": {
+    "docs": 17,
+    "inspect": 126,
+    "implement": 26,
+    "diagnose": 23,
+    "deploy": 8
+  },
+  "tool_seconds": {
+    "docs": 0.939,
+    "inspect": 1406.488,
+    "implement": 19.841,
+    "diagnose": 99.937,
+    "deploy": 19.256
+  },
+  "tool_failures": 13,
+  "screenshots": 20,
+  "first_screenshot_s": 231.632,
+  "changed_source_files": {
+    "views.json": {
+      "bytes": 89,
+      "lines": 1,
+      "sha256": "f243a4717c7d440e01206a785bba411621bd61e4fc292cf23bc6be80ebd4cd7d"
+    },
+    "GUIDE.md": {
+      "bytes": 5975,
+      "lines": 55,
+      "sha256": "0a66fb48535719b1d83a72e4620856dac611f9620393e2b8d1f6c11b31942c0f"
+    },
+    "NOTES.md": {
+      "bytes": 2172,
+      "lines": 12,
+      "sha256": "66bbdf3793cdb0306a9108773f7b480f33f33fd09f33fe476202cf92e0a07d58"
+    },
+    "Watch/Watch.lua": {
+      "bytes": 10668,
+      "lines": 272,
+      "sha256": "a8fe232bdfd50ce972641bcde7a167b6520130329d83411d6baa468523e33989"
+    },
+    "Watch/Forge.lua": {
+      "bytes": 24627,
+      "lines": 654,
+      "sha256": "3961121473b153b121a79e9ae045767eacc6eb68f3918c298e0910fbd7b21616"
+    }
+  },
+  "changed_source_lines": 994,
+  "changed_source_bytes": 43531,
+  "audit_events": [
+    69,
+    86,
+    112,
+    135,
+    136,
+    197
+  ]
+}

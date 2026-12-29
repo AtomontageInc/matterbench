@@ -5,7 +5,7 @@ import tempfile
 from pathlib import Path
 from matterbench import railway
 from matterbench.bundles import open_example
-from matterbench.core import catalog, digest, read
+from matterbench.core import archive_catalog, digest, read
 from matterbench.study import plan_data, calculate, save_report
 
 
@@ -25,7 +25,7 @@ def regenerate():
             runs.extend(read(directory / rid / "result.json") for rid in meta["runs"])
             if name == railway.experiment_id():
                 review = railway.from_release(directory, runs, log["archives"])
-    report = calculate(experiments, runs, catalog(), log["transitions"])
+    report = calculate(experiments, runs, archive_catalog(), log["transitions"])
     if review is None:
         raise ValueError("Missing railway review")
     return railway.annotate(report, review), review

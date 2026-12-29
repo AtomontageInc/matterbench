@@ -1,0 +1,356 @@
+{
+  "arm": "vm",
+  "slot": "e03",
+  "turn": 3,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "portrait"
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "ef4b571caa8a4f39543745dae451aeedbbb593cd6a2daa4798bc2ee6f2b68a80",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 33.314
+    },
+    {
+      "step": "portrait-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 93.0,
+            "to_y": 558.0,
+            "x2": 234.0,
+            "y2": 435.53999999999996,
+            "to_x2": 302.0,
+            "to_y2": 447.53999999999996,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "error": "Hosted player has no game surface",
+      "elapsed": 51.458
+    },
+    {
+      "step": "portrait-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "reading": {
+        "x": 0.918908,
+        "y": 3.24,
+        "z": 14.29303,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 55.795
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 238.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "3f1ed99f52530da704eab87a50f930b65cc6b64f8699d92e75f6da3cae6db600",
+      "reading": {
+        "x": 0.0,
+        "y": 50.0,
+        "z": 27.0,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 66.229
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 127.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "66da29c282a49382f7b47b3fb277a6a8688afb958e369ea2831c452366c09402",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 82.031
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "landscape"
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "ce341607fbe0342b3d035d26df4556433d838c586c96dde5bc4068ab3b4113d3",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 171.192
+    },
+    {
+      "step": "landscape-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 80.60000000000001,
+            "y": 249.6,
+            "to_x": 80.60000000000001,
+            "to_y": 195.6,
+            "x2": 275.4,
+            "y2": 206.18,
+            "to_x2": 343.4,
+            "to_y2": 218.18,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-walk-turn.jpg",
+      "sha256": "edfb0f772e2be35bde810fcfb83e67da01171afabafe2658128ad829790cc339",
+      "reading": {
+        "x": 0.842325,
+        "y": 3.24,
+        "z": 14.749379,
+        "yaw": -24.3762,
+        "pitch": -0.332936,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 202.975
+    },
+    {
+      "step": "landscape-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "reading": {
+        "x": 0.842325,
+        "y": 3.24,
+        "z": 14.749379,
+        "yaw": -24.3762,
+        "pitch": -0.332936,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 208.867
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 266.767,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-overview.jpg",
+      "sha256": "9fecb4c3357c7047e78531a7fa857f66c40f511f276293e4801a4edbd3dca627",
+      "reading": {
+        "x": 9.0,
+        "y": 30.0,
+        "z": 27.0,
+        "yaw": -24.3762,
+        "pitch": -0.332936,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 218.811
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 170.567,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "4dc96a3e1558581e9eb0e6b20453acf5c5e90d2169e1618413ef91c78027f06f",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 228.601
+    }
+  ],
+  "portrait": {
+    "width": 390,
+    "height": 714,
+    "net_change_m": null,
+    "turn_degrees": null,
+    "post_release_m": null,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 46.76,
+    "reset_error_m": 0.0,
+    "final_overview": 0.0,
+    "inputs_enabled": 1.0
+  },
+  "landscape": {
+    "width": 459,
+    "height": 338,
+    "net_change_m": 2.497,
+    "turn_degrees": 24.376,
+    "post_release_m": 0.0,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 26.76,
+    "reset_error_m": 0.0,
+    "final_overview": 0.0,
+    "inputs_enabled": 1.0
+  }
+}

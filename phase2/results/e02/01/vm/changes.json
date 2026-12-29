@@ -1,0 +1,77 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 6,
+    "new_bytes_after": 61624,
+    "edited_files": 1,
+    "edited_bytes_after": 116760,
+    "bytes_before_edited_or_removed": 101784,
+    "inserted": 1419,
+    "deleted": 0,
+    "inserted_in_new_files": 1419,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1419,
+    "current_custom_bytes": 55651
+  },
+  "group_files": {
+    "document": 5,
+    "content": 1,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 981,
+      "path": "CheckRoutes.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3593,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1115,
+      "path": "Install.txt"
+    },
+    {
+      "category": "content",
+      "change": "edited",
+      "before_bytes": 101784,
+      "after_bytes": 116760,
+      "path": "Scenes/PlayScene.aeScene"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 55651,
+      "path": "Vale.lua",
+      "added": 1419,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 1419
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 174,
+      "path": "Vale.lua.zma"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 110,
+      "path": "views.json"
+    }
+  ]
+}

@@ -12,7 +12,7 @@ from pathlib import Path
 from zipfile import ZipFile
 from . import PKG, VERSION
 from .bundles import archive, export, make_viewer, playable, portable, verify
-from .core import RUNS, catalog, digest, encode, ident, read, write
+from .core import ARCHIVE_PATH, RUNS, archive_catalog, catalog, digest, encode, ident, read, write
 from .grading import aggregate
 from .experiment_index import experiment_index
 from .runner import records
@@ -39,6 +39,9 @@ INDEX_FILES = (
     "SHA256SUMS",
 )
 EXAMPLE_SOURCES = (*INDEX_FILES, "README.md", "studies.json", "transitions.json", "report.html")
+# The field archives were added after the pilot replay. A locally restored set
+# must match the released tables exactly to use the original-only field view.
+PILOT_FIELD_INVENTORY = "d6701e14090f788521fd953850144ff95e23d5803c786546cfdab796c518e390"
 
 
 def link_guides(path, supplements):
@@ -51,15 +54,33 @@ def link_guides(path, supplements):
     for z in (path / "downloads").glob("exp-*.zip"):
         locations["examples/" + z.name] = "downloads/" + z.name
     with ZipFile(path / "repository.zip") as snapshot:
-        for name in snapshot.namelist():
-            if not re.fullmatch(r"[\w./-]+", name) or name.startswith("/") or ".." in name.split("/"):
-                continue
-            if name in locations or name.endswith("/"):
+        files = {
+            name
+            for name in snapshot.namelist()
+            if re.fullmatch(r"[\w./-]+", name) and not {"", ".", ".."}.intersection(name.split("/"))
+        }
+        folders = {}
+        for name in files:
+            parent, _, child = name.rpartition("/")
+            while parent:
+                folders.setdefault(parent, set()).add(child)
+                parent, _, child = parent.rpartition("/")
+            if name in locations:
                 continue
             if name.startswith("examples/") and name.removeprefix("examples/") in EXAMPLE_SOURCES:
                 locations[name] = "downloads/" + name.removeprefix("examples/")
             elif name.startswith("docs/controls-replay/") and name.endswith((".png", ".json")):
                 locations[name] = name.removeprefix("docs/")
+            elif name in ("website/static/OFL.txt", "phase2/settled-views.patch") or re.fullmatch(
+                r"website/copy/[\w-]+\.toml", name
+            ):
+                locations[name] = name
+            elif name in ("website/bench/copy.toml", "website/bench/data/scenes.csv"):
+                locations[name] = name
+            elif name in ("website/bench/base.html", "website/bench/method.html"):
+                locations[name] = name + ".txt"
+            elif name.startswith("phase2/") and name.endswith((".txt", ".zip", ".csv")):
+                locations[name] = name
             elif name.endswith((".md", ".json", ".png")):
                 locations[name] = name
             elif name.endswith((".py", ".mjs", ".js", ".lua", ".gbnf")):
@@ -83,6 +104,19 @@ def link_guides(path, supplements):
             def relative(match, base=locations[src]):
                 target, _, anchor = match[1].partition("#")
                 key = posixpath.normpath(posixpath.join(posixpath.dirname(src), target))
+                if src.startswith("phase2/") and target.startswith("/phase2/"):
+                    return "](https://bench.virtualmatter.ai" + match[1] + ")"
+                if target and key in folders and key not in locations:
+                    # GitHub opens a directory's README even when the link has no trailing slash.
+                    index = key + "/README.md"
+                    if index in locations:
+                        key = index
+                    else:
+                        # Keep images, templates and scripts in the ZIP and list their names.
+                        listing = key + "/contents.txt"
+                        body = f"Open repository.zip and browse to {key}/\n\n"
+                        write(path / listing, body + "\n".join(sorted(folders[key])) + "\n")
+                        return "](" + posixpath.relpath(listing, posixpath.dirname(base) or ".") + ")"
                 if not target or target.startswith("/") or key not in locations:
                     return match[0]
                 pending.add(key)
@@ -108,8 +142,15 @@ def validation_cases(path, data):
     for key, sha in log["inputs"].items():
         if not re.fullmatch(r"(matterbench|scripts|tasks)/[\w/.-]+", key) or ".." in key.split("/"):
             raise ValueError("Unexpected validation source path")
-        if digest(Path(key).read_bytes()) != sha:
+        source = ARCHIVE_PATH / key if key.startswith("tasks/") else Path(key)
+        if key == "matterbench/browser.py":
+            # The replay added opt-in browser selection. Preserve the measured
+            # Chromium-only version as inert data, as with the original tasks.
+            source = Path("docs/history/probe-browser.py.txt")
+        if source.is_symlink() or digest(source.read_bytes()) != sha:
             raise ValueError(f"Grader validation input changed {key}")
+        if key == "matterbench/browser.py":
+            write(path / "validation/browser.py.txt", source.read_bytes())
     with gzip.open(root / "cases.json.gz", "rb") as stream:
         worlds = json.loads(stream.read(4_000_000))
     for row in log["records"]:
@@ -131,6 +172,26 @@ def validation_cases(path, data):
     data["validation"] = log["records"]
 
 
+def replay_scope(observed, available):
+    """Return original-only IDs, or None for a partial copy of the replay set."""
+    expected = observed["archives"]
+    if observed["schema"] != 1 or any(
+        expected[k] != available[k] for k in expected.keys() & available.keys()
+    ):
+        raise ValueError("Stale transition evidence. Recheck the archive versions.")
+    extra = available.keys() - expected.keys()
+    if not extra:
+        return set() if available.keys() == expected.keys() else None
+    inventory = "".join(f"{sha}  {key}.zip\n" for key, sha in sorted(available.items()))
+    if (
+        extra != {b["plan"] + "-001" for b in study.plan_data()}
+        or digest(inventory.encode()) != PILOT_FIELD_INVENTORY
+        or observed != read("docs/history/pilot-transitions.json")
+    ):
+        raise ValueError("Unrecognized archives outside the pilot replay")
+    return extra
+
+
 def example_evidence(path, roots, data):
     """Keep the supplied interpretations and tables associated with their exact source archives."""
     examples = Path("examples")
@@ -138,13 +199,24 @@ def example_evidence(path, roots, data):
     if not transitions.is_file():
         return
     observed = read(transitions)
-    if observed["schema"] != 1 or any(
-        observed["archives"].get(r.stem) != digest(r.read_bytes()) for r in roots
-    ):
-        raise ValueError("Stale transition evidence. Recheck the archive versions.")
-    if set(observed["archives"]) != {p.stem for p in roots}:
-        # A partial checkout can still show individual records.
+    available = {r.stem: digest(r.read_bytes()) for r in roots}
+    original_only = replay_scope(observed, available)
+    if original_only is None:
         return
+    inventory = examples / "SHA256SUMS"
+    expected = "".join(f"{sha}  {key}.zip\n" for key, sha in sorted(available.items()))
+    if inventory.exists() and inventory.read_text(encoding="ascii") != expected:
+        if original_only:
+            raise ValueError("The field and pilot archive manifest changed")
+        # A partial checkout can show individual records without the full tables.
+        return
+    if original_only:
+        field = study.verified_runs(data["experiments"], data["runs"], data["tasks"])
+        data["replay_scope"] = {
+            "replayed_archives": sorted(observed["archives"]),
+            "original_only_archives": sorted(original_only),
+            "original_only_trials": len(field),
+        }
     data["transitions"] = observed["transitions"]
     shutil.copyfile(transitions, path / "transitions.json")
     visual_pairs.publish(path, data)
@@ -153,7 +225,7 @@ def example_evidence(path, roots, data):
         from .reference import include_farm
 
         data["farm_reference"] = include_farm(path, data["tasks"]["farm"])
-    if any(r["configuration"].get("variant") == "field-v1" for r in data["runs"]):
+    if not original_only and any(r["configuration"].get("variant") == "field-v1" for r in data["runs"]):
         data["field"] = study.calculate(
             data["experiments"], data["runs"], data["tasks"], data["transitions"]
         )
@@ -396,7 +468,7 @@ def build_site(out, experiments=None, reviewed=(), examples=False, *, public_rep
             shutil.copyfile(src / "LICENSE", path / (family + "-LICENSE.txt"))
         runs = []
         excerpts = {}
-        tasks = catalog()
+        tasks = archive_catalog() if examples else catalog()
         for tid, task in tasks.items():
             write(path / "briefs" / (ident(tid) + ".json"), task)
         experiments = {}

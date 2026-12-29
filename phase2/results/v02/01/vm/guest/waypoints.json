@@ -1,0 +1,162 @@
+{
+  "plan": [
+    {
+      "leg": "quay",
+      "axis": "z",
+      "target": 5.04,
+      "after": 1
+    },
+    {
+      "leg": "square",
+      "axis": "z",
+      "target": 0.0,
+      "after": 2
+    },
+    {
+      "leg": "inn-door",
+      "axis": "z",
+      "target": -5.22,
+      "after": 3
+    },
+    {
+      "leg": "inn-room",
+      "axis": "z",
+      "target": -8.55,
+      "after": 4
+    },
+    {
+      "leg": "inn-exit",
+      "axis": "z",
+      "target": 0.04,
+      "after": 5
+    },
+    {
+      "leg": "loft-south",
+      "axis": "z",
+      "target": 3.24,
+      "after": 6
+    },
+    {
+      "leg": "loft-along",
+      "axis": "x",
+      "target": -4.34,
+      "after": 7
+    },
+    {
+      "leg": "loft-bend",
+      "axis": "z",
+      "target": 0.92,
+      "after": 8
+    },
+    {
+      "leg": "loft-align",
+      "axis": "x",
+      "target": -9,
+      "after": 9
+    },
+    {
+      "leg": "loft-door",
+      "axis": "z",
+      "target": -2.69,
+      "after": 10
+    },
+    {
+      "leg": "loft-room",
+      "axis": "z",
+      "target": -5.47,
+      "after": 11
+    },
+    {
+      "leg": "loft-exit",
+      "axis": "z",
+      "target": 0.99,
+      "after": 12
+    },
+    {
+      "leg": "pilot-door",
+      "axis": "x",
+      "target": -13.04,
+      "after": 13
+    },
+    {
+      "leg": "pilot-out",
+      "axis": "x",
+      "target": -4.29,
+      "after": 15
+    },
+    {
+      "leg": "pilot-lane",
+      "axis": "z",
+      "target": 3.15,
+      "after": 16
+    },
+    {
+      "leg": "pilot-square",
+      "axis": "x",
+      "target": 0,
+      "after": 17
+    },
+    {
+      "leg": "hall-south",
+      "axis": "z",
+      "target": 3.24,
+      "after": 18
+    },
+    {
+      "leg": "hall-along",
+      "axis": "x",
+      "target": 4.34,
+      "after": 18
+    },
+    {
+      "leg": "hall-bend",
+      "axis": "z",
+      "target": 0.92,
+      "after": 19
+    },
+    {
+      "leg": "hall-align",
+      "axis": "x",
+      "target": 9,
+      "after": 20
+    },
+    {
+      "leg": "hall-door",
+      "axis": "z",
+      "target": -3.19,
+      "after": 21
+    },
+    {
+      "leg": "hall-room",
+      "axis": "z",
+      "target": -5.97,
+      "after": 22
+    },
+    {
+      "leg": "hall-exit",
+      "axis": "z",
+      "target": 0.99,
+      "after": 23
+    },
+    {
+      "leg": "light-east",
+      "axis": "x",
+      "target": 12.61,
+      "after": 24
+    },
+    {
+      "leg": "light-point",
+      "axis": "z",
+      "target": 6,
+      "after": 25
+    },
+    {
+      "leg": "light-door",
+      "axis": "x",
+      "target": 12.86,
+      "after": 26
+    }
+  ],
+  "mode": "Signed-out guest. Each row points to an observed input endpoint in touch.json by zero-based index. Floor probes between observations are separate. A destination is a steering target only. The visitor is moved by the submitted controls.",
+  "renderer": "Chromium with ANGLE Metal enabled for additional observation"
+}

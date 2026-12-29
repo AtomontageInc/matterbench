@@ -21,6 +21,7 @@ RUN uv sync --frozen --no-cache --no-dev --no-python-downloads --python /usr/bin
     && chmod -R a+rX matterbench tasks suites && chmod a+r *.md *.json *.lock *.toml \
     && mkdir -p runs exports ballots site && chown node:node runs exports ballots site
 USER node
-RUN matterbench validate
+# The worker must not receive answers, measurements or public trial data.
+RUN matterbench validate --catalog-only
 ENTRYPOINT ["matterbench"]
 CMD ["doctor"]

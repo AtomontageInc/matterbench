@@ -1,0 +1,150 @@
+{
+  "turn": 10,
+  "summary": {
+    "edited_files": 9,
+    "edited_bytes_after": 90277,
+    "bytes_before_edited_or_removed": 84952,
+    "inserted": 325,
+    "deleted": 20,
+    "deleted_in_existing": 20,
+    "added_in_existing": 100,
+    "inserted_in_new_files": 225,
+    "new_files": 2,
+    "new_bytes_after": 8766,
+    "previous_custom_lines": 5440,
+    "previous_custom_bytes": 210013,
+    "current_custom_lines": 5745,
+    "current_custom_bytes": 222064
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 1,
+    "code": 10
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 24375,
+      "after_bytes": 26415,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 680024,
+      "after_bytes": 688441,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 3093,
+      "after_bytes": 3096,
+      "path": "src/alps.js",
+      "added": 6,
+      "removed": 6,
+      "before_lines": 76,
+      "after_lines": 76
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5606,
+      "path": "src/festival.js",
+      "added": 149,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 149
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 10032,
+      "after_bytes": 11406,
+      "path": "src/houses.js",
+      "added": 34,
+      "removed": 3,
+      "before_lines": 294,
+      "after_lines": 325
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 3557,
+      "after_bytes": 3776,
+      "path": "src/illumination.js",
+      "added": 5,
+      "removed": 0,
+      "before_lines": 105,
+      "after_lines": 110
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7467,
+      "after_bytes": 8131,
+      "path": "src/kit.js",
+      "added": 27,
+      "removed": 8,
+      "before_lines": 178,
+      "after_lines": 197
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 12717,
+      "after_bytes": 12717,
+      "path": "src/main.js",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 268,
+      "after_lines": 268
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3160,
+      "path": "src/palette.js",
+      "added": 76,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 76
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5718,
+      "after_bytes": 5748,
+      "path": "src/river.js",
+      "added": 2,
+      "removed": 2,
+      "before_lines": 175,
+      "after_lines": 175
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7084,
+      "after_bytes": 7132,
+      "path": "src/world.js",
+      "added": 2,
+      "removed": 0,
+      "before_lines": 198,
+      "after_lines": 200
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 10909,
+      "after_bytes": 11856,
+      "path": "test/routes.js",
+      "added": 23,
+      "removed": 0,
+      "before_lines": 253,
+      "after_lines": 276
+    }
+  ]
+}

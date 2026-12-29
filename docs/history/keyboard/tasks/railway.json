@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    "editable source per turn",
+    "runtime diagnostics",
+    "overview and ground captures when rendered",
+    "per-requirement evidence"
+  ],
+  "assets": "scratch",
+  "budget": {
+    "seconds": 1800,
+    "usd": 5
+  },
+  "categories": [
+    "navigation",
+    "transport",
+    "scripting"
+  ],
+  "difficulty": 4,
+  "domain": "general",
+  "evaluation": "Walk down from the town. Inspect the connecting tunnel, board, start, travel, exit and surface at the other station.",
+  "id": "railway",
+  "kind": "specified",
+  "number": "003",
+  "rubric": [
+    "prompt adherence",
+    "recognizability",
+    "proportions",
+    "spatial coherence",
+    "composition",
+    "detail",
+    "style consistency",
+    "visual appeal",
+    "environmental storytelling",
+    "geometry integrity",
+    "clarity of surface and underground connections"
+  ],
+  "start": "Fresh empty authored content in the assigned track. Keep the same world and agent between turns.",
+  "title": "The Underground Railway",
+  "turns": [
+    {
+      "prompt": "Make a small town above two underground stations. Link them with a tunnel and provide walkable entrances from the surface. Let me board a train carriage, start or call the train, ride between stations and get out at the other end.",
+      "requirements": [
+        {
+          "criterion": "Several buildings form a town above ground.",
+          "id": "town",
+          "probe": "review"
+        },
+        {
+          "criterion": "Two separate stops are below the surface with a connecting tunnel.",
+          "id": "stations",
+          "probe": "review"
+        },
+        {
+          "criterion": "Descend at least 2 m via supported steps from the surface.",
+          "id": "descend",
+          "probe": "descend"
+        },
+        {
+          "criterion": "Enter a nearby stationary carriage using E.",
+          "id": "board",
+          "probe": "board"
+        },
+        {
+          "criterion": "Start with E and remain aboard across at least 8 m to the other stop.",
+          "id": "travel",
+          "probe": "travel"
+        },
+        {
+          "criterion": "Disembark and walk up to the far surface entrance.",
+          "id": "exit",
+          "probe": "exit"
+        }
+      ]
+    }
+  ],
+  "version": "1.0.0"
+}

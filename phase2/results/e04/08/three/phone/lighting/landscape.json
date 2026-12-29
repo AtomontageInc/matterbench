@@ -1,0 +1,212 @@
+{
+  "method": "Touch events through the displayed game. Central and side regions in the unedited player frames. Means are Pillow L luma in 8-bit values on a 0 to 255 scale. Moving people, framing, shadows and UI can affect the measurements. Inspect each frame. Any client inspection was read only and occurred after capture.",
+  "samples": [
+    {
+      "label": "day",
+      "frame": "landscape-light-day.jpg",
+      "eye": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "inside": "",
+        "heading": 0.075,
+        "tilt": 0.055,
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        96.37,
+        101.369,
+        79.124,
+        77.893
+      ],
+      "sha256": "b7d20d197227e1ddbcc2a7789ec5c788795b5a3ddc132fa07e7a3c127ac465d2",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sources": 251,
+        "sunlight": 2.55,
+        "hemisphere": 1.68,
+        "night_uniforms": 4,
+        "night_max": 0
+      }
+    },
+    {
+      "label": "night",
+      "frame": "landscape-light-night.jpg",
+      "eye": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "inside": "",
+        "heading": 0.075,
+        "tilt": 0.055,
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        83.076,
+        87.646,
+        69.065,
+        89.625
+      ],
+      "sha256": "56f41d292bd92a70335a699b3489b93126f63e0b5a0613d057a4d197204682b4",
+      "lighting": {
+        "night": 1,
+        "blend": 1,
+        "sources": 251,
+        "sunlight": 0.3899999999999997,
+        "hemisphere": 0.26,
+        "night_uniforms": 5,
+        "night_max": 1
+      }
+    },
+    {
+      "label": "return",
+      "frame": "landscape-light-return.jpg",
+      "eye": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "inside": "",
+        "heading": 0.075,
+        "tilt": 0.055,
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        96.058,
+        100.553,
+        79.06,
+        77.893
+      ],
+      "sha256": "7f3e20e0c17a22e590050af70181d49f32c8dd0dbbe7b2bbc3b436e93ea960b3",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sources": 251,
+        "sunlight": 2.55,
+        "hemisphere": 1.68,
+        "night_uniforms": 5,
+        "night_max": 0.001291680266149342
+      }
+    }
+  ]
+}

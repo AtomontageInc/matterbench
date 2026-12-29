@@ -1,0 +1,117 @@
+{
+  "kind": "three",
+  "task": "evolving",
+  "turn": 8,
+  "start": 1797534379.370125,
+  "ended": 1797534979.848459,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "07ffac0e7f85af60d5911fd92cc4e00cc895e8b0238143dae2073dfa4ea362bb",
+  "prompt_sha256": "4d9e1ba8f707a2cde94901a9ee117480df09ddc780bb40345fcc61972f135a26",
+  "duration": 600.478,
+  "timeout": true,
+  "exit": 1,
+  "usage": null,
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 2342,
+  "changed_code_bytes": 96087,
+  "docs_and_metadata_lines": 151,
+  "allocated_seconds": 600.0,
+  "actions": 62,
+  "tools": {
+    "time_left": 7,
+    "shell": 20,
+    "preview": 35
+  },
+  "category": {
+    "budget": 7,
+    "inspect": 41,
+    "build": 7,
+    "implement": 4,
+    "diagnose": 3
+  },
+  "tool_seconds": {
+    "budget": 11.506,
+    "inspect": 161.705,
+    "build": 34.613,
+    "implement": 32.386,
+    "diagnose": 32.496
+  },
+  "tool_failures": 3,
+  "screenshots": 33,
+  "first_screenshot_s": 215.612,
+  "changed_source_files": {
+    "index.html": {
+      "bytes": 8788,
+      "lines": 117,
+      "sha256": "b5a4ab2a7ac8d69f241df02f8e371c966add22d3d94e02ec37c1d912ca37f779"
+    },
+    "district.js": {
+      "bytes": 14269,
+      "lines": 419,
+      "sha256": "e8879de21cb7d4b704e99c237b8f00380d179da2915a3ba07e2d733dde5421f6"
+    },
+    "world.js": {
+      "bytes": 10974,
+      "lines": 268,
+      "sha256": "f5d759a8cccc72d4f0fceb3e06c2e0704412821faf25aed9916d03bd18675e32"
+    },
+    "night.js": {
+      "bytes": 6696,
+      "lines": 171,
+      "sha256": "b92eae641e4227ad8b6f23764c665d668b070b839e8a25b183023e084e417066"
+    },
+    "light.js": {
+      "bytes": 4987,
+      "lines": 127,
+      "sha256": "9d525d16b0ba927618cbc8b32ff625396da947fda88214f004f2a59723b6843d"
+    },
+    "check.js": {
+      "bytes": 9705,
+      "lines": 219,
+      "sha256": "d84b46e8c2544cfe94a92e652554b3f4327c135e12f7297ae3b5582137db12b3"
+    },
+    "houses.js": {
+      "bytes": 7415,
+      "lines": 183,
+      "sha256": "c7fa27fa45bbc73bc2497ade083c57e5c99b0c875572d77b78d07b77c39624fe"
+    },
+    "main.js": {
+      "bytes": 15104,
+      "lines": 369,
+      "sha256": "5d586c542dc6c6f5eedd926ca1063223bce8b71d0826d9babcd36c871d49fd95"
+    },
+    "hunt.css": {
+      "bytes": 2593,
+      "lines": 56,
+      "sha256": "3c487398918397ed40bd770ac73f685353017e547e98e1c2f1f7a8647acb1612"
+    },
+    "GUIDE.md": {
+      "bytes": 19402,
+      "lines": 151,
+      "sha256": "580bc1607fa1a5dcf2742f62adbe1a862a26b1f86a27d804f79e0bcb9f49898a"
+    },
+    "fixtures.js": {
+      "bytes": 3245,
+      "lines": 85,
+      "sha256": "1785b6b3f879df2c344cbd805807117b7111db030f0b2e05fb06e042f4d89eb4"
+    },
+    "nature.js": {
+      "bytes": 6966,
+      "lines": 181,
+      "sha256": "f60209e530d7df041d65e22b42c890020ae0f22160a163601a6aa4c9bba8baa3"
+    },
+    "country.js": {
+      "bytes": 5345,
+      "lines": 147,
+      "sha256": "39903697636d2e9eafba4e92afeca585fc456dc08c3960fb24df7f9333dfe29f"
+    }
+  },
+  "changed_source_lines": 2493,
+  "changed_source_bytes": 115489,
+  "audit_events": [
+    2,
+    41
+  ]
+}

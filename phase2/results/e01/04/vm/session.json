@@ -1,0 +1,85 @@
+{
+  "kind": "vm",
+  "task": "evolving",
+  "turn": 4,
+  "start": 1797473966.371369,
+  "ended": 1797474550.052572,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "4fae08e2085fe926150963e5b9fcfcea574164673500a5d20a12809b58ea2fb0",
+  "prompt_sha256": "6d47d51eb2e0605ea5daf7f03f847e115fff1acd7d7d9c384d527fcd31fa2b4d",
+  "duration": 583.681,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 28395117,
+    "cached_input_tokens": 28058708,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83271,
+    "reasoning_output_tokens": 10198
+  },
+  "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+  "changed_code_lines": 2692,
+  "changed_code_bytes": 101702,
+  "docs_and_metadata_lines": 122,
+  "allocated_seconds": 600.0,
+  "actions": 84,
+  "tools": {
+    "time_left": 13,
+    "shell": 28,
+    "push": 3,
+    "errors": 4,
+    "capture": 9,
+    "guest": 12,
+    "run_lua": 14,
+    "fetch": 1
+  },
+  "category": {
+    "budget": 13,
+    "docs": 3,
+    "implement": 21,
+    "deploy": 4,
+    "diagnose": 4,
+    "inspect": 39
+  },
+  "tool_seconds": {
+    "budget": 1.05,
+    "docs": 0.01,
+    "implement": 1.057,
+    "deploy": 12.121,
+    "diagnose": 16.135,
+    "inspect": 138.615
+  },
+  "tool_failures": 0,
+  "screenshots": 15,
+  "first_screenshot_s": 181.132,
+  "changed_source_files": {
+    "Larkwater.lua": {
+      "bytes": 100244,
+      "lines": 2653,
+      "sha256": "5b571d9017669623b89217767c4748a49ad8c7e873b440c1e20ddb15163fcd28"
+    },
+    "railway_audio.py": {
+      "bytes": 1458,
+      "lines": 39,
+      "sha256": "96fd531d1ccbea9d34da3979a4cba2e6759f2bf16ef516f839e53fadbf5632a7"
+    },
+    "GUIDE.md": {
+      "bytes": 9624,
+      "lines": 100,
+      "sha256": "f5866794a1ae91ac46a7d34becfa91cd3b02e22ac305ed8af84cb48d9c7910b9"
+    },
+    "NOTES.md": {
+      "bytes": 3763,
+      "lines": 22,
+      "sha256": "b5a461b1446801bfe0ed391577d91232acb731fbc5dc67a58c0d114be3dd0500"
+    }
+  },
+  "changed_source_lines": 2814,
+  "changed_source_bytes": 115089,
+  "audit_events": [
+    51,
+    75
+  ]
+}

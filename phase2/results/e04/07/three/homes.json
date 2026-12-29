@@ -1,0 +1,53 @@
+{
+  "file": "houses.js",
+  "sha256": "7fc39d158476f02b26ead6a26c55a8b57ad913093e3ed3bbd6337f573c93e311",
+  "placements": [
+    {
+      "name": "Willow Mill",
+      "x": -10.0,
+      "z": 4.35,
+      "a": 1.5707963267948966,
+      "w": 7.8,
+      "d": 6.6,
+      "h": 5.25
+    },
+    {
+      "name": "The Stag Inn",
+      "x": 10.7,
+      "z": 3.3,
+      "a": -1.5707963267948966,
+      "w": 8.35,
+      "d": 7.0,
+      "h": 5.7
+    },
+    {
+      "name": "Briar Bakery",
+      "x": -11.4,
+      "z": -7.5,
+      "a": 1.08,
+      "w": 7.3,
+      "d": 6.4,
+      "h": 4.65
+    },
+    {
+      "name": "Clock House",
+      "x": -1.6,
+      "z": -14.0,
+      "a": 0.0,
+      "w": 7.1,
+      "d": 6.0,
+      "h": 6.25
+    },
+    {
+      "name": "Honey Cottage",
+      "x": 10.2,
+      "z": -9.6,
+      "a": -0.71,
+      "w": 7.4,
+      "d": 6.0,
+      "h": 3.52
+    }
+  ],
+  "match_first": 5,
+  "method": "Site list from the submitted construction source. Yaw a in radians converted from the declared angle, dimensions w, d and eaves h in metres. Compare the declared plan to the running scene."
+}

@@ -192,6 +192,8 @@ def aggregate(records):
             c["agent"],
             c.get("vm_source_only", False),
             c.get("local_context"),
+            c.get("local_device"),
+            c.get("parser_image"),
         )
         groups.setdefault(key, []).append(r)
     rows = []

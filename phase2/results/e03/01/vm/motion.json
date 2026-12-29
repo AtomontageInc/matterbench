@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "index": 9,
+      "by_seconds": 505.867,
+      "via": "guest",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-9.jpg",
+      "sha256": "ac10f99b58117a61c76dd464d80708163ffa8b3241021795c1c1b92226a16013"
+    },
+    {
+      "index": 10,
+      "by_seconds": 540.308,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "swipe",
+          "x": 93,
+          "y": 612,
+          "to_x": 93,
+          "to_y": 542,
+          "ms": 800,
+          "hold_ms": 700,
+          "x2": 288,
+          "y2": 367,
+          "to_x2": 178,
+          "to_y2": 353
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-10.jpg",
+      "sha256": "a5b94035d69a6798b396e21cd30fdb97062b25d32d52a3f7dd1c902c56e4c332"
+    }
+  ],
+  "by_seconds": 540.308,
+  "observation": "A concurrent touch swipe moved the view off the bridge toward the bakery. A host offer then covered part of the display in this early build."
+}

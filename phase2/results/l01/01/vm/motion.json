@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "index": 9,
+      "by_seconds": 933.644,
+      "via": "guest",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-9.jpg",
+      "sha256": "66f083740731bf58f6dfe25cd07b0fa77ba92fc31765e0716121fc5636c32f30"
+    },
+    {
+      "index": 10,
+      "by_seconds": 989.4,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "swipe",
+          "x": 91,
+          "y": 618,
+          "to_x": 91,
+          "to_y": 546,
+          "ms": 900,
+          "hold_ms": 2300,
+          "x2": 265,
+          "y2": 448,
+          "to_x2": 181,
+          "to_y2": 485
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-10.jpg",
+      "sha256": "ea56c680d8b00431a0f8f2d5caacf4ec546b82b99a73f651fa1e59c671ae6030"
+    }
+  ],
+  "by_seconds": 989.4,
+  "observation": "A two-finger swipe changed the view from the tower at the end of the pier to a nearby post and the cottage. The app offer covered the walking pad. Camera motion is visible, but this frame pair alone cannot establish distance walked."
+}

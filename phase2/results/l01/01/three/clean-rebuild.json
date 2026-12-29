@@ -1,0 +1,26 @@
+{
+  "source_sha256": "c90886e42468e549effaa66f95cfdd24e0f5062cfc04aca89190783852ae1518",
+  "libraries_sha256": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+  "installed_with": "npm ci --ignore-scripts --no-fund --no-audit",
+  "tool": "esbuild 0.28.2",
+  "arguments": [
+    "main.js",
+    "--bundle",
+    "--outfile=dist/island.js",
+    "--format=iife",
+    "--target=es2020"
+  ],
+  "html": "index.html",
+  "files": {
+    "dist/index.html": {
+      "submitted": "7b857955ea60df19ec3c71801f556d28ca1ccb4acc4c5f4d4a45b8ee2449157a",
+      "rebuilt": "7b857955ea60df19ec3c71801f556d28ca1ccb4acc4c5f4d4a45b8ee2449157a"
+    },
+    "dist/island.js": {
+      "submitted": "731dea9285f55a49363424a57d1fa69ab0915fa7c3d6148834b06d0ad35fc7b4",
+      "rebuilt": "731dea9285f55a49363424a57d1fa69ab0915fa7c3d6148834b06d0ad35fc7b4"
+    }
+  },
+  "all_match": true,
+  "time": "2026-12-17T09:38:45.536502+00:00"
+}

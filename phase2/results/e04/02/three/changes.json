@@ -1,0 +1,128 @@
+{
+  "turn": 2,
+  "summary": {
+    "edited_files": 6,
+    "edited_bytes_after": 39439,
+    "bytes_before_edited_or_removed": 35926,
+    "inserted": 412,
+    "deleted": 25,
+    "inserted_in_new_files": 348,
+    "new_files": 3,
+    "new_bytes_after": 12813,
+    "deleted_in_existing": 25,
+    "added_in_existing": 64,
+    "previous_custom_lines": 1808,
+    "previous_custom_bytes": 68797,
+    "current_custom_lines": 2195,
+    "current_custom_bytes": 83487
+  },
+  "group_files": {
+    "document": 1,
+    "code": 8,
+    "bundle": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 4824,
+      "after_bytes": 6460,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3754,
+      "path": "banks.js",
+      "added": 101,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 101
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 1870,
+      "after_bytes": 3352,
+      "path": "check.js",
+      "added": 35,
+      "removed": 2,
+      "before_lines": 46,
+      "after_lines": 79
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5291,
+      "after_bytes": 5333,
+      "path": "country.js",
+      "added": 4,
+      "removed": 3,
+      "before_lines": 146,
+      "after_lines": 147
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4888,
+      "path": "crossings.js",
+      "added": 130,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 130
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 588896,
+      "after_bytes": 597553,
+      "path": "dist/game.js"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 8188,
+      "after_bytes": 8407,
+      "path": "main.js",
+      "added": 7,
+      "removed": 4,
+      "before_lines": 214,
+      "after_lines": 217
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6190,
+      "after_bytes": 6468,
+      "path": "nature.js",
+      "added": 9,
+      "removed": 4,
+      "before_lines": 167,
+      "after_lines": 172
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4171,
+      "path": "river.js",
+      "added": 117,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 117
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 9563,
+      "after_bytes": 9419,
+      "path": "world.js",
+      "added": 9,
+      "removed": 12,
+      "before_lines": 237,
+      "after_lines": 234
+    }
+  ]
+}

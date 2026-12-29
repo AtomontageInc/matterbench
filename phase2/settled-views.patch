@@ -1,0 +1,54 @@
+--- a/project.py
++++ b/project.py
+@@ -4,4 +4,5 @@
+ from urllib.parse import unquote,urlparse
+ from hashlib import sha256
++from vm_capture import capture_still, guest_request
+
+ HERE=Path(__file__).resolve().parent
+@@ -96,13 +97,16 @@
+     if name=='logs':return [text(invoke(['logs','--tail',str(min(max(a.get('tail',40),1),200))]))]
+     if name=='capture':
+-        dest=LOG/'incoming.png'
+-        dest.unlink(missing_ok=True)
+-        args=['screenshot','--out',str(dest)]
++        dest=LOG/f'editor-{time.time_ns()}.png'
++        args=['screenshot']
+         for k in ['at','rot','target','distance','client']:
+             if k in a:args+=['--'+k,str(a[k])]
+-        r=invoke(args,timeout=110)
+-        if r['exit']!=0 or not dest.exists():return [text(r)]
+-        b=dest.read_bytes();dest.unlink()
+-        return picture(b)
++        def render(target):
++            result=invoke([*args,'--out',str(target)],timeout=110)
++            if result['exit']!=0:
++                raise RuntimeError(json.dumps(result))
++        receipt=capture_still(dest,render,remaining=lambda:timing()['remaining_s'])
++        items=picture(dest.read_bytes())
++        dest.unlink()
++        return [*items,text({'camera':receipt})]
+     raise ValueError('Unknown tool')
+ from surfaces import Browser
+@@ -129,5 +133,5 @@
+       tool('run_lua','Execute an immediate Lua inspection or editing command in the live editor using virtualmatter run-lua. Returns the result and errors. Target server by default. Exit 3 means unknown outcome, check first.',{'code':S,'target':{'enum':['server','client'],'type':'string'},'client':S},['code']),
+       tool('errors','Check server and client engine errors, optionally waiting for named script reloads.',{'after_reload':PATHS}),
+-      tool('capture','Virtual Matter screenshot. Optional at = "x,y,z" and rot = "yaw,pitch,roll" in degrees, or target an object id/name. Optional client string is a connected client id. Returns a live image.',{'at':S,'rot':S,'target':S,'distance':N,'client':S}),
++      tool('capture','Virtual Matter screenshot. Renders your pose, waits two seconds for voxel detail, then returns the second image. Hold the camera still. If detail is coarse, check the same view in a live guest. Optional at = "x,y,z" and rot = "yaw,pitch,roll" in degrees, or target an object id/name. Optional client string is a connected client id. Returns a live image.',{'at':S,'rot':S,'target':S,'distance':N,'client':S}),
+       tool('logs','Recent engine log lines, up to 200.',{'tail':I}),
+       tool('fetch','Download specific NEW files saved by the engine to the local project. Existing local files are not overwritten.',{'paths':PATHS},['paths']),
+@@ -143,5 +147,5 @@
+     methods[-1]["inputSchema"]["properties"]["player"]={"type":"integer","enum":[1,2]}
+ else:
+-    methods.append(tool('guest','Open the running project as a signed-out visitor in a separate browser. Optional player 1 or 2, reload, close, image, wait_ms, keyboard/mouse actions using canvas coordinates. Allow loading time, retry without reloading. Click the center of the canvas to focus. This cannot operate authoring tools or accounts.',{'reload':B,'close':B,'player':{'type':'integer','enum':[1,2]},'actions':{'type':'array','items':{'type':'object','properties':{'op':{'type':'string','enum':['press','down','up','click','move','mouseDown','mouseUp','wait']},'x':N,'y':N,'key':S,'ms':I,'steps':I},'required':['op']}},'wait_ms':I,'image':B}))
++    methods.append(tool('guest','Open the running project as a signed-out visitor in a separate browser. Release movement and let the view settle. Images wait at least two seconds after input for level of detail. Optional player 1 or 2, reload, close, image, wait_ms, keyboard/mouse actions using canvas coordinates. Allow loading time, retry without reloading. Click the center of the canvas to focus. This cannot operate authoring tools or accounts.',{'reload':B,'close':B,'player':{'type':'integer','enum':[1,2]},'actions':{'type':'array','items':{'type':'object','properties':{'op':{'type':'string','enum':['press','down','up','click','move','mouseDown','mouseUp','wait']},'x':N,'y':N,'key':S,'ms':I,'steps':I},'required':['op']}},'wait_ms':I,'image':B}))
+ for method in methods:
+     if method['name'] not in ['guest','preview']:continue
+@@ -167,4 +171,7 @@
+                 elif name==('guest' if KIND=='vm' else 'preview'):
+                     if not preview:preview=Browser(KIND,BASE,request)
++                    if KIND=='vm':
++                        args=guest_request(args)
++                        data['args']=args
+                     data2,img=preview.act(args)
+                     items=[text(data2)]

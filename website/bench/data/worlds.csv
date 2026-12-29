@@ -1,0 +1,7 @@
+id,task,title,branch,revision,model,cli,effort,condition,budget_s,elapsed_s,timeout,guide_calls,editable_volumes,touch,verified,applicable
+l01,lighthouse,Gannet Rock,release/iteration079,eec79663d50788b23f8558b28c30138dbd866c69,gpt-6.3-astra,codex-cli 0.178.0,high,original,1800.0,1779.461,False,0,24,partial,10,11
+l02,lighthouse,Saltwick Sound,release/iteration079,eec79663d50788b23f8558b28c30138dbd866c69,gpt-6.3-astra,codex-cli 0.178.0,high,settled-v1,1800.0,1772.758,False,0,29,partial,10,11
+l03,lighthouse,Eider Light,release/iteration079,eec79663d50788b23f8558b28c30138dbd866c69,gpt-6.3-astra,codex-cli 0.178.0,high,indexed-v1,1800.0,1793.895,False,2,14,verified,11,11
+v01,village,Brinewick Bay,release/iteration079,eec79663d50788b23f8558b28c30138dbd866c69,gpt-6.3-astra,codex-cli 0.178.0,high,original,1800.0,1766.094,False,0,28,partial,9,10
+v02,village,Gullhaven,release/iteration079,eec79663d50788b23f8558b28c30138dbd866c69,gpt-6.3-astra,codex-cli 0.178.0,high,indexed-v1,1800.0,1781.882,False,2,28,partial,9,10
+v03,village,Skerry,release/iteration079,eec79663d50788b23f8558b28c30138dbd866c69,gpt-6.3-astra,codex-cli 0.178.0,high,settled-v1,1800.0,1800.542,True,0,53,partial,9,10

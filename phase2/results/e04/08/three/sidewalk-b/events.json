@@ -1,0 +1,150 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.267
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 1.34,
+    "file": "arrival.jpg",
+    "sha256": "9943e3728704ca2a9a4cf352b9b43e486f242777f22fa81466daf93fafc5260d"
+  },
+  {
+    "target": [
+      0,
+      8.7
+    ],
+    "from_frame": 8,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 126,
+    "simulation_ms": 7057.8192,
+    "wall_s": 2.757
+  },
+  {
+    "target": [
+      0,
+      5.35
+    ],
+    "from_frame": 126,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "north",
+    "frame": 141,
+    "simulation_ms": 8205.8192,
+    "wall_s": 2.927
+  },
+  {
+    "target": [
+      1.56,
+      2.52
+    ],
+    "from_frame": 141,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "east",
+    "frame": 158,
+    "simulation_ms": 9475.8513,
+    "wall_s": 3.134,
+    "file": "east.jpg",
+    "sha256": "15fa1a60bf6dde4e9c57716bd4bc64978dd8c4f6f3c83cdc2b861555fa145f98"
+  },
+  {
+    "target": [
+      1.56,
+      1.22
+    ],
+    "from_frame": 158,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "sign",
+    "frame": 167,
+    "simulation_ms": 10115.5928,
+    "wall_s": 3.263,
+    "file": "sign.jpg",
+    "sha256": "f2c5210804866e273d2aea7cb2843deb6337d9956116dec203e428e6899d2163"
+  },
+  {
+    "after": 167,
+    "mouse_drag": [
+      320,
+      346,
+      686,
+      325
+    ]
+  },
+  {
+    "target": [
+      1.56,
+      -0.34
+    ],
+    "from_frame": 168,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 178,
+    "simulation_ms": 10927.4178,
+    "wall_s": 3.532,
+    "file": "lane.jpg",
+    "sha256": "34dbb2a057f52c770f99d455fbaa525da68ddc2e60a1e02cf05c98e9e28fb12a"
+  },
+  {
+    "target": [
+      2.24,
+      -1.23
+    ],
+    "from_frame": 178,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "rim",
+    "frame": 186,
+    "simulation_ms": 11529.4178,
+    "wall_s": 3.657
+  },
+  {
+    "target": [
+      6.3,
+      -1.23
+    ],
+    "from_frame": 186,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "missed-201",
+    "frame": 201,
+    "simulation_ms": 12699.4178,
+    "wall_s": 3.837,
+    "file": "missed-201.jpg",
+    "sha256": "62d89b3ade21d05a2275fc33cdd180f28981188021b3b7b65f28634ca7ec907c"
+  }
+]

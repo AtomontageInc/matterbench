@@ -1,0 +1,43 @@
+{
+  "kind": "observer incident",
+  "when": "2026-12-17T03:32:28.750392+00:00",
+  "effect": "No game input was attempted during the affected layout checks. The original build was retained. The successful portrait inspection was retained.",
+  "attempts": [
+    {
+      "layout": [
+        "phone landscape",
+        "desktop"
+      ],
+      "logs": [
+        "phone/touch.json",
+        "walk/touch.json"
+      ],
+      "stage": "first",
+      "result": "Each layout received four HTTP 409 responses with two connected clients. The preceding test context had closed. Client diagnostics require an explicit target when multiple sessions are listed."
+    },
+    {
+      "layout": [
+        "phone landscape",
+        "desktop"
+      ],
+      "logs": [
+        "phone2/touch.json",
+        "walk2/touch.json"
+      ],
+      "stage": "second",
+      "result": "An evaluator parser treated the serialized client list as characters. Two client-not-found replies on landscape and no suitable desktop target. No route had started."
+    },
+    {
+      "layout": [
+        "phone landscape",
+        "desktop"
+      ],
+      "logs": [
+        "phone3/touch.json",
+        "walk3/touch.json"
+      ],
+      "stage": "third",
+      "result": "Parsed all integer identifiers and selected the unique new visitor since before the browser opened. See the attached movement records."
+    }
+  ]
+}

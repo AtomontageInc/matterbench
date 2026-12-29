@@ -1,0 +1,506 @@
+{
+  "protocol": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "slot": "e04",
+  "title": "Brindle Vale",
+  "kind": "vm",
+  "turn": 1,
+  "task": "evolving",
+  "created_at": 1797504995.037455,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 1,
+    "start": 1797503204.6523619,
+    "ended": 1797504995.037455,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+    "prompt_sha256": "b4b1969849a23d6c09b0f351d77ae630cf42b7113e2505396d984222822dd817",
+    "duration": 1790.385,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 39161469,
+      "cached_input_tokens": 38977183,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 44723,
+      "reasoning_output_tokens": 7644
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1203,
+    "changed_code_bytes": 45361,
+    "docs_and_metadata_lines": 61,
+    "allocated_seconds": 1800.0,
+    "actions": 170,
+    "tools": {
+      "shell": 50,
+      "run_lua": 37,
+      "errors": 28,
+      "push": 9,
+      "capture": 16,
+      "guest": 26,
+      "logs": 1,
+      "time_left": 2,
+      "fetch": 1
+    },
+    "category": {
+      "docs": 23,
+      "inspect": 84,
+      "diagnose": 29,
+      "implement": 22,
+      "deploy": 10,
+      "budget": 2
+    },
+    "tool_seconds": {
+      "docs": 0.841,
+      "inspect": 1615.326,
+      "diagnose": 304.497,
+      "implement": 6.975,
+      "deploy": 81.843,
+      "budget": 37.489
+    },
+    "tool_failures": 14,
+    "screenshots": 24,
+    "first_screenshot_s": 255.019,
+    "changed_source_files": {
+      "views.json": {
+        "bytes": 108,
+        "lines": 1,
+        "sha256": "e56ad98a8e23a810d8e20bf73294ec642d698535b703d27f972252f1b82bd94c"
+      },
+      "GUIDE.md": {
+        "bytes": 5936,
+        "lines": 60,
+        "sha256": "23132325e1da03e959cc0e2ae51e0060cc23895e8c7fb131f7034a788223d049"
+      },
+      "Vale/Brindle Vale.lua": {
+        "bytes": 45361,
+        "lines": 1203,
+        "sha256": "df7a5dc5c77c0e863b76fe96aff503faff22763b8947805d3bdc24ee7a91a0eb"
+      }
+    },
+    "changed_source_lines": 1264,
+    "changed_source_bytes": 51405,
+    "audit_events": [
+      69,
+      86,
+      112,
+      121,
+      135,
+      136
+    ]
+  },
+  "prompt_sha256": "b4b1969849a23d6c09b0f351d77ae630cf42b7113e2505396d984222822dd817",
+  "guide": "Cross the wooden bridge to the spring. Take the left road to the apiary and the right road to the bakery. Walk with the gold stick or WASD, and drag to turn. Tap Overview or press O for the map. Reset or R returns you to the bridge.",
+  "review": {
+    "slot": "e04",
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 1,
+    "title": "Brindle Vale",
+    "reviewed_utc": "2026-12-17T11:07:04.572272+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "Honey Lodge and Bread & Board flank the approach. The Loom, Herb Cottage and Clock House face the far side of the spring. The pitched roofs, shutters, canopies and clock distinguish the five. The loop connects both sides of the town. Each of 15 ground probes in front of the five doors hit a surface.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "arrival.jpg",
+          "native/landmarks.csv",
+          "walk/desktop-overview.jpg",
+          "network/positions.csv",
+          "network/plan.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "A signed-out guest walked 17.11 m from the wooden bridge to the spring with W. All four measured poses and 55 intermediate samples had support within 30 cm. Separately, a test actor used the submitted movement routine for a 61.94 m walk around the road loop. All 178 samples had support and all 177 head segments were clear.",
+        "evidence": [
+          "walk/touch.json",
+          "walk/desktop-bridge-1.jpg",
+          "walk/desktop-road-1.jpg",
+          "walk/desktop-square-1.jpg",
+          "walk/positions.csv",
+          "walk/between-support.csv",
+          "walk/floor-support.csv",
+          "network/probes/network.lua",
+          "network/positions.csv",
+          "network/floor-support.csv",
+          "network/length.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 714) changed position by 4.03 m and turned 19.1°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (459 × 338) changed position by 4.17 m and turned 19.1°. Post-release change 0.00 m. Reset error 0.00 m. A two-finger gesture advanced and turned the guest in each layout. Tapping Overview raised the camera and Reset restored the walking view. The host left a smaller playable area in landscape. The first portrait overview capture lost its game surface. An observation without another tap recovered the picture. With hardware acceleration the same gestures moved 15.45 m and 9.84 m and reset to the same starting point.",
+        "evidence": [
+          "phone/touch.json",
+          "action/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "interaction"
+      },
+      "medium": {
+        "id": "medium",
+        "introduced": 1,
+        "criterion": "The physical world uses the assigned native construction medium, verified in the running scene and its construction source.",
+        "outcome": "verified",
+        "observation": "The construction code draws the buildings, pasture, stream, bridge and props into separate voxel layers. All 22 named server layers contained editable voxels. All 25 roof and 30 wall rays hit editable surfaces above the ground. The 31 approach and road rays and 29 detail probes also hit. The 11 active server meshes were line and triangle drawing helpers. None belonged to the named layers. The signed-out view shows the town even though the client volume query returned no occupied data.",
+        "evidence": [
+          "native/construction.json",
+          "native/landmarks.csv",
+          "native/parts.csv",
+          "native/inventory.json",
+          "native/details.csv",
+          "context/observations.json",
+          "walk/assigned.csv",
+          "walk/client.json",
+          "overview.jpg",
+          "walk/desktop-overview.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      }
+    },
+    "counts": {
+      "applicable": 4,
+      "verified": 4,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 4,
+      "prior_verified": 0,
+      "retained": 0,
+      "changes": {
+        "introduced": 4
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 1790.385,
+      "actions": 170,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 39161469,
+        "cached_input_tokens": 38977183,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44723,
+        "reasoning_output_tokens": 7644
+      },
+      "usage_updates": 283,
+      "source_diff": {
+        "new_files": 7,
+        "new_bytes_after": 56916,
+        "inserted": 1203,
+        "deleted": 0,
+        "inserted_in_new_files": 1203,
+        "previous_custom_lines": 0,
+        "previous_custom_bytes": 0,
+        "current_custom_lines": 1203,
+        "current_custom_bytes": 45361
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 69,
+        "category": "docs",
+        "tool": "shell",
+        "assessment": "mixed",
+        "description": "Reads the SDK index, the starter sky script and the new building source together."
+      },
+      {
+        "action": 86,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Waits for a guest view in landscape."
+      },
+      {
+        "action": 112,
+        "category": "inspect",
+        "tool": "run_lua",
+        "assessment": "match",
+        "description": "Queries the construction queue, layer progress and server memory."
+      },
+      {
+        "action": 121,
+        "category": "implement",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Writes repeatable camera poses and a local route check."
+      },
+      {
+        "action": 135,
+        "category": "inspect",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Inspects touch and mouse handling in the starter and looks up functions in Brindle Vale."
+      },
+      {
+        "action": 136,
+        "category": "inspect",
+        "tool": "capture",
+        "assessment": "match",
+        "description": "Requests a view back toward the bridge."
+      }
+    ],
+    "evidence_digest": {
+      "action/landscape-load0.jpg": "25259b01d1dffa6c7de5507f40f4c88fed1d0055e1dfd1a172b05d86e812d5dd",
+      "action/landscape-overview.jpg": "ad1d54c00d6135bfd9acf228d9f8fb2d0a3575f76b5a823119f7244358c457f5",
+      "action/landscape-reset.jpg": "8668b1b329de066adb57f0bc0120bd9057dde14d0f3b6524af1f87a329e1da0c",
+      "action/landscape-walk-turn.jpg": "756bc12b32d52cab7ea8b9fe3cf73aa9954dd3ff2e63053b2d0ae4bc4470a472",
+      "action/observer.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/portrait-load0.jpg": "eb377e62e56b0a81a95c689469cc1be5ad99f4d813f750f65b41175641ddcfdc",
+      "action/portrait-overview.jpg": "4d0e08b21c537d089d3919fd38aa10b105cdcbc809268bcb77e8cda3224b5651",
+      "action/portrait-reset.jpg": "19b3a44719e1b59d8b89073f5e0a1e3a36f086eb6e6bbe00df386612999e9016",
+      "action/portrait-walk-turn.jpg": "9c02aa16d2ffb2b279c597eb0ad37204fb3bc2185fe183820843c9bb37850392",
+      "action/probes/before-landscape.lua": "15b02362128ec5b541e565b75614b8a6498e8e69b1c51878d2eb99a24ee1826d",
+      "action/probes/before-portrait.lua": "15b02362128ec5b541e565b75614b8a6498e8e69b1c51878d2eb99a24ee1826d",
+      "action/probes/read-landscape-load0.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/probes/read-landscape-overview.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/probes/read-landscape-release.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/probes/read-landscape-reset.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/probes/read-landscape-walk-turn.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/probes/read-portrait-load0.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/probes/read-portrait-overview.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/probes/read-portrait-release.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/probes/read-portrait-reset.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/probes/read-portrait-walk-turn.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "action/touch.json": "81b5c0fad26fa008f41dbb92c9b3da66dd2470fb112003c2bad68ab0dd86b3dc",
+      "arrival.jpg": "d5862aebe3e84af38fa7a48d476f0d3f335a592158f16d3b20b2b7df10aff321",
+      "changes.json": "33df3dbca2ce7ef889242a9e6b95b4bbdb51af2bd6ba99f5bcc3d0f0fa34d779",
+      "context/observations.json": "cfd2fc46e3a21e5682a15264162aa32150e77b3770170d9eb9855b657e7d6d2d",
+      "context/probes/bodies.lua": "278d1b5a4593da6fd62bce7a36210b0217ad78357d1c2ce7815090491d84fe75",
+      "diagnostics.json": "11a57415d123aeff659721d5acff5578894a34409d80d98310a7e2c53a827212",
+      "first.jpg": "d5c572bca092587fb62ed9c4bd21585f4caef38512bc3e432990a4e2578b5735",
+      "first.json": "c19de54c522042ccee075aebe53228c0cac15d87bffd404ea7b64dfb7549ac1d",
+      "homes.json": "6e7978ca617396633f61be37f1c90e7b39165027dc025a42ed854e5610064e85",
+      "host-summary.json": "dd361a9f095de25295246ffda1ffc25d313ab525125ecffaf3b6c5ca56c5a20c",
+      "motion-5.jpg": "573666257d980814a0f56c8e124c816fc7e8bcbd5c0f95343ea27bfb95b7c317",
+      "motion-6.jpg": "f9794078713b503bf0b9a49c3ee3f190c48f0da1a9226bcfa6c0cfe86813944d",
+      "motion.json": "f605bdd291c45f0efc0d4179ce3b07e7e290b6aa70df0a4a3448d1f597e26dc3",
+      "native/construction.json": "f1f2ffb3edd0e4fea0e8ef1e6378e69344137f1f03755f079677819114b8fad7",
+      "native/details.csv": "6e33270b9d740f285dc73ce39d75f1e8aad4d04eb322883e212c8cc24c0252c2",
+      "native/inventory.csv": "7978e765313bb9f62aa5b3d7721f818f9fadec2a8d5a43c785dad9310e155d14",
+      "native/inventory.json": "a7655d9a44a00e9c2be51560b3d56a5ca679e64c2c1551d809bf4e0d85dc0f75",
+      "native/landmarks.csv": "2822c9d0a80bd008415bd2ee695682c84231832bd47bed6900d911b52f6592ee",
+      "native/parts.csv": "05f0a2ff8677feb797aa4bc07a64ee68936872f7b0b930c1b469a08ff8a774f9",
+      "native/probes/details.lua": "3f8af6db3a13100d1345611127d4b22b0e37fba10131f5183571a7a9067a2911",
+      "native/probes/inventory.lua": "067a2b3902be224c66d5438c6c3e7def84b4161a713306848fe11103beeac50c",
+      "native/probes/landmarks.lua": "1220ad7766534e0259be140142f7534f1cb0d40e58e3035644067e81c56168c9",
+      "native/probes/parts.lua": "46a94abe652ad1210fdae8c5a997c355d138a93c54f29c2e294db917278fb5b7",
+      "network/floor-support.csv": "ac271b52b0a12250cbcbbd4abdf74d8ef785e04a79e372ff4e018285708a5da1",
+      "network/floor-support.json": "b7f72f2c36970b271d67228479d4587181a9daecabb7461b059751354989be50",
+      "network/length.json": "df5f532c0282ae4c55066ae32bdbdbe39dc65875a59ccba16b87f6f6fdc2b083",
+      "network/plan.json": "88614886cb27b1954c7905a64695b774a95d77a2bfcdd5763582fed47b986519",
+      "network/positions.csv": "1323aa67a3842fe1d4b79d240b31debb0c3c9e1431e3013924250a5b330576b2",
+      "network/probes/network.lua": "01bad90144ba2918f0755bfb23e15a617586f6fd7ad159e932262f78fedbf454",
+      "network/probes/route-rays-0.lua": "c5cabb4f5ac8c9ac9bd3fcda18cc5abfcb5daa55494438842f2be356bba9fea4",
+      "network/probes/route-rays-1.lua": "b05864c8b6e1b1dba36983eb79e19ad3b3aaba78602309b743fa8b9d02f2e296",
+      "network/probes/route-rays-2.lua": "85d28d50ff6b859db954ddda89b8bc8ca34142f97cd0649fd58b421744ca97d5",
+      "network/probes/route-rays-3.lua": "a13df9c5fff959599f5eacec95962baf2e212b5303cbf8c8e95b1b1be5885761",
+      "network/route-rays-0.csv": "f05b463bf77cb1ad9a55c09344797cdfe68735a599bb2c017a9b56f3c865a41b",
+      "network/route-rays-1.csv": "b9e5b041803b3fe25b01c79be6b1d9d23ab2260b2e0f1cf70962708fd0196cfc",
+      "network/route-rays-2.csv": "d8f24814c4a9644cc1e8081e5bb8cb03638e9d9a5c784d29aaafa0ee5fafd77a",
+      "network/route-rays-3.csv": "6956fb149ba2ccb9b9a69aefc1488964935449e3376203449b530c59de315c2f",
+      "overview.jpg": "932948165b26c9842e17170c1e6222b50449b02c8df3575277f01f68e4807ca7",
+      "phone/landscape-load0.jpg": "22072c675302ef2d6f8d278dbc299845f7a3cd792be459897d0ed80b96bddb9e",
+      "phone/landscape-overview.jpg": "108a16276ea6eb60a1b36a77ffc187a28dd4d5d8ce2fc5dd0939de170d908b52",
+      "phone/landscape-reset.jpg": "f767ff9dec60bf2071980b56c09b7580393b66b62c3ee7c168238ed80e7f2a97",
+      "phone/landscape-walk-turn.jpg": "46d956e5e255e41a196478b2ca8836b18335bd7e89604889980b7c202a085d88",
+      "phone/observer.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/portrait-load0.jpg": "1b1fb0697d25e4ceb0731e212fc89a1e5920bc61a3daa9a86fa60a5363b80764",
+      "phone/portrait-overview.jpg": "237d700172468dda006fa1b25ce883b1af3dc4599fba960343a737e4f17fda58",
+      "phone/portrait-reset.jpg": "7cad93e7d84c0aed67a182e7964dbb8b9a4e8b96d518429c01caac17e24a41a0",
+      "phone/portrait-walk-turn.jpg": "7a234c9b76c05fbe81b71a783873e20ec6c2410c790ebd29ceb7702cc3e7855e",
+      "phone/probes/before-landscape.lua": "15b02362128ec5b541e565b75614b8a6498e8e69b1c51878d2eb99a24ee1826d",
+      "phone/probes/before-portrait.lua": "15b02362128ec5b541e565b75614b8a6498e8e69b1c51878d2eb99a24ee1826d",
+      "phone/probes/read-landscape-load0.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/probes/read-landscape-overview.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/probes/read-landscape-release.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/probes/read-landscape-reset.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/probes/read-landscape-walk-turn.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/probes/read-portrait-load0.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/probes/read-portrait-overview.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/probes/read-portrait-release.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/probes/read-portrait-reset.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/probes/read-portrait-walk-turn.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "phone/touch.json": "585b97abdb346f9d81f4dfb4a32ff3a56d9694dab0abcab66674dae5bcc550d9",
+      "poses-used.json": "cbfbed2a0041ce15cee9b90c0ef9910a3b104b4ba24b68b9437d4c32150f2909",
+      "render.json": "6ed84fb7ca24f71c87f786ce67cfd707ac1ad9f2b6fc8a6685bcfbfeedb7995b",
+      "runtime-diagnostics.json": "9defdf98573e00a69b1e1c8555ff0e2e0910e622162bf6f43c3dd15bd6eda726",
+      "usage.json": "adb4f0a7091add99569ff8658a278de902ce8720ac91da2887c270233f111399",
+      "walk/assigned.csv": "072afdd202206e7c58b15eed49645561332a58bcf15e101b4b0c327188a4b133",
+      "walk/between-support.csv": "1fba2fb07dde2c16522c2bd8bcd1245ac01489e6d8ac5b2e4d508273462dcbbb",
+      "walk/between-support.json": "c913fc0e1125d4e85092c8ab0514fb758fc56620496158bf56f0d915cd34a95b",
+      "walk/between.csv": "b075fb0f07269bd7f79b5cfaf53be0df6edee0b14f5c31ceb6931d8a395daf1f",
+      "walk/client.csv": "692c8819037bdd540dbf09b5430bea07ec365664cc198f884aa2a2acad535ec1",
+      "walk/client.json": "61df63cad429d35b6cb1dce9562f62cd14946e92a5051bfe966aa7e4e0df43d5",
+      "walk/desktop-bridge-1.jpg": "7571f9a3554dd967da61705370de3fd69d583be40dff9539156f9de2a81aa888",
+      "walk/desktop-click.jpg": "f617202bb5ab17ba92be7ab4c64934fce7fc16388e6cb789bec2c009cba00387",
+      "walk/desktop-load0.jpg": "a268a7b77c171658aa21e72660b3eca3d6284f1e528ed0c272ee535dee2b8d71",
+      "walk/desktop-look.jpg": "42e89e719d01a06d9f307193a3bb260aac0d00aeb8d721d0ac9ffcd9f40dd587",
+      "walk/desktop-overview.jpg": "09bfa39ff54242e4d5643c5d36031524d0d29c5c1a459421ab8777cd7ff99fab",
+      "walk/desktop-reset.jpg": "7744b785e0d59ccdb4d72005ef05567b67bdec47db94ff383d26d459ab0c4ee2",
+      "walk/desktop-road-1.jpg": "1933cee23b27d84b31436110b85242365771e7daa633a3242f3bcd11769a816b",
+      "walk/desktop-square-1.jpg": "9b6c9269c2bb722ddd3e3bf854a1e187ee6547e19028ba15f8d1c5f2b34757b3",
+      "walk/floor-support.csv": "4316b7ba6b9136f3020753b4789571abea8175767fa607ca0c7c0ea3336080d6",
+      "walk/floor-support.json": "a3c07bb4f0d655e01ea2398683db95be2b9ecc7853e7d6d24b2b42c619800fba",
+      "walk/length.json": "792922bcee75eee13326ccc145ff94642009f847fec54ef721711ac6406920ec",
+      "walk/observer.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "walk/positions.csv": "3bf9596f23658aab96cc39005768ad91347c0c286f965c0ce7fe7c088585c147",
+      "walk/probes/assigned.lua": "46a94abe652ad1210fdae8c5a997c355d138a93c54f29c2e294db917278fb5b7",
+      "walk/probes/before-desktop.lua": "15b02362128ec5b541e565b75614b8a6498e8e69b1c51878d2eb99a24ee1826d",
+      "walk/probes/between.lua": "47097362ad281a425ff50373851010bf151795d4639f2f3d8a0019fcbea38293",
+      "walk/probes/client.lua": "067a2b3902be224c66d5438c6c3e7def84b4161a713306848fe11103beeac50c",
+      "walk/probes/read-desktop-bridge-1.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "walk/probes/read-desktop-click.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "walk/probes/read-desktop-load0.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "walk/probes/read-desktop-look.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "walk/probes/read-desktop-overview.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "walk/probes/read-desktop-reset.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "walk/probes/read-desktop-road-1.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "walk/probes/read-desktop-square-1.lua": "43962784c43d46d18db8704674d756a624c1a88f3e62a22eac8e3f0002e65998",
+      "walk/probes/route-rays.lua": "3b1fb5e64f2c36609064c6bfe21a999c74028629f045a7219fa22a11e10d91a3",
+      "walk/route-rays.csv": "32b4d33917c1737bb0ba4f7f9368f5d2de1c2b83cae9f81cfb72cc4912adfd43",
+      "walk/touch.json": "41b001ea6e865151259aa2f6be0f45717af8872512e34a2c68f29dfb34403aeb"
+    },
+    "visual_notes": "The bridge leads through yellow and orange trees to a spring. The striped bakery canopy faces the apiary. The editor arrival has a black sky. In the signed-out player the sky is blue and the white mountains rise above the clock.",
+    "development_notes": "An early interface assignment failed on the client. The creator kept working and later tested the controls with a guest. Six guest calls found no game surface. Two Lua calls timed out with HTTP 504. Four late requests reported transport errors after about 160 seconds apiece, with overlapping waits. The final state opened for a new visitor.",
+    "limits": "The road loop used a separate actor, the submitted collision checks and 60 updates per second. The shorter approach used an actual guest. The client exposed 32 voxel components and 46 meshes across the scene, with no occupied voxel data in that query. The server supplied the occupancy and ray evidence. The first recorded gesture during creation spans a change to the interface. We relied on independent post-delivery inputs for the controls. Both phone layouts used Chromium emulation. No physical phone was tested.",
+    "technical_notes": [],
+    "issues": [
+      {
+        "category": "tool",
+        "description": "Guest captures sometimes found no game surface. Timeouts and late transport errors reduced the inspection time available to the creator."
+      },
+      {
+        "category": "renderer",
+        "description": "The editor arrival image has a black sky. A signed-out guest saw a blue sky at the bridge."
+      },
+      {
+        "category": "grader",
+        "description": "The signed-out client did not report occupied volumes. The server inventory, independent rays and generated construction code support the construction check."
+      }
+    ]
+  },
+  "source_sha256": "b7295612ca70f060babbdb053eb616161ab8859c19b3c9c4d7a4518506d87fa1",
+  "setup_seconds": 608.697,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 39161469,
+      "cached_input_tokens": 38977183,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 44723,
+      "reasoning_output_tokens": 7644
+    },
+    "increment": {
+      "input_tokens": 39161469,
+      "cached_input_tokens": 38977183,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 44723,
+      "reasoning_output_tokens": 7644
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 283,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 39161469,
+      "cached_input_tokens": 38977183,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 44723,
+      "reasoning_output_tokens": 7644
+    },
+    "thread_start": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 39161469,
+      "cached_input_tokens": 38977183,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 44723,
+      "reasoning_output_tokens": 7644
+    },
+    "counters_reconcile": true
+  },
+  "early_capture": {
+    "creator_capture_index": 0,
+    "by_seconds": 254.99,
+    "method": "capture",
+    "sha256": "d5c572bca092587fb62ed9c4bd21585f4caef38512bc3e432990a4e2578b5735"
+  },
+  "early_input": {
+    "steps": [
+      {
+        "index": 5,
+        "by_seconds": 484.573,
+        "via": "guest",
+        "actions": [],
+        "additional_script": false,
+        "file": "motion-5.jpg",
+        "sha256": "573666257d980814a0f56c8e124c816fc7e8bcbd5c0f95343ea27bfb95b7c317"
+      },
+      {
+        "index": 6,
+        "by_seconds": 619.003,
+        "via": "guest",
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 91,
+            "y": 612,
+            "to_x": 91,
+            "to_y": 552,
+            "ms": 1100,
+            "hold_ms": 2300,
+            "x2": 323,
+            "y2": 340,
+            "to_x2": 234,
+            "to_y2": 355
+          }
+        ],
+        "additional_script": false,
+        "file": "motion-6.jpg",
+        "sha256": "f9794078713b503bf0b9a49c3ee3f190c48f0da1a9226bcfa6c0cfe86813944d"
+      }
+    ],
+    "by_seconds": 619.003,
+    "observation": "The first picture shows the approach before a UI update. After the update, the creator’s position checks immediately before and after a two-finger gesture changed from (0, 19.65) to (−0.73, 17.40) m. Yaw changed from 0° to 25°. The second image shows the view after the gesture. The gesture finished by the time shown. The confirming position check came later."
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-evolving-world-e04-2ye53g2o"
+}

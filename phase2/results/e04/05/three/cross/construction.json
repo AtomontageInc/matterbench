@@ -1,0 +1,88 @@
+{
+  "search": {
+    "geometry": "Geometry|Mesh|Instanced|setAttribute",
+    "shader": "ShaderMaterial|onBeforeCompile|fragShader|vertexShader",
+    "other": "Billboard|Sprite|Impostor|PointsMaterial|loadModel|GLTFLoader|TextureLoader|createElementNS|backgroundImage|createImageBitmap"
+  },
+  "changed_files": {
+    "check.js": {
+      "sha256": "fa29dae8bad796edfdb6230f94a2ebef764a19f8c4a683389a49a5dc90330d25",
+      "lines": {
+        "geometry": [
+          57
+        ]
+      }
+    },
+    "light.js": {
+      "sha256": "14aadab1c916f6ab3236967341fcc0f23188b83f129a454c1fa141d8368c3a01",
+      "lines": {
+        "shader": [
+          48,
+          60
+        ]
+      }
+    },
+    "nature.js": {
+      "sha256": "f5e43356ea9dbce48c6ade68d17382a5fcb29df468f946e1a265f6883b9ccd7c",
+      "lines": {
+        "geometry": [
+          7
+        ],
+        "shader": [
+          7,
+          9
+        ]
+      }
+    },
+    "river.js": {
+      "sha256": "070cdccbbd70108d366f4d2c85f7db10bfe079292d8ea61ca94634e63292c07b",
+      "lines": {
+        "geometry": [
+          42,
+          43,
+          44,
+          48,
+          90,
+          106,
+          107,
+          108,
+          110
+        ],
+        "shader": [
+          49,
+          56
+        ]
+      }
+    },
+    "villagers.js": {
+      "sha256": "d034f090252aabf18bb7e2dbf7c7635c66f1f8fa9dac358d8c6b30a56f8a8afc",
+      "lines": {
+        "geometry": [
+          273,
+          274,
+          275,
+          276
+        ]
+      }
+    },
+    "world.js": {
+      "sha256": "a7ce028f01d58eacae9e731f476d2d2e05927964939c964ad25bdceef63300ba",
+      "lines": {
+        "geometry": [
+          28,
+          31,
+          44,
+          52,
+          53,
+          55,
+          96,
+          99,
+          113,
+          124,
+          125
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

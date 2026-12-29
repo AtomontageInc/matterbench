@@ -1,0 +1,2185 @@
+{
+  "arm": "three",
+  "slot": "e05",
+  "turn": 7,
+  "mobile": "Chromium desktop. Keyboard and mouse.",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "desktop-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "desktop"
+      },
+      "device": "desktop",
+      "frame": "desktop-load0.jpg",
+      "sha256": "14a4b40ca92e780d1e50ee47a8cb6469e4b873f13f5781b94c5e6db4d5e16346",
+      "reading": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 3.71
+    },
+    {
+      "step": "desktop-light-day",
+      "args": {
+        "actions": [],
+        "wait_ms": 2140,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-light-day.jpg",
+      "sha256": "8368d77fbb7a99ddd35824f933a7c39375ea27a5d3d9888cffbbd6f922ec12e0",
+      "reading": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 5.895
+    },
+    {
+      "step": "desktop-light-night",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "n"
+          }
+        ],
+        "wait_ms": 4400,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-light-night.jpg",
+      "sha256": "eda7a6b3074bb6a951695269fc2c6cd81fe5bfeb2e1f08bd45e9e8c6cdd4a0b3",
+      "reading": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 10.367
+    },
+    {
+      "step": "desktop-light-return",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "n"
+          }
+        ],
+        "wait_ms": 4400,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-light-return.jpg",
+      "sha256": "52656a15fafc42eae8994b1ff5f690ca8929949a03dd2bf280de9e55d9ff505a",
+      "reading": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 14.861
+    },
+    {
+      "step": "desktop-light-dusk",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "n"
+          }
+        ],
+        "wait_ms": 4400,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-light-dusk.jpg",
+      "sha256": "22bcf8a8b71e923b91f4261cd4f2a8d81950cfebe73b0c9e46540f8f91466fad",
+      "reading": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 19.344
+    },
+    {
+      "step": "desktop-light-walk",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 2100
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 2670,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-light-walk.jpg",
+      "sha256": "2d904bd2f1704a9f9ea9c3cec7213a757f5de1a14027ab618cc31fc14a378a07",
+      "reading": {
+        "x": 0,
+        "y": 1.6300000000000006,
+        "z": 15.578079999999897,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          15.578079999999897
+        ],
+        "position_y": 1.6300000000000006,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.6300000000000006,
+        "actor_z": 15.578079999999897,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 24.18
+    },
+    {
+      "step": "desktop-light-dawn",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "n"
+          }
+        ],
+        "wait_ms": 4400,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-light-dawn.jpg",
+      "sha256": "54b3e308fce2dac17661660a5fcceb598e363cbe47046fe7a1a67c518e873c41",
+      "reading": {
+        "x": 0,
+        "y": 1.6300000000000006,
+        "z": 15.578079999999897,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          15.578079999999897
+        ],
+        "position_y": 1.6300000000000006,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.6300000000000006,
+        "actor_z": 15.578079999999897,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 28.638
+    },
+    {
+      "step": "desktop-light-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          }
+        ],
+        "wait_ms": 2700,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-light-reset.jpg",
+      "sha256": "4b755eec9cf9aab005d818ab629a6281893fe0e73255997ff68e173b43deb350",
+      "reading": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 31.396
+    },
+    {
+      "step": "desktop-high-day",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "o"
+          }
+        ],
+        "wait_ms": 2600,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-high-day.jpg",
+      "sha256": "f4af0a38b5c0218db1da914c4c3e0bb2ee5618d3dbb489279c3712bb309f0b6d",
+      "reading": {
+        "x": 7.745600790211346,
+        "y": 37.00675933100976,
+        "z": 43.30987088112718,
+        "yaw": 0.18534794999569473,
+        "pitch": -0.7219307461331723,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": true,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 34.104
+    },
+    {
+      "step": "desktop-high-night",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "n"
+          }
+        ],
+        "wait_ms": 4400,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-high-night.jpg",
+      "sha256": "66c6b97f2e65e082270475f18f7c9d8b9907ae943fdc37cfebaa0ff02b714ed2",
+      "reading": {
+        "x": 7.745600790211346,
+        "y": 37.00675933100976,
+        "z": 43.30987088112718,
+        "yaw": 0.18534794999569473,
+        "pitch": -0.7219307461331723,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": true,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 38.562
+    },
+    {
+      "step": "desktop-high-return",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "n"
+          }
+        ],
+        "wait_ms": 4400,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-high-return.jpg",
+      "sha256": "f4af0a38b5c0218db1da914c4c3e0bb2ee5618d3dbb489279c3712bb309f0b6d",
+      "reading": {
+        "x": 7.745600790211346,
+        "y": 37.00675933100976,
+        "z": 43.30987088112718,
+        "yaw": 0.18534794999569473,
+        "pitch": -0.7219307461331723,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": true,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 43.018
+    },
+    {
+      "step": "desktop-bridge-again",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          }
+        ],
+        "wait_ms": 2700,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-bridge-again.jpg",
+      "sha256": "4850169631bfb8e69c1955aa2dba63cd86e3803c2191041fd57e95b469f35a43",
+      "reading": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 45.776
+    },
+    {
+      "step": "desktop-crossing-1",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 2557
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 1150,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-crossing-1.jpg",
+      "sha256": "8e38348c48ba4a370045785c142f01aa05e36316544103a0ac67865e31698fb7",
+      "reading": {
+        "x": 0,
+        "y": 1.630000000000012,
+        "z": 13.961619999999805,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          13.961619999999805
+        ],
+        "position_y": 1.6300000000000108,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.6300000000000108,
+        "actor_z": 13.961619999999805,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 49.539
+    },
+    {
+      "step": "desktop-sign-1",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 2141
+          },
+          {
+            "op": "up",
+            "key": "w"
+          },
+          {
+            "op": "down",
+            "key": "d"
+          },
+          {
+            "op": "wait",
+            "ms": 238
+          },
+          {
+            "op": "up",
+            "key": "d"
+          }
+        ],
+        "wait_ms": 1150,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-sign-1.jpg",
+      "sha256": "20375b7e39a5017424f12dab37c2b89f64e7c36ce1e697aff7ee1154055bdde6",
+      "reading": {
+        "x": 0.847032000000005,
+        "y": 1.6300000000000006,
+        "z": 6.493191999999883,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0.847032000000005,
+          6.493191999999883
+        ],
+        "position_y": 1.6300000000000006,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0.847032000000005,
+        "actor_y": 1.6300000000000006,
+        "actor_z": 6.493191999999883,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 53.117
+    },
+    {
+      "step": "desktop-east-1",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 1250
+          },
+          {
+            "op": "up",
+            "key": "w"
+          },
+          {
+            "op": "down",
+            "key": "d"
+          },
+          {
+            "op": "wait",
+            "ms": 779
+          },
+          {
+            "op": "up",
+            "key": "d"
+          }
+        ],
+        "wait_ms": 1150,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-east-1.jpg",
+      "sha256": "c6c30cc216d205bab5ba2ae303789bdb9bb50e657b8f9cdc401f55c768982238",
+      "reading": {
+        "x": 3.581615999999994,
+        "y": 1.6300000000000006,
+        "z": 2.138667999999875,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          3.581615999999994,
+          2.138667999999875
+        ],
+        "position_y": 1.6300000000000006,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 3.581615999999994,
+        "actor_y": 1.6300000000000006,
+        "actor_z": 2.138667999999875,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 56.36
+    },
+    {
+      "step": "desktop-green-1",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 114
+          },
+          {
+            "op": "up",
+            "key": "w"
+          },
+          {
+            "op": "down",
+            "key": "d"
+          },
+          {
+            "op": "wait",
+            "ms": 769
+          },
+          {
+            "op": "up",
+            "key": "d"
+          }
+        ],
+        "wait_ms": 1150,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-green-1.jpg",
+      "sha256": "9f867fae0863d26a9e35fd02cb328f3233d44006b0d10d929feebdbf52c829db",
+      "reading": {
+        "x": 6.267480000000002,
+        "y": 1.6300000000000006,
+        "z": 1.7033199999998803,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          6.267480000000002,
+          1.7033199999998803
+        ],
+        "position_y": 1.6300000000000006,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 6.267480000000002,
+        "actor_y": 1.6300000000000006,
+        "actor_z": 1.7033199999998803,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 58.459
+    },
+    {
+      "step": "desktop-lane-1",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "s"
+          },
+          {
+            "op": "wait",
+            "ms": 42
+          },
+          {
+            "op": "up",
+            "key": "s"
+          },
+          {
+            "op": "down",
+            "key": "d"
+          },
+          {
+            "op": "wait",
+            "ms": 1647
+          },
+          {
+            "op": "up",
+            "key": "d"
+          }
+        ],
+        "wait_ms": 1150,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-lane-1.jpg",
+      "sha256": "6ba7642c4759d79dc2ec9cf6717be3cf4582f79d110d30c7f9c3cb6d7f7ebe2f",
+      "reading": {
+        "x": 12.019919999999955,
+        "y": 1.6300000000000006,
+        "z": 1.8714039999998648,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          12.019919999999955,
+          1.8714039999998648
+        ],
+        "position_y": 1.6300000000000006,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 12.019919999999955,
+        "actor_y": 1.6300000000000006,
+        "actor_z": 1.8714039999998648,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 61.347
+    },
+    {
+      "step": "desktop-boats-1",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "s"
+          },
+          {
+            "op": "wait",
+            "ms": 85
+          },
+          {
+            "op": "up",
+            "key": "s"
+          },
+          {
+            "op": "down",
+            "key": "d"
+          },
+          {
+            "op": "wait",
+            "ms": 1143
+          },
+          {
+            "op": "up",
+            "key": "d"
+          }
+        ],
+        "wait_ms": 1150,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-boats-1.jpg",
+      "sha256": "aca02ab6fec3d8e2c7727c041932a17f044b174a81ecde6f1212f97454c631e0",
+      "reading": {
+        "x": 16.028531999999924,
+        "y": 1.6300000000000006,
+        "z": 2.18495199999986,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          16.028531999999924,
+          2.18495199999986
+        ],
+        "position_y": 1.6300000000000006,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 16.028531999999924,
+        "actor_y": 1.6300000000000006,
+        "actor_z": 2.18495199999986,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 63.787
+    },
+    {
+      "step": "desktop-jetty-1",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "s"
+          },
+          {
+            "op": "wait",
+            "ms": 104
+          },
+          {
+            "op": "up",
+            "key": "s"
+          },
+          {
+            "op": "down",
+            "key": "d"
+          },
+          {
+            "op": "wait",
+            "ms": 1578
+          },
+          {
+            "op": "up",
+            "key": "d"
+          }
+        ],
+        "wait_ms": 1150,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-jetty-1.jpg",
+      "sha256": "ce79b0afcb2c3ba93e193d88c05bcb82066de881d09d6bdebc36257acdadf637",
+      "reading": {
+        "x": 21.518927999999978,
+        "y": 1.753999999998934,
+        "z": 2.567055999999872,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          21.518927999999978,
+          2.567055999999872
+        ],
+        "position_y": 1.7539999999990759,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 21.518927999999978,
+        "actor_y": 1.7539999999990759,
+        "actor_z": 2.567055999999872,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 66.674
+    },
+    {
+      "step": "desktop-platform-1",
+      "args": {
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 2093
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 1150,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-platform-1.jpg",
+      "sha256": "cb4b3136bff29e96c66fac12bae63845ee72f3f724f5edec2c0d8f22ee63fdc3",
+      "reading": {
+        "x": 21.518927999999978,
+        "y": 2.6499999999999986,
+        "z": -4.731200000000118,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          21.518927999999978,
+          -4.731200000000118
+        ],
+        "position_y": 2.6499999999999986,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 21.518927999999978,
+        "actor_y": 2.6499999999999986,
+        "actor_z": -4.731200000000118,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 1,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 69.965
+    },
+    {
+      "step": "desktop-toward-train",
+      "args": {
+        "actions": [
+          {
+            "op": "move",
+            "x": 435.20000000000005,
+            "y": 345.59999999999997
+          },
+          {
+            "op": "mouseDown"
+          },
+          {
+            "op": "move",
+            "x": 784.2,
+            "y": 361.59999999999997,
+            "steps": 21
+          },
+          {
+            "op": "mouseUp"
+          }
+        ],
+        "wait_ms": 1150,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-toward-train.jpg",
+      "sha256": "6ebe236059598d626b93cc9e51b0d5b3a178555b8270bbd4dcc9d060d646ecd1",
+      "reading": {
+        "x": 21.518927999999978,
+        "y": 2.6499999999999986,
+        "z": -4.731200000000118,
+        "yaw": -1.5704999999999998,
+        "pitch": 0.009999999999999981,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": -1.5704999999999998,
+        "tilt": 0.009999999999999981,
+        "xz": [
+          21.518927999999978,
+          -4.731200000000118
+        ],
+        "position_y": 2.6499999999999986,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 21.518927999999978,
+        "actor_y": 2.6499999999999986,
+        "actor_z": -4.731200000000118,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 1,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 71.306
+    },
+    {
+      "step": "desktop-board",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "e"
+          }
+        ],
+        "wait_ms": 970,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-board.jpg",
+      "sha256": "863605f695dfa95414698ef7d25924d2cc2053e82695150e6b57524b57b7743a",
+      "reading": {
+        "x": 26.5,
+        "y": 2.545,
+        "z": -7.317,
+        "yaw": 0.125,
+        "pitch": -0.145,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0.125,
+        "tilt": -0.145,
+        "xz": [
+          26.5,
+          -7.317
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -7.317,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": true,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 2,
+        "can_change": true,
+        "can_exit": true,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 72.332
+    },
+    {
+      "step": "desktop-start-train",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "e"
+          }
+        ],
+        "wait_ms": 1190,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-start-train.jpg",
+      "sha256": "d9ef05698c36a3282e3aac43eea491bd778f9511e4f1d8cff529389892671dfa",
+      "reading": {
+        "x": 26.5,
+        "y": 2.545,
+        "z": -8.308497160411612,
+        "yaw": 0.125,
+        "pitch": -0.145,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0.125,
+        "tilt": -0.145,
+        "xz": [
+          26.5,
+          -8.323438151109245
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -8.323438151109245,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -6.006438151109245,
+        "aboard": true,
+        "running": true,
+        "journey_time": 1.423499999999996,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 73.755
+    },
+    {
+      "step": "desktop-outside",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "v"
+          }
+        ],
+        "wait_ms": 1170,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-outside.jpg",
+      "sha256": "dd4f485f600972b955fc65b1e67c9e04482c6819e802d4e076a0c416512a8d47",
+      "reading": {
+        "x": 34.43043004099321,
+        "y": 4.919626921963676,
+        "z": -3.9425658281691716,
+        "yaw": 0.9850000000000002,
+        "pitch": -0.3195949749977667,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": -0.985,
+        "tilt": -0.312,
+        "xz": [
+          26.5,
+          -11.521283221270808
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -11.521283221270808,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -9.204283221270808,
+        "aboard": true,
+        "running": true,
+        "journey_time": 2.6378999999999864,
+        "exterior": true,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 74.974
+    },
+    {
+      "step": "desktop-journey-1",
+      "args": {
+        "actions": [],
+        "wait_ms": 1040,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-journey-1.jpg",
+      "sha256": "0ea8c0658595c2ebc43b6cf87e4fb057e570b170f6f9a4926c36eedf5a7a6371",
+      "reading": {
+        "x": 34.43043004099321,
+        "y": 4.919626921963676,
+        "z": -7.881295058439124,
+        "yaw": 0.9850000000000002,
+        "pitch": -0.3195949749977667,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": -0.985,
+        "tilt": -0.312,
+        "xz": [
+          26.5,
+          -15.460012451540761
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -15.460012451540761,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -13.143012451540761,
+        "aboard": true,
+        "running": true,
+        "journey_time": 3.721499999999994,
+        "exterior": true,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 76.057
+    },
+    {
+      "step": "desktop-journey-2",
+      "args": {
+        "actions": [],
+        "wait_ms": 1040,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-journey-2.jpg",
+      "sha256": "b180b644261ec66e5584b5a88713a994b98df89cd12903af06925e2e809f4019",
+      "reading": {
+        "x": 34.43043004099321,
+        "y": 4.919626921963676,
+        "z": -12.120491408689286,
+        "yaw": 0.9850000000000001,
+        "pitch": -0.31959497499776673,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": -0.985,
+        "tilt": -0.312,
+        "xz": [
+          26.5,
+          -19.73069403282753
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -19.73069403282753,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -17.41369403282753,
+        "aboard": true,
+        "running": true,
+        "journey_time": 4.812699999999993,
+        "exterior": true,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 77.144
+    },
+    {
+      "step": "desktop-journey-3",
+      "args": {
+        "actions": [],
+        "wait_ms": 1040,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-journey-3.jpg",
+      "sha256": "84ca81612b56437a9350969355a51d5eda111f337f8c58557a2bcfbda2d6c879",
+      "reading": {
+        "x": 34.43043004099321,
+        "y": 4.919626921963676,
+        "z": -16.01897287240685,
+        "yaw": 0.9850000000000001,
+        "pitch": -0.31959497499776673,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": -0.985,
+        "tilt": -0.312,
+        "xz": [
+          26.5,
+          -23.66077525424642
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -23.66077525424642,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -21.34377525424642,
+        "aboard": true,
+        "running": true,
+        "journey_time": 5.922999999999993,
+        "exterior": true,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 78.256
+    },
+    {
+      "step": "desktop-journey-4",
+      "args": {
+        "actions": [],
+        "wait_ms": 1040,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-journey-4.jpg",
+      "sha256": "dd294dfb584d50482f8dbbe1dd118d2c9c45101599869426ab005a3f10d3ab6c",
+      "reading": {
+        "x": 34.43043004099321,
+        "y": 4.919626921963676,
+        "z": -18.80358442702397,
+        "yaw": 0.9850000000000001,
+        "pitch": -0.31959497499776673,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": -0.985,
+        "tilt": -0.312,
+        "xz": [
+          26.5,
+          -26.38230182012561
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -26.38230182012561,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -24.065301820125608,
+        "aboard": true,
+        "running": true,
+        "journey_time": 7.005899999999978,
+        "exterior": true,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 79.341
+    },
+    {
+      "step": "desktop-journey-5",
+      "args": {
+        "actions": [],
+        "wait_ms": 1040,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-journey-5.jpg",
+      "sha256": "3859f769952efa8da4655495d9cdfcf4098c5e664f5dcc7a6145d348015e9ee1",
+      "reading": {
+        "x": 34.43043004099321,
+        "y": 4.919626921963676,
+        "z": -19.738282606898363,
+        "yaw": 0.9850000000000001,
+        "pitch": -0.31959497499776673,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": -0.985,
+        "tilt": -0.312,
+        "xz": [
+          26.5,
+          -27.317
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -27.317,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -25,
+        "aboard": true,
+        "running": false,
+        "journey_time": 8.006199999999978,
+        "exterior": true,
+        "stop_index": 1,
+        "service": 2,
+        "can_change": true,
+        "can_exit": true,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 80.425
+    },
+    {
+      "step": "desktop-cab",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "v"
+          }
+        ],
+        "wait_ms": 970,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-cab.jpg",
+      "sha256": "792f887c03fbdd880e8521b742e34b3697952073162e838c2bf25ae8cf69bcf0",
+      "reading": {
+        "x": 26.5,
+        "y": 2.545,
+        "z": -22.683,
+        "yaw": 3.2085926535897933,
+        "pitch": -0.145,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 3.2085926535897933,
+        "tilt": -0.145,
+        "xz": [
+          26.5,
+          -22.683
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -22.683,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -25,
+        "aboard": true,
+        "running": false,
+        "journey_time": 8.006199999999978,
+        "exterior": false,
+        "stop_index": 1,
+        "service": 2,
+        "can_change": true,
+        "can_exit": true,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 81.438
+    },
+    {
+      "step": "desktop-return",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "e"
+          }
+        ],
+        "wait_ms": 1740,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-return.jpg",
+      "sha256": "6ee27a795d78da79ba7ce64ce1103cede1b2795ca8a3a4dfa5d865ef46833635",
+      "reading": {
+        "x": 26.5,
+        "y": 2.545,
+        "z": -20.93134680245011,
+        "yaw": 3.2085926535897933,
+        "pitch": -0.145,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 3.2085926535897933,
+        "tilt": -0.145,
+        "xz": [
+          26.5,
+          -20.93134680245011
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -20.93134680245011,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -23.24834680245011,
+        "aboard": true,
+        "running": true,
+        "journey_time": 1.7772999999999977,
+        "exterior": false,
+        "stop_index": 1,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 83.222
+    },
+    {
+      "step": "desktop-south-1",
+      "args": {
+        "actions": [],
+        "wait_ms": 1430,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-south-1.jpg",
+      "sha256": "f1cec587f772bb9057e49fe13f20bc687c4cbee70506e4033165c24d9623358d",
+      "reading": {
+        "x": 26.5,
+        "y": 2.545,
+        "z": -16.334355374974752,
+        "yaw": 3.2085926535897933,
+        "pitch": -0.145,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 3.2085926535897933,
+        "tilt": -0.145,
+        "xz": [
+          26.5,
+          -16.312524326138586
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -16.312524326138586,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -18.629524326138586,
+        "aboard": true,
+        "running": true,
+        "journey_time": 3.2551999999999928,
+        "exterior": false,
+        "stop_index": 1,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 84.698
+    },
+    {
+      "step": "desktop-south-2",
+      "args": {
+        "actions": [],
+        "wait_ms": 1430,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-south-2.jpg",
+      "sha256": "713167a52fdfe33a2be638b9c330531c2c8defb45c7cd5feb62da6ff313e464e",
+      "reading": {
+        "x": 26.5,
+        "y": 2.545,
+        "z": -10.56928645076361,
+        "yaw": 3.2085926535897933,
+        "pitch": -0.145,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 3.2085926535897933,
+        "tilt": -0.145,
+        "xz": [
+          26.5,
+          -10.56928645076361
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -10.56928645076361,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -12.88628645076361,
+        "aboard": true,
+        "running": true,
+        "journey_time": 4.734799999999998,
+        "exterior": false,
+        "stop_index": 1,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 86.18
+    },
+    {
+      "step": "desktop-south-3",
+      "args": {
+        "actions": [],
+        "wait_ms": 1430,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-south-3.jpg",
+      "sha256": "3a460ac019bf1c44bf2efed1b8165e5b9ec264152d9efc13c2a8dbeb1fc27662",
+      "reading": {
+        "x": 26.5,
+        "y": 2.545,
+        "z": -5.468460760165666,
+        "yaw": 3.2085926535897933,
+        "pitch": -0.145,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 3.2085926535897933,
+        "tilt": -0.145,
+        "xz": [
+          26.5,
+          -5.468460760165666
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -5.468460760165666,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -7.785460760165666,
+        "aboard": true,
+        "running": true,
+        "journey_time": 6.21479999999999,
+        "exterior": false,
+        "stop_index": 1,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 87.66
+    },
+    {
+      "step": "desktop-south-4",
+      "args": {
+        "actions": [],
+        "wait_ms": 1430,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-south-4.jpg",
+      "sha256": "e2295e10547830380200e4540dca49208ee928089b9e899dbe5459042905a229",
+      "reading": {
+        "x": 26.5,
+        "y": 2.545,
+        "z": -2.7733170873629227,
+        "yaw": 3.2085926535897933,
+        "pitch": -0.145,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 3.2085926535897933,
+        "tilt": -0.145,
+        "xz": [
+          26.5,
+          -2.7733170873629227
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -2.7733170873629227,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5.090317087362923,
+        "aboard": true,
+        "running": true,
+        "journey_time": 7.7007999999999805,
+        "exterior": false,
+        "stop_index": 1,
+        "service": 0,
+        "can_change": true,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 89.147
+    },
+    {
+      "step": "desktop-south-5",
+      "args": {
+        "actions": [],
+        "wait_ms": 1430,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-south-5.jpg",
+      "sha256": "5d996b638d8253f9be5aa8ee1b8597bd9b09c7633780c3ef6d93c69e090becc5",
+      "reading": {
+        "x": 26.5,
+        "y": 2.545,
+        "z": -2.683,
+        "yaw": 3.2085926535897933,
+        "pitch": -0.145,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 3.2085926535897933,
+        "tilt": -0.145,
+        "xz": [
+          26.5,
+          -2.683
+        ],
+        "position_y": 2.545,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 26.5,
+        "actor_y": 2.545,
+        "actor_z": -2.683,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": true,
+        "running": false,
+        "journey_time": 8.006499999999974,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 2,
+        "can_change": true,
+        "can_exit": true,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 90.632
+    },
+    {
+      "step": "desktop-exit-train",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "f"
+          }
+        ],
+        "wait_ms": 970,
+        "image": true
+      },
+      "device": "desktop",
+      "frame": "desktop-exit-train.jpg",
+      "sha256": "a10212821de21a0400abeed0d244efac8e8b5877747f8a9664c03940fd9b9e04",
+      "reading": {
+        "x": 23.826,
+        "y": 2.65,
+        "z": -5,
+        "yaw": 1.5707963267948966,
+        "pitch": -0.11,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 1.5707963267948966,
+        "tilt": -0.11,
+        "xz": [
+          23.826,
+          -5
+        ],
+        "position_y": 2.65,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 23.826,
+        "actor_y": 2.65,
+        "actor_z": -5,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 8.006499999999974,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 1,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "elapsed": 91.655
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation",
+  "additional": {
+    "desktop": {
+      "complete": true
+    }
+  }
+}

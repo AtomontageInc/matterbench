@@ -1,0 +1,638 @@
+{
+  "layout": "landscape",
+  "complete": true,
+  "metric": "sunlight",
+  "method": "Original controls of the player. The illumination measurement follows the saved frame. Mean pixel values use the Pillow L conversion on a 0 to 255 scale over four fixed regions. People, shadows, fog, interface and camera movement can affect these means.",
+  "samples": [
+    {
+      "label": "day",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "landscape-light-day.jpg",
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        100.811,
+        102.325,
+        88.024,
+        71.426
+      ],
+      "sha256": "813fd5a833810c0d41983e7e864f1a14ee5f3193bc2e362b96c62e962b8c8252",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sunlight": 2.5,
+        "hemisphere": 1.57,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 0,
+        "uniform_max": 0
+      }
+    },
+    {
+      "label": "night",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "landscape-light-night.jpg",
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        68.405,
+        78.116,
+        42.402,
+        48.208
+      ],
+      "sha256": "8260f29171a8db9e1a33bf9ff947f4ab2db1fb0ef9932940c9b54dd40c54497c",
+      "lighting": {
+        "night": 1,
+        "blend": 1,
+        "sunlight": 0.6379999999999999,
+        "hemisphere": 0.6020000000000001,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 1,
+        "uniform_max": 1
+      }
+    },
+    {
+      "label": "return",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "landscape-light-return.jpg",
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        99.678,
+        100.531,
+        78.356,
+        71.426
+      ],
+      "sha256": "38750014f7f8119ea5379c60baa78e94c59175adb1123aaefc4c514091663a10",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sunlight": 2.5,
+        "hemisphere": 1.57,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 0,
+        "uniform_max": 0
+      }
+    },
+    {
+      "label": "dusk",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "landscape-light-dusk.jpg",
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        68.437,
+        78.057,
+        42.402,
+        48.208
+      ],
+      "sha256": "0b321a89124f8bb5b771067a02ca5c2fca21a87b4694813a43fafaf17731b3e2",
+      "lighting": {
+        "night": 1,
+        "blend": 1,
+        "sunlight": 0.6379999999999999,
+        "hemisphere": 0.6020000000000001,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 1,
+        "uniform_max": 1
+      }
+    },
+    {
+      "label": "walk",
+      "eye": {
+        "x": 0,
+        "y": 2.0531899592483525,
+        "z": 19.08321101796411,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          19.08321101796411
+        ],
+        "position_y": 2.0531899592483525,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 2.0531899592483525,
+        "actor_z": 19.08321101796411,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "landscape-light-walk.jpg",
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        86.201,
+        77.065,
+        85.333,
+        98.539
+      ],
+      "sha256": "8232dc160c913aba80f8b0f47a9e8c8c413598c4559f3b40d54f8f002d8d4358",
+      "lighting": {
+        "night": 1,
+        "blend": 1,
+        "sunlight": 0.6379999999999999,
+        "hemisphere": 0.6020000000000001,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 1,
+        "uniform_max": 1
+      }
+    },
+    {
+      "label": "dawn",
+      "eye": {
+        "x": 0,
+        "y": 2.0531899592483525,
+        "z": 19.08321101796411,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          19.08321101796411
+        ],
+        "position_y": 2.0531899592483525,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 2.0531899592483525,
+        "actor_z": 19.08321101796411,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "landscape-light-dawn.jpg",
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        100.458,
+        100.432,
+        104.471,
+        78.871
+      ],
+      "sha256": "9f2f2f8ea208f490f5e27c7a312ef4a69f4010c42d562d11ae780f0ba57427c0",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sunlight": 2.5,
+        "hemisphere": 1.57,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 0,
+        "uniform_max": 0
+      }
+    },
+    {
+      "label": "reset",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "landscape-light-reset.jpg",
+      "size": [
+        844,
+        390
+      ],
+      "regions": [
+        [
+          127,
+          125,
+          717,
+          261
+        ],
+        [
+          262,
+          160,
+          582,
+          254
+        ],
+        [
+          34,
+          156,
+          211,
+          265
+        ],
+        [
+          633,
+          156,
+          810,
+          265
+        ]
+      ],
+      "mean_8bit": [
+        101.524,
+        105.092,
+        78.356,
+        71.426
+      ],
+      "sha256": "c39b6334d6e2115129964e8f0525323bce0a7fac13ca3bde46d2750e438348a1",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sunlight": 2.5,
+        "hemisphere": 1.57,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 0,
+        "uniform_max": 0
+      }
+    }
+  ]
+}

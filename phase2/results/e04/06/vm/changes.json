@@ -1,0 +1,40 @@
+{
+  "turn": 6,
+  "summary": {
+    "inserted": 233,
+    "deleted": 3,
+    "deleted_in_existing": 3,
+    "added_in_existing": 233,
+    "edited_files": 2,
+    "edited_bytes_after": 111274,
+    "bytes_before_edited_or_removed": 101195,
+    "previous_custom_lines": 2377,
+    "previous_custom_bytes": 93529,
+    "current_custom_lines": 2607,
+    "current_custom_bytes": 102432
+  },
+  "group_files": {
+    "code": 1,
+    "document": 1
+  },
+  "files": [
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 93529,
+      "after_bytes": 102432,
+      "path": "Vale/Brindle Vale.lua",
+      "added": 233,
+      "removed": 3,
+      "before_lines": 2377,
+      "after_lines": 2607
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 7666,
+      "after_bytes": 8842,
+      "path": "Vale/Control checks.txt"
+    }
+  ]
+}

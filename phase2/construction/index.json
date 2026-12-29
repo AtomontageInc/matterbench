@@ -1,0 +1,44 @@
+[
+  {
+    "slot": "e01",
+    "name": "Larkwater",
+    "source": "/phase2/results/e01/04/vm/source.zip",
+    "file": "Larkwater.lua",
+    "file_sha256": "5b571d9017669623b89217767c4748a49ad8c7e873b440c1e20ddb15163fcd28",
+    "active_mesh": 63,
+    "occupied_volumes": 2,
+    "rays": "e01/landmarks.csv",
+    "primary_hits": 0,
+    "primary_probes": 25,
+    "street_probes": 7,
+    "time": "2026-12-17T03:54:56.277086+00:00"
+  },
+  {
+    "slot": "e02",
+    "name": "Bellwater",
+    "source": "/phase2/results/e02/04/vm/source.zip",
+    "file": "Vale.lua",
+    "file_sha256": "c1b1a32e197bdd3d6d26278d5608919ba93f7394fdda619c44dfad1620d2d301",
+    "active_mesh": 65,
+    "occupied_volumes": 3,
+    "rays": "e02/landmarks.csv",
+    "primary_hits": 0,
+    "primary_probes": 25,
+    "street_probes": 7,
+    "time": "2026-12-17T04:01:29.272306+00:00"
+  },
+  {
+    "slot": "cal",
+    "name": "Eider Light",
+    "source": "/phase2/calibration/vm/source.zip",
+    "file": "Skerry.lua",
+    "file_sha256": "836fc5b5d4a8cae30149676972bf75895316c9bfd3e050b8ac11f4e596723b4a",
+    "active_mesh": 11,
+    "occupied_volumes": 27,
+    "rays": "cal/anchored.csv",
+    "primary_hits": 17,
+    "primary_probes": 17,
+    "street_probes": 0,
+    "time": "2026-12-17T03:55:00.516937+00:00"
+  }
+]

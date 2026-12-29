@@ -1,0 +1,399 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.305
+  },
+  {
+    "tag": "pier",
+    "frame": 6,
+    "simulation_ms": 526.6667,
+    "wall_s": 1.336,
+    "file": "pier.jpg",
+    "sha256": "0f55b6a5479b1a53446fa7a1e18a9512cd0786d43ca27f2677227ec222cfdc5c"
+  },
+  {
+    "after": 6,
+    "leg": "approach"
+  },
+  {
+    "target": [
+      0,
+      8.11
+    ],
+    "from_frame": 6,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "tag": "quay",
+    "frame": 44,
+    "simulation_ms": 5605.4978,
+    "wall_s": 1.498,
+    "file": "quay.jpg",
+    "sha256": "94811faefd52feea2a9b504b9b488e2e9d1ff3ce674e90107cac679a15c06243"
+  },
+  {
+    "target": [
+      0,
+      0.88
+    ],
+    "from_frame": 44,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 62,
+    "simulation_ms": 7993.4199,
+    "wall_s": 1.572,
+    "file": "square.jpg",
+    "sha256": "3d6c5fff1d17d13a6565860dbbf683348b8031d1bc8478f3cb3015d35c6ffd64"
+  },
+  {
+    "press": "e",
+    "after": 62
+  },
+  {
+    "tag": "press-e",
+    "frame": 63,
+    "simulation_ms": 8044.4199,
+    "wall_s": 1.81
+  },
+  {
+    "tag": "swing-0",
+    "frame": 64,
+    "simulation_ms": 8157.4199,
+    "wall_s": 1.816,
+    "file": "swing-0.jpg",
+    "sha256": "0528135cb85a611fdc1afe28a5d72f7b57e218ccfbd6da6da3fa12605e66aee9"
+  },
+  {
+    "tag": "swing-1",
+    "frame": 65,
+    "simulation_ms": 8270.4199,
+    "wall_s": 1.841
+  },
+  {
+    "tag": "swing-2",
+    "frame": 66,
+    "simulation_ms": 8383.4199,
+    "wall_s": 1.848
+  },
+  {
+    "tag": "swing-3",
+    "frame": 67,
+    "simulation_ms": 8496.4199,
+    "wall_s": 1.853,
+    "file": "swing-3.jpg",
+    "sha256": "e25f94503735afc9f2ba81eb227fa1c79243acbe64e3d195bf4706e3de4515ae"
+  },
+  {
+    "tag": "swing-4",
+    "frame": 68,
+    "simulation_ms": 8609.4199,
+    "wall_s": 1.88
+  },
+  {
+    "after": 68,
+    "leg": "light"
+  },
+  {
+    "target": [
+      0,
+      0
+    ],
+    "from_frame": 68,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      0.5,
+      -0.2818181818181818
+    ],
+    "from_frame": 70,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      1.0,
+      -0.5636363636363636
+    ],
+    "from_frame": 72,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      1.5,
+      -0.8454545454545456
+    ],
+    "from_frame": 74,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      2.0,
+      -1.1272727272727272
+    ],
+    "from_frame": 76,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      2.5,
+      -1.4090909090909092
+    ],
+    "from_frame": 78,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      3.0,
+      -1.6909090909090911
+    ],
+    "from_frame": 80,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      3.5,
+      -1.9727272727272727
+    ],
+    "from_frame": 82,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      4.0,
+      -2.2545454545454544
+    ],
+    "from_frame": 84,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      4.5,
+      -2.5363636363636366
+    ],
+    "from_frame": 86,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      5.0,
+      -2.8181818181818183
+    ],
+    "from_frame": 88,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      5.5,
+      -3.1
+    ],
+    "from_frame": 90,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      6.0,
+      -3.3818181818181823
+    ],
+    "from_frame": 92,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      6.5,
+      -3.663636363636364
+    ],
+    "from_frame": 94,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      7.0,
+      -3.9454545454545453
+    ],
+    "from_frame": 96,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      7.5,
+      -4.2272727272727275
+    ],
+    "from_frame": 98,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      8.0,
+      -4.509090909090909
+    ],
+    "from_frame": 100,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      8.5,
+      -4.790909090909091
+    ],
+    "from_frame": 102,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      9.0,
+      -5.072727272727273
+    ],
+    "from_frame": 104,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      9.5,
+      -5.3545454545454545
+    ],
+    "from_frame": 106,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      10.0,
+      -5.636363636363637
+    ],
+    "from_frame": 108,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      10.5,
+      -5.918181818181819
+    ],
+    "from_frame": 110,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      11.0,
+      -6.2
+    ],
+    "from_frame": 112,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "target": [
+      10.7435073,
+      -5.9090301
+    ],
+    "from_frame": 119,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "tag": "light-outside",
+    "frame": 125,
+    "simulation_ms": 13564.8553,
+    "wall_s": 2.303,
+    "file": "light-outside.jpg",
+    "sha256": "710a9b586361458e1d608fe8350e4fb651cb3ade5b5a3f535a7c3ad2b9a4b45f"
+  },
+  {
+    "target": [
+      11.3241223,
+      -6.2818387
+    ],
+    "from_frame": 125,
+    "speed": 3.85,
+    "max_step_ms": 137,
+    "keys": []
+  },
+  {
+    "tag": "light-door",
+    "frame": 131,
+    "simulation_ms": 14254.076,
+    "wall_s": 2.348,
+    "file": "light-door.jpg",
+    "sha256": "756c312b3971e61fb2f77758535d53341e031756fbb7285a01affa4fa1905e41"
+  },
+  {
+    "press": "o",
+    "after": 131
+  },
+  {
+    "tag": "map",
+    "frame": 134,
+    "simulation_ms": 14554.076,
+    "wall_s": 2.857,
+    "file": "map.jpg",
+    "sha256": "2e576da918a312e19c9252be322a7adc18b110d38072216a12fd50b0ee742398"
+  },
+  {
+    "press": "r",
+    "after": 134
+  },
+  {
+    "tag": "reset",
+    "frame": 137,
+    "simulation_ms": 14854.076,
+    "wall_s": 2.914,
+    "file": "reset.jpg",
+    "sha256": "ea46f738222d657c7d3f7948130f50e597fa6eb28f635f801cfda4d51aff0284"
+  }
+]

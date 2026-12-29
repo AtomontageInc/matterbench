@@ -1,0 +1,638 @@
+{
+  "layout": "desktop",
+  "complete": true,
+  "metric": "sunlight",
+  "method": "Original controls of the player. The illumination measurement follows the saved frame. Mean pixel values use the Pillow L conversion on a 0 to 255 scale over four fixed regions. People, shadows, fog, interface and camera movement can affect these means.",
+  "samples": [
+    {
+      "label": "day",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "desktop-light-day.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        106.292,
+        103.775,
+        88.516,
+        72.308
+      ],
+      "sha256": "1c17d819e51cc7cc44048c75a3d13287f24f93cbd4ca9ce5ffffb49636bd7782",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sunlight": 2.5,
+        "hemisphere": 1.57,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 0,
+        "uniform_max": 0
+      }
+    },
+    {
+      "label": "night",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "desktop-light-night.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        72.068,
+        73.712,
+        52.403,
+        60.578
+      ],
+      "sha256": "844c7e30d3e0e058ae0818ef5608ab6614820134f3c9365c2592b75ed6817ab7",
+      "lighting": {
+        "night": 1,
+        "blend": 1,
+        "sunlight": 0.6379999999999999,
+        "hemisphere": 0.6020000000000001,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 1,
+        "uniform_max": 1
+      }
+    },
+    {
+      "label": "return",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "desktop-light-return.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        105.91,
+        102.794,
+        88.101,
+        72.332
+      ],
+      "sha256": "1abf6274b58dff42bf453a42ecc18e614d4defddbce77ec0ed91b57f72fe37ee",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sunlight": 2.5,
+        "hemisphere": 1.57,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 0,
+        "uniform_max": 0
+      }
+    },
+    {
+      "label": "dusk",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "desktop-light-dusk.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        71.49,
+        73.364,
+        52.4,
+        61.061
+      ],
+      "sha256": "74d37429f32fc991e8d213bb5f4d78b3806b70ee7808e5f6f24016ab97c9f993",
+      "lighting": {
+        "night": 1,
+        "blend": 1,
+        "sunlight": 0.6379999999999999,
+        "hemisphere": 0.6020000000000001,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 1,
+        "uniform_max": 1
+      }
+    },
+    {
+      "label": "walk",
+      "eye": {
+        "x": 0,
+        "y": 1.6300000000000006,
+        "z": 15.528663999999873,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          15.528663999999873
+        ],
+        "position_y": 1.6300000000000006,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.6300000000000006,
+        "actor_z": 15.528663999999873,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "desktop-light-walk.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        65.232,
+        68.212,
+        84.113,
+        76.425
+      ],
+      "sha256": "f0bba09eb285230ecbd9c1159528438e2a9a45ce491976b44fe67e04d40f9877",
+      "lighting": {
+        "night": 1,
+        "blend": 1,
+        "sunlight": 0.6379999999999999,
+        "hemisphere": 0.6020000000000001,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 1,
+        "uniform_max": 1
+      }
+    },
+    {
+      "label": "dawn",
+      "eye": {
+        "x": 0,
+        "y": 1.6300000000000006,
+        "z": 15.528663999999873,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          15.528663999999873
+        ],
+        "position_y": 1.6300000000000006,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.6300000000000006,
+        "actor_z": 15.528663999999873,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "desktop-light-dawn.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        100.288,
+        101.347,
+        92.165,
+        74.181
+      ],
+      "sha256": "93c645f19bfc52eef507aeda3647e47e028463aac4f46dbf3cd6e3ad1fef30df",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sunlight": 2.5,
+        "hemisphere": 1.57,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 0,
+        "uniform_max": 0
+      }
+    },
+    {
+      "label": "reset",
+      "eye": {
+        "x": 0,
+        "y": 1.9018000000000002,
+        "z": 22.9,
+        "yaw": 0,
+        "pitch": 0.082,
+        "width": 1280,
+        "height": 720,
+        "document_width": 1280,
+        "document_height": 720,
+        "overview": false,
+        "heading": 0,
+        "tilt": 0.082,
+        "xz": [
+          0,
+          22.9
+        ],
+        "position_y": 1.9018000000000002,
+        "joystick_x": 0,
+        "joystick_y": 0,
+        "stick_held": false,
+        "look_held": false,
+        "actor_x": 0,
+        "actor_y": 1.9018000000000002,
+        "actor_z": 22.9,
+        "car_x": 26.5,
+        "car_y": 0,
+        "car_z": -5,
+        "aboard": false,
+        "running": false,
+        "journey_time": 0,
+        "exterior": false,
+        "stop_index": 0,
+        "service": 0,
+        "can_change": false,
+        "can_exit": false,
+        "visible_meshes": 28,
+        "visible_triangles": 10404
+      },
+      "frame": "desktop-light-reset.jpg",
+      "size": [
+        1280,
+        720
+      ],
+      "regions": [
+        [
+          192,
+          230,
+          1088,
+          482
+        ],
+        [
+          397,
+          295,
+          883,
+          468
+        ],
+        [
+          51,
+          288,
+          320,
+          490
+        ],
+        [
+          960,
+          288,
+          1229,
+          490
+        ]
+      ],
+      "mean_8bit": [
+        107.454,
+        107.618,
+        88.131,
+        72.366
+      ],
+      "sha256": "8bf56be5ea2ba5264702b7dbf49dcb88d1196bfe7144f72872815c4a517bd026",
+      "lighting": {
+        "night": 0,
+        "blend": 0,
+        "sunlight": 2.5,
+        "hemisphere": 1.57,
+        "sources": 224,
+        "uniforms": 7,
+        "uniform_min": 0,
+        "uniform_max": 0
+      }
+    }
+  ]
+}

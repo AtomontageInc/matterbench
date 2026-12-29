@@ -1,0 +1,85 @@
+{
+  "kind": "vm",
+  "task": "evolving",
+  "turn": 1,
+  "start": 1797503204.6523619,
+  "ended": 1797504995.037455,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "38f2761501e7e3fcd4e5cfe6455696542b7672aeb8a35651f3b74eb513f70e21",
+  "prompt_sha256": "b4b1969849a23d6c09b0f351d77ae630cf42b7113e2505396d984222822dd817",
+  "duration": 1790.385,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 39161469,
+    "cached_input_tokens": 38977183,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 44723,
+    "reasoning_output_tokens": 7644
+  },
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 1203,
+  "changed_code_bytes": 45361,
+  "docs_and_metadata_lines": 61,
+  "allocated_seconds": 1800.0,
+  "actions": 170,
+  "tools": {
+    "shell": 50,
+    "run_lua": 37,
+    "errors": 28,
+    "push": 9,
+    "capture": 16,
+    "guest": 26,
+    "logs": 1,
+    "time_left": 2,
+    "fetch": 1
+  },
+  "category": {
+    "docs": 23,
+    "inspect": 84,
+    "diagnose": 29,
+    "implement": 22,
+    "deploy": 10,
+    "budget": 2
+  },
+  "tool_seconds": {
+    "docs": 0.841,
+    "inspect": 1615.326,
+    "diagnose": 304.497,
+    "implement": 6.975,
+    "deploy": 81.843,
+    "budget": 37.489
+  },
+  "tool_failures": 14,
+  "screenshots": 24,
+  "first_screenshot_s": 255.019,
+  "changed_source_files": {
+    "views.json": {
+      "bytes": 108,
+      "lines": 1,
+      "sha256": "e56ad98a8e23a810d8e20bf73294ec642d698535b703d27f972252f1b82bd94c"
+    },
+    "GUIDE.md": {
+      "bytes": 5936,
+      "lines": 60,
+      "sha256": "23132325e1da03e959cc0e2ae51e0060cc23895e8c7fb131f7034a788223d049"
+    },
+    "Vale/Brindle Vale.lua": {
+      "bytes": 45361,
+      "lines": 1203,
+      "sha256": "df7a5dc5c77c0e863b76fe96aff503faff22763b8947805d3bdc24ee7a91a0eb"
+    }
+  },
+  "changed_source_lines": 1264,
+  "changed_source_bytes": 51405,
+  "audit_events": [
+    69,
+    86,
+    112,
+    121,
+    135,
+    136
+  ]
+}

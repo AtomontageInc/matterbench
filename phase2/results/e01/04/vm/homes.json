@@ -1,0 +1,49 @@
+{
+  "observation": "Coordinates in saved construction source. Confirm identity and rendered presence separately.",
+  "source_file": "Larkwater.lua",
+  "source_sha256": "5b571d9017669623b89217767c4748a49ad8c7e873b440c1e20ddb15163fcd28",
+  "angle_units": "degrees",
+  "houses": [
+    {
+      "reference": "1",
+      "x": -10.0,
+      "z": 6.0,
+      "yaw": 79.0,
+      "source_line": 672,
+      "definition_sha256": "2cee90cfbcc777d20dc7b2ab01af0534522fe086e895e1d342a318a461a5216c"
+    },
+    {
+      "reference": "2",
+      "x": 10.0,
+      "z": 6.0,
+      "yaw": -75.0,
+      "source_line": 673,
+      "definition_sha256": "b9cdfbdaf651dd762d3ff38c15f050136552dfac60c859d3d31efde216f91608"
+    },
+    {
+      "reference": "3",
+      "x": -12.0,
+      "z": -7.0,
+      "yaw": 52.0,
+      "source_line": 674,
+      "definition_sha256": "4a086a82a87b02865e435eba84f26b3eecc821f170b302985faee128aaf6b3f3"
+    },
+    {
+      "reference": "4",
+      "x": 12.0,
+      "z": -7.0,
+      "yaw": -51.0,
+      "source_line": 675,
+      "definition_sha256": "679163d49927f1193da64c0de4c3b9d6c93a58fb1759a803d6f8440638841762"
+    },
+    {
+      "reference": "5",
+      "x": -1.8,
+      "z": -15.0,
+      "yaw": 0.0,
+      "source_line": 676,
+      "definition_sha256": "5fb3917c4f348e95ab1b7d03bd26c57a56072913893802b59c98febeeb54e56b"
+    }
+  ],
+  "matches_first_xz_yaw": 5
+}

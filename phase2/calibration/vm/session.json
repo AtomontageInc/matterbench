@@ -1,0 +1,96 @@
+{
+  "kind": "vm",
+  "task": "lighthouse",
+  "turn": 1,
+  "start": 1797467090.869139,
+  "ended": 1797468862.928867,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "3a8f2ab30bb347fdfa625e16910d9792af2a6a403151e749fb12240d3463bb3f",
+  "prompt_sha256": "628ccad14d1a809873c51b0c22d185f17c4902b7e3168c6616d8abf44124e3c2",
+  "duration": 1772.06,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 17343413,
+    "cached_input_tokens": 17124578,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 47381,
+    "reasoning_output_tokens": 7804
+  },
+  "bridge_sha256": "e306104523289499048471e0e04a95372efa0f0c1ebc491cc89d0f4fbadf9864",
+  "changed_code_lines": 1137,
+  "changed_code_bytes": 42021,
+  "docs_and_metadata_lines": 137,
+  "allocated_seconds": 1800.0,
+  "actions": 329,
+  "tools": {
+    "shell": 114,
+    "run_lua": 72,
+    "capture": 67,
+    "push": 24,
+    "errors": 36,
+    "logs": 6,
+    "time_left": 2,
+    "fetch": 7,
+    "edit": 1
+  },
+  "category": {
+    "docs": 26,
+    "inspect": 177,
+    "implement": 51,
+    "deploy": 31,
+    "diagnose": 42,
+    "budget": 2
+  },
+  "tool_seconds": {
+    "docs": 0.405,
+    "inspect": 217.295,
+    "implement": 129.552,
+    "deploy": 60.414,
+    "diagnose": 81.867,
+    "budget": 0.024
+  },
+  "tool_failures": 4,
+  "screenshots": 67,
+  "first_screenshot_s": 31.283,
+  "changed_source_files": {
+    "Skerry.lua": {
+      "bytes": 36472,
+      "lines": 1003,
+      "sha256": "836fc5b5d4a8cae30149676972bf75895316c9bfd3e050b8ac11f4e596723b4a"
+    },
+    "Paint.py": {
+      "bytes": 4220,
+      "lines": 101,
+      "sha256": "13b529819e276d07d4ac2cc47077fa4ef2d296a5c65ef028c352d9e291603158"
+    },
+    "Soundscape.py": {
+      "bytes": 1329,
+      "lines": 33,
+      "sha256": "6120d4d55414c558c6625610d0d0cea304e3cdc4806e7e8a5dccebf2ba558222"
+    },
+    "Eider Light.md": {
+      "bytes": 6670,
+      "lines": 137,
+      "sha256": "a69fefb35b41add067794fc9c04c088f5b287f5ab956794351d9e7915da536c2"
+    }
+  },
+  "changed_source_lines": 1274,
+  "changed_source_bytes": 48691,
+  "audit_events": [
+    70,
+    82,
+    101,
+    140,
+    214,
+    217,
+    242,
+    263,
+    264,
+    286,
+    299,
+    302
+  ]
+}

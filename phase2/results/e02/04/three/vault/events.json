@@ -1,0 +1,1241 @@
+[
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 5.88
+  },
+  {
+    "target": [
+      0,
+      8.45
+    ],
+    "from_frame": 2,
+    "speed": 3.35,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.44,
+      8.36
+    ],
+    "from_frame": 17,
+    "speed": 3.35,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.4327921188565105,
+      7.836085921528258
+    ],
+    "from_frame": 22,
+    "speed": 3.35,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 26,
+    "simulation_ms": 4268.3698,
+    "wall_s": 15.933
+  },
+  {
+    "after": 26,
+    "drag": [
+      788.6111111111111,
+      378,
+      491.3888888888888,
+      378
+    ]
+  },
+  {
+    "tag": "bakery-face",
+    "frame": 28,
+    "simulation_ms": 4458.3698,
+    "wall_s": 16.7
+  },
+  {
+    "tag": "bakery-front",
+    "frame": 29,
+    "simulation_ms": 4638.3698,
+    "wall_s": 16.704,
+    "file": "bakery-front.jpg",
+    "sha256": "0983ea760e3b5f6be5a74505d55a2756f7fb3320772cb21219dd481081dc6815"
+  },
+  {
+    "target": [
+      -4.362624653387673,
+      7.327154238758012
+    ],
+    "from_frame": 29,
+    "speed": 3.35,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "bakery-door",
+    "frame": 33,
+    "simulation_ms": 5175.6176,
+    "wall_s": 17.862
+  },
+  {
+    "target": [
+      -5.652109394671455,
+      6.621371622086067
+    ],
+    "from_frame": 33,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "bakery-in",
+    "frame": 38,
+    "simulation_ms": 5990.6176,
+    "wall_s": 19.251
+  },
+  {
+    "target": [
+      -8.327570932709234,
+      5.156992723549038
+    ],
+    "from_frame": 38,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "bakery-down",
+    "frame": 46,
+    "simulation_ms": 7429.6176,
+    "wall_s": 20.137,
+    "file": "bakery-down.jpg",
+    "sha256": "2837989c0ca16692a923c6ca2f0205d1a51fd186981bee86abed300b3ac6c761"
+  },
+  {
+    "target": [
+      -12.353921247330021,
+      2.9532225123080664
+    ],
+    "from_frame": 46,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "bakery-cellar",
+    "frame": 58,
+    "simulation_ms": 9538.9849,
+    "wall_s": 21.034
+  },
+  {
+    "after": 58,
+    "drag": [
+      419.9961342411727,
+      378,
+      860.0038657588273,
+      378
+    ]
+  },
+  {
+    "tag": "bakery-turn",
+    "frame": 60,
+    "simulation_ms": 9728.9849,
+    "wall_s": 21.367
+  },
+  {
+    "target": [
+      -11.50391972701286,
+      1.2752781105299524
+    ],
+    "from_frame": 60,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -10.790935714506602,
+      0.18616535215891514
+    ],
+    "from_frame": 65,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -9.931787212507887,
+      -0.7922532039720886
+    ],
+    "from_frame": 69,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "bakery-aisle",
+    "frame": 74,
+    "simulation_ms": 11887.4929,
+    "wall_s": 21.877,
+    "file": "bakery-aisle.jpg",
+    "sha256": "f196e44bf5655b41aad66255779a8b32c72112e912c9cb0e9de24180e6ce2c70"
+  },
+  {
+    "after": 74,
+    "drag": [
+      578.9566802146365,
+      378,
+      701.0433197853635,
+      378
+    ]
+  },
+  {
+    "tag": "bakery-bend",
+    "frame": 76,
+    "simulation_ms": 12077.4929,
+    "wall_s": 21.986
+  },
+  {
+    "target": [
+      -8.959396725457218,
+      -1.658503503420686
+    ],
+    "from_frame": 76,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -7.896057635808769,
+      -2.4104642001878025
+    ],
+    "from_frame": 80,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -6.756892861124042,
+      -3.041662041816793
+    ],
+    "from_frame": 83,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -5.552974988005137,
+      -3.53799839359676
+    ],
+    "from_frame": 87,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.294922317545298,
+      -3.873040352559073
+    ],
+    "from_frame": 90,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -3,
+      -4
+    ],
+    "from_frame": 94,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "bakery-end",
+    "frame": 99,
+    "simulation_ms": 15672.4921,
+    "wall_s": 22.546
+  },
+  {
+    "target": [
+      0,
+      -4
+    ],
+    "from_frame": 99,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "bakery-arrival",
+    "frame": 108,
+    "simulation_ms": 17182.3522,
+    "wall_s": 22.712,
+    "file": "bakery-arrival.jpg",
+    "sha256": "c7cd8c3291d3c204ce5de682a1af3d665ff3e5471f19ab0c5abaef1976a4facc"
+  },
+  {
+    "after": 108,
+    "drag": [
+      551.0286469661565,
+      378,
+      728.9713530338433,
+      378
+    ]
+  },
+  {
+    "tag": "lemon-return-turn",
+    "frame": 110,
+    "simulation_ms": 17372.3522,
+    "wall_s": 22.788
+  },
+  {
+    "target": [
+      3,
+      -4
+    ],
+    "from_frame": 110,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      4.343872763412257,
+      -3.898607297192971
+    ],
+    "from_frame": 116,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      5.665753476079685,
+      -3.6338576045727393
+    ],
+    "from_frame": 119,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-return-aisle",
+    "frame": 125,
+    "simulation_ms": 19942.2952,
+    "wall_s": 22.962,
+    "file": "lemon-return-aisle.jpg",
+    "sha256": "d8742e1ff7b6693f7bc437ba7b01c7fa56b8f8022ada1d440c72ddc0e8a7536a"
+  },
+  {
+    "after": 125,
+    "drag": [
+      586.9344463451062,
+      378,
+      693.0655536548938,
+      378
+    ]
+  },
+  {
+    "tag": "lemon-return-bend",
+    "frame": 127,
+    "simulation_ms": 20132.2952,
+    "wall_s": 23.038
+  },
+  {
+    "target": [
+      6.953401822076454,
+      -3.234170701133912
+    ],
+    "from_frame": 127,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      8.193969255206873,
+      -2.7062942963433434
+    ],
+    "from_frame": 131,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      9.368472204353198,
+      -2.044708830479762
+    ],
+    "from_frame": 134,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      10.445876674875034,
+      -1.2352239556138547
+    ],
+    "from_frame": 138,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      11.374412938782111,
+      -0.25963928075315434
+    ],
+    "from_frame": 141,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      12.073349859109427,
+      0.8901040545363381
+    ],
+    "from_frame": 145,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-return-end",
+    "frame": 150,
+    "simulation_ms": 23789.5043,
+    "wall_s": 23.381
+  },
+  {
+    "target": [
+      12.786540411556011,
+      2.6306095086791674
+    ],
+    "from_frame": 150,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-return-arrival",
+    "frame": 156,
+    "simulation_ms": 24779.047,
+    "wall_s": 23.926,
+    "file": "lemon-return-arrival.jpg",
+    "sha256": "0b317a248c08a95f8e1c16c76a6d621f82333d291efe19b4d1d5b71936fff093"
+  },
+  {
+    "after": 156,
+    "drag": [
+      479.20924362006645,
+      378,
+      800.7907563799336,
+      378
+    ]
+  },
+  {
+    "after": 157,
+    "drag": [
+      479.20924362006645,
+      378,
+      800.7907563799336,
+      378
+    ]
+  },
+  {
+    "tag": "lemon-exit",
+    "frame": 159,
+    "simulation_ms": 25009.047,
+    "wall_s": 24.358
+  },
+  {
+    "target": [
+      8.59695392576022,
+      4.505566862337449
+    ],
+    "from_frame": 159,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-up",
+    "frame": 171,
+    "simulation_ms": 27112.6383,
+    "wall_s": 27.192,
+    "file": "lemon-up.jpg",
+    "sha256": "a8b3932244fcd3b6738af2a87b430fac3db0633edbfd260e9961b40cb2629305"
+  },
+  {
+    "target": [
+      5.813023907965631,
+      5.75145355703413
+    ],
+    "from_frame": 171,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-lobby",
+    "frame": 179,
+    "simulation_ms": 28551.6383,
+    "wall_s": 29.039
+  },
+  {
+    "target": [
+      3.503731139106513,
+      6.7849267824710475
+    ],
+    "from_frame": 179,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-outside",
+    "frame": 187,
+    "simulation_ms": 29828.0261,
+    "wall_s": 30.376,
+    "file": "lemon-outside.jpg",
+    "sha256": "116052d8011a648792f993367553c22bfab8acad55647c8294de6ae3ac24d9bc"
+  },
+  {
+    "after": 187,
+    "drag": [
+      421.8338586051504,
+      378,
+      858.1661413948495,
+      378
+    ]
+  },
+  {
+    "after": 188,
+    "drag": [
+      421.8338586051504,
+      378,
+      858.1661413948495,
+      378
+    ]
+  },
+  {
+    "tag": "lemon-face",
+    "frame": 190,
+    "simulation_ms": 30058.0261,
+    "wall_s": 30.894
+  },
+  {
+    "tag": "lemon-front",
+    "frame": 191,
+    "simulation_ms": 30238.0261,
+    "wall_s": 31.424,
+    "file": "lemon-front.jpg",
+    "sha256": "f18bc89a226e5fa4ead8c6ed777afe18f8d3f36790f3c724e5259905d06cddd6"
+  },
+  {
+    "target": [
+      4.471260915782665,
+      6.351930095133841
+    ],
+    "from_frame": 191,
+    "speed": 3.35,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-door",
+    "frame": 195,
+    "simulation_ms": 30758.3249,
+    "wall_s": 32.247
+  },
+  {
+    "target": [
+      5.813023907965631,
+      5.75145355703413
+    ],
+    "from_frame": 195,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-in",
+    "frame": 200,
+    "simulation_ms": 31573.3249,
+    "wall_s": 33.181
+  },
+  {
+    "target": [
+      8.59695392576022,
+      4.505566862337449
+    ],
+    "from_frame": 200,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-down",
+    "frame": 208,
+    "simulation_ms": 33012.3249,
+    "wall_s": 34.014,
+    "file": "lemon-down.jpg",
+    "sha256": "ec4353c4444c6b5818497d13f68b390c84bb43d9744b8dc2ec171edb9e467547"
+  },
+  {
+    "target": [
+      12.786540411556011,
+      2.6306095086791674
+    ],
+    "from_frame": 208,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-cellar",
+    "frame": 220,
+    "simulation_ms": 35121.6922,
+    "wall_s": 34.686
+  },
+  {
+    "after": 220,
+    "drag": [
+      862.8935871302542,
+      378,
+      417.1064128697458,
+      378
+    ]
+  },
+  {
+    "tag": "lemon-turn",
+    "frame": 222,
+    "simulation_ms": 35311.6922,
+    "wall_s": 35.013
+  },
+  {
+    "target": [
+      12.073349859109427,
+      0.8901040545363381
+    ],
+    "from_frame": 222,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      11.374412938782111,
+      -0.25963928075315434
+    ],
+    "from_frame": 227,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      10.445876674875034,
+      -1.2352239556138547
+    ],
+    "from_frame": 231,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-aisle",
+    "frame": 236,
+    "simulation_ms": 37509.9249,
+    "wall_s": 35.768,
+    "file": "lemon-aisle.jpg",
+    "sha256": "8db3160246ce364d80c6fd14fcafa1a0c4f91cbd077498c638dd161eb85f8319"
+  },
+  {
+    "after": 236,
+    "drag": [
+      724.2721351891898,
+      378,
+      555.72786481081,
+      378
+    ]
+  },
+  {
+    "tag": "lemon-bend",
+    "frame": 238,
+    "simulation_ms": 37699.9249,
+    "wall_s": 35.883
+  },
+  {
+    "target": [
+      9.368472204353198,
+      -2.044708830479762
+    ],
+    "from_frame": 238,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      8.193969255206873,
+      -2.7062942963433434
+    ],
+    "from_frame": 242,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      6.953401822076454,
+      -3.234170701133912
+    ],
+    "from_frame": 245,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      5.665753476079685,
+      -3.6338576045727393
+    ],
+    "from_frame": 249,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      4.343872763412257,
+      -3.898607297192971
+    ],
+    "from_frame": 252,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      3,
+      -4
+    ],
+    "from_frame": 255,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-end",
+    "frame": 261,
+    "simulation_ms": 41423.6047,
+    "wall_s": 36.564
+  },
+  {
+    "target": [
+      0,
+      -4
+    ],
+    "from_frame": 261,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "lemon-arrival",
+    "frame": 270,
+    "simulation_ms": 42946.7485,
+    "wall_s": 36.845,
+    "file": "lemon-arrival.jpg",
+    "sha256": "b0a2e477e8526840717afc404118a59ed49e5497e522e2551f375f43433087bc"
+  },
+  {
+    "after": 270,
+    "drag": [
+      495.58807086764847,
+      378,
+      784.4119291323516,
+      378
+    ]
+  },
+  {
+    "tag": "clock-return-turn",
+    "frame": 272,
+    "simulation_ms": 43136.7485,
+    "wall_s": 36.963
+  },
+  {
+    "target": [
+      0,
+      -7
+    ],
+    "from_frame": 272,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.07121184644838036,
+      -8.394159114039812
+    ],
+    "from_frame": 278,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.26654828582734236,
+      -9.77654747245415
+    ],
+    "from_frame": 281,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-return-aisle",
+    "frame": 287,
+    "simulation_ms": 45722.0779,
+    "wall_s": 37.25,
+    "file": "clock-return-aisle.jpg",
+    "sha256": "fb461f384e1a24a4f9ca5f632885a358cd5113168d13a0730ccfc43ce9fe00e6"
+  },
+  {
+    "after": 287,
+    "drag": [
+      683.3325791246159,
+      378,
+      596.6674208753841,
+      378
+    ]
+  },
+  {
+    "tag": "clock-return-bend",
+    "frame": 289,
+    "simulation_ms": 45912.0779,
+    "wall_s": 37.369
+  },
+  {
+    "target": [
+      -0.5794267428482041,
+      -11.137126433973778
+    ],
+    "from_frame": 289,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.0231244866956442,
+      -12.460574426066515
+    ],
+    "from_frame": 293,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.6326127760812328,
+      -13.715590393298484
+    ],
+    "from_frame": 296,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.4749443814363277,
+      -14.824834037738583
+    ],
+    "from_frame": 300,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.634291985967192,
+      -15.582524679894313
+    ],
+    "from_frame": 303,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -5.011018470803975,
+      -15.667122042363106
+    ],
+    "from_frame": 307,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-return-end",
+    "frame": 313,
+    "simulation_ms": 49692.9129,
+    "wall_s": 37.863
+  },
+  {
+    "target": [
+      -6.841623477297806,
+      -15.234819705797916
+    ],
+    "from_frame": 313,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-return-arrival",
+    "frame": 320,
+    "simulation_ms": 50704.0212,
+    "wall_s": 38.103,
+    "file": "clock-return-arrival.jpg",
+    "sha256": "04b9ed8ddd1bcc70a0d31373bc48929ae94ed5f408a43c4cce8ec959a473411d"
+  },
+  {
+    "after": 320,
+    "drag": [
+      848.8729475385237,
+      378,
+      431.1270524614762,
+      378
+    ]
+  },
+  {
+    "after": 321,
+    "drag": [
+      848.8729475385237,
+      378,
+      431.1270524614762,
+      378
+    ]
+  },
+  {
+    "tag": "clock-exit",
+    "frame": 323,
+    "simulation_ms": 50934.0212,
+    "wall_s": 39.004
+  },
+  {
+    "target": [
+      -5.929731248948475,
+      -10.736314113506616
+    ],
+    "from_frame": 323,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-up",
+    "frame": 335,
+    "simulation_ms": 53022.4906,
+    "wall_s": 46.142,
+    "file": "clock-up.jpg",
+    "sha256": "8db43cc47df7e4670b959015b9a179868446dfa9aa115da7d9e4a3b219fb8427"
+  },
+  {
+    "target": [
+      -5.323789790023539,
+      -7.74711105109083
+    ],
+    "from_frame": 335,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-lobby",
+    "frame": 343,
+    "simulation_ms": 54461.4906,
+    "wall_s": 50.27
+  },
+  {
+    "target": [
+      -4.821156383112034,
+      -5.267542609152489
+    ],
+    "from_frame": 343,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-outside",
+    "frame": 351,
+    "simulation_ms": 55737.8784,
+    "wall_s": 54.543,
+    "file": "clock-outside.jpg",
+    "sha256": "675a511cd72f9d82c8bf60f53b1253b745ac1ddaa33fc566ef56f66193456357"
+  },
+  {
+    "after": 351,
+    "drag": [
+      421.8338509757559,
+      378,
+      858.1661490242441,
+      378
+    ]
+  },
+  {
+    "after": 352,
+    "drag": [
+      421.8338509757559,
+      378,
+      858.1661490242441,
+      378
+    ]
+  },
+  {
+    "tag": "clock-face",
+    "frame": 354,
+    "simulation_ms": 55967.8784,
+    "wall_s": 55.413
+  },
+  {
+    "tag": "clock-front",
+    "frame": 355,
+    "simulation_ms": 56147.8784,
+    "wall_s": 55.896,
+    "file": "clock-front.jpg",
+    "sha256": "9b43c0897a395fc5d27b0f042d9f8fc0c5bdbdfdbbf30982f9433868e45d7309"
+  },
+  {
+    "target": [
+      -5.031745873754798,
+      -6.306413181664205
+    ],
+    "from_frame": 355,
+    "speed": 3.35,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-door",
+    "frame": 359,
+    "simulation_ms": 56668.1772,
+    "wall_s": 56.866
+  },
+  {
+    "target": [
+      -5.323789790023539,
+      -7.74711105109083
+    ],
+    "from_frame": 359,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-in",
+    "frame": 364,
+    "simulation_ms": 57483.1772,
+    "wall_s": 57.744
+  },
+  {
+    "target": [
+      -5.929731248948475,
+      -10.736314113506616
+    ],
+    "from_frame": 364,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-down",
+    "frame": 372,
+    "simulation_ms": 58922.1772,
+    "wall_s": 58.618,
+    "file": "clock-down.jpg",
+    "sha256": "90f1bcba0782ca87b909f282a4d9c45a254425f47f80a6323ab01a80485a1958"
+  },
+  {
+    "target": [
+      -6.841623477297806,
+      -15.234819705797916
+    ],
+    "from_frame": 372,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-cellar",
+    "frame": 384,
+    "simulation_ms": 61031.5445,
+    "wall_s": 59.177
+  },
+  {
+    "after": 384,
+    "drag": [
+      409.0543456825851,
+      378,
+      870.9456543174149,
+      378
+    ]
+  },
+  {
+    "tag": "clock-turn",
+    "frame": 386,
+    "simulation_ms": 61221.5445,
+    "wall_s": 59.248
+  },
+  {
+    "target": [
+      -5.011018470803975,
+      -15.667122042363106
+    ],
+    "from_frame": 386,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.634291985967192,
+      -15.582524679894313
+    ],
+    "from_frame": 391,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.4749443814363277,
+      -14.824834037738583
+    ],
+    "from_frame": 395,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-aisle",
+    "frame": 401,
+    "simulation_ms": 63417.5364,
+    "wall_s": 60.101,
+    "file": "clock-aisle.jpg",
+    "sha256": "0d969ca276ccdfb798de2648ca3d062c658c06a17179783c657c51a54fdf734a"
+  },
+  {
+    "after": 401,
+    "drag": [
+      472.7789506877871,
+      378,
+      807.2210493122129,
+      378
+    ]
+  },
+  {
+    "tag": "clock-bend",
+    "frame": 403,
+    "simulation_ms": 63607.5364,
+    "wall_s": 60.219
+  },
+  {
+    "target": [
+      -1.6326127760812328,
+      -13.715590393298484
+    ],
+    "from_frame": 403,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.0231244866956442,
+      -12.460574426066515
+    ],
+    "from_frame": 407,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.5794267428482041,
+      -11.137126433973778
+    ],
+    "from_frame": 410,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.26654828582734236,
+      -9.77654747245415
+    ],
+    "from_frame": 414,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.07121184644838036,
+      -8.394159114039812
+    ],
+    "from_frame": 417,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      -7
+    ],
+    "from_frame": 421,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-end",
+    "frame": 427,
+    "simulation_ms": 67464.4229,
+    "wall_s": 61.056
+  },
+  {
+    "target": [
+      0,
+      -4
+    ],
+    "from_frame": 427,
+    "speed": 2.45,
+    "max_step_ms": 204,
+    "keys": []
+  },
+  {
+    "tag": "clock-arrival",
+    "frame": 436,
+    "simulation_ms": 69000.3375,
+    "wall_s": 61.357,
+    "file": "clock-arrival.jpg",
+    "sha256": "716ecad420bd9f8f69aa19cbbcec61db59639dcc64b1a1896533026363b40927"
+  }
+]

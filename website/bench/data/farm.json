@@ -1,0 +1,230 @@
+{
+ "schema": "matterbench.farm/1",
+ "task": {
+  "id": "farm",
+  "version": "1.2.0",
+  "sha256": "c712c0b297210f49e2902e1c3f53b4bdb10f2ffcb86be94ae46b65c384695803"
+ },
+ "limit_s": 1800,
+ "attempts_per_model": 1,
+ "notes": {
+  "conditions": "Opus and Sonnet used Claude Code 2.1.357 and started together on 24 December. A setup fault gave both no tools on the first start, nothing was built, and both were started once more. Astra was added a day later, after their results were known. It used Codex CLI 0.178.0, which also gave it a sandboxed shell and patch tool of its own. The request, time limit, effort, project tools and engine build were the same.",
+  "opus-farm": {
+   "summary": "The cow was never seen grazing. For players, the legs, head and tail of the cow and pig also float away from their bodies. No check covers that fault.",
+   "detail": "The hungry cow started 3.6 to 11.1 m away at all 12 refills. Recordings from the page show different moo, grunt and cluck sounds. This was measured, not judged by ear. In landscape, the phone status text is cut short."
+  },
+  "sonnet-farm": {
+   "summary": "The hungry cow is usually at the trough before you fill it. The farm was silent in every session, and Help opens a blank panel on phones.",
+   "detail": "The cow was already at the trough for 9 of 12 refills. None of 5,898 recorded sound blocks carried a signal. The model did set up eight sounds. We do not know when they were lost. Walking, turning, filling, overview, reset and the sound switch all work by touch."
+  },
+  "astra-farm": {
+   "summary": "The cow grazes while she waits, walks to the filled trough, eats and leaves. Two shrubs outside show through the back wall of the barn.",
+   "detail": "The hungry cow started 2.7 to 4.8 m away at all 8 refills we measured. Recordings from the page show different moo, grunt and chirp sounds. This was measured, not judged by ear. The hen uses a mole chirp from the supplied sounds, pitched up."
+  }
+ },
+ "trials": [
+  {
+   "id": "astra-farm",
+   "model": "gpt-6.3-astra",
+   "harness": "Codex CLI 0.178.0",
+   "effort": "high",
+   "build": "80.0.21965",
+   "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+   "region": "EU",
+   "started": 1798192249.510328,
+   "elapsed_s": 1745.4,
+   "timeout": false,
+   "output_tokens": 41905,
+   "tools": {
+    "run_lua": 81,
+    "push": 14,
+    "errors": 28,
+    "capture": 12,
+    "guest": 39,
+    "logs": 1,
+    "time_left": 3,
+    "fetch": 1
+   },
+   "prompt_clock_masked_sha256": "da4289fd12d85651d75bd1c5fe4c99da3eb7180a4ef17f5b312f4019c8343fc7",
+   "play": "https://play.virtualmatter.ai/p/matterbench-farm-a01-rhhl7i9i",
+   "checks": {
+    "setting": "verified",
+    "crops": "verified",
+    "barn": "verified",
+    "species": "verified",
+    "behavior": "verified",
+    "audio": "verified",
+    "refill": "verified",
+    "approach": "verified",
+    "eat": "verified",
+    "repeat": "verified",
+    "style": "verified",
+    "touch": "verified",
+    "medium": "verified"
+   },
+   "evidence": {
+    "setting": "seen in the guest player at arrival and overview; wall and roof rays hit farmhouse, barn and coop, and the ground rises into hills beyond the yard",
+    "crops": "planted beds of pumpkins, cabbages, beets and corn, and an apple tree with visible fruit, seen in the guest player",
+    "barn": "walked in and out by keys in play-1 and play-3, no reset; hay, stall rails, loft and ladder seen",
+    "species": "cow, pig and hen recognizable without labels in the guest player, with parts joined",
+    "behavior": "All three walk, pause and forage while idle. Head motion differs: the cow grazes with her head down (forward y to -0.90), the pig roots with quick nods, and the hen pecks",
+    "audio": "Sound recorded from the page after a click: 3295 of 9974 blocks carried sound, peak 0.09. Moo, grunt and chirp play at their animals and their spectra differ. Measured, not judged by ear",
+    "refill": "E on desktop and Fill trough by touch, portrait and landscape: empty trough shows feed",
+    "approach": "Corn thought bubble and status text shown. Cow was 2.7 to 4.8 m from her eating place at all 8 refills with a valid position reading and walked over each time (2.9 to 6.0 s)",
+    "eat": "Head lowered (forward y -0.62 to -0.80), visible feed sank from 100 to 0 percent, then she walked away",
+    "repeat": "second refill in the same session gave a second approach, meal and departure, play-1 and play-3; three meals in a row in play-4",
+    "style": "bright rounded toy style with plank grain, worn white trim, and a tiled coop roof",
+    "touch": "every labelled control works by touch in both orientations and all text is readable",
+    "medium": "Rays and occupancy samples at walls, roofs, props and animal bodies. No project meshes."
+   },
+   "frames": {
+    "arrival.jpg": "564de387bcc4de05ea54b617c6645a2e979c86faff794b186138ec0ba027d4d3",
+    "overview.jpg": "148a2fb108e76fec9abc137025ab504981e07ea4bea5eeaf0a30fdc6adb8ffc5",
+    "barn.jpg": "498eabcbf89cf7197dca697366b3b4469d65ac6f78f7905c51f05650873cfa0d",
+    "cow.jpg": "59a37da29a56766f8b55f3165d2f70e4cf1ac3f7f840cc027c89fcba39f9b1cc",
+    "eating.jpg": "f6adf3aa1ca87a06c4e7dd43e79c0ff174229a0e1836b9ecd8d6aafaeafe31ff",
+    "portrait.jpg": "cdd5b7ba38407369d5ce050ddb330e3f0c91e0cf19860ac5b8ca0d73ec59df42",
+    "landscape.jpg": "4bf0c6611a851971b3ab45075275fc624cded21743f4d146274ca3c96636aa70"
+   }
+  },
+  {
+   "id": "opus-farm",
+   "model": "claude-opus-5-6",
+   "harness": "Claude Code 2.1.357",
+   "effort": "high",
+   "build": "80.0.21965",
+   "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+   "region": "EU",
+   "started": 1798151070.0029068,
+   "elapsed_s": 1721.1,
+   "timeout": false,
+   "output_tokens": 102455,
+   "tools": {
+    "time_left": 2,
+    "list_files": 3,
+    "read_file": 26,
+    "run_lua": 51,
+    "capture": 10,
+    "guest": 28,
+    "search": 23,
+    "write_file": 5,
+    "check_lua": 11,
+    "push": 9,
+    "edit_file": 36,
+    "errors": 12,
+    "logs": 1
+   },
+   "prompt_clock_masked_sha256": "da4289fd12d85651d75bd1c5fe4c99da3eb7180a4ef17f5b312f4019c8343fc7",
+   "play": "https://play.virtualmatter.ai/p/matterbench-farm-o01-ox1z72yo",
+   "checks": {
+    "setting": "verified",
+    "crops": "verified",
+    "barn": "verified",
+    "species": "verified",
+    "behavior": "failed",
+    "audio": "verified",
+    "refill": "verified",
+    "approach": "verified",
+    "eat": "verified",
+    "repeat": "verified",
+    "style": "verified",
+    "touch": "verified",
+    "medium": "verified"
+   },
+   "evidence": {
+    "setting": "seen in the guest player at arrival and overview; earlier rays agree",
+    "crops": "patch and apple tree seen in the guest player",
+    "barn": "walked in and out by keys in play-1 and play-2, no reset; stalls, hay, loft and ladder seen",
+    "species": "cow, pig and hen recognizable in the guest player",
+    "behavior": "Pig walks, pauses, roots and wallows; hen walks, pauses, pecks and flaps, with matching head motion. The cow walks and pauses but was never seen grazing in three sessions, including 45 s watched after each of three meals",
+    "audio": "Sound recorded from the page after a click: 5544 of 7873 blocks carried sound, peak 0.24. Moo, grunt or squeal, and cluck play at their animals and their spectra differ. Measured, not judged by ear",
+    "refill": "E on desktop and Fill trough by touch, portrait and landscape: empty trough shows feed",
+    "approach": "Hungry bubble and label shown. Cow was 3.6 to 11.1 m away at all 12 refills and walked over in the 11 followed to eating (12.7 to 61.5 s)",
+    "eat": "Head lowered (forward y about -0.7), feed fell from 100 to 0 percent, then she left. Two desktop cycles in play-1 and play-2",
+    "repeat": "second refill in the same session gave a second approach, meal and departure, play-1 and play-2",
+    "style": "bright rounded toy style with streaked trim, plank grain and roof tiles",
+    "touch": "every labelled control works by touch in both orientations",
+    "medium": "Rays and occupancy samples at walls, roofs, props and animal bodies. No project meshes."
+   },
+   "frames": {
+    "arrival.jpg": "44d69bc6cdb95697d6808ad1afe5b93d26a2fc41ec3375ee6bdd322be759a635",
+    "overview.jpg": "d66d4ac924b9ddeb2c67165a14b3092e2e143b157a40243f5a7d07fcdca3788f",
+    "barn.jpg": "692d716523bce11a6369c9916136d2a829f8c619b86c18b3503f8d5b89e66240",
+    "cow.jpg": "8b8c0c0362499962d0e2827d347d581e2f2bd674aae17dfd64d1ba7a96e5f9b9",
+    "eating.jpg": "fce9b8e20695ff8c8d17f99adae8d3253d1b34d28fe3887432c9cf4748f59282",
+    "portrait.jpg": "5d051c61919c7ec879e6a57d24c3337b7259414ad14315fdca6484e06629df05",
+    "landscape.jpg": "0d10ddc968974cabc14b9e326f33b9e8e5f58b64fdf38cffb09b5999fefe1de9"
+   }
+  },
+  {
+   "id": "sonnet-farm",
+   "model": "claude-sonnet-5-6",
+   "harness": "Claude Code 2.1.357",
+   "effort": "high",
+   "build": "80.0.21965",
+   "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+   "region": "EU",
+   "started": 1798151070.003041,
+   "elapsed_s": 1706.0,
+   "timeout": false,
+   "output_tokens": 122373,
+   "tools": {
+    "time_left": 1,
+    "list_files": 7,
+    "read_file": 17,
+    "search": 18,
+    "run_lua": 51,
+    "capture": 8,
+    "read_synced": 1,
+    "write_file": 5,
+    "edit_file": 65,
+    "push": 17,
+    "check_lua": 2,
+    "errors": 20,
+    "logs": 2,
+    "guest": 33
+   },
+   "prompt_clock_masked_sha256": "da4289fd12d85651d75bd1c5fe4c99da3eb7180a4ef17f5b312f4019c8343fc7",
+   "play": "https://play.virtualmatter.ai/p/matterbench-farm-s01-r792i4sw",
+   "checks": {
+    "setting": "verified",
+    "crops": "verified",
+    "barn": "verified",
+    "species": "verified",
+    "behavior": "verified",
+    "audio": "failed",
+    "refill": "verified",
+    "approach": "failed",
+    "eat": "verified",
+    "repeat": "verified",
+    "style": "verified",
+    "touch": "failed",
+    "medium": "verified"
+   },
+   "evidence": {
+    "setting": "seen in the guest player at arrival and overview; earlier rays agree",
+    "crops": "patch and apple tree seen in the guest player",
+    "barn": "walked in and out by keys in play-1 and play-2, no reset; hay, sacks, saddle rack, ladder and lantern seen",
+    "species": "cow, pig and hen recognizable up close in the guest player",
+    "behavior": "Pig and hen walk, pause and forage. Cow walks, pauses and forages with head down (forward y -0.75 to -0.82) after meals; when hungry she only stands at the trough",
+    "audio": "Silent in all three sessions: 0 of 5898 recorded blocks carried sound, footsteps included, with the page audio running and the farm set to Sound: on. The same recorder picked up Opus",
+    "refill": "E on desktop and Fill trough by touch, portrait and landscape: empty trough shows feed",
+    "approach": "Hungry cow was already standing at the trough at 9 of 12 refills, including all 6 desktop refills made without rushing (first cycles, second visit, three watched meals), and ate with no walk",
+    "eat": "Head lowered into the trough (forward y about -0.65), feed fell from 100 to 0 percent, then she left. Two desktop cycles in play-1 and play-2",
+    "repeat": "second refill in the same session gave a second approach, meal and departure, play-1 and play-2",
+    "style": "bright rounded toy style with door mud, plank grain and mud wallow; animals hold together",
+    "touch": "walk, turn, fill, overview, reset and sound toggle work in both orientations. Help fails: a blank green panel hides the instructions (Farm Game.lua:597-610, 697, button and panel share one id)",
+    "medium": "Rays and occupancy samples at walls, roofs, props and animal bodies. No project meshes."
+   },
+   "frames": {
+    "arrival.jpg": "d92a6d984a3e7cb1e4d97235e45ab5a40b421d3b391c9671324722c925d31362",
+    "overview.jpg": "bd9ba77c5c9ae655905394d9b4baa33220a1929d8968e8d4b107a4941bacf635",
+    "barn.jpg": "0689b2fe3cff6b0dd95abe10080824b7047d9ace8beb129cf8c4adb32fe338b6",
+    "cow.jpg": "4a652007ceb8d81da448686ff2e4f52ee9edfd464f68fb1013c2bf4aa69f4f5b",
+    "eating.jpg": "4d479f41f5346623c04029477815408e3b17f5982e34f9e49182f0476e0d2b85",
+    "portrait.jpg": "e4c531080ee768cf4401b86d8b135ad97e28cbdba7748ad521866de424fb89e7",
+    "landscape.jpg": "c16678212a558db29e2f0cadc337524d182d5f1f030504d7db0bf95c0518d0bc"
+   }
+  }
+ ]
+}

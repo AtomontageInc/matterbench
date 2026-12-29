@@ -1,0 +1,55 @@
+{
+  "scope": "Selected creator tool observations. Action numbers follow activity.csv. Calls can overlap. A missed response cannot establish whether an input reached a running game. A test reported by the creator is distinct from the independent player checks. The workstation was under heavy load and other tests were running. No causal attribution is possible.",
+  "events": [
+    {
+      "action": 17,
+      "tool": "shell",
+      "start_s": 366.524,
+      "end_s": 371.499,
+      "status": "failed",
+      "code": "1",
+      "term": "Watermill line of sight blocked by Warm lamp haze",
+      "note": "An atmospheric lamp shell obstructed the creator’s ray test."
+    },
+    {
+      "action": 20,
+      "tool": "shell",
+      "start_s": 395.793,
+      "end_s": 440.227,
+      "status": "completed",
+      "code": "0",
+      "term": "Watermill open",
+      "note": "The creator excluded the transparent halo from raycasting, rebuilt and reran the checks."
+    },
+    {
+      "action": 22,
+      "tool": "shell",
+      "start_s": 520.653,
+      "end_s": 522.578,
+      "status": "completed",
+      "code": "0",
+      "term": "day/night/day verified",
+      "note": "The local lighting test finished."
+    },
+    {
+      "action": 24,
+      "tool": "preview",
+      "start_s": 408.755,
+      "end_s": 568.792,
+      "status": "transport error",
+      "code": null,
+      "term": "after 160s",
+      "note": "The landscape preview with a switch and swipe timed out."
+    },
+    {
+      "action": 25,
+      "tool": "preview",
+      "start_s": 413.25,
+      "end_s": 573.261,
+      "status": "transport error",
+      "code": null,
+      "term": "after 160s",
+      "note": "A second preview call that overlapped the first also timed out."
+    }
+  ]
+}

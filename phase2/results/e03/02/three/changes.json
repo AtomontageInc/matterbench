@@ -1,0 +1,172 @@
+{
+  "turn": 2,
+  "summary": {
+    "edited_files": 8,
+    "edited_bytes_after": 38991,
+    "bytes_before_edited_or_removed": 34931,
+    "inserted": 504,
+    "deleted": 32,
+    "inserted_in_new_files": 398,
+    "new_files": 5,
+    "new_bytes_after": 14502,
+    "deleted_in_existing": 32,
+    "added_in_existing": 106,
+    "previous_custom_lines": 1960,
+    "previous_custom_bytes": 74730,
+    "current_custom_lines": 2432,
+    "current_custom_bytes": 91922
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 1,
+    "code": 12
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 5264,
+      "after_bytes": 6634,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 594778,
+      "after_bytes": 605258,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3700,
+      "path": "src/arch.js",
+      "added": 92,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 92
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1061,
+      "path": "src/channel.js",
+      "added": 37,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 37
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1055,
+      "path": "src/crossings.js",
+      "added": 19,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 19
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 2743,
+      "after_bytes": 2742,
+      "path": "src/decor.js",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 85,
+      "after_lines": 85
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6062,
+      "after_bytes": 6194,
+      "path": "src/garden.js",
+      "added": 5,
+      "removed": 4,
+      "before_lines": 172,
+      "after_lines": 173
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6569,
+      "after_bytes": 6760,
+      "path": "src/main.js",
+      "added": 4,
+      "removed": 1,
+      "before_lines": 160,
+      "after_lines": 163
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3577,
+      "path": "src/rapids.js",
+      "added": 109,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 109
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 4981,
+      "after_bytes": 5666,
+      "path": "src/river.js",
+      "added": 42,
+      "removed": 19,
+      "before_lines": 151,
+      "after_lines": 174
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5109,
+      "path": "src/riverside.js",
+      "added": 141,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 141
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 1058,
+      "after_bytes": 1003,
+      "path": "src/walk.js",
+      "added": 3,
+      "removed": 3,
+      "before_lines": 32,
+      "after_lines": 32
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5363,
+      "after_bytes": 5577,
+      "path": "src/world.js",
+      "added": 12,
+      "removed": 4,
+      "before_lines": 148,
+      "after_lines": 156
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 2891,
+      "after_bytes": 4415,
+      "path": "test/routes.js",
+      "added": 39,
+      "removed": 0,
+      "before_lines": 63,
+      "after_lines": 102
+    }
+  ]
+}

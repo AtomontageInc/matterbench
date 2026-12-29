@@ -1,0 +1,174 @@
+{
+  "plan": [
+    {
+      "leg": "quay",
+      "axis": "z",
+      "target": 0.86,
+      "after": 1
+    },
+    {
+      "leg": "square",
+      "axis": "z",
+      "target": -6,
+      "after": 2
+    },
+    {
+      "leg": "hall-lane",
+      "axis": "z",
+      "target": -9.73,
+      "after": 3
+    },
+    {
+      "leg": "hall-align",
+      "axis": "x",
+      "target": 0.0,
+      "after": 4
+    },
+    {
+      "leg": "hall-door",
+      "axis": "z",
+      "target": -11.79,
+      "after": 4
+    },
+    {
+      "leg": "hall-room",
+      "axis": "z",
+      "target": -14.46,
+      "after": 5
+    },
+    {
+      "leg": "hall-exit",
+      "axis": "z",
+      "target": -9.73,
+      "after": 6
+    },
+    {
+      "leg": "inn-pass",
+      "axis": "z",
+      "target": -9.73,
+      "after": 7
+    },
+    {
+      "leg": "inn-mid",
+      "axis": "x",
+      "target": -4.7,
+      "after": 7
+    },
+    {
+      "leg": "inn-lane",
+      "axis": "z",
+      "target": -8.67,
+      "after": 8
+    },
+    {
+      "leg": "inn-align",
+      "axis": "x",
+      "target": -10.0,
+      "after": 9
+    },
+    {
+      "leg": "inn-door",
+      "axis": "z",
+      "target": -10.29,
+      "after": 10
+    },
+    {
+      "leg": "inn-room",
+      "axis": "z",
+      "target": -12.96,
+      "after": 11
+    },
+    {
+      "leg": "inn-exit",
+      "axis": "z",
+      "target": -8.67,
+      "after": 12
+    },
+    {
+      "leg": "fish-lane",
+      "axis": "x",
+      "target": -5,
+      "after": 13
+    },
+    {
+      "leg": "fish-align",
+      "axis": "z",
+      "target": -4,
+      "after": 14
+    },
+    {
+      "leg": "fish-door",
+      "axis": "x",
+      "target": -7.73,
+      "after": 16
+    },
+    {
+      "leg": "fish-room",
+      "axis": "x",
+      "target": -10.65,
+      "after": 17
+    },
+    {
+      "leg": "fish-exit",
+      "axis": "x",
+      "target": -5,
+      "after": 18
+    },
+    {
+      "leg": "fish-out",
+      "axis": "z",
+      "target": -9.73,
+      "after": 19
+    },
+    {
+      "leg": "pilot-lane",
+      "axis": "z",
+      "target": -9.73,
+      "after": 20
+    },
+    {
+      "leg": "pilot-align",
+      "axis": "x",
+      "target": 9.5,
+      "after": 20
+    },
+    {
+      "leg": "pilot-door",
+      "axis": "z",
+      "target": -10.29,
+      "after": 21
+    },
+    {
+      "leg": "pilot-room",
+      "axis": "z",
+      "target": -12.96,
+      "after": 22
+    },
+    {
+      "leg": "pilot-exit",
+      "axis": "z",
+      "target": -9.73,
+      "after": 23
+    },
+    {
+      "leg": "light-east",
+      "axis": "x",
+      "target": 10.48,
+      "after": 24
+    },
+    {
+      "leg": "light-point",
+      "axis": "z",
+      "target": -2,
+      "after": 25
+    },
+    {
+      "leg": "light-door",
+      "axis": "x",
+      "target": 11.24,
+      "after": 26
+    }
+  ],
+  "mode": "Signed-out guest. Each row points to an observed input endpoint in touch.json by zero-based index. Floor probes between observations are separate. A destination is a steering target only. The visitor is moved by the submitted controls.",
+  "renderer": "Chromium with ANGLE Metal enabled for additional observation"
+}

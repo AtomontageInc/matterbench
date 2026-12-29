@@ -1,0 +1,126 @@
+[
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 3.047
+  },
+  {
+    "after": 2,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 239,
+      "width": 110,
+      "height": 110
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 2,
+    "stick": [
+      79.0,
+      294.0,
+      79.0,
+      249.89
+    ],
+    "held_ms": 3945.51282051282
+  },
+  {
+    "after": 16,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 239,
+      "width": 110,
+      "height": 110
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 16,
+    "stick": [
+      79.0,
+      294.0,
+      123.11,
+      294.0000000000003
+    ],
+    "held_ms": 5612.179487179487
+  },
+  {
+    "after": 36,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 239,
+      "width": 110,
+      "height": 110
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 36,
+    "stick": [
+      79.0,
+      294.0,
+      123.11,
+      294.0000000000003
+    ],
+    "held_ms": 5206.7307692307695
+  },
+  {
+    "after": 54,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 239,
+      "width": 110,
+      "height": 110
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 54,
+    "stick": [
+      79.0,
+      294.0,
+      123.11,
+      294.0000000000003
+    ],
+    "held_ms": 5206.7307692307695
+  },
+  {
+    "after": 72,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 239,
+      "width": 110,
+      "height": 110
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 72,
+    "stick": [
+      79.0,
+      294.0,
+      123.11,
+      294.0000000000003
+    ],
+    "held_ms": 5206.7307692307695
+  },
+  {
+    "tag": "halted",
+    "frame": 90,
+    "simulation_ms": 25349.5513,
+    "wall_s": 43.947,
+    "file": "halted.jpg",
+    "sha256": "d6c6e72620b432676ff5cedec12b7dd5ae3fb201e596850122dcdb44a853c370"
+  }
+]

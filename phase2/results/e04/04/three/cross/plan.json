@@ -1,0 +1,55 @@
+{
+  "steps": [
+    [
+      "south",
+      0,
+      20.05
+    ],
+    [
+      "stone",
+      0,
+      13
+    ],
+    [
+      "lane",
+      0,
+      6.21
+    ],
+    [
+      "square",
+      0,
+      1.4
+    ],
+    [
+      "return",
+      0,
+      6.2
+    ],
+    [
+      "bank",
+      0,
+      20.05
+    ],
+    [
+      "path",
+      -8,
+      20.05
+    ],
+    [
+      "west",
+      -16.7,
+      20
+    ],
+    [
+      "orchard",
+      -16.7,
+      13
+    ],
+    [
+      "end",
+      -16.71,
+      6.35
+    ]
+  ],
+  "mode": "Actual keyboard input. Allow the renderer to finish the preceding draw. Take the old bridge from the south and return. Follow the bank to the new bridge. Positions record the drawn camera."
+}

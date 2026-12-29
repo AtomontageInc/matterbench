@@ -1,0 +1,568 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "portrait",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.242
+  },
+  {
+    "tag": "pier",
+    "frame": 5,
+    "simulation_ms": 526.6667,
+    "wall_s": 1.287,
+    "file": "pier.jpg",
+    "sha256": "e65fcf414f036ae4e5a2009055ed090250b711d4e9b1237b846d2379d2ba703a"
+  },
+  {
+    "after": 5,
+    "leg": "approach"
+  },
+  {
+    "after": 5,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 5,
+    "stick": [
+      93.0,
+      747.0,
+      93.0,
+      693.266
+    ],
+    "held_ms": 4568.831168831169
+  },
+  {
+    "tag": "quay",
+    "frame": 36,
+    "simulation_ms": 5636.4978,
+    "wall_s": 1.61,
+    "file": "quay.jpg",
+    "sha256": "a8d48b106fdfc1cca5163bd14310b1fb73ce3909fe482e83a927763607b65bf3"
+  },
+  {
+    "after": 36,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 36,
+    "stick": [
+      93.0,
+      747.0,
+      93.0,
+      693.266
+    ],
+    "held_ms": 1877.9220779220889
+  },
+  {
+    "tag": "square",
+    "frame": 51,
+    "simulation_ms": 8055.4199,
+    "wall_s": 1.786,
+    "file": "square.jpg",
+    "sha256": "47d9f7799b22b377397c3a452997504b959e6369dad5ccb96c3acf92311a7408"
+  },
+  {
+    "after": 51,
+    "name": "#ring",
+    "box": {
+      "x": 251,
+      "y": 689,
+      "width": 117,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 51,
+    "touch": [
+      309.5,
+      716.0
+    ],
+    "control": "#ring",
+    "label": "Ring bell"
+  },
+  {
+    "tag": "swing-0",
+    "frame": 52,
+    "simulation_ms": 8168.4199,
+    "wall_s": 2.078,
+    "file": "swing-0.jpg",
+    "sha256": "d2f75fc895e81dcce72620c4fe08a7153c77fd31a31c5710515a20277fb9ceba"
+  },
+  {
+    "tag": "swing-1",
+    "frame": 53,
+    "simulation_ms": 8281.4199,
+    "wall_s": 2.12
+  },
+  {
+    "tag": "swing-2",
+    "frame": 54,
+    "simulation_ms": 8394.4199,
+    "wall_s": 2.131
+  },
+  {
+    "tag": "swing-3",
+    "frame": 55,
+    "simulation_ms": 8507.4199,
+    "wall_s": 2.144,
+    "file": "swing-3.jpg",
+    "sha256": "d2a33fc2188ef76759ee349f33d38740b1e908c20974ecf91ca5709583993873"
+  },
+  {
+    "tag": "swing-4",
+    "frame": 56,
+    "simulation_ms": 8620.4199,
+    "wall_s": 2.3
+  },
+  {
+    "after": 56,
+    "leg": "inn"
+  },
+  {
+    "after": 56,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 56,
+    "stick": [
+      93.0,
+      747.0,
+      93.0,
+      800.734
+    ],
+    "held_ms": 205.19480519480115
+  },
+  {
+    "after": 59,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 59,
+    "stick": [
+      93.0,
+      747.0,
+      39.35825356544272,
+      750.1473473673337
+    ],
+    "held_ms": 1019.9328965720571
+  },
+  {
+    "after": 66,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 66,
+    "stick": [
+      93.0,
+      747.0,
+      52.92375420929944,
+      782.7943749676308
+    ],
+    "held_ms": 885.8824959168219
+  },
+  {
+    "tag": "inn-outside",
+    "frame": 76,
+    "simulation_ms": 11334.4301,
+    "wall_s": 2.727,
+    "file": "inn-outside.jpg",
+    "sha256": "f36480dea6b6d58a8082d424ef816654be1e5b89e9f8a9ed62a850201cb9b127"
+  },
+  {
+    "after": 76,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 76,
+    "stick": [
+      93.0,
+      747.0,
+      47.2128277593905,
+      718.8774536322054
+    ],
+    "held_ms": 303.89609883589867
+  },
+  {
+    "tag": "inn-door",
+    "frame": 82,
+    "simulation_ms": 12179.3262,
+    "wall_s": 2.919,
+    "file": "inn-door.jpg",
+    "sha256": "9e872ff94954af2d45c969910ffd180566e01f8c3206e87ee2ecfede4d801744"
+  },
+  {
+    "after": 82,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 82,
+    "stick": [
+      93.0,
+      747.0,
+      47.21282260141362,
+      718.877462030066
+    ],
+    "held_ms": 420.77921618510493
+  },
+  {
+    "tag": "inn-inside",
+    "frame": 89,
+    "simulation_ms": 13141.1054,
+    "wall_s": 3.234,
+    "file": "inn-inside.jpg",
+    "sha256": "0590460b16b3af36c6a68e7b7d210f072966e1e553d70dfe75b4cdf8eba257d8"
+  },
+  {
+    "after": 89,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 89,
+    "stick": [
+      93.0,
+      747.0,
+      138.78716734615537,
+      775.1225543366025
+    ],
+    "held_ms": 724.6753282850286
+  },
+  {
+    "after": 95,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 95,
+    "stick": [
+      93.0,
+      747.0,
+      133.0762505766928,
+      711.2056303908822
+    ],
+    "held_ms": 885.8824219336142
+  },
+  {
+    "after": 102,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 102,
+    "stick": [
+      93.0,
+      747.0,
+      146.64174658618543,
+      743.8526552169385
+    ],
+    "held_ms": 1019.9329355341107
+  },
+  {
+    "after": 109,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 109,
+    "stick": [
+      93.0,
+      747.0,
+      92.99999815162825,
+      693.2660000000001
+    ],
+    "held_ms": 205.19492549489223
+  },
+  {
+    "tag": "inn-return",
+    "frame": 115,
+    "simulation_ms": 16610.791,
+    "wall_s": 3.777
+  },
+  {
+    "after": 115,
+    "leg": "fish"
+  },
+  {
+    "after": 115,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 115,
+    "stick": [
+      93.0,
+      747.0,
+      92.99999695788638,
+      800.7339999999999
+    ],
+    "held_ms": 124.67532467532286
+  },
+  {
+    "after": 117,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 117,
+    "stick": [
+      93.0,
+      747.0,
+      146.4624500721374,
+      752.3952931601737
+    ],
+    "held_ms": 1138.2196275746003
+  },
+  {
+    "after": 125,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 125,
+    "stick": [
+      93.0,
+      747.0,
+      137.48852141184676,
+      777.1349335255223
+    ],
+    "held_ms": 750.8666678731017
+  },
+  {
+    "tag": "fish-outside",
+    "frame": 134,
+    "simulation_ms": 19227.5527,
+    "wall_s": 4.21,
+    "file": "fish-outside.jpg",
+    "sha256": "0e27a2960a5c64773cbff6e0b481616ea934f44810549319fdaf3165fe5cffec"
+  },
+  {
+    "after": 134,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 134,
+    "stick": [
+      93.0,
+      747.0,
+      136.07424331887418,
+      714.875985330186
+    ],
+    "held_ms": 303.89624579708084
+  },
+  {
+    "tag": "fish-door",
+    "frame": 140,
+    "simulation_ms": 20072.4489,
+    "wall_s": 4.467,
+    "file": "fish-door.jpg",
+    "sha256": "535297523a43b1867ad12d77ccbd6fa4179e7c8c8abeb314bd265b584f0c3326"
+  },
+  {
+    "after": 140,
+    "name": "#stick",
+    "box": {
+      "x": 26,
+      "y": 680,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 140,
+    "stick": [
+      93.0,
+      747.0,
+      136.07424657835003,
+      714.8759897007316
+    ],
+    "held_ms": 420.7792274594934
+  },
+  {
+    "tag": "fish-inside",
+    "frame": 147,
+    "simulation_ms": 21034.2281,
+    "wall_s": 4.626,
+    "file": "fish-inside.jpg",
+    "sha256": "5a45dde3a6fd4cd446d4ec6db63630818863f6f6d032140940666511f52e6a1f"
+  },
+  {
+    "after": 147,
+    "name": "#overview",
+    "box": {
+      "x": 225.84375,
+      "y": 18,
+      "width": 75.15625,
+      "height": 58
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 147,
+    "touch": [
+      263.421875,
+      47.0
+    ],
+    "control": "#overview",
+    "label": "Overview"
+  },
+  {
+    "tag": "map",
+    "frame": 149,
+    "simulation_ms": 21254.2281,
+    "wall_s": 4.713,
+    "file": "map.jpg",
+    "sha256": "17c95cb9fdda48f15ca045d7b99a722d077ad5d61001598fd5bd06c77ce73de3"
+  },
+  {
+    "after": 149,
+    "name": "#reset",
+    "box": {
+      "x": 310,
+      "y": 18,
+      "width": 66,
+      "height": 58
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 149,
+    "touch": [
+      343.0,
+      47.0
+    ],
+    "control": "#reset",
+    "label": "Reset"
+  },
+  {
+    "tag": "reset",
+    "frame": 151,
+    "simulation_ms": 21474.2281,
+    "wall_s": 4.808,
+    "file": "reset.jpg",
+    "sha256": "65e739d68ada95f66cb6e2d53738a3f3230e7cc7c8a4e2f7165ac0b207c7334d"
+  }
+]

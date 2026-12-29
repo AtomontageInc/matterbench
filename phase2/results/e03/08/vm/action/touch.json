@@ -1,0 +1,1088 @@
+{
+  "arm": "vm",
+  "slot": "e03",
+  "turn": 8,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "portrait"
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "4db4c7a7383b90db2daaf9594d2cfce8e903c04ec34258bae6f95e68f3413bf3",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 25.066
+    },
+    {
+      "step": "portrait-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 93.0,
+            "to_y": 558.0,
+            "x2": 234.0,
+            "y2": 435.53999999999996,
+            "to_x2": 302.0,
+            "to_y2": 447.53999999999996,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-walk-turn.jpg",
+      "sha256": "c9db423544b5ba76f3eac512bf3ca2d9cd9285fe7abb0c88b80b0137f558425c",
+      "reading": {
+        "x": 2.046787,
+        "y": 3.24,
+        "z": 8.678007,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 31.423
+    },
+    {
+      "step": "portrait-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "reading": {
+        "x": 2.046787,
+        "y": 3.24,
+        "z": 8.678007,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 34.296
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 195.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "68e847279711785a6dc6b9b704b8cb796f7d81783776ac1e1a0469fcaa68847f",
+      "reading": {
+        "x": 0.0,
+        "y": 50.0,
+        "z": 27.0,
+        "yaw": -21.134182,
+        "pitch": 0.115955,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 37.167
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 90.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "c6244107b00657fadecc255ef02c5a1f171c6fca550d71527f5e58714e3b8193",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 39.96
+    },
+    {
+      "step": "portrait-platform-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 93.0,
+            "y": 612.0,
+            "to_x": 93.0,
+            "to_y": 664.0,
+            "steps": 6,
+            "ms": 480,
+            "hold_ms": 3250
+          }
+        ],
+        "wait_ms": 760,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-platform-1.jpg",
+      "sha256": "52be52ab05196f1fa4cc38a9bf5e97893ef028b4e66a439a7b8d25d3ec410075",
+      "elapsed": 46.461
+    },
+    {
+      "step": "portrait-board",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 195.0,
+            "y": 511.0
+          }
+        ],
+        "wait_ms": 2140,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-board.jpg",
+      "sha256": "7b1f2cd046e42ddbf0c4bcd32e92b7508d043c31827e550e28bf5a4aae66fb8c",
+      "elapsed": 50.267
+    },
+    {
+      "step": "portrait-start-train",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 195.0,
+            "y": 511.0
+          }
+        ],
+        "wait_ms": 470,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-start-train.jpg",
+      "sha256": "2253df69b4c11f6ddb6dcffc6bdfcdb83468c811ad1b2f9f71336bf3a1fcbc8b",
+      "elapsed": 52.297
+    },
+    {
+      "step": "portrait-ride-1",
+      "args": {
+        "actions": [],
+        "wait_ms": 1270,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-ride-1.jpg",
+      "sha256": "365405f5456d2200d8352db79082b6e529c1ce7a31f24df49cac78d0b97aea48",
+      "elapsed": 55.141
+    },
+    {
+      "step": "portrait-ride-2",
+      "args": {
+        "actions": [],
+        "wait_ms": 1270,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-ride-2.jpg",
+      "sha256": "c0d71f2292775de0136c7dbce39f568eec15c87dbe6f0a7afed25cd3e9a0dcf4",
+      "elapsed": 58.01
+    },
+    {
+      "step": "portrait-ride-3",
+      "args": {
+        "actions": [],
+        "wait_ms": 1270,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-ride-3.jpg",
+      "sha256": "70f1c7ab0173b6d3fc142610365df4e25ff6e6edad0588c767bdcf02dab8a97a",
+      "elapsed": 61.067
+    },
+    {
+      "step": "portrait-fell",
+      "args": {
+        "actions": [],
+        "wait_ms": 860,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-fell.jpg",
+      "sha256": "afe734260f4d7fc1d7d13b56449b6b985d575a89786a53df2f0bf8946d62b9eb",
+      "elapsed": 63.455
+    },
+    {
+      "step": "portrait-finish-rail",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 90.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 900,
+        "image": false
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 67.784
+    },
+    {
+      "step": "portrait-light-day",
+      "args": {
+        "actions": [],
+        "wait_ms": 670,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-light-day.jpg",
+      "sha256": "14af0b40ea07c75cdb9b665e8b54822763bef43cc12f350a42f51acbd87be1d1",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 108.545
+    },
+    {
+      "step": "portrait-light-night",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 300.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 3500,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-light-night.jpg",
+      "sha256": "4713c4683fe50cac66bc2836be4c8e50e654584674ff8fd63c8942c573d20fc6",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 116.306
+    },
+    {
+      "step": "portrait-light-return",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 300.0,
+            "y": 107.0
+          }
+        ],
+        "wait_ms": 3500,
+        "image": true
+      },
+      "canvas": [
+        390,
+        714
+      ],
+      "device": "portrait",
+      "frame": "portrait-light-return.jpg",
+      "sha256": "0e317e2ee34cfa7e9ba3444b94b42ba6bde957de23995d85268b2eb6159ac1f7",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 390.0,
+        "height": 714.0,
+        "enabled": 1.0
+      },
+      "elapsed": 123.972
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "landscape"
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "5d7c03749f2e3e9d1cc1188e0556ec3651335df1da237f42a7d541802a93fee4",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 151.899
+    },
+    {
+      "step": "landscape-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 80.60000000000001,
+            "y": 249.6,
+            "to_x": 80.60000000000001,
+            "to_y": 195.6,
+            "x2": 275.4,
+            "y2": 206.18,
+            "to_x2": 343.4,
+            "to_y2": 218.18,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-walk-turn.jpg",
+      "sha256": "a225c4c8c8558ee6ea5ae73df5ea24051224fc5c452f7e9ddc8b93175452be1f",
+      "reading": {
+        "x": 2.412557,
+        "y": 3.24,
+        "z": 8.056947,
+        "yaw": -24.3762,
+        "pitch": -0.332936,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 159.151
+    },
+    {
+      "step": "landscape-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "reading": {
+        "x": 2.412557,
+        "y": 3.24,
+        "z": 8.056947,
+        "yaw": -24.3762,
+        "pitch": -0.332936,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 161.811
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 217.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-overview.jpg",
+      "sha256": "c1890cce55b336a6aacc0f51ba42085a79ec1e40ccaa0ff81193dbdb572d6c58",
+      "reading": {
+        "x": 9.0,
+        "y": 30.0,
+        "z": 27.0,
+        "yaw": -24.3762,
+        "pitch": -0.332936,
+        "overview": 1.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 165.139
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 126.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "7bffeffd7addf94197be891d25a52c8bfb947c437d1ef33ac03f3222ab463267",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 167.937
+    },
+    {
+      "step": "landscape-people-first",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 126.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 230,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-people-first.jpg",
+      "sha256": "e1ed1e6f981710b7b2cad0100eac1615474e43f7c74f38c12ef152433f124ee1",
+      "elapsed": 168.328
+    },
+    {
+      "step": "landscape-people-later",
+      "args": {
+        "actions": [],
+        "wait_ms": 1110,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-people-later.jpg",
+      "sha256": "46c08fd8351e011c7c249269b0b7c30e75988e733c677607b5e382867d473428",
+      "elapsed": 171.679
+    },
+    {
+      "step": "landscape-people-company",
+      "args": {
+        "actions": [],
+        "wait_ms": 1620,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-people-company.jpg",
+      "sha256": "a88d7bc2ec3737c0a2c9562295f7f469b3e33f42d3f08744162ce8624e7ea407",
+      "elapsed": 175.204
+    },
+    {
+      "step": "landscape-people-plan",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 217.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 540,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-people-plan.jpg",
+      "sha256": "5a1d529a654c6f6f4909f6ffbab6b10649dcb7fceb15aae07d78a9646b80f13d",
+      "elapsed": 177.536
+    },
+    {
+      "step": "landscape-people-still",
+      "args": {
+        "actions": [],
+        "wait_ms": 2190,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-people-still.jpg",
+      "sha256": "2c1934f4e01406ebc9a744918df18eef2ca6faefae30341938894f19b8fa07e9",
+      "elapsed": 181.486
+    },
+    {
+      "step": "landscape-people-end",
+      "args": {
+        "actions": [],
+        "wait_ms": 2610,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-people-end.jpg",
+      "sha256": "597cb5786e3c81d4c3368c34a6bf416b1452ebbd1d31152c0abf9e4c073af560",
+      "elapsed": 185.668
+    },
+    {
+      "step": "landscape-reset-people",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 126.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 600,
+        "image": false
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "elapsed": 188.593
+    },
+    {
+      "step": "landscape-platform-1",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 80.60000000000001,
+            "y": 249.6,
+            "to_x": 80.60000000000001,
+            "to_y": 301.6,
+            "steps": 6,
+            "ms": 480,
+            "hold_ms": 3250
+          }
+        ],
+        "wait_ms": 760,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-platform-1.jpg",
+      "sha256": "13687cef61e460d066756f5b67ebba672ce3c5bc59251001078d6edf2f47249d",
+      "elapsed": 195.228
+    },
+    {
+      "step": "landscape-board",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 229.5,
+            "y": 247.0
+          }
+        ],
+        "wait_ms": 2140,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-board.jpg",
+      "sha256": "8e25b64cbbc5fa1e9b299957632e36d19fc2f4fa311a2ed1807aa1778ea2a8c3",
+      "elapsed": 198.941
+    },
+    {
+      "step": "landscape-carriage",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 115.1,
+            "y": 247.0
+          }
+        ],
+        "wait_ms": 800,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-carriage.jpg",
+      "sha256": "daba345aad027a2a0df3fbd8a98258960acc0246beaf116981ac4fb297c9b49c",
+      "elapsed": 201.3
+    },
+    {
+      "step": "landscape-start-train",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 229.5,
+            "y": 247.0
+          }
+        ],
+        "wait_ms": 470,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-start-train.jpg",
+      "sha256": "de8db9933b6c9ec01b0cd34fa3d1528a3d78e82869191db5abcf685cfffe9b09",
+      "elapsed": 203.281
+    },
+    {
+      "step": "landscape-ride-1",
+      "args": {
+        "actions": [],
+        "wait_ms": 1270,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-ride-1.jpg",
+      "sha256": "52af21c039b82fef0e96d713e3d52cc40644289689e00966b9f6d82345425638",
+      "elapsed": 206.27
+    },
+    {
+      "step": "landscape-ride-2",
+      "args": {
+        "actions": [],
+        "wait_ms": 1270,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-ride-2.jpg",
+      "sha256": "b480ec7ba58865595168cba72fdf03ece6e7290e433e1c9b6396b392b5c00a4a",
+      "elapsed": 209.522
+    },
+    {
+      "step": "landscape-fell",
+      "args": {
+        "actions": [],
+        "wait_ms": 860,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-fell.jpg",
+      "sha256": "857fe78509d7fec2326eab4da01b2ab6774ef48ca339d2e03d16f7a5b63a0329",
+      "elapsed": 212.339
+    },
+    {
+      "step": "landscape-inside",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 115.1,
+            "y": 247.0
+          }
+        ],
+        "wait_ms": 800,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-inside.jpg",
+      "sha256": "886840b10f5fa204cf7ad7d6a128cebb081f772eb424d316659d83ec2b73b129",
+      "elapsed": 215.298
+    },
+    {
+      "step": "landscape-leave",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 343.9,
+            "y": 247.0
+          }
+        ],
+        "wait_ms": 2010,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-leave.jpg",
+      "sha256": "c2ac6fa8a8a1a0e7acaa60f8a21fe74b3a19deaada52ceaf2230233eead8b36a",
+      "elapsed": 219.005
+    },
+    {
+      "step": "landscape-finish-rail",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 126.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 900,
+        "image": false
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 223.533
+    },
+    {
+      "step": "landscape-light-day",
+      "args": {
+        "actions": [],
+        "wait_ms": 670,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-light-day.jpg",
+      "sha256": "f9afd96a461ebb97c1244646b2a29502ed36a2e1c886a9662451a229ee1b6f03",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 225.931
+    },
+    {
+      "step": "landscape-light-night",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 308.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 3500,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-light-night.jpg",
+      "sha256": "32504286ada2633f48fb88bd66ee7446ee3f53d8aa2abbec538d5f14e1bf523f",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 233.531
+    },
+    {
+      "step": "landscape-light-return",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 308.367,
+            "y": 39.0
+          }
+        ],
+        "wait_ms": 3500,
+        "image": true
+      },
+      "canvas": [
+        459,
+        338
+      ],
+      "device": "landscape",
+      "frame": "landscape-light-return.jpg",
+      "sha256": "0564c1dc13fca961b1cde6935ea10d78d58dfd0ee62e2a4235247f99ac69c92e",
+      "reading": {
+        "x": 0.0,
+        "y": 3.24,
+        "z": 17.1,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 459.0,
+        "height": 338.0,
+        "enabled": 1.0
+      },
+      "elapsed": 240.965
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation",
+  "portrait": {
+    "width": 390,
+    "height": 714,
+    "net_change_m": 8.6671,
+    "turn_degrees": 21.134,
+    "post_release_m": 0.0,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 46.76,
+    "reset_error_m": 0.0,
+    "final_overview": 0.0,
+    "inputs_enabled": 1.0
+  },
+  "landscape": {
+    "width": 459,
+    "height": 338,
+    "net_change_m": 9.3593,
+    "turn_degrees": 24.376,
+    "post_release_m": 0.0,
+    "overview_state": 1.0,
+    "overview_elevation_delta_m": 26.76,
+    "reset_error_m": 0.0,
+    "final_overview": 0.0,
+    "inputs_enabled": 1.0
+  }
+}

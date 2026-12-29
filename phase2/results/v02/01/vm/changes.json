@@ -1,0 +1,97 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 7,
+    "new_bytes_after": 46488,
+    "inserted": 1123,
+    "deleted": 1,
+    "inserted_in_new_files": 1122,
+    "deleted_in_existing": 1,
+    "added_in_existing": 1,
+    "edited_files": 1,
+    "edited_bytes_after": 19409,
+    "bytes_before_edited_or_removed": 19395,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1558,
+    "current_custom_bytes": 57322
+  },
+  "group_files": {
+    "document": 4,
+    "code": 4
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 672,
+      "path": "Construct.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1190,
+      "path": "Finish.txt"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 28952,
+      "path": "Foundry.lua",
+      "added": 884,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 884
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6437,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 19395,
+      "after_bytes": 19409,
+      "path": "Ocean/Ocean.lua",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 436,
+      "after_lines": 436
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 849,
+      "path": "Tide.lua",
+      "added": 26,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 26
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 8112,
+      "path": "Walk.lua",
+      "added": 212,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 212
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 276,
+      "path": "views.json"
+    }
+  ]
+}

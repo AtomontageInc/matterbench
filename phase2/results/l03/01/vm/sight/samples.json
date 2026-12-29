@@ -1,0 +1,53 @@
+{
+  "input": {
+    "desktop-flight-3": {
+      "x": 254.357651,
+      "y": 8.338836,
+      "z": -1.276349,
+      "yaw": -315.174471,
+      "pitch": 16.999996,
+      "stair": 8.42762
+    },
+    "desktop-flight-4": {
+      "x": 257.448669,
+      "y": 14.198992,
+      "z": -1.492556,
+      "yaw": -579.061427,
+      "pitch": 17.0,
+      "stair": 18.000936
+    },
+    "portrait-flight-3": {
+      "x": 254.202744,
+      "y": 8.508357,
+      "z": -1.047033,
+      "yaw": -323.015584,
+      "pitch": 16.999998,
+      "stair": 8.704554
+    },
+    "portrait-flight-4": {
+      "x": 257.340637,
+      "y": 14.288189,
+      "z": -1.590299,
+      "yaw": -583.086071,
+      "pitch": 17.0,
+      "stair": 18.14665
+    },
+    "landscape-flight-3": {
+      "x": 253.931,
+      "y": 9.048985,
+      "z": -0.213652,
+      "yaw": -347.362395,
+      "pitch": 17.0,
+      "stair": 9.58774
+    },
+    "landscape-flight-4": {
+      "x": 256.154144,
+      "y": 15.085564,
+      "z": -2.074281,
+      "yaw": -618.969277,
+      "pitch": 17.0,
+      "stair": 19.449265
+    }
+  },
+  "note": "Use the recorded guest eye locations, expressed in world metres. Cast six metres at the controller heading plus each offset and at the downward pitch. The short horizontal spokes are 35 cm long. These are geometric measurements. The client can display different detail."
+}

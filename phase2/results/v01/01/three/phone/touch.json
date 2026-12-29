@@ -1,0 +1,356 @@
+{
+  "arm": "three",
+  "slot": "v01",
+  "turn": 1,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "portrait"
+      },
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "3933a4fe352e8f78ce0f898d28ce1f7e78233d66c6f8b28e3f7420265888c689",
+      "reading": {
+        "x": 0,
+        "y": 2.67,
+        "z": 23.1,
+        "yaw": 0,
+        "pitch": 0.1,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Brinebell",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 5.593
+    },
+    {
+      "step": "portrait-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 86.0,
+            "y": 758.0,
+            "to_x": 86.0,
+            "to_y": 704.0,
+            "x2": 214.50000000000003,
+            "y2": 430.44,
+            "to_x2": 282.5,
+            "to_y2": 442.44,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-walk-turn.jpg",
+      "sha256": "2af8142d82e09042e73d01677f3b3ae96f69dc6949a7b67cf69f743fab6fc8de",
+      "reading": {
+        "x": 1.6423230959956219,
+        "y": 2.6699999983084366,
+        "z": 13.017712170557934,
+        "yaw": -0.30616113744075824,
+        "pitch": 0.045971563981042685,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Brinebell",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 12.82
+    },
+    {
+      "step": "portrait-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "device": "portrait",
+      "reading": {
+        "x": 1.6423230959956219,
+        "y": 2.6699999999999577,
+        "z": 13.017712170557934,
+        "yaw": -0.30616113744075824,
+        "pitch": 0.045971563981042685,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Brinebell",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 13.847
+    },
+    {
+      "step": "portrait-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 314.93,
+            "y": 734.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-overview.jpg",
+      "sha256": "e4cbe991f7b4bc6e5228cf6591f898eea4fb953da6fc9544bda94c041ad99e5d",
+      "reading": {
+        "x": 9.304344959495037,
+        "y": 42.80001952437783,
+        "z": 38.02088233573224,
+        "yaw": -0.30616113744075824,
+        "pitch": 0.045971563981042685,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Brinebell",
+        "overview": true,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 16.57
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 317.0,
+            "y": 798.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "401651b0854c157c5c0a85df22a2665761ebd059c9d4039f59fa228d47cbaf2e",
+      "reading": {
+        "x": 0,
+        "y": 2.67,
+        "z": 23.1,
+        "yaw": 0,
+        "pitch": 0.1,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "label": "Brinebell",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 18.756
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "landscape"
+      },
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "1e657d57eaa4c2ce866c8259f2a361d59fcc4a13c04a1efaa49a4bc1a16381c1",
+      "reading": {
+        "x": 0,
+        "y": 2.67,
+        "z": 23.1,
+        "yaw": 0,
+        "pitch": 0.1,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Brinebell",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 24.098
+    },
+    {
+      "step": "landscape-walk-turn",
+      "args": {
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 86.0,
+            "y": 304.0,
+            "to_x": 86.0,
+            "to_y": 250.0,
+            "x2": 464.20000000000005,
+            "y2": 198.9,
+            "to_x2": 532.2,
+            "to_y2": 210.9,
+            "steps": 6,
+            "ms": 670,
+            "hold_ms": 2170
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-walk-turn.jpg",
+      "sha256": "865d837e76a71f94020a595e294e480c0f5c820f48a0338521a87d4a018fb078",
+      "reading": {
+        "x": 1.6310857609516969,
+        "y": 2.669999999964409,
+        "z": 13.489703981794914,
+        "yaw": -0.476,
+        "pitch": 0.016000000000000014,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Brinebell",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 34.076
+    },
+    {
+      "step": "landscape-release",
+      "args": {
+        "actions": [],
+        "wait_ms": 720,
+        "image": false
+      },
+      "device": "landscape",
+      "reading": {
+        "x": 1.6310857609516969,
+        "y": 2.67,
+        "z": 13.489703981794914,
+        "yaw": -0.476,
+        "pitch": 0.016000000000000014,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Brinebell",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 35.057
+    },
+    {
+      "step": "landscape-overview",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 694.43,
+            "y": 341.0
+          }
+        ],
+        "wait_ms": 1120,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-overview.jpg",
+      "sha256": "cec00adbfb4bba265ad52199a00725bfc4c047fd4e2fd5fd446917f44bbce7c7",
+      "reading": {
+        "x": 11.378697714177312,
+        "y": 32.749263456912054,
+        "z": 46.497429836058046,
+        "yaw": -0.476,
+        "pitch": 0.016000000000000014,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Brinebell",
+        "overview": true,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 41.249
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 788.0,
+            "y": 341.0
+          }
+        ],
+        "wait_ms": 940,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "3c2a17425123f47c10c073f7e81dbf67cf13dea62b83b681f8c24ad9e5f0a188",
+      "reading": {
+        "x": 0,
+        "y": 2.67,
+        "z": 23.1,
+        "yaw": 0,
+        "pitch": 0.1,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "label": "Brinebell",
+        "overview": false,
+        "joystick_x": 0,
+        "joystick_y": 0
+      },
+      "elapsed": 65.282
+    }
+  ],
+  "browser": "Chromium with the original preview flags",
+  "portrait": {
+    "width": 390,
+    "height": 844,
+    "net_change_m": 10.2152,
+    "turn_degrees": 17.542,
+    "post_release_m": 0.0,
+    "overview_state": true,
+    "overview_elevation_delta_m": 40.13,
+    "reset_error_m": 0.0,
+    "final_overview": false,
+    "inputs_enabled": null
+  },
+  "landscape": {
+    "width": 844,
+    "height": 390,
+    "net_change_m": 9.7477,
+    "turn_degrees": 27.273,
+    "post_release_m": 0.0,
+    "overview_state": true,
+    "overview_elevation_delta_m": 30.079,
+    "reset_error_m": 0.0,
+    "final_overview": false,
+    "inputs_enabled": null
+  }
+}

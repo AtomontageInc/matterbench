@@ -1,0 +1,127 @@
+{
+  "issued": "2026-12-17T01:51:48.355936+00:00",
+  "steps": [
+    {
+      "name": "load",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 8000
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "b5a1bc691f88d4308cff063f8602c8f5e320b3b7e27ef70fac5cc2d09188db90",
+      "seconds": 17.782
+    },
+    {
+      "name": "ready0",
+      "data": {
+        "connected_clients": 1,
+        "state": "running",
+        "out_of_memory": false
+      }
+    },
+    {
+      "name": "focus",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "click",
+            "x": 632,
+            "y": 438
+          }
+        ],
+        "wait_ms": 1800
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "5d27ceeb7bb47ae88816704678a41c8b6b95b4b5ad134449472f81c162e9d6e1",
+      "seconds": 25.461
+    },
+    {
+      "name": "start",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          }
+        ],
+        "wait_ms": 1600
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "093c975fc1055fe8dfc8dbbfdeffa251d3c9a2cbeda8664551c7100f0e5bf55c",
+      "seconds": 30.267
+    },
+    {
+      "name": "walk",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 4300
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "wait_ms": 1550
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "d49dc244d39da32bec4d2e6060721c102d47f41d6d104e10d38954f6a50281f8",
+      "seconds": 39.291
+    },
+    {
+      "name": "sky",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "o"
+          }
+        ],
+        "wait_ms": 1600
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "911567682d7400e4ed5f0de3bd038f4e52140636eb5e4ba22bdc6a871f12c472",
+      "seconds": 44.402
+    }
+  ]
+}

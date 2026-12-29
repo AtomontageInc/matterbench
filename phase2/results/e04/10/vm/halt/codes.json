@@ -1,0 +1,19 @@
+{
+  "ride": [
+    "walking",
+    "boarding",
+    "ready",
+    "moving",
+    "arrived",
+    "leaving",
+    "calling"
+  ],
+  "service": [
+    "none",
+    "Board",
+    "Start train",
+    "Get off",
+    "Call train"
+  ],
+  "method": "The moving object, camera and actor coordinates come from the same unmodified guest. Each row corresponds to a real input or paused observation. Times in this file are wall times, including player startup and readback. The ride timer comes from the game."
+}

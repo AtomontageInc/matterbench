@@ -1,0 +1,545 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 18.916
+  },
+  {
+    "tag": "pier",
+    "frame": 3,
+    "simulation_ms": 152.6667,
+    "wall_s": 19.371,
+    "file": "pier.jpg",
+    "sha256": "e686eb9b2fb3cb65ab84c28a1adc37a0dd65c23c2147cc4de8529f32a2549652"
+  },
+  {
+    "tag": "sweep",
+    "frame": 16,
+    "simulation_ms": 1968.6667,
+    "wall_s": 19.554,
+    "file": "sweep.jpg",
+    "sha256": "f745b4888737c75a8ee4998aa26f42e309ddb5ea471fd3fe16e07a321705e863"
+  },
+  {
+    "target": [
+      -6.5,
+      21.64
+    ],
+    "from_frame": 16,
+    "speed": 3.2,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "landfall",
+    "frame": 43,
+    "simulation_ms": 6717.3016,
+    "wall_s": 20.141,
+    "file": "landfall.jpg",
+    "sha256": "f04cd578a9e3bd8df3fd6ea25764e75e854132bf8456eb44ab5c32609d154ecd"
+  },
+  {
+    "target": [
+      -5.62,
+      17.1
+    ],
+    "from_frame": 43,
+    "speed": 3.2,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.33,
+      13.16
+    ],
+    "from_frame": 52,
+    "speed": 3.2,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.98,
+      9.02
+    ],
+    "from_frame": 61,
+    "speed": 3.2,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      5.24
+    ],
+    "from_frame": 70,
+    "speed": 3.2,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "door",
+    "frame": 79,
+    "simulation_ms": 12790.3952,
+    "wall_s": 20.921,
+    "file": "door.jpg",
+    "sha256": "d0d7edee7676775d8cc722edd29dc5dd06c1d46d0aba8b9d351cb0658122318e"
+  },
+  {
+    "target": [
+      0,
+      2.92
+    ],
+    "from_frame": 79,
+    "speed": 3.2,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "inside",
+    "frame": 85,
+    "simulation_ms": 13702.165,
+    "wall_s": 21.049,
+    "file": "inside.jpg",
+    "sha256": "b7c8e8dbb73a78e2671ef1527f094b08aa5d3bccb618fdf4bd80de108c5ff938"
+  },
+  {
+    "press": "e",
+    "after": 85
+  },
+  {
+    "tag": "flight-3",
+    "frame": 100,
+    "simulation_ms": 15502.165,
+    "wall_s": 21.724,
+    "file": "flight-3.jpg",
+    "sha256": "6581250c0ed436453125bcdeb1789e5f734a83017d9e3289fd929e75fa3aa769"
+  },
+  {
+    "tag": "flight-34",
+    "frame": 134,
+    "simulation_ms": 19582.165,
+    "wall_s": 22.656,
+    "file": "flight-34.jpg",
+    "sha256": "aa98ea846e23d869f2659479caed276b120d4624423e805da51c82d494d2f4c2"
+  },
+  {
+    "tag": "flight-72",
+    "frame": 176,
+    "simulation_ms": 24622.165,
+    "wall_s": 23.705,
+    "file": "flight-72.jpg",
+    "sha256": "c03c7af0c231b434a2ebb3a95c4f22ca260246bcb85d04fadc8f45f377fe710f"
+  },
+  {
+    "tag": "flight-109",
+    "frame": 217,
+    "simulation_ms": 29542.165,
+    "wall_s": 25.339,
+    "file": "flight-109.jpg",
+    "sha256": "389f7bb99b2aba93a783057e505b73cab32a3b610196d5743ea9d02604ad557b"
+  },
+  {
+    "tag": "lantern",
+    "frame": 232,
+    "simulation_ms": 31322.165,
+    "wall_s": 26.254,
+    "file": "lantern.jpg",
+    "sha256": "9267203b9c0d5243336a17cf8f20272f3cac9122899587927471f1a74c29255d"
+  },
+  {
+    "target": [
+      0,
+      3.79
+    ],
+    "from_frame": 232,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "tag": "balcony",
+    "frame": 239,
+    "simulation_ms": 32005.04,
+    "wall_s": 26.405,
+    "file": "balcony.jpg",
+    "sha256": "9bab338a30d759ccc886be7c3009dc80f3a26e76498222935044a8f0f91e06f6"
+  },
+  {
+    "target": [
+      0.739392320441126,
+      3.7171762127282433
+    ],
+    "from_frame": 239,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      1.4503702086636903,
+      3.501503428217777
+    ],
+    "from_frame": 241,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      2.1056111831442923,
+      3.1512698306266467
+    ],
+    "from_frame": 243,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      2.679934700697015,
+      2.6799347006970153
+    ],
+    "from_frame": 246,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      3.1512698306266467,
+      2.1056111831442927
+    ],
+    "from_frame": 248,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      3.501503428217777,
+      1.4503702086636905
+    ],
+    "from_frame": 250,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      3.7171762127282433,
+      0.7393923204411263
+    ],
+    "from_frame": 253,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      3.79,
+      2.3207056843842345e-16
+    ],
+    "from_frame": 255,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "tag": "ring-8",
+    "frame": 260,
+    "simulation_ms": 34075.7368,
+    "wall_s": 26.958,
+    "file": "ring-8.jpg",
+    "sha256": "4502dffb4865b9f5af21bb870a46433f802412992189ca6bb4aab1a1f0589330"
+  },
+  {
+    "target": [
+      3.7171762127282433,
+      -0.7393923204411259
+    ],
+    "from_frame": 260,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      3.501503428217777,
+      -1.45037020866369
+    ],
+    "from_frame": 262,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      3.1512698306266467,
+      -2.1056111831442914
+    ],
+    "from_frame": 264,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      2.6799347006970153,
+      -2.679934700697015
+    ],
+    "from_frame": 267,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      2.1056111831442923,
+      -3.1512698306266467
+    ],
+    "from_frame": 270,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      1.4503702086636907,
+      -3.501503428217777
+    ],
+    "from_frame": 273,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      0.7393923204411275,
+      -3.7171762127282433
+    ],
+    "from_frame": 275,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      4.641411368768469e-16,
+      -3.79
+    ],
+    "from_frame": 277,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "tag": "ring-16",
+    "frame": 282,
+    "simulation_ms": 36179.4962,
+    "wall_s": 27.794,
+    "file": "ring-16.jpg",
+    "sha256": "6da1364e8d548e5ddaaf454cac27916f9831369ca97f8d43e7c5bd8324f1908d"
+  },
+  {
+    "target": [
+      -0.7393923204411265,
+      -3.7171762127282433
+    ],
+    "from_frame": 282,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.4503702086636898,
+      -3.5015034282177773
+    ],
+    "from_frame": 284,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.1056111831442914,
+      -3.151269830626647
+    ],
+    "from_frame": 286,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.679934700697015,
+      -2.679934700697016
+    ],
+    "from_frame": 289,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.1512698306266467,
+      -2.1056111831442923
+    ],
+    "from_frame": 291,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.501503428217776,
+      -1.4503702086636925
+    ],
+    "from_frame": 293,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.717176212728243,
+      -0.7393923204411277
+    ],
+    "from_frame": 296,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.79,
+      -6.962117053152702e-16
+    ],
+    "from_frame": 298,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "tag": "ring-24",
+    "frame": 303,
+    "simulation_ms": 38271.0809,
+    "wall_s": 28.197,
+    "file": "ring-24.jpg",
+    "sha256": "9ad268173a0335e0e3c2435cb185ea9bd5de07baae5dc9902cce4c9345d77c0d"
+  },
+  {
+    "target": [
+      -3.7171762127282433,
+      0.7393923204411262
+    ],
+    "from_frame": 303,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.5015034282177764,
+      1.4503702086636912
+    ],
+    "from_frame": 305,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.151269830626647,
+      2.105611183144291
+    ],
+    "from_frame": 307,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.679934700697016,
+      2.6799347006970144
+    ],
+    "from_frame": 310,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.1056111831442923,
+      3.1512698306266467
+    ],
+    "from_frame": 313,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -1.4503702086636927,
+      3.501503428217776
+    ],
+    "from_frame": 316,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.7393923204411279,
+      3.717176212728243
+    ],
+    "from_frame": 318,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "target": [
+      -9.282822737536938e-16,
+      3.79
+    ],
+    "from_frame": 320,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "tag": "ring-32",
+    "frame": 325,
+    "simulation_ms": 40374.8403,
+    "wall_s": 29.757,
+    "file": "ring-32.jpg",
+    "sha256": "c39ddbdf8ab64d42bc552288fbbb9c41df415320e51704d2a8e164dc8466db79"
+  },
+  {
+    "target": [
+      0.02,
+      2.26
+    ],
+    "from_frame": 325,
+    "speed": 3.2,
+    "max_step_ms": 120,
+    "keys": []
+  },
+  {
+    "tag": "inspect-landing",
+    "frame": 331,
+    "simulation_ms": 40988.9653,
+    "wall_s": 31.141,
+    "file": "inspect-landing.jpg",
+    "sha256": "f38d98e69a958a5c9a27977521148aeffaedecd8d64fbc2364290ae95086ea71"
+  }
+]

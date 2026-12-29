@@ -1,0 +1,54 @@
+{
+  "when": "2026-12-17T10:56:47.244741+00:00",
+  "images": [
+    {
+      "file": "arrival.jpg",
+      "pose": {
+        "at": [
+          0,
+          81.81,
+          19.65
+        ],
+        "rot": [
+          0,
+          3,
+          0
+        ]
+      },
+      "time": "2026-12-17T10:57:02.270591+00:00",
+      "wait_ms": 2005,
+      "warmup_sha256": "a80143c6ee4c0cd54609a176234ca3f0a9aa07dbf82591567d281dda94dd7d57",
+      "sha256": "d5862aebe3e84af38fa7a48d476f0d3f335a592158f16d3b20b2b7df10aff321"
+    },
+    {
+      "file": "overview.jpg",
+      "pose": {
+        "at": [
+          10,
+          110,
+          30
+        ],
+        "rot": [
+          17.8787,
+          -40.98469,
+          0
+        ]
+      },
+      "time": "2026-12-17T10:57:11.331246+00:00",
+      "wait_ms": 2000,
+      "warmup_sha256": "453063078242ea620d476136eb7e038955370b1f07023ba441dfc47f1c46ac33",
+      "sha256": "932948165b26c9842e17170c1e6222b50449b02c8df3575277f01f68e4807ca7"
+    }
+  ],
+  "issues": [],
+  "engine": {
+    "running_commit": "eec79663d50788b23f8558b28c30138dbd866c69",
+    "running_iteration": "iteration079",
+    "live": true
+  },
+  "editor": {
+    "state": "running",
+    "connected_clients": 0,
+    "out_of_memory": false
+  }
+}

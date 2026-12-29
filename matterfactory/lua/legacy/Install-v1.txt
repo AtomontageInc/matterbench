@@ -1,0 +1,41 @@
+-- Operator entry point for an EMPTY disposable 128 vpm Virtual Matter 80 scene.
+-- Files are already imported into MatterFactory/@@KEY@@. No world-wide edits.
+local label,folder="@@KEY@@","MatterFactory/@@KEY@@"
+local function file(dir,kind,name)
+    local found
+    for _,a in ipairs(AE:GetAssetsFiltered("Montage-Server",dir,kind)) do
+        if a.name==name then
+            assert(not found,"Duplicate "..name)
+            found=a
+        end
+    end
+    assert(found,"Missing "..name)
+    return found
+end
+local function attach(obj,dir,name,sync)
+    obj:AddScript(file(dir,"LuaFile",name),sync)
+    return assert(obj:FindScript(name))
+end
+assert(not Scene:GetObjectByName(label) and not Scene:GetObjectByName(label.." Demo"))
+assert(not Server:SaveSceneAsFileExists(label))
+local o=Scene:CreateObject(label)
+o.pos,o.rot,o.save=Vec3(0,20,0),Quat.identity,true
+local recipe=attach(o,folder,"MF Recipe",true)
+local baker=attach(o,folder,"MF Build",false)
+attach(o,folder,"MF Motion",true)
+attach(o,folder,"MF Use",true)
+local sound=attach(o,folder,"MF Sound",true)
+for _,name in ipairs({"cue","click","mechanism"}) do
+    sound.component:setSerializeVarAsset(name,AssetLink(file(folder,"AudioFile","MF "..name)))
+end
+attach(o,folder,"MF Rig",true)
+-- This isolated demo supplies its own controls and camera. The prefab stays neutral.
+if FPSGame then FPSGame.active=false end
+local stage=Scene:CreateObject(label.." Demo")
+stage.pos,stage.rot,stage.save=o.pos,Quat.identity,true
+local pad=Scene:CreateObject(label.." Controls")
+pad.save=true
+attach(pad,"Touch Kit","Touch Controls",true)
+attach(stage,folder,"MF Player",true)
+baker:bake(stage)
+return baker:status()

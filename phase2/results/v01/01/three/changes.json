@@ -1,0 +1,108 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 7,
+    "new_bytes_after": 61705,
+    "inserted": 1384,
+    "deleted": 0,
+    "inserted_in_new_files": 1384,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1384,
+    "current_custom_bytes": 56438
+  },
+  "group_files": {
+    "document": 1,
+    "code": 6,
+    "bundle": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5267,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 125,
+      "path": "build.sh",
+      "added": 4,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 4
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3563,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1878528,
+      "path": "dist/port.js"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 3563,
+      "path": "index.html",
+      "added": 37,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 37
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5444,
+      "path": "main.js",
+      "added": 136,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 136
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2327,
+      "path": "paint.js",
+      "added": 52,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 52
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 38766,
+      "path": "village.js",
+      "added": 1025,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 1025
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6213,
+      "path": "world.js",
+      "added": 130,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 130
+    }
+  ]
+}

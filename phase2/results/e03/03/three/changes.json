@@ -1,0 +1,157 @@
+{
+  "turn": 3,
+  "summary": {
+    "edited_files": 9,
+    "edited_bytes_after": 59450,
+    "bytes_before_edited_or_removed": 52911,
+    "inserted": 416,
+    "deleted": 9,
+    "deleted_in_existing": 9,
+    "added_in_existing": 103,
+    "inserted_in_new_files": 313,
+    "new_files": 2,
+    "new_bytes_after": 10909,
+    "previous_custom_lines": 2432,
+    "previous_custom_bytes": 91922,
+    "current_custom_lines": 2839,
+    "current_custom_bytes": 106989
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 2,
+    "code": 10
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 6634,
+      "after_bytes": 9015,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 5848,
+      "after_bytes": 6258,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 605258,
+      "after_bytes": 615007,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 9712,
+      "after_bytes": 9750,
+      "path": "src/houses.js",
+      "added": 2,
+      "removed": 1,
+      "before_lines": 287,
+      "after_lines": 288
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5848,
+      "after_bytes": 6258,
+      "path": "src/index.html",
+      "added": 6,
+      "removed": 1,
+      "before_lines": 66,
+      "after_lines": 71
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 6760,
+      "after_bytes": 8418,
+      "path": "src/main.js",
+      "added": 34,
+      "removed": 3,
+      "before_lines": 163,
+      "after_lines": 194
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2690,
+      "path": "src/passages.js",
+      "added": 78,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 78
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5109,
+      "after_bytes": 5116,
+      "path": "src/riverside.js",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 141,
+      "after_lines": 141
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7853,
+      "after_bytes": 7904,
+      "path": "src/rooms.js",
+      "added": 4,
+      "removed": 1,
+      "before_lines": 224,
+      "after_lines": 227
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 8219,
+      "path": "src/vaults.js",
+      "added": 235,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 235
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 1003,
+      "after_bytes": 1107,
+      "path": "src/walk.js",
+      "added": 3,
+      "removed": 1,
+      "before_lines": 32,
+      "after_lines": 34
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5577,
+      "after_bytes": 5672,
+      "path": "src/world.js",
+      "added": 5,
+      "removed": 1,
+      "before_lines": 156,
+      "after_lines": 160
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 4415,
+      "after_bytes": 6210,
+      "path": "test/routes.js",
+      "added": 48,
+      "removed": 0,
+      "before_lines": 102,
+      "after_lines": 150
+    }
+  ]
+}

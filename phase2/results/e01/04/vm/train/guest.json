@@ -1,0 +1,222 @@
+{
+  "issued": "2026-12-17T02:32:23.792225+00:00",
+  "steps": [
+    {
+      "name": "load",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 8000,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "seconds": 18.421
+    },
+    {
+      "name": "ready0",
+      "data": {
+        "connected_clients": 1,
+        "state": "running",
+        "out_of_memory": false
+      }
+    },
+    {
+      "name": "focus",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "click",
+            "x": 632,
+            "y": 438
+          }
+        ],
+        "wait_ms": 1700,
+        "image": false
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "seconds": 24.763
+    },
+    {
+      "name": "start",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "56c76ea471e2d0cd7993308ccb9c5ea91c63704bcf04ec186dac74e590878ccc",
+      "seconds": 27.239
+    },
+    {
+      "name": "platform",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "down",
+            "key": "s"
+          },
+          {
+            "op": "wait",
+            "ms": 1865
+          },
+          {
+            "op": "up",
+            "key": "s"
+          }
+        ],
+        "wait_ms": 930
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "8f6398d13aee17eb2b33b2f884c6b8d1d4e5c48b58e4ffb4d6b7ba0963c26624",
+      "seconds": 34.479
+    },
+    {
+      "name": "station",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 740
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "c25596d899d729854ff9b34a57205e8719caf2f98bb36dbb07a93776b470902f",
+      "seconds": 39.841
+    },
+    {
+      "name": "board",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "e"
+          }
+        ],
+        "wait_ms": 740
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "db4a4c2370b3cdd4f929791bb51a0e8366882e8bf5ce8c9573db1f8d38d5369d",
+      "seconds": 45.81
+    },
+    {
+      "name": "start-ride",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "Space"
+          }
+        ],
+        "wait_ms": 500
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "da4561bbbdba9ddbbe4683ad80b53b7410c905035272159430c925438ca6a899",
+      "seconds": 51.973
+    },
+    {
+      "name": "en-route",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 1070
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "85df9a514b713b417c40d5ef23b57f3ef0c6c6de98ca43d69da8f0656799eea5",
+      "seconds": 58.753
+    },
+    {
+      "name": "station-stop",
+      "request": {
+        "player": 1,
+        "actions": [],
+        "wait_ms": 3400
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "3292b8337786a40534a69806928e9fd5293152b39d79c78d022327d5bc166fd1",
+      "seconds": 66.11
+    },
+    {
+      "name": "alight",
+      "request": {
+        "player": 1,
+        "actions": [
+          {
+            "op": "press",
+            "key": "e"
+          }
+        ],
+        "wait_ms": 740
+      },
+      "result": {
+        "player": 1,
+        "canvas": [
+          1280,
+          720
+        ]
+      },
+      "image_sha256": "612a2dbde11c90c8b37cfd5526dd1c4d80f6e6274d807e1ce31d29231854bced",
+      "seconds": 70.435
+    }
+  ]
+}

@@ -1,10 +1,12 @@
 # Reviewed experiment records
 
-The [public gallery](https://bench.virtualmatter.ai/) includes each reviewed group in full, including errors and blocked trials. We distinguish model responses from authored controls. If you have the source download, run `python scripts/fetch_examples.py` from its root before using the local links.
+This historical gallery runs locally with `matterbench site --examples`. The [live comparisons](https://bench.virtualmatter.ai/) use a separate study. A full checkout contains 15 pilot archives and 14 later field archives. The pilot replay covers the 65 earlier trials. The 145 field trials retain their original measurements. Their before-and-after checks are absent from this edition. The full tables distinguish model responses from authored controls and include errors and blocked trials.
+
+Use `python scripts/fetch_examples.py --check` to verify local copies. Run `python scripts/fetch_examples.py --pilots` to restore the 15 pilot packages from the pinned public revision. The original browser code for the [authored control evidence](../docs/probe-controls.json) is preserved as inert text in `docs/history/probe-browser.py.txt`. The active runner also supports separate browser replays.
 
 [Static experiment report](report.html) · [Trial table](trials.csv) · [Checks by turn](checks.csv) · [Individual model calls](calls.csv) · [Grouped metrics](summary.json) · [Edit batches](edits.csv) · [Incoming tests](transitions.json) · [SHA-256 inventory](SHA256SUMS) · [Observed findings](../EXECUTIVE_SUMMARY.md)
 
-[Read the data dictionary](COLUMNS.md) for units, identifiers, denominators and missing values.
+[Read the data dictionary](COLUMNS.md) for units, identifiers, denominators and missing values. The [archive recheck](../docs/ARCHIVE_RECHECK.md) describes the coverage of the historical replays and all 28 parser observations.
 
 ## Pilot inventory
 

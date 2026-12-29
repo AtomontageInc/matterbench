@@ -5,7 +5,7 @@ import pytest
 
 from matterbench.browser import peer_move
 from matterbench.peers import verify_motion, review, csv_rows
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.plan import plan
 
 

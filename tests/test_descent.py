@@ -3,7 +3,7 @@ from copy import deepcopy
 import pytest
 
 from matterbench.browser import descent_trace
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.plan import plan
 
 
@@ -45,8 +45,8 @@ def test_drop_and_step_boundaries():
     assert not d["passed"] and not d["step_sizes_valid"] and all(d["support"])
 
 
-def test_new_plans_record_rule_without_changing_the_request():
+def test_new_mobile_plans_record_descent_rule():
     spec = plan(parser().parse_args(["run", "--task", "railway"]))
     assert spec["jobs"][0]["descent_rule"] == "supported-v2"
-    assert spec["tasks"]["railway"]["version"] == "1.0.0"
+    assert spec["tasks"]["railway"]["version"] == "1.2.0"
     assert "descent_rule" not in plan(parser().parse_args(["run", "--task", "signal"]))["jobs"][0]

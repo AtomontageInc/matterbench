@@ -1,0 +1,109 @@
+{
+  "turn": 5,
+  "summary": {
+    "inserted": 381,
+    "deleted": 2,
+    "deleted_in_existing": 2,
+    "added_in_existing": 381,
+    "edited_files": 6,
+    "edited_bytes_after": 183670,
+    "bytes_before_edited_or_removed": 151931,
+    "new_files": 5,
+    "new_bytes_after": 12204,
+    "previous_custom_lines": 2452,
+    "previous_custom_bytes": 106479,
+    "current_custom_lines": 2831,
+    "current_custom_bytes": 124915
+  },
+  "group_files": {
+    "code": 2,
+    "document": 9
+  },
+  "files": [
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 106217,
+      "after_bytes": 124634,
+      "path": "Bellwater.lua",
+      "added": 380,
+      "removed": 1,
+      "before_lines": 2449,
+      "after_lines": 2828
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 6476,
+      "after_bytes": 7153,
+      "path": "Bellwater/Base.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 786,
+      "after_bytes": 834,
+      "path": "Bellwater/Finish.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 9671,
+      "path": "Bellwater/Folk.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 838,
+      "path": "Bellwater/LifeTest.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 737,
+      "path": "Bellwater/RoundCheck.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 400,
+      "path": "Bellwater/SimCheck.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 558,
+      "path": "Bellwater/Stand.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 20435,
+      "after_bytes": 28504,
+      "path": "Bellwater/Walk.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 17755,
+      "after_bytes": 22264,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 262,
+      "after_bytes": 281,
+      "path": "assemble.sh",
+      "added": 1,
+      "removed": 1,
+      "before_lines": 3,
+      "after_lines": 3
+    }
+  ]
+}

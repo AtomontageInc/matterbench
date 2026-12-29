@@ -1,0 +1,264 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.394
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 1.469,
+    "file": "arrival.jpg",
+    "sha256": "74718b1eb95f426bb367cdce00d303f3afc8026773fd588347b93b5583c134ff"
+  },
+  {
+    "target": [
+      0,
+      8.7
+    ],
+    "from_frame": 8,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 126,
+    "simulation_ms": 7057.8192,
+    "wall_s": 2.917
+  },
+  {
+    "target": [
+      0,
+      5.35
+    ],
+    "from_frame": 126,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "north",
+    "frame": 141,
+    "simulation_ms": 8205.8192,
+    "wall_s": 3.11
+  },
+  {
+    "target": [
+      1.56,
+      2.52
+    ],
+    "from_frame": 141,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "east",
+    "frame": 158,
+    "simulation_ms": 9475.8513,
+    "wall_s": 3.313,
+    "file": "east.jpg",
+    "sha256": "dfc413fb65e3d11cab39465afe8a6daae8e31a4613cf22d66f0af21d992a6d43"
+  },
+  {
+    "target": [
+      1.56,
+      1.22
+    ],
+    "from_frame": 158,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "sign",
+    "frame": 167,
+    "simulation_ms": 10115.5928,
+    "wall_s": 3.443,
+    "file": "sign.jpg",
+    "sha256": "059011389cea302022a50e539d3aa92277a79001d0a43ce6ed8743a372b2a0f4"
+  },
+  {
+    "after": 167,
+    "mouse_drag": [
+      320,
+      346,
+      686,
+      325
+    ]
+  },
+  {
+    "target": [
+      1.56,
+      -0.34
+    ],
+    "from_frame": 168,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 178,
+    "simulation_ms": 10927.4178,
+    "wall_s": 3.7,
+    "file": "lane.jpg",
+    "sha256": "b47ad38ba383779d78002028d0c681a4a184c636a931aa5622bc1aa4f08d2999"
+  },
+  {
+    "target": [
+      2.24,
+      -1.23
+    ],
+    "from_frame": 178,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "rim",
+    "frame": 186,
+    "simulation_ms": 11529.4178,
+    "wall_s": 3.823
+  },
+  {
+    "target": [
+      2.36,
+      -3.48
+    ],
+    "from_frame": 186,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "northwest",
+    "frame": 198,
+    "simulation_ms": 12437.4164,
+    "wall_s": 3.964
+  },
+  {
+    "target": [
+      6.3,
+      -3.48
+    ],
+    "from_frame": 198,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "paving",
+    "frame": 217,
+    "simulation_ms": 13856.1786,
+    "wall_s": 4.188,
+    "file": "paving.jpg",
+    "sha256": "b4307bf32e780b973cd2301ba751852b90b384b95c4493c596e5d22089e7e1bf"
+  },
+  {
+    "target": [
+      8,
+      -2.31
+    ],
+    "from_frame": 217,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "beehives",
+    "frame": 229,
+    "simulation_ms": 14744.8605,
+    "wall_s": 4.362
+  },
+  {
+    "target": [
+      17.31,
+      -2.31
+    ],
+    "from_frame": 229,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "crossroads",
+    "frame": 266,
+    "simulation_ms": 17585.5436,
+    "wall_s": 4.802
+  },
+  {
+    "target": [
+      21.4,
+      -2.31
+    ],
+    "from_frame": 266,
+    "speed": 3.65,
+    "max_step_ms": 78,
+    "keys": []
+  },
+  {
+    "tag": "district",
+    "frame": 284,
+    "simulation_ms": 18967.5436,
+    "wall_s": 5.027,
+    "file": "district.jpg",
+    "sha256": "4ae44565257082a4e01d16b8a1320adfe3e3ad96e79e1b69b3b522cb0002f927"
+  },
+  {
+    "press": "o",
+    "after": 284
+  },
+  {
+    "tag": "map",
+    "frame": 288,
+    "simulation_ms": 19267.5436,
+    "wall_s": 7.89,
+    "file": "map.jpg",
+    "sha256": "c8771a275a42b9b644ffad74254a81ab14241d53ac5baaf9bf8096c667050a1e"
+  },
+  {
+    "press": "b",
+    "after": 288
+  },
+  {
+    "tag": "roofs",
+    "frame": 292,
+    "simulation_ms": 19567.5436,
+    "wall_s": 7.97,
+    "file": "roofs.jpg",
+    "sha256": "af3089189831f5f6273fc19262139dec78fc95c2c18abb59ab71c4a12b96d8f9"
+  },
+  {
+    "press": "b",
+    "after": 292
+  },
+  {
+    "tag": "back",
+    "frame": 296,
+    "simulation_ms": 19867.5436,
+    "wall_s": 8.048,
+    "file": "back.jpg",
+    "sha256": "5deee17a21b59d59900055e1b0423e1d6097124c3fd8ce3de8f6afdf5b94f13c"
+  },
+  {
+    "press": "r",
+    "after": 296
+  },
+  {
+    "tag": "reset",
+    "frame": 300,
+    "simulation_ms": 20167.5436,
+    "wall_s": 8.127,
+    "file": "reset.jpg",
+    "sha256": "dc5147062d7f917283d6fa6c741318b79d1561bfd50aff5923ae84e5d4d5251b"
+  }
+]

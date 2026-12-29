@@ -1,0 +1,15 @@
+{
+  "scope": "The timeout is an unconfirmed creator-side observation. The independent camera and phone captures are separate.",
+  "events": [
+    {
+      "action": 23,
+      "tool": "preview",
+      "start_s": 404.082,
+      "end_s": 564.124,
+      "status": "transport error",
+      "code": null,
+      "term": "timed out awaiting tools/call after 160s",
+      "note": "The last preview command requested a touch sequence. There was no response before the tool deadline."
+    }
+  ]
+}

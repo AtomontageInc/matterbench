@@ -1,0 +1,105 @@
+{
+  "units": "metres, radians about Y",
+  "ground": 1.28,
+  "eye_height": 1.66,
+  "water": 0,
+  "sites": [
+    {
+      "key": "inn",
+      "name": "Lantern Inn",
+      "x": -10,
+      "z": 2,
+      "yaw": 1.02,
+      "width": 7,
+      "depth": 5.8,
+      "open": true,
+      "door": [
+        -7.5288867,
+        3.5177613
+      ]
+    },
+    {
+      "key": "fish",
+      "name": "Bait & Tackle",
+      "x": 10,
+      "z": 1,
+      "yaw": -0.93,
+      "width": 6.8,
+      "depth": 5.6,
+      "open": true,
+      "door": [
+        7.7554642,
+        2.6739352
+      ]
+    },
+    {
+      "key": "smoke",
+      "name": "Smokehouse",
+      "x": -7.3,
+      "z": -8,
+      "yaw": 0.43,
+      "width": 6.5,
+      "depth": 5.6,
+      "open": false,
+      "door": [
+        -6.1327618,
+        -5.4548959
+      ]
+    },
+    {
+      "key": "loft",
+      "name": "Net Loft",
+      "x": 2,
+      "z": -10,
+      "yaw": -0.18,
+      "width": 6.2,
+      "depth": 5.7,
+      "open": false,
+      "door": [
+        1.4897657,
+        -7.1960455
+      ]
+    },
+    {
+      "key": "light",
+      "name": "Firecap Light",
+      "x": 14,
+      "z": -8,
+      "yaw": -1,
+      "width": 4.9,
+      "depth": 5.24,
+      "open": false,
+      "door": [
+        11.795346,
+        -6.584408
+      ]
+    }
+  ],
+  "boats": [
+    {
+      "x": -5.65,
+      "z": 19,
+      "yaw": 0.71
+    },
+    {
+      "x": 5.5,
+      "z": 17,
+      "yaw": 2.56
+    },
+    {
+      "x": -11,
+      "z": 12.2,
+      "yaw": 1.66
+    }
+  ],
+  "square": [
+    0,
+    0
+  ],
+  "pier": [
+    0,
+    25.7
+  ],
+  "source": "main.js",
+  "method": "Locations and dimensions from the submitted construction code. Door axes bound the front face. Compare them with the independent close-range rays and recorded input routes. An open door in this plan means designed as an opening and requires a separate traversal check."
+}

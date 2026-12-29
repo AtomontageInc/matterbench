@@ -7,7 +7,7 @@ import shlex
 import shutil
 import sys
 from pathlib import Path
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import read
 from matterbench.plan import allocate, plan
 from matterbench.publish import report

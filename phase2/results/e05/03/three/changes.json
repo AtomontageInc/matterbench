@@ -1,0 +1,124 @@
+{
+  "turn": 3,
+  "summary": {
+    "edited_files": 6,
+    "edited_bytes_after": 48464,
+    "bytes_before_edited_or_removed": 43921,
+    "inserted": 525,
+    "deleted": 11,
+    "inserted_in_new_files": 459,
+    "new_files": 2,
+    "new_bytes_after": 16612,
+    "deleted_in_existing": 11,
+    "added_in_existing": 66,
+    "previous_custom_lines": 2181,
+    "previous_custom_bytes": 86084,
+    "current_custom_lines": 2695,
+    "current_custom_bytes": 105211
+  },
+  "group_files": {
+    "document": 1,
+    "code": 7,
+    "bundle": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 5964,
+      "after_bytes": 7992,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2190,
+      "path": "check-walks.js",
+      "added": 52,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 52
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 814814,
+      "after_bytes": 827390,
+      "path": "dist/alder.js"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 4827,
+      "after_bytes": 5320,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 14422,
+      "path": "src/cellars.js",
+      "added": 407,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 407
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7811,
+      "after_bytes": 8284,
+      "path": "src/cottages.js",
+      "added": 17,
+      "removed": 2,
+      "before_lines": 208,
+      "after_lines": 223
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 4827,
+      "after_bytes": 5320,
+      "path": "src/index.html",
+      "added": 5,
+      "removed": 1,
+      "before_lines": 52,
+      "after_lines": 56
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 8730,
+      "after_bytes": 9638,
+      "path": "src/main.js",
+      "added": 23,
+      "removed": 5,
+      "before_lines": 207,
+      "after_lines": 225
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 7277,
+      "after_bytes": 7772,
+      "path": "src/valley.js",
+      "added": 15,
+      "removed": 2,
+      "before_lines": 163,
+      "after_lines": 176
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 9312,
+      "after_bytes": 9458,
+      "path": "src/workshops.js",
+      "added": 6,
+      "removed": 1,
+      "before_lines": 262,
+      "after_lines": 267
+    }
+  ]
+}

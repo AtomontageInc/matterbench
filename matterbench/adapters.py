@@ -17,6 +17,8 @@ from .browser import variation
 from .budget import Halt
 from .core import append, digest, encode, read, write
 from .privacy import redact
+from .vm_capture import capture_still
+from .virtual_matter import REVISIONS
 from .world import validate
 
 GUIDES = PKG / "guides"
@@ -24,6 +26,7 @@ ENVS = ("threejs", "virtualmatter")
 TRACKS = ("controlled", "practical")
 WORKFLOWS = ("direct", "repair", "visual", "structured", "edits", "assembly")
 IMAGE = "matterbench:0.1.0"
+SYNTAX_IMAGE = "matterbench-syntax:0.1.0"
 
 
 def guide(env, track, workflow=None):
@@ -84,10 +87,12 @@ def web(raw, config, folder, step, clock):
     return {"build": True, **json.loads(out)}
 
 
-def offline_worker(raw, clock, syntax_only=None, controls=None):
+def offline_worker(raw, clock, syntax_only=None, controls=None, *, parser_only=False):
     # Deliberately no host mounts, network, Docker socket, API keys or persistent client profile.
     import uuid
 
+    if parser_only and syntax_only not in ("lua", "javascript"):
+        raise ValueError("The parser image requires a source language")
     if not shutil.which("docker"):
         raise Halt("infrastructure_error", "Build the Docker image first")
     name = "mb-" + uuid.uuid4().hex
@@ -111,7 +116,7 @@ def offline_worker(raw, clock, syntax_only=None, controls=None):
         "--shm-size=256m",
         "--entrypoint",
         "python",
-        IMAGE,
+        SYNTAX_IMAGE if parser_only else IMAGE,
         "-m",
         "matterbench.raw",
     ]
@@ -154,8 +159,8 @@ def parse_evidence(payload, language):
     }
 
 
-def isolated_parse(raw, language, clock):
-    out = offline_worker(raw, clock, syntax_only=language)
+def isolated_parse(raw, language, clock, *, parser_only=False):
+    out = offline_worker(raw, clock, syntax_only=language, parser_only=parser_only)
     if len(out) > 16000:
         raise Halt("infrastructure_error", "Oversized parser response")
     parsed = parse_evidence(json.loads(out), language)
@@ -207,11 +212,8 @@ def practical_evidence(out, folder):
     )
 
 
-def literal_lua_loop(source):
-    """Flag the observed unconditional-loop idiom, skipping comments and literals.
-
-    The VM contract uses engine callbacks. A clean result makes no safety claim.
-    """
+def lua_code(source, *, keep_components=False):
+    """Mask comments and literals, optionally keeping component names."""
     # Mask multiline comments and strings as well as short, escaped quotes.
     opening = re.compile(r"""--|\[(=*)\[|["']""")
     long_open = re.compile(r"\[(=*)\[")
@@ -233,8 +235,76 @@ def literal_lua_loop(source):
             closer = "]" + block[1] + "]" if block else "\n"
             end = source.find(closer, block.end() if block else start)
             start = end + len(closer) if end >= 0 else len(source)
+        if (
+            keep_components
+            and m[0] != "--"
+            and re.fullmatch(
+                r"""["'\[=]+\s*(?:Mesh|ModelFile|VertexBuffer|PrimitiveTopology)\s*["'\]=]+""",
+                source[m.start() : start],
+                re.IGNORECASE,
+            )
+        ):
+            pieces.append("Mesh")
     pieces.append(source[start:])
-    return bool(re.search(r"\bwhile(?:\s+true\s+|\s*\(\s*true\s*\)\s*)do\b", " ".join(pieces)))
+    return " ".join(pieces)
+
+
+def literal_lua_loop(source):
+    """Flag common unconditional loops outside comments and string literals."""
+    return bool(re.search(r"\bwhile(?:\s+true\s+|\s*\(\s*true\s*\)\s*)do\b", lua_code(source)))
+
+
+def require_voxel_source(source):
+    """Reject explicit polygon construction before upload. This is only a negative filter."""
+    code = lua_code(source, keep_components=True)
+    if re.search(
+        r"\b(?:Mesh|ModelFile|AddVertex|AddIndex|LoadModel|PrimitiveTopology|VertexBuffer)\b",
+        code,
+        re.IGNORECASE,
+    ):
+        raise Halt(
+            "blocked",
+            "Polygon or mesh construction detected. Physical features require editable Virtual Matter voxels.",
+        )
+
+
+def native_state(reply, iteration):
+    """An unexpected platform cannot pass through a native-only trial."""
+    try:
+        if reply.startswith('"'):
+            reply = json.loads(reply)
+        if not (reply.startswith("MB_NATIVE:") and reply.endswith(":MB_END")):
+            raise ValueError
+        record = json.loads(reply[len("MB_NATIVE:") : -len(":MB_END")])
+        if not isinstance(record, dict) or not record.get("version") or type(record["volumes"]) is not int:
+            raise ValueError
+        for group in ("meshes", "locked"):
+            if record[group] == []:
+                record[group] = {}
+            if not isinstance(record[group], dict) or any(
+                type(v) is not int or v < 1 for v in record[group].values()
+            ):
+                raise ValueError
+    except (ValueError, TypeError, KeyError, AttributeError) as error:
+        raise Halt("infrastructure_error", "Missing Virtual Matter server inspection") from error
+    if (
+        iteration not in REVISIONS
+        or record.get("branch") != f"release/iteration{iteration:03}"
+        or record.get("revision") != REVISIONS[iteration]
+    ):
+        raise Halt(
+            "blocked", "The test editor does not match the selected Virtual Matter branch and revision"
+        )
+    return record
+
+
+def check_native_change(initial, record):
+    for group in ("meshes", "locked"):
+        if any(value > initial[group].get(key, 0) for key, value in record[group].items()):
+            raise Halt(
+                "blocked",
+                "New mesh or non-editable voxel data. Preserve this attempt for construction review.",
+            )
 
 
 def vm_environment():
@@ -309,7 +379,9 @@ def created_editor(output):
 class VM:
     """One new disposable editor per trial. Never attach to a supplied editor or publish."""
 
-    def __init__(self, root, clock, run):
+    def __init__(self, root, clock, run, *, iteration=None):
+        self.iteration = iteration
+        self.initial = None
         self.root = Path(root)
         self.mirror = self.root / "mirror"
         self.clock = clock
@@ -373,13 +445,28 @@ class VM:
         self.check_mirror()
         if (self.mirror / "World.lua").exists() or (self.mirror / "World.lua").is_symlink():
             raise Halt("blocked", "Default template already contains World.lua")
-        build = self.cli("run-lua", "--code", "return AE:GetVersion()")
+        if self.iteration is not None:
+            self.initial = self.inspect_native(log.parent / "initial-native.json")
+            build = self.initial["branch"] + " " + self.initial["revision"]
+        else:
+            build = self.cli("run-lua", "--code", "return AE:GetVersion()")
         write(
             log.parent / "engine.json",
             {"response": redact(build), "files": made.get("file_count"), "region": made.get("region")},
         )
 
+    def inspect_native(self, destination):
+        result = self.cli("atomo", "--", "run-lua", (GUIDES / "native_state.lua").read_text())
+        record = native_state(result, self.iteration)
+        write(destination, record)
+        if self.initial is not None:
+            check_native_change(self.initial, record)
+        return record
+
     def deploy(self, raw, folder):
+        require_voxel_source(raw)
+        if self.iteration is not None and self.initial is None:
+            raise Halt("blocked", "Missing Virtual Matter baseline")
         if raw.startswith("\x1b") or literal_lua_loop(raw):
             raise Halt(
                 "blocked",
@@ -407,8 +494,17 @@ class VM:
             ("detail", "4,4,5", "38,0,0"),
         ]:
             path = folder.resolve() / (name + ".png")
-            self.cli("screenshot", "--at", at, "--rot", rot, "--out", str(path))
+            pose = ("screenshot", "--at", at, "--rot", rot)
+            try:
+                receipt = capture_still(
+                    path, lambda target: self.cli(*pose, "--out", str(target)), remaining=self.clock.left
+                )
+            except TimeoutError as exc:
+                raise Halt("timeout", str(exc)) from exc
+            append(self.log, tool="camera", operation="settle", view=name, **receipt)
             shots[name] = variation(path.read_bytes())
+        if self.iteration is not None:
+            self.inspect_native(folder / "native.json")
         errors = json.loads(self.cli("errors"))
         if isinstance(errors, str):
             errors = json.loads(errors)

@@ -1,0 +1,127 @@
+{
+  "steps": 3073,
+  "blocked": 0,
+  "max_step": 0.122,
+  "poses": {
+    "clockDoor": {
+      "file": "clockDoor.jpg",
+      "pose": {
+        "at": [
+          0.0,
+          91.62,
+          -9.41
+        ],
+        "rot": [
+          0,
+          -12,
+          0
+        ]
+      },
+      "time": "2026-12-17T04:03:02.583552+00:00",
+      "sha256": "7f564327e95b7ebe884a96c432932a457ea26924067308f6e6fcbf06aaab65e9"
+    },
+    "clockStairs": {
+      "file": "clockStairs.jpg",
+      "pose": {
+        "at": [
+          0.0,
+          89.74397,
+          -13.6
+        ],
+        "rot": [
+          0,
+          -27,
+          0
+        ]
+      },
+      "time": "2026-12-17T04:03:04.974939+00:00",
+      "sha256": "2c9e32bf1bb561810184bca87fb3c17d1dcfbed4444300d20fb6f38e0e7632a1"
+    },
+    "crossPassage": {
+      "file": "crossPassage.jpg",
+      "pose": {
+        "at": [
+          0.0,
+          88.02000000000001,
+          -18.48
+        ],
+        "rot": [
+          -90,
+          -4,
+          0
+        ]
+      },
+      "time": "2026-12-17T04:03:07.484212+00:00",
+      "sha256": "aeab52f2947fc8c26a0ea5845dd2f4c9b92dda4596bbbeb567e00c1f5a8dda7b"
+    },
+    "hivesGallery": {
+      "file": "hivesGallery.jpg",
+      "pose": {
+        "at": [
+          -16.7975,
+          88.02000000000001,
+          -7.33846
+        ],
+        "rot": [
+          77,
+          -1,
+          0
+        ]
+      },
+      "time": "2026-12-17T04:03:09.822137+00:00",
+      "sha256": "fe5fa3274453eb00399b544bcf8b3bd00286a3f14a0fe22b199e28ee8eabd4b6"
+    },
+    "hivesStreet": {
+      "file": "hivesStreet.jpg",
+      "pose": {
+        "at": [
+          -7.10837,
+          91.62,
+          -5.10155
+        ],
+        "rot": [
+          -77,
+          -11,
+          0
+        ]
+      },
+      "time": "2026-12-17T04:03:12.259584+00:00",
+      "sha256": "5f1e46c920c3b55f223901178d490e12de5d2466f2d28aefdb9cbd433fad4ebe"
+    },
+    "loomStreet": {
+      "file": "loomStreet.jpg",
+      "pose": {
+        "at": [
+          7.10837,
+          91.62,
+          -5.10155
+        ],
+        "rot": [
+          77,
+          -11,
+          0
+        ]
+      },
+      "time": "2026-12-17T04:03:14.660401+00:00",
+      "sha256": "e1f15286b58325a0a67b596d2ff4c4d8ec1d9a733815d065c56bc76760a57b58"
+    },
+    "loomReturn": {
+      "file": "loomReturn.jpg",
+      "pose": {
+        "at": [
+          16.7975,
+          88.02000000000001,
+          -7.33846
+        ],
+        "rot": [
+          0,
+          0,
+          0
+        ]
+      },
+      "time": "2026-12-17T04:03:16.858222+00:00",
+      "sha256": "035c37c0557951b86e1583084dbaffcf5582af51592d1911c2460750dd6b02a6"
+    }
+  },
+  "method": "Continuous traversal using the submitted tryWalk method in the hosted runtime on a separate Lua actor from spawn, with a maximum planar increment of 6.5 cm and the submitted axis fallback. No player or scene state changed. The trace is subsampled at waypoints and along each segment. The view images are separate posed renders at measured checkpoints, not screenshots taken by a browser guest."
+}

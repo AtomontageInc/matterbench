@@ -1,0 +1,239 @@
+{
+  "arm": "vm",
+  "slot": "e04",
+  "turn": 6,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "desktop-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load0.jpg",
+      "sha256": "c5f0487cae1d133b8781305120a64a7c9def0da98ac886a511eaca8fa94a3061",
+      "reading": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0,
+        "actor_x": 0.0,
+        "actor_z": 19.65,
+        "actor_eye": 1.81,
+        "train_x": 0.0,
+        "train_y": 80.0,
+        "train_z": 33.200001,
+        "ride": 0.0,
+        "service": 0.0,
+        "rail_x": 0.0,
+        "button_x": 555.0,
+        "button_y": 589.0,
+        "timer": 0.0,
+        "voxel": 1.0,
+        "mesh_count": 0.0,
+        "visible": 0.0
+      },
+      "elapsed": 29.553
+    },
+    {
+      "step": "desktop-focus",
+      "args": {
+        "actions": [
+          {
+            "op": "click",
+            "x": 665.6,
+            "y": 388.8
+          }
+        ],
+        "wait_ms": 2000,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-focus.jpg",
+      "sha256": "03736cc4e0c2a6e8c021e69b7bd1d6acc0fb85455cd837ca86b12dde337d4bdb",
+      "reading": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0,
+        "actor_x": 0.0,
+        "actor_z": 19.65,
+        "actor_eye": 1.81,
+        "train_x": 0.0,
+        "train_y": 80.0,
+        "train_z": 33.200001,
+        "ride": 0.0,
+        "service": 0.0,
+        "rail_x": 0.0,
+        "button_x": 555.0,
+        "button_y": 589.0,
+        "timer": 0.0,
+        "voxel": 1.0,
+        "mesh_count": 0.0,
+        "visible": 0.0
+      },
+      "elapsed": 35.151
+    },
+    {
+      "step": "desktop-day",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "r"
+          }
+        ],
+        "wait_ms": 2900,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-day.jpg",
+      "sha256": "ad5ed7b31fdd0c6fa4cb45a8cf557f732e4a8b38639c28e14058452fe4ecc662",
+      "reading": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0,
+        "actor_x": 0.0,
+        "actor_z": 19.65,
+        "actor_eye": 1.81,
+        "train_x": 0.0,
+        "train_y": 80.0,
+        "train_z": 33.200001,
+        "ride": 0.0,
+        "service": 0.0,
+        "rail_x": 0.0,
+        "button_x": 555.0,
+        "button_y": 589.0,
+        "timer": 0.0,
+        "voxel": 1.0,
+        "mesh_count": 0.0,
+        "visible": 0.0
+      },
+      "elapsed": 41.418
+    },
+    {
+      "step": "desktop-night",
+      "args": {
+        "actions": [
+          {
+            "op": "press",
+            "key": "n"
+          }
+        ],
+        "wait_ms": 2900,
+        "image": true
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-night.jpg",
+      "sha256": "6e1ad22c61ba17adb2968260b27accc1ad92966e35267410db1ae4b80f0b2627",
+      "reading": {
+        "x": 0.0,
+        "y": 81.809998,
+        "z": 19.65,
+        "yaw": 0.0,
+        "pitch": 3.0,
+        "overview": 0.0,
+        "joystick_x": 0.0,
+        "joystick_y": 0.0,
+        "width": 1280.0,
+        "height": 720.0,
+        "enabled": 1.0,
+        "ui_scale": 1.0,
+        "inset_left": 0.0,
+        "inset_top": 0.0,
+        "pad_x": 0.0,
+        "pad_y": 0.0,
+        "map_x": 0.0,
+        "map_y": 0.0,
+        "reset_x": 0.0,
+        "reset_y": 0.0,
+        "actor_x": 0.0,
+        "actor_z": 19.65,
+        "actor_eye": 1.81,
+        "train_x": 0.0,
+        "train_y": 80.0,
+        "train_z": 33.200001,
+        "ride": 0.0,
+        "service": 0.0,
+        "rail_x": 0.0,
+        "button_x": 555.0,
+        "button_y": 589.0,
+        "timer": 0.0,
+        "voxel": 1.0,
+        "mesh_count": 0.0,
+        "visible": 0.0
+      },
+      "elapsed": 51.272
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation"
+}

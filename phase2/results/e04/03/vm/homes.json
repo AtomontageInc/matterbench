@@ -1,0 +1,53 @@
+{
+  "file": "Vale/Brindle Vale.lua",
+  "sha256": "c729c4e6565f6ce03b54425614109a4bc2c8f5ecc5781a299a6e24bffcc03d81",
+  "placements": [
+    {
+      "name": "Clockmaker",
+      "x": 0.0,
+      "z": -15.0,
+      "a": 0.0,
+      "w": 8.0,
+      "d": 6.0,
+      "h": 5.55
+    },
+    {
+      "name": "Apiary",
+      "x": -13.25,
+      "z": 5.0,
+      "a": 1.0821041362364843,
+      "w": 7.8,
+      "d": 6.0,
+      "h": 3.55
+    },
+    {
+      "name": "Bakery",
+      "x": 13.25,
+      "z": 5.0,
+      "a": -1.0821041362364843,
+      "w": 8.0,
+      "d": 6.0,
+      "h": 4.0
+    },
+    {
+      "name": "Weaver",
+      "x": -11.0,
+      "z": -8.0,
+      "a": 0.5585053606381855,
+      "w": 7.0,
+      "d": 5.8,
+      "h": 5.05
+    },
+    {
+      "name": "Botanist",
+      "x": 11.0,
+      "z": -8.0,
+      "a": -0.5585053606381855,
+      "w": 7.0,
+      "d": 6.0,
+      "h": 3.25
+    }
+  ],
+  "match_first": 5,
+  "method": "Site list from the submitted construction source. Yaw a in radians converted from the declared angle, dimensions w, d and eaves h in metres. Compare the declared plan to the running scene."
+}

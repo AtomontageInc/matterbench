@@ -1,0 +1,42 @@
+{
+  "steps": [
+    {
+      "index": 1,
+      "by_seconds": 384.586,
+      "via": "guest",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-1.jpg",
+      "sha256": "6e3120295e4eba09acd4d6815fd0cd5b7a7d738f7730d9743b66115bd7de8f4c"
+    },
+    {
+      "index": 2,
+      "by_seconds": 416.525,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "click",
+          "x": 640,
+          "y": 360
+        },
+        {
+          "op": "down",
+          "key": "w"
+        },
+        {
+          "op": "wait",
+          "ms": 4000
+        },
+        {
+          "op": "up",
+          "key": "w"
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-2.jpg",
+      "sha256": "09ddb153d64f19a42e6c6c0328eda9969fa5a170667a3a146550f8fe34ea4ab3"
+    }
+  ],
+  "by_seconds": 416.525,
+  "observation": "The guest clicked the view and held W for four seconds. The nearest pier posts spread apart and the tower grew a little larger. This shows a short advance on the pier. The distance was not measured here."
+}

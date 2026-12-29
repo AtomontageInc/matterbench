@@ -1,0 +1,55 @@
+{
+  "scope": "Selected creator diagnostics. Numbers refer to activity.csv. The creators used direct commands in their own tests. The evaluator started new sessions and walked the two guests from arrival using ordinary input.",
+  "events": [
+    {
+      "action": 31,
+      "tool": "errors",
+      "start_s": 293.146,
+      "end_s": 295.609,
+      "status": "completed",
+      "code": "0",
+      "term": "Lua reload confirmed",
+      "note": "The developer service confirmed a script reload."
+    },
+    {
+      "action": 36,
+      "tool": "guest",
+      "start_s": 306.951,
+      "end_s": 323.233,
+      "status": "failed",
+      "code": null,
+      "term": "no game surface",
+      "note": "A portrait request returned no game surface."
+    },
+    {
+      "action": 43,
+      "tool": "guest",
+      "start_s": 350.286,
+      "end_s": 359.676,
+      "status": "completed",
+      "code": null,
+      "term": "Loading the hosted player",
+      "note": "The following request was still loading."
+    },
+    {
+      "action": 50,
+      "tool": "run_lua",
+      "start_s": 403.301,
+      "end_s": 423.969,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "The request to move a guest and inspect the hunt timed out. Its execution state is unknown."
+    },
+    {
+      "action": 53,
+      "tool": "guest",
+      "start_s": 434.9,
+      "end_s": 510.508,
+      "status": "failed",
+      "code": null,
+      "term": "no game surface",
+      "note": "The service did not return a game surface for a pair of taps."
+    }
+  ]
+}

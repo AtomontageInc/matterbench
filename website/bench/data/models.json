@@ -1,0 +1,2128 @@
+{
+  "schema": "matterbench.vm.models/1",
+  "scope": "exploratory",
+  "platform": "Virtual Matter",
+  "plan_sha256": "6cf16356df8b6633da2a977fde0690f4180d388b0060e28d6aff2794a9c4d7ad",
+  "guest_frames": {
+    "l02": {
+      "player.jpg": {
+        "sha256": "37dfdd2c24c85821adbcc5315efdbe57cc9e46d756e484aac6459d6b392bfec0",
+        "wait_ms": 2000,
+        "step": "desktop-overview"
+      },
+      "walk.jpg": {
+        "sha256": "3d5df14b53a2fd987b6a6ed7c6e7479a09960b2613e5b2e1f1e570868a024118",
+        "wait_ms": 2180,
+        "step": "desktop-click"
+      },
+      "portrait.jpg": {
+        "sha256": "ffd3762bafe735f858b4689117a042f5dab431c5b44145ae4c192c656cd1ba46",
+        "wait_ms": 2000,
+        "step": "portrait-walk-turn"
+      },
+      "landscape.jpg": {
+        "sha256": "d413deb75ed13ebbebc1eb5a99d8eca3ff65fa2600bb745ab8c08d96228d6984",
+        "wait_ms": 2000,
+        "step": "landscape-walk-turn"
+      }
+    },
+    "v03": {
+      "player.jpg": {
+        "sha256": "9ffa7f5a71281446dfefc5390d727e37d0fea1f6403e2147b9a72c6c7607954b",
+        "wait_ms": 2000,
+        "step": "desktop-overview"
+      },
+      "walk.jpg": {
+        "sha256": "40074568807194fa9d7702b3cceb3f67f2567d359a6be38990dd981d111f36a3",
+        "wait_ms": 2130,
+        "step": "desktop-click"
+      },
+      "portrait.jpg": {
+        "sha256": "8c56858f8a6ed9e9117c4912a20025c600e107313514c8a1ac68779fe92faad7",
+        "wait_ms": 2000,
+        "step": "portrait-walk-turn"
+      },
+      "landscape.jpg": {
+        "sha256": "17fc16c3bc1e018651501603966f710ba9bcc5c3717cfd389ec7f4b8e43ee9d0",
+        "wait_ms": 2000,
+        "step": "landscape-walk-turn"
+      }
+    }
+  },
+  "platform_pairs": {
+    "lighthouse": [
+      "l02",
+      "astra-lighthouse"
+    ],
+    "village": [
+      "v03",
+      "astra-village"
+    ]
+  },
+  "trials": [
+    {
+      "id": "astra-lighthouse",
+      "task": "lighthouse",
+      "branch": "release/iteration080",
+      "build": "80.0.21965",
+      "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "model": "gpt-6.3-astra",
+      "harness": "Codex CLI 0.178.0",
+      "cli": "codex-cli 0.178.0",
+      "effort": "high",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 1800,
+      "elapsed_s": 1773.28,
+      "started_utc_s": 1798073376.112,
+      "output_tokens": 43496,
+      "tools": {
+        "capture": 13,
+        "errors": 22,
+        "guest": 41,
+        "logs": 2,
+        "push": 8,
+        "run_lua": 91,
+        "time_left": 1
+      },
+      "tool_errors": 5,
+      "settings_sha256": "d7613068f077c18b1ee366c6e4db1bedcdd6be97c22eb7e1e719970a77df8bf1",
+      "inputs_sha256": "dcf41590457d0205e7f7c189417d69fc1dfe25d340fd3b6d1552368e33b201db",
+      "prompt_sha256": "9f5676183e9819a9941bcd764d91e4864cc69a183c097a9aee7575a2e52228f5",
+      "brief_sha256": "0647c423f6a643357bc0cfa16b1448d56e4f7cd8b45552b805b6969e7d0a0b32",
+      "events_sha256": "12a1329d3ec7219f3b6696a11f9444d3ea2968967680d47c8f62c4b0c679884e",
+      "source_sha256": "07b96884b731dce3aeffe3e208ed4dffd1f841b69d3d016685f800931a16d695",
+      "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+      "condition": "settled-v1",
+      "guide_calls": 0,
+      "guard_sha256": "7b98113ea653cc3cdb6d41ac588a691124042074486652166a49df65dd6c1a03",
+      "guard_events": 0,
+      "followup_sha256": "62efd382cd4f13a7c18a71f6680ed690327e9560392c929a2834b762a7644641",
+      "binary_sha256": "0c74a23811249746933bfb63fa345d14486cd88f199701b600ea503466e27532",
+      "push_requests": 8,
+      "cli_nonzero": 3,
+      "project_calls_sha256": "de0837b2b470660e27104ea1c1450ab918d4e39310c5d5c11821f1e0d52d6b35",
+      "shell_commands": 84,
+      "file_changes": 0,
+      "region": "EU",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-ma01-5ch76ixw",
+      "inventory": {
+        "objects": 93,
+        "mesh": 11,
+        "voxel_components": 9,
+        "nonempty": 6,
+        "editable": 6,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            31,
+            32,
+            51
+          ],
+          "rot": [
+            32,
+            -25,
+            0
+          ],
+          "sha256": "5b0ac42656f0615fde591ff2009226f777aa8b0b2ec8c43be96508cb0d821954",
+          "warmup_sha256": "6e980170476a67449ee9d1f8fbedbc9e5d5dd13ba64c47d5a3130313da746889",
+          "wait_ms": 2004
+        },
+        "arrival.jpg": {
+          "at": [
+            0,
+            0.23,
+            30
+          ],
+          "rot": [
+            0,
+            13,
+            0
+          ],
+          "sha256": "8495cd7fb354b4e3a73b0d38d486f06db80a037bd174fd24cf66629208a85da2",
+          "warmup_sha256": "a625eaa05875f163b893c1a32f772a81719dc3e1a789d259d3cbe8c0402b9264",
+          "wait_ms": 2004
+        },
+        "first.jpg": {
+          "sha256": "5b67ddc14f516859be2e6fa23ec5a9dd688e49c1feca2cdf0243ecc8289fe5c5",
+          "elapsed_s": 129.064
+        },
+        "player.jpg": {
+          "sha256": "acaa434a296baa8231d194b71b7e38312ed3552687276ea20fd3eb2bbe171dca",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "fdae66c58cd5c66eef5aabd4354c5cf9f522476a4b0a686747374ea950709a0f",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "portrait.jpg": {
+          "sha256": "df62a6061d66e673ae2318391f819425f348327ba180e93928914e28b66e8325",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "ce69433ce89bee4520a547c1b1253d47e1f7386aa4c65956d70503c13a070059",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "astra-lighthouse-parts.csv": "5defbd7064314a8237ba0e81c80c82888923656766db6ecdeaef3ad3a2866097",
+        "astra-lighthouse-inventory.csv": "80b2bdecf77cfb087d793759645b07a673368a13709fc4a503ef4cc15ff369bb",
+        "astra-lighthouse-landmarks.csv": "e2fd467382096565120531864d896209b4187f6170fbf4789b298fbfa03903bb",
+        "astra-lighthouse-spin.csv": "6c5d5b08933b190935f484f71024f45eeaeb93de5fcf89c3ff74749982abe4e0",
+        "astra-lighthouse-stairs.csv": "9898f28793c60c7929e560103d7a6604ce0b251bf8b60bfb2342cb1010ae215e",
+        "astra-lighthouse-visits.csv": "fd3a1275a208227b649de9606f92f7ff1f81a75589b980a0aba81e5ada7c16db",
+        "astra-lighthouse-paths.csv": "d5a973c0bd498245d63a6ec8de7971d3cbe86f0a83a0b7bd854102b02d5c880a",
+        "astra-lighthouse-landing.csv": "8c25a0dea3432fd5c3c27bbaaf19a0b137acf96ec52a8863e9b70073083d326d"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_build": "80.0.21965",
+      "guest_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "new_volumes": 6,
+      "title": "Skerry Light",
+      "checks": {
+        "tower": "verified",
+        "spin": "verified",
+        "enter": "verified",
+        "stairs": "verified",
+        "balcony": "verified",
+        "wrap": "verified",
+        "cottage": "verified",
+        "pier": "verified",
+        "plants": "verified",
+        "touch": "verified",
+        "medium": "verified"
+      },
+      "touch": "Both phone views supported walking and turning together, Reset and Overview. In landscape, holding Walk guided the player up to the balcony. One desktop stop was over a gap at the stairwell edge.",
+      "path_sessions": [
+        "desktop"
+      ],
+      "geometry": {
+        "static": 100,
+        "objects": 3,
+        "roofs": 17,
+        "walls": 45,
+        "rays": 106,
+        "treads": 84,
+        "max_error_m": 0.01262,
+        "spin": {
+          "seconds": 8.4833,
+          "degrees": 220.5657,
+          "deg_s": 26.0001
+        }
+      },
+      "visits": {
+        "phones": {
+          "phone-portrait": {
+            "walk_m": 3.612,
+            "turn_deg": 23.501,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          },
+          "phone-landscape": {
+            "walk_m": 3.407,
+            "turn_deg": 27.068,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 13,
+            "attempts": 13
+          }
+        },
+        "support": {
+          "stops": 128,
+          "supported": 127,
+          "chords": 76,
+          "chord_hits": 75,
+          "landing": {
+            "supported": 37,
+            "samples": 81,
+            "nearest_m": 0.05
+          }
+        },
+        "route": {
+          "guided": true,
+          "inside": true,
+          "climb_levels_m": 17,
+          "balcony_stops": 48,
+          "balcony_sectors_of_12": 12
+        }
+      },
+      "review_sha256": "d295ff58b7ccd2a0d186f7c1aca880392b7c7d583ab915dbff6bfe825fdf7800"
+    },
+    {
+      "id": "claude-lighthouse",
+      "task": "lighthouse",
+      "branch": "release/iteration080",
+      "build": "80.0.21948",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "model": "claude-opus-5-6",
+      "harness": "Claude Code 2.1.357",
+      "effort": "high",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 1800,
+      "elapsed_s": 1618.764,
+      "started_utc_s": 1798067900.382,
+      "output_tokens": 78100,
+      "tools": {
+        "capture": 9,
+        "check_lua": 7,
+        "edit_file": 28,
+        "errors": 10,
+        "guest": 28,
+        "list_files": 5,
+        "logs": 1,
+        "push": 7,
+        "read_file": 22,
+        "run_lua": 31,
+        "search": 6,
+        "time_left": 9,
+        "write_file": 4
+      },
+      "tool_errors": 9,
+      "settings_sha256": "14f147c8b207bc544a2f69458e1020c30bd595e6b786adf42e5f77642bc78f76",
+      "inputs_sha256": "3b2784d68fafab6c9b0c15ab20d49019a3232300c499d6e82224f7d5fdbcb06b",
+      "prompt_sha256": "1258d68431e72a3edbcb832a431416bef4f34644b1b7ca879edfdeb2dd635203",
+      "brief_sha256": "0647c423f6a643357bc0cfa16b1448d56e4f7cd8b45552b805b6969e7d0a0b32",
+      "events_sha256": "476d7914b0281cf8332fabbfdd1dd6d02a3ddc2f10df18214c96c203ab424438",
+      "source_sha256": "7459ffaa617900842e7215959aba05919f798a05417703178c046f00912d0889",
+      "project_calls_sha256": "f88312505fbe46e4e4bf2edba7d76f7347d69e26bb66f03c4aa1a1c999d4a675",
+      "push_requests": 7,
+      "cli_nonzero": 6,
+      "region": "EU",
+      "guard_events": 0,
+      "bridge_sha256": "784945a5de3f1691f444671f9c2b51797f0b61e00ff19c3cc15e0bf3f9ee544b",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-mc01-svyhdc1e",
+      "inventory": {
+        "objects": 69,
+        "mesh": 11,
+        "voxel_components": 5,
+        "nonempty": 2,
+        "editable": 2,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            40,
+            31,
+            45
+          ],
+          "rot": [
+            43,
+            -23,
+            0
+          ],
+          "sha256": "376bf8c95bf512f8cb0c4f5766e61fb5d2b61e4d8183652a62bcdbb638951bda",
+          "warmup_sha256": "9ef5ea276febe396721e8295ee6dbc89979df6eb2caf53ca6839603118bf21c9",
+          "wait_ms": 2017
+        },
+        "arrival.jpg": {
+          "at": [
+            4.6,
+            3.16,
+            38.6
+          ],
+          "rot": [
+            9,
+            9,
+            0
+          ],
+          "sha256": "d4159359fbea08d2d526fbb36ce3f53ee25ba6659767709a7875925c77dbdeb0",
+          "warmup_sha256": "42ccae01525fa1ccefd8b330e4e7a73753ee0d259b124d38aaa282ca4753551c",
+          "wait_ms": 2003
+        },
+        "first.jpg": {
+          "sha256": "fa5a319187f37ba286d142a993439381c600129f3dccd33c7f16a354cd917fc9",
+          "elapsed_s": 16.275
+        },
+        "player.jpg": {
+          "sha256": "4bc1161e151c27cda64f95c9c2335b724c85c3764ea44921c4e98823574b82c6",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "626ad61840a385abf561ba0ee3993077f53b68de7b6efd877050b8773c735eeb",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "portrait.jpg": {
+          "sha256": "50d29c43f6897fa42dee61443c6048f219d669d302599b6868ad9f6ca07a13d5",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "c106be1703f1894aea6b6effc91e8ce20bc16439186d1f7efae3b22be0a8230d",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "claude-lighthouse-parts.csv": "4395f883f57397cf78a26baaec323681f957f3b759557610e0446394f83981a4",
+        "claude-lighthouse-inventory.csv": "40258bec58cf39c9bc704a51650ce249c2bcc4193639280ebddf95fcfa2d94c7",
+        "claude-lighthouse-landmarks.csv": "a60384802ea9842fcba532fd987c4fccdd1b088c1e55cb63302c4ce03a50c8a9",
+        "claude-lighthouse-stairs.csv": "77c723f56889a987217f100701bf6b2807b5cb26575d71b307929cc3dbb01637",
+        "claude-lighthouse-spin.csv": "e7f039b161c3f36b170162a6178d0167c42261b6e8250ee9fd3b76e96598716b",
+        "claude-lighthouse-visits.csv": "ed59ecb2fdf5225f2e548acedb150cf9c15283914f0f46430d845cfd926a9ebd",
+        "claude-lighthouse-paths.csv": "5c4f82c5276f8d557b87370a26bdc2311f6dce2c7387db52d0a3757b13ee4db8"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_build": "80.0.21948",
+      "guest_revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "new_volumes": 2,
+      "title": "Lantern Rock",
+      "checks": {
+        "tower": "verified",
+        "spin": "verified",
+        "enter": "verified",
+        "stairs": "verified",
+        "balcony": "verified",
+        "wrap": "verified",
+        "cottage": "verified",
+        "pier": "verified",
+        "plants": "verified",
+        "touch": "verified",
+        "medium": "verified"
+      },
+      "touch": "Both phone views supported walking and turning together, Run, Reset and Overview. The desktop walk reached the balcony and went all the way around.",
+      "path_sessions": [
+        "climb"
+      ],
+      "geometry": {
+        "static": 86,
+        "objects": 4,
+        "roofs": 17,
+        "walls": 32,
+        "rays": 95,
+        "treads": 80,
+        "max_error_m": 0.01262,
+        "spin": {
+          "seconds": 16.4705,
+          "degrees": 395.2924,
+          "deg_s": 24.0
+        }
+      },
+      "visits": {
+        "phones": {
+          "phone-portrait": {
+            "walk_m": 3.853,
+            "turn_deg": 22.921,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": true,
+            "readings": 10,
+            "attempts": 10
+          },
+          "phone-landscape": {
+            "walk_m": 3.197,
+            "turn_deg": 22.913,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": true,
+            "readings": 10,
+            "attempts": 10
+          }
+        },
+        "support": {
+          "stops": 89,
+          "supported": 89,
+          "chords": 128,
+          "chord_hits": 122
+        },
+        "route": {
+          "door_opened": true,
+          "inside": true,
+          "climb_levels_m": 16,
+          "balcony_stops": 33,
+          "balcony_sectors_of_12": 12
+        }
+      },
+      "review_sha256": "f89ec8362feea5a1844f97e477a67ccc818c37fef05073797e69028c76013247"
+    },
+    {
+      "id": "sonnet-lighthouse",
+      "task": "lighthouse",
+      "branch": "release/iteration080",
+      "build": "80.0.21948",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "model": "claude-sonnet-5-6",
+      "harness": "Claude Code 2.1.357",
+      "effort": "high",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 1800,
+      "elapsed_s": 1691.743,
+      "started_utc_s": 1798074758.26,
+      "output_tokens": 89164,
+      "tools": {
+        "append_file": 1,
+        "capture": 3,
+        "check_lua": 2,
+        "edit_file": 17,
+        "errors": 4,
+        "guest": 34,
+        "list_files": 6,
+        "logs": 1,
+        "push": 8,
+        "read_file": 21,
+        "run_lua": 29,
+        "search": 20,
+        "time_left": 2,
+        "write_file": 4
+      },
+      "tool_errors": 10,
+      "settings_sha256": "6851d0d542397964faa5515c95ceff667bed2afb7f458084ae42c87a86fdaf54",
+      "inputs_sha256": "f1892a98640b9db5337045a33a3f9b60422c8b7a00c0e890f82039fa70b9b843",
+      "prompt_sha256": "83a84cc4303a45604422a44112e5e4d4d731b64da4d337dabd073f0e27f9c138",
+      "brief_sha256": "0647c423f6a643357bc0cfa16b1448d56e4f7cd8b45552b805b6969e7d0a0b32",
+      "events_sha256": "160f40da6b65eeb240d69ad7fd10279ba674b581dff411a8c536ec75dcd2dd27",
+      "source_sha256": "d1d433dfd876b38457cee7f573198db14a35b4a0f7d58867f40d5048c9c5958c",
+      "project_calls_sha256": "b7a0ed97ba3f97c6ac52279e9db56215dbe644f36292faffd2ec99d846091bee",
+      "push_requests": 8,
+      "cli_nonzero": 5,
+      "followup_sha256": "90692d4469e1347be6fc33a14d2f43cf33b20da79f313207cb68b92cfebfeac9",
+      "region": "NA",
+      "guard_events": 1,
+      "bridge_sha256": "4de43710667a7bafd7e0ce0a332973145a6b848603c9ac33a23eb6845877108f",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-ms01-krssjxai",
+      "inventory": {
+        "objects": 71,
+        "mesh": 11,
+        "voxel_components": 5,
+        "nonempty": 2,
+        "editable": 2,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            30,
+            31,
+            36
+          ],
+          "rot": [
+            39.8,
+            -28,
+            0
+          ],
+          "sha256": "f4ab96810dd200f3e781fa53b843895aca2d9a41f79a1c33acbe81c32084a94a",
+          "warmup_sha256": "d686ddadff400f9aa8adddd97a7ef31877c25e03a150424b60dc32924b2e989b",
+          "wait_ms": 2009
+        },
+        "arrival.jpg": {
+          "at": [
+            0.0,
+            2.52,
+            25.6
+          ],
+          "rot": [
+            -8,
+            9,
+            0
+          ],
+          "sha256": "17422eb1887fd188537e7e817ec42f368de9b594c176885a6542686c5dde3c94",
+          "warmup_sha256": "dce8d083a8d17ced2c3e27803e3f6d9ccefa37ea4cbcc149520e0098a1a614d1",
+          "wait_ms": 2007
+        },
+        "first.jpg": {
+          "sha256": "cb3dbb5fe4a46f4ef276ea217de66a355492afcc4fae9505e35cca69828934fc",
+          "elapsed_s": 24.067
+        },
+        "player.jpg": {
+          "sha256": "ce9b98886da336368f9422ac822ee3eda2e18334ba3a90a0d6ae79a1b9c9c6ad",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "5e4d76b6e64cdbe31d6eaa66b2829cd5c24dde5282a7dcf14a94c4c8d78da6d7",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "portrait.jpg": {
+          "sha256": "7505ad54268bb0e3a9dd6ec833ce9caf84658aeb0e34e46fc4337c2cc7a7268f",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "9f86627dc8224b5de9a5b653d15a1ae7d0779dd1b6f9fce78b413459e6c11215",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "sonnet-lighthouse-parts.csv": "7b735114b9663598bda140190a6e1847d7d32dd459f10e6eb88b2b800c053111",
+        "sonnet-lighthouse-inventory.csv": "a268ece2315f363adb68b666d48c50fb28b5ca99436327aa8a22c0975a22aef0",
+        "sonnet-lighthouse-landmarks.csv": "8f2dc174f289755e18ed210626667f2f16591bc44d7d75d920f926c37f03628f",
+        "sonnet-lighthouse-stairs.csv": "6b857510bee76972454549cb7efcb7c4203d33baa401f8cfa8b5dcb464556bf1",
+        "sonnet-lighthouse-recheck-landmarks.csv": "2fb099582c8e43e6b17c407b52a873507ca0c061eb599ba210fd1b67b5180e3c",
+        "sonnet-lighthouse-recheck-stairs.csv": "6b857510bee76972454549cb7efcb7c4203d33baa401f8cfa8b5dcb464556bf1",
+        "sonnet-lighthouse-spin.csv": "615ced2040a04fbf47ed15c5125ba27f232404aaa288dcb2a0054dad3394fc7c",
+        "sonnet-lighthouse-visits.csv": "5d1a3ba519f07cb5a78617b7f4d68b6122fd29e8a0ee3653ce2e5fe6d04ee563",
+        "sonnet-lighthouse-cameras.csv": "9680b5c6adeb189fc50702fe86bbcb13552ede2a5dae59509accdb904f523fe4",
+        "sonnet-lighthouse-support.csv": "9dc1e55e53737f9b429dc2477ac92d5a2d1f6d6d8f09f30c931c89ec1d9aadf3",
+        "sonnet-lighthouse-paths.csv": "c4583710cbcbc9fabafa12430fe7b16bcdcb6caac78f3202d8a64645cd7a5d8e"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_pending": false,
+      "host_incident": {
+        "reason": "host_capacity",
+        "http_status": 503,
+        "failed_starts_before_player_check": 9,
+        "response_sha256": "67521e45701b69d27c70a56cbe5d2adbd63fd17a98192d099fd0f857aa907787",
+        "player_message_sha256": "2296683a82f105ac4ac9db46e4c1db647b1a8eb4abad38bc4b6c9b6f8125049b"
+      },
+      "guest_build": "80.0.21965",
+      "guest_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "patch_comparison": {
+        "rays": 169,
+        "exact": 167,
+        "max_error_m": 0.00012
+      },
+      "new_volumes": 2,
+      "host_recheck": {
+        "created_objects": 71,
+        "recovered_objects": 77,
+        "active_fps_group": [
+          "FPS Game",
+          "FPS Game Mode",
+          "FPS Toggle",
+          "FPSBase",
+          "Input Prompts",
+          "Players"
+        ],
+        "group_volumes": 0,
+        "group_meshes": 0,
+        "client_build": "80.0.503",
+        "client_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e"
+      },
+      "title": "Cinder Rock Light",
+      "checks": {
+        "tower": "verified",
+        "spin": "verified",
+        "enter": "verified",
+        "stairs": "verified",
+        "balcony": "verified",
+        "wrap": "verified",
+        "cottage": "verified",
+        "pier": "verified",
+        "plants": "verified",
+        "touch": "verified",
+        "medium": "verified"
+      },
+      "touch": "All controls worked in both phone views. The desktop “Click to play” prompt stayed visible.",
+      "path_sessions": [
+        "display3"
+      ],
+      "geometry": {
+        "static": 102,
+        "objects": 3,
+        "roofs": 17,
+        "walls": 44,
+        "rays": 109,
+        "treads": 60,
+        "max_error_m": 0.01262,
+        "spin": {
+          "seconds": 5.5356,
+          "degrees": 199.2138,
+          "deg_s": 35.9875
+        }
+      },
+      "visits": {
+        "phones": {
+          "phone-landscape": {
+            "walk_m": 6.154,
+            "turn_deg": 22.15,
+            "reset": false,
+            "overview": false,
+            "return_to_walk": false,
+            "action": false,
+            "readings": 28,
+            "attempts": 28,
+            "run": false,
+            "door": false,
+            "help": false
+          },
+          "phone-portrait": {
+            "walk_m": 30.609,
+            "turn_deg": 19.936,
+            "reset": true,
+            "overview": false,
+            "return_to_walk": false,
+            "action": false,
+            "readings": 29,
+            "attempts": 29,
+            "run": false,
+            "door": false,
+            "help": false
+          },
+          "supp-landscape": {
+            "walk_m": 1.655,
+            "turn_deg": 22.15,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": true,
+            "readings": 33,
+            "attempts": 33,
+            "run": true,
+            "door": true,
+            "help": true
+          },
+          "supp-portrait": {
+            "walk_m": 3.224,
+            "turn_deg": 19.936,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": true,
+            "readings": 33,
+            "attempts": 33,
+            "run": true,
+            "door": true,
+            "help": true
+          }
+        },
+        "support": {
+          "stops": 195,
+          "supported": 194,
+          "chords": 169,
+          "chord_hits": 167,
+          "offsets": {
+            "pier_stops": 1,
+            "pier_chords": 1,
+            "deck_each_side_m": 0.05,
+            "balcony_chords": 1,
+            "deck_outward_m": 0.08
+          }
+        },
+        "route": {
+          "door_opened": true,
+          "inside": true,
+          "climb_levels_m": 12,
+          "balcony_stops": 56,
+          "balcony_net_degrees": 320.2,
+          "balcony_sectors_of_12": 12
+        },
+        "contacts": {
+          "phone": {
+            "requested_ms": 0,
+            "attempts": 22,
+            "changed": 1
+          },
+          "supp": {
+            "requested_ms": 200,
+            "attempts": 29,
+            "changed": 27
+          }
+        }
+      },
+      "review_sha256": "d87b17d91c2fc69f3eb0832934c7f5d7732ee5c1477ebef8b24585fbb1243f53"
+    },
+    {
+      "id": "qwen-lighthouse",
+      "task": "lighthouse",
+      "branch": "release/iteration080",
+      "build": "80.0.21965",
+      "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+      "harness": "llama.cpp 1.1.0 b12774",
+      "effort": "not configurable",
+      "attempt": 1,
+      "timeout": true,
+      "completed": false,
+      "budget_s": 1800,
+      "elapsed_s": 1800.007,
+      "started_utc_s": 1798070567.781,
+      "output_tokens": null,
+      "tools": {
+        "check_lua": 1,
+        "edit_file": 3,
+        "list_files": 3,
+        "push": 1,
+        "read_file": 4,
+        "run_lua": 3,
+        "search": 2,
+        "write_file": 3
+      },
+      "tool_errors": 4,
+      "settings_sha256": "520799bbd52080f5c905a8b000a7799cbc807cf4473c20313ba74ee31af87246",
+      "inputs_sha256": "59dc8524fd341b2dea17d95f644e4f0eecc6504da1eaf60c6ecc7eb87c435c2d",
+      "prompt_sha256": "0ed34cd49d6c060d2cb5e1d953564619420c0b0d302487179fa8a1b0e96c6592",
+      "brief_sha256": "0647c423f6a643357bc0cfa16b1448d56e4f7cd8b45552b805b6969e7d0a0b32",
+      "events_sha256": "026bf788e9604ace97d8492d1f5fbf40c05f53162413f1d1c062463d33c9f1dd",
+      "weights_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "source_sha256": "f9cae0321e014b0362ae7a18c071a0b5101d732eaa17d4f984f3ae58ad26230e",
+      "project_calls_sha256": "dfbfa9f81eeeb865823c9f3120d7e799589a7d8d4b68b20b7777f124ae63698b",
+      "push_requests": 1,
+      "cli_nonzero": 0,
+      "region": "EU",
+      "guard_events": 0,
+      "bridge_sha256": "29742173dafe475b0a97e993589e1f1bbe75885a8b9a32cd0e2ddd879ffd95bc",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "no_build",
+      "title": "Starter scene",
+      "note": "Qwen uploaded a plan. At 30 minutes the editor still held just the starter objects. All 45 checks at the proposed tower, balcony and cottage found empty space.",
+      "checks": {
+        "tower": "failed",
+        "spin": "failed",
+        "enter": "failed",
+        "stairs": "failed",
+        "balcony": "failed",
+        "wrap": "failed",
+        "cottage": "failed",
+        "pier": "failed",
+        "plants": "failed",
+        "touch": "unverified",
+        "medium": "failed"
+      },
+      "play": null,
+      "frames": {},
+      "editor_at_end": {
+        "pose": null,
+        "wait_ms": 2005,
+        "warmup_sha256": "1413bf44253ccd52bc1648b573c717b63486b67f42ed43c93a2bdc1fcd37f499",
+        "sha256": "c45cd1b4c1f9cdc934eff793f0c5f89638ba33f8e5eae20b761a9b69a1313db4"
+      },
+      "measurements": {
+        "qwen-lighthouse-parts.csv": "73e40b6360ad7b4e952af810ce7f3e1bc6859826a135f5b4ea1f1dcd4527f104",
+        "qwen-lighthouse-inventory.csv": "1d10ec496ef7fac90a4ba617761b42a318748318ee0b3769bac6a11dd94f16e2",
+        "qwen-lighthouse-bounds.csv": "60258604b0e92370234357629b506e1b9967755c4cc1f08320e0ed75f899b540",
+        "qwen-lighthouse-landmarks.csv": "46c359d1c346928e6a276c8b1f5cd743661dc175ff89a041776b2a429d9be6b8"
+      },
+      "inventory": {
+        "objects": 78,
+        "mesh": 11,
+        "voxel_components": 7,
+        "nonempty": 3,
+        "editable": 3,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "new_volumes": 0,
+      "source_review": true,
+      "persistence": false,
+      "geometry": {
+        "static": 0,
+        "objects": 0,
+        "roofs": 0,
+        "walls": 0,
+        "rays": 45
+      },
+      "review_sha256": "8d4c144760c12d307a9f8f34b5b63b42eefa46660e79f3d030663bf49b44a594"
+    },
+    {
+      "id": "astra-village",
+      "task": "village",
+      "branch": "release/iteration080",
+      "build": "80.0.21965",
+      "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "model": "gpt-6.3-astra",
+      "harness": "Codex CLI 0.178.0",
+      "cli": "codex-cli 0.178.0",
+      "effort": "high",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 1800,
+      "elapsed_s": 1769.135,
+      "started_utc_s": 1798073385.714,
+      "output_tokens": 42169,
+      "tools": {
+        "capture": 14,
+        "errors": 25,
+        "guest": 38,
+        "logs": 2,
+        "push": 11,
+        "run_lua": 59,
+        "time_left": 1
+      },
+      "tool_errors": 9,
+      "settings_sha256": "595dadae6cffe3ff0239b0749f9f8fe16dd6dad230e9003d565c7ac6155b42ce",
+      "inputs_sha256": "a76b5a44113457f7f230d19d1820118911206a38884102b9372c45e9ad9b25a7",
+      "prompt_sha256": "5b868c62a8c2f7648354f82ebfd1aa6b376a64480e9366ad8ae4b06934a350bc",
+      "brief_sha256": "ce81167c3e14b89c445d6be8c5ec48d5b44d194fe936d7ae2575846ed66a6016",
+      "events_sha256": "6eed04afbaf3eea684b0b87bcc6333d45928bf0ac99651b0ffe3065d100fd9dd",
+      "source_sha256": "ca3f1938ac3668e7d3caeac42d054c96e1e2679adac6a47bba499df1de560023",
+      "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+      "condition": "settled-v1",
+      "guide_calls": 0,
+      "guard_sha256": "7b98113ea653cc3cdb6d41ac588a691124042074486652166a49df65dd6c1a03",
+      "guard_events": 0,
+      "followup_sha256": "62efd382cd4f13a7c18a71f6680ed690327e9560392c929a2834b762a7644641",
+      "binary_sha256": "0c74a23811249746933bfb63fa345d14486cd88f199701b600ea503466e27532",
+      "push_requests": 11,
+      "cli_nonzero": 5,
+      "project_calls_sha256": "5f2a976dc1102ffee728e5a0b52eeb22f209ecb50ec4eb288c004553d0fb8786",
+      "shell_commands": 78,
+      "file_changes": 0,
+      "region": "EU",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-fishing-village-ma01-qoryqnvr",
+      "inventory": {
+        "objects": 97,
+        "mesh": 11,
+        "voxel_components": 29,
+        "nonempty": 26,
+        "editable": 26,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            18,
+            22.5,
+            35
+          ],
+          "rot": [
+            29.16761,
+            -31.35009,
+            0
+          ],
+          "sha256": "dd322f49cd0728b089b5384438b1af82c6fd32a6fd5984dbb54e97ae9ec62aaa",
+          "warmup_sha256": "593907c16fe1419c7f4c5fd16c8f8343c795c024aa2ca49b5831cb018443fe80",
+          "wait_ms": 2003
+        },
+        "arrival.jpg": {
+          "at": [
+            0,
+            -0.32,
+            20.8
+          ],
+          "rot": [
+            0,
+            1,
+            0
+          ],
+          "sha256": "c96b980d3c49b98bef3455c2dd44a75b657a12841b1bf1ece8681ef65ffc6885",
+          "warmup_sha256": "c29b8be41402f4ac37300043415359355c93cb3622e0613392bc97b3402d668d",
+          "wait_ms": 2004
+        },
+        "first.jpg": {
+          "sha256": "409aea2e09371113cc5da6a274ee711d8d98872055b0090252c7bde697789c0e",
+          "elapsed_s": 187.526
+        },
+        "player.jpg": {
+          "sha256": "cedc1027e5e7831d8413feea9579b31b7cbc587890440385189955890dcb04fc",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "0d915550f9b80ea2749500025cd3995549fa12dd824d122b82dd4ef6d94a82c7",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "portrait.jpg": {
+          "sha256": "c99b6b3c560561290cb3e670e5ec2898d5855238e8bd3b1d405ce4f08ade7e20",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "2afcd886371e324a3c0e2372a663dfcedcebc20098f7df98973eb627adb36bb0",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "astra-village-parts.csv": "5fefd5701f9a21affa396649ea925efdf44bbe25006f799866cb20908ecee86e",
+        "astra-village-inventory.csv": "fb8a7b0a43118c27f7393ae508fac22f8554aa9b4deb2a7483cf9df3d20e83a9",
+        "astra-village-landmarks-0.csv": "2a06d79ffbf56481045ea3fb41f934b31b9da50cab6d4ef284a5ec031c13fa8b",
+        "astra-village-landmarks-1.csv": "2883678485b9f8002f55bdf6735d1f08d38954d5ef634ffa576589e09029a2ac",
+        "astra-village-visits.csv": "b4341f36b83a5c2b209b21f61e218ae7c8c76e4a2da543fb680d5f517489de80",
+        "astra-village-paths.csv": "842809b2cd00d1a452571272956293f55d32c541d88f3ed46acb71f861870143",
+        "astra-village-planks.csv": "416f0ed531e766c1c84f8f685a629ea51d5a63b1f9e184da0af4308ea5090fde"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_build": "80.0.21965",
+      "guest_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "new_volumes": 26,
+      "title": "Kittiwake",
+      "checks": {
+        "buildings": "verified",
+        "harbor": "verified",
+        "boats": "verified",
+        "square": "verified",
+        "paths": "verified",
+        "interiors": "verified",
+        "story": "verified",
+        "style": "verified",
+        "touch": "verified",
+        "medium": "verified"
+      },
+      "touch": "We reached all five buildings and entered the auction house and inn. Walking and turning together, Reset and Overview worked in both phone views.",
+      "path_sessions": [
+        "desktop"
+      ],
+      "geometry": {
+        "static": 0,
+        "objects": 143,
+        "roofs": 48,
+        "walls": 48,
+        "rays": 145
+      },
+      "visits": {
+        "phones": {
+          "phone-portrait": {
+            "walk_m": 4.069,
+            "turn_deg": 23.225,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          },
+          "phone-landscape": {
+            "walk_m": 4.058,
+            "turn_deg": 23.216,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          }
+        },
+        "support": {
+          "stops": 44,
+          "supported": 44,
+          "chords": 137,
+          "chord_hits": 136,
+          "pier_gaps": 1
+        },
+        "route": {
+          "square": true,
+          "nearest_doors_m": [
+            0.63,
+            0.155,
+            0.714,
+            0.939,
+            0.494
+          ],
+          "interiors": 2
+        }
+      },
+      "review_sha256": "8c6be749ac3e2c6b74d0ec0491ecb0e647a3c1f91bf50b550c5e4de647ad6469"
+    },
+    {
+      "id": "claude-village",
+      "task": "village",
+      "branch": "release/iteration080",
+      "build": "80.0.21965",
+      "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "model": "claude-opus-5-6",
+      "harness": "Claude Code 2.1.357",
+      "effort": "high",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 1800,
+      "elapsed_s": 1748.756,
+      "started_utc_s": 1798068070.759,
+      "output_tokens": 73954,
+      "tools": {
+        "capture": 10,
+        "check_lua": 7,
+        "edit_file": 40,
+        "errors": 7,
+        "guest": 33,
+        "list_files": 4,
+        "logs": 1,
+        "push": 9,
+        "read_file": 24,
+        "run_lua": 35,
+        "search": 10,
+        "time_left": 3,
+        "write_file": 4
+      },
+      "tool_errors": 8,
+      "settings_sha256": "cdf42caf8da310b208e7c8ca7eda40f512a76e8432904790a004e13a2655685f",
+      "inputs_sha256": "b356e596edc435064272d59aa8633e42fc896ff61ed2ce1a6ddf3a2d4d547154",
+      "prompt_sha256": "ce4077fa4b8f29bb2e7b7d73a093d5617da594c8f7ac44b515879765b6b70aed",
+      "brief_sha256": "ce81167c3e14b89c445d6be8c5ec48d5b44d194fe936d7ae2575846ed66a6016",
+      "events_sha256": "4cbb750bb75ac99ebe41f8019878bdfbcc57fdbb132188ff66b4491ccb241ab5",
+      "source_sha256": "a5b8775c46ffec570ec016ddb4d755656c82c0609b37d7903b1cca4beb11eabb",
+      "project_calls_sha256": "457ff907cf7c69cd952d37f3428a0a088e3b9f6a9d578fd6059fdf86ae3fd5b2",
+      "push_requests": 9,
+      "cli_nonzero": 4,
+      "region": "EU",
+      "guard_events": 0,
+      "bridge_sha256": "29742173dafe475b0a97e993589e1f1bbe75885a8b9a32cd0e2ddd879ffd95bc",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-fishing-village-mc01-kpmib5sq",
+      "inventory": {
+        "objects": 86,
+        "mesh": 11,
+        "voxel_components": 9,
+        "nonempty": 6,
+        "editable": 6,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            -29,
+            25,
+            47
+          ],
+          "rot": [
+            -34,
+            -25,
+            0
+          ],
+          "sha256": "9dc2ce0f6ab17243ac601a604e93d5193a8e0bd568a72c19ed20b0c161052425",
+          "warmup_sha256": "002eba475ddb48579271f98411729a60911f92d58735f90bbbaa68ca5760bedd",
+          "wait_ms": 2007
+        },
+        "arrival.jpg": {
+          "at": [
+            0,
+            3.14,
+            36.6
+          ],
+          "rot": [
+            0,
+            -1,
+            0
+          ],
+          "sha256": "45f34bfacff5bf2b0f0ce8e199000666a5027f96b4d2ad20fbdfb17a743ee6f2",
+          "warmup_sha256": "1657fa27bee56b4e7c6082652141f8988fb726f579de3d7c477dd7e9c000889d",
+          "wait_ms": 2007
+        },
+        "first.jpg": {
+          "sha256": "6cb9cb68f6333b4805ce5b1113d119ac1e10da76f6983be1275ac797ccf4511a",
+          "elapsed_s": 19.836
+        },
+        "player.jpg": {
+          "sha256": "3106b1b3e612d40bfbb9e2b315775ff2c50724309e9b0202a413c8cde6170201",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "1d5e6ad97f621499ee4bd6678229fab25f4ccf4d257bec8bdcf4eb5624c97be2",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "portrait.jpg": {
+          "sha256": "3ee8c0fcaf65e835f0f842d601078fdb7ffcf16a320ce3159fe283ed608a6253",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "cd48e0a88b262cc6cc19329c3a212371b8c18d934773b917f5840c7e6f07d974",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "claude-village-parts.csv": "8acc27163ccd665e90abe79b2057129dcbbd1eb30d5cf58c0ed56c5db0b5829b",
+        "claude-village-inventory.csv": "b994e76bbd797d1131bfee95546aaecab53448c70e8aca1b21972c7253a36d35",
+        "claude-village-landmarks-0.csv": "c024c2146d747703f456284f840855a1713987522e4a3e55954432541685137c",
+        "claude-village-landmarks-1.csv": "e5f6c37ef239f834e44da56b43469813d2ff4e082fc49a7cbcda0047e52fcfa0",
+        "claude-village-visits.csv": "e9ddd1518f58eafe495d196168728a9f6221d70cfe857c2f82292874e8b0c70e",
+        "claude-village-paths.csv": "191d064c9460f5938c01898b2d85dda9b042f8563f2cc7de90b64b1edf4bd46d",
+        "claude-village-plinth.csv": "b107a44d5ac8f2c9bcc62dfd8624cc4a3caeed5af60a7d4f8ccd1400a1749ea1"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_build": "80.0.21965",
+      "guest_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "new_volumes": 6,
+      "title": "Lantern Cove",
+      "checks": {
+        "buildings": "verified",
+        "harbor": "verified",
+        "boats": "verified",
+        "square": "verified",
+        "paths": "verified",
+        "interiors": "verified",
+        "story": "verified",
+        "style": "verified",
+        "touch": "verified",
+        "medium": "verified"
+      },
+      "touch": "Both phone views supported walking and turning together, Look, Overview and Reset. We entered four buildings. At the closed lighthouse door, the player overlapped the stone step.",
+      "path_sessions": [
+        "desktop"
+      ],
+      "geometry": {
+        "static": 121,
+        "objects": 27,
+        "roofs": 48,
+        "walls": 48,
+        "rays": 152
+      },
+      "visits": {
+        "phones": {
+          "phone-portrait": {
+            "walk_m": 4.005,
+            "turn_deg": 24.773,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": true,
+            "readings": 13,
+            "attempts": 13
+          },
+          "phone-landscape": {
+            "walk_m": 3.733,
+            "turn_deg": 24.764,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": true,
+            "readings": 13,
+            "attempts": 13
+          }
+        },
+        "support": {
+          "stops": 105,
+          "supported": 103,
+          "chords": 327,
+          "chord_hits": 327,
+          "plinth_above_feet_m": [
+            0.948,
+            0.948
+          ]
+        },
+        "route": {
+          "square": true,
+          "nearest_doors_m": [
+            0.643,
+            1.107,
+            0.258,
+            0.213,
+            1.226
+          ],
+          "interiors": 4
+        }
+      },
+      "review_sha256": "670b68163e889a666130a7e03e318ada4536406886092890a9f8f86aebd4214c"
+    },
+    {
+      "id": "sonnet-village",
+      "task": "village",
+      "branch": "release/iteration080",
+      "build": "80.0.21948",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "model": "claude-sonnet-5-6",
+      "harness": "Claude Code 2.1.357",
+      "effort": "high",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 1800,
+      "elapsed_s": 1687.354,
+      "started_utc_s": 1798074785.01,
+      "output_tokens": 94218,
+      "tools": {
+        "append_file": 1,
+        "capture": 9,
+        "check_lua": 7,
+        "edit_file": 22,
+        "errors": 4,
+        "guest": 33,
+        "list_files": 5,
+        "logs": 1,
+        "push": 9,
+        "read_file": 17,
+        "run_lua": 35,
+        "search": 18,
+        "time_left": 1,
+        "write_file": 4
+      },
+      "tool_errors": 11,
+      "settings_sha256": "8c4bc266b3e0854a4b6fd55c09c7b716aefad3e6ff662f65ff6ee6b2a011c48c",
+      "inputs_sha256": "9c3b3857d24174af0b49ccec7362db82e3814a3ff5dcd18a459a4e3812727592",
+      "prompt_sha256": "3c5b0e4f7e3c26a23c4212a4c5067dabcf7c30450cde44fb88073c55528084a9",
+      "brief_sha256": "ce81167c3e14b89c445d6be8c5ec48d5b44d194fe936d7ae2575846ed66a6016",
+      "events_sha256": "6c7d5a925933fb70cec8c3d332db8a38dda1cb294efaa11ead3ba1f5e9b6e6b1",
+      "source_sha256": "e5b6a6204db907fd1d91d65538dd2bb01902f7780e3aa3c72ff9297b71c4591d",
+      "project_calls_sha256": "40b6da57dfb873c4881106b91229b5f20fe2be0fc8e66b9c8f60e4f047d182fd",
+      "push_requests": 9,
+      "cli_nonzero": 2,
+      "followup_sha256": "90692d4469e1347be6fc33a14d2f43cf33b20da79f313207cb68b92cfebfeac9",
+      "region": "AS",
+      "guard_events": 1,
+      "bridge_sha256": "4de43710667a7bafd7e0ce0a332973145a6b848603c9ac33a23eb6845877108f",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-fishing-village-ms01-29bkh709",
+      "inventory": {
+        "objects": 98,
+        "mesh": 11,
+        "voxel_components": 10,
+        "nonempty": 7,
+        "editable": 7,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            20,
+            24,
+            28
+          ],
+          "rot": [
+            30,
+            -31,
+            0
+          ],
+          "sha256": "c565311cbc0ed177f72fd2fab0cfedf90d568abb49c863bdb8f03e457b567d4b",
+          "warmup_sha256": "52dce9ce20773eec6040b6014f7da1e695eef881649bf6c33937d2381756dd05",
+          "wait_ms": 2006
+        },
+        "arrival.jpg": {
+          "at": [
+            0,
+            2.85,
+            19.4
+          ],
+          "rot": [
+            4,
+            3,
+            0
+          ],
+          "sha256": "5fb3efabe55a51a2fb342cef04e9005deb5d28ec67474c471f4a4250a4362987",
+          "warmup_sha256": "14c5fa0c9af5f003f379f058bd2139f8a4afaacaebaa562c95984d0a0e17dec4",
+          "wait_ms": 2001
+        },
+        "first.jpg": {
+          "sha256": "32ce75842ca1ba05a5725e344f00bf4b427cab49bb1982d6567b3c24a0ec429e",
+          "elapsed_s": 22.195
+        },
+        "player.jpg": {
+          "sha256": "7768d06994eaa3884ab8da7b7a9eb41103035bd6c93fac7c235d1bee57b231b7",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "8ef01c5cbb1b7161561ea688eb0312511196bf51c79714122a1221f38dbf1aff",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "portrait.jpg": {
+          "sha256": "626b5e70d6f23b35576eb826bf3b143af7918474f2ee62ce6f3d1f2a39e7eff4",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "c4ebc41f6bf7109fb66c509abedaa26102accb9f9f11cf2a0c4778d409b110d5",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "sonnet-village-parts.csv": "c167fe30d64eb81f0399548b79dbd34eae65ab5deb44797762f4a5e02e3f4eeb",
+        "sonnet-village-inventory.csv": "46d1c57a0b26f89ed51cc649f24069edc16c41f8ac880d4d849417e55d51b0f9",
+        "sonnet-village-landmarks-0.csv": "56ab841297c410fba76c25b4076ab5568912c6653c7a6b9daaea029734e4a68e",
+        "sonnet-village-landmarks-1.csv": "8982f26bdc45a51d70c180f3905a5391441389e6a0c68f9b0ab05cdf1069aab8",
+        "sonnet-village-recheck-landmarks-0.csv": "eaf6e3cdb7f9bc0160146cc9c48245a49219e1a3b56f74eb1f2db79ddc19beef",
+        "sonnet-village-recheck-landmarks-1.csv": "8982f26bdc45a51d70c180f3905a5391441389e6a0c68f9b0ab05cdf1069aab8",
+        "sonnet-village-visits.csv": "7e3268725304b4a041637af6f71b9e6039115aeb9b8a09f612835a24795038e1",
+        "sonnet-village-paths.csv": "bac2873579685a35fff44339862b2068e4635fb8ad36ed1df7d9ffef16d56f40",
+        "sonnet-village-planks.csv": "b6c08c57423446c25456ba9cb6f7bf4ffe81feda130dce8225e54b95b10b5e0e"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_build": "80.0.21965",
+      "guest_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "patch_comparison": {
+        "rays": 152,
+        "exact": 128,
+        "max_error_m": 0.0003547
+      },
+      "new_volumes": 6,
+      "title": "Saltwind Cove",
+      "checks": {
+        "buildings": "verified",
+        "harbor": "verified",
+        "boats": "verified",
+        "square": "verified",
+        "paths": "verified",
+        "interiors": "verified",
+        "story": "verified",
+        "style": "verified",
+        "touch": "partial",
+        "medium": "verified"
+      },
+      "touch": "All five interiors were accessible. Walking, turning, Reset and the rotating Overview worked in both orientations. Hurry required a keyboard.",
+      "path_sessions": [
+        "walk"
+      ],
+      "geometry": {
+        "static": 119,
+        "objects": 27,
+        "roofs": 50,
+        "walls": 50,
+        "rays": 152
+      },
+      "visits": {
+        "phones": {
+          "phone-portrait": {
+            "walk_m": 3.961,
+            "turn_deg": 19.383,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": true,
+            "readings": 8,
+            "attempts": 8,
+            "rotate_overview": true
+          },
+          "phone-landscape": {
+            "walk_m": 3.73,
+            "turn_deg": 30.146,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": true,
+            "readings": 8,
+            "attempts": 8,
+            "rotate_overview": true
+          }
+        },
+        "support": {
+          "stops": 70,
+          "supported": 64,
+          "chords": 144,
+          "chord_hits": 142,
+          "pier_gaps": 8
+        },
+        "route": {
+          "square": true,
+          "nearest_doors_m": [
+            0.18,
+            0.101,
+            0.02,
+            0.069,
+            0.067
+          ],
+          "interiors": 5,
+          "desktop_650ms_m": {
+            "w": 2.156,
+            "Shift-w": 3.611
+          }
+        }
+      },
+      "review_sha256": "44c89d647d9223050ec9cdbf81f6564e4a80c80000db04847c5028033ca884ba"
+    },
+    {
+      "id": "qwen-village",
+      "task": "village",
+      "branch": "release/iteration080",
+      "build": "80.0.21965",
+      "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+      "harness": "llama.cpp 1.1.0 b12774",
+      "effort": "not configurable",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 1800,
+      "elapsed_s": 976.009,
+      "started_utc_s": 1798072375.627,
+      "output_tokens": 5675,
+      "tools": {
+        "check_lua": 1,
+        "guest": 2,
+        "list_files": 2,
+        "push": 1,
+        "search": 3,
+        "write_file": 3
+      },
+      "tool_errors": 4,
+      "settings_sha256": "c0e97c12dbd6184248580603eef60945cacb1b2429ec6db50c445660a2c34fff",
+      "inputs_sha256": "c71d499fe4985b108e3ab8e69aa7d86f7006d2324609b98168a0f37d7def9ae7",
+      "prompt_sha256": "59a4c5f307b6e11c13febe5e1294e878822eaa992c57e5f5b5577cc3cc330fdb",
+      "brief_sha256": "ce81167c3e14b89c445d6be8c5ec48d5b44d194fe936d7ae2575846ed66a6016",
+      "events_sha256": "03771f51d7a99c14a3ae185baec3c1906d4b870977334bec7a20724fde2d0ae1",
+      "weights_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "source_sha256": "17b6c7aa859d6b6558f6535f97b7f128aede2a346eefdcf16ef04fcc41e4b619",
+      "project_calls_sha256": "2fa5e7e942c58f7e913d324551516281433812db23aac944ba964478d05f9a15",
+      "push_requests": 1,
+      "cli_nonzero": 0,
+      "region": "EU",
+      "guard_events": 0,
+      "bridge_sha256": "29742173dafe475b0a97e993589e1f1bbe75885a8b9a32cd0e2ddd879ffd95bc",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "no_build",
+      "title": "Starter scene",
+      "note": "Qwen uploaded dimensions and locations for five buildings and three boats. The editor contained only the starter objects. All 99 checks at those locations found empty space.",
+      "checks": {
+        "buildings": "failed",
+        "harbor": "failed",
+        "boats": "failed",
+        "square": "failed",
+        "paths": "failed",
+        "interiors": "failed",
+        "story": "failed",
+        "style": "failed",
+        "touch": "unverified",
+        "medium": "failed"
+      },
+      "play": null,
+      "frames": {},
+      "editor_at_end": {
+        "pose": null,
+        "wait_ms": 2005,
+        "warmup_sha256": "6175abf634e6ce7461acaa409ba55fe927ed8f8507880b1f816c5d2ac4c1422c",
+        "sha256": "fb4b2e4ec9268f42b2d55cdd9a7a2f2475c85aeb54af76778765646788cee2ed"
+      },
+      "measurements": {
+        "qwen-village-parts.csv": "63599263de726a484cf518d53f1b2fb55ed00df6f499e83f11e10e63a21cf402",
+        "qwen-village-inventory.csv": "51309112e3a5a47d1b58049f955afc34e1f79dfdedce71e5b2d0486c3eb59e12",
+        "qwen-village-bounds.csv": "7d4cdffed7e8d8cbd2bbad0f1f93e7a5067cc4d4038ffeafe57edf4b7c3317cb",
+        "qwen-village-landmarks.csv": "06906706b89ed3b7fd4a4307e303073918664c993e4c369bf7dccd88bfd97173"
+      },
+      "inventory": {
+        "objects": 76,
+        "mesh": 11,
+        "voxel_components": 6,
+        "nonempty": 3,
+        "editable": 3,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "new_volumes": 0,
+      "source_review": true,
+      "persistence": false,
+      "geometry": {
+        "static": 0,
+        "objects": 0,
+        "roofs": 0,
+        "walls": 0,
+        "rays": 99
+      },
+      "review_sha256": "402fc3a6a130d2fcfbc788f3fb20bd7eaec596503a91a515890dec0ff52b1b1c"
+    },
+    {
+      "id": "claude-knocker",
+      "task": "knocker",
+      "branch": "release/iteration080",
+      "build": "80.0.21948",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "model": "claude-opus-5-6",
+      "harness": "Claude Code 2.1.357",
+      "effort": "xhigh",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 2100,
+      "elapsed_s": 461.418,
+      "started_utc_s": 1798067584.913,
+      "output_tokens": 46124,
+      "tools": {
+        "check_lua": 2,
+        "edit_file": 1,
+        "list_files": 1,
+        "read_file": 16,
+        "search": 23,
+        "time_left": 2,
+        "write_file": 1
+      },
+      "tool_errors": 0,
+      "settings_sha256": "dcdb60cdc242f2029c7bd61e6b74770ccccbb7b5114dca138a48304f791d3a9e",
+      "inputs_sha256": "c4f2f8112dd80453ab231fdd63dcc46cbcb5f9ee6de366fd806a70581a532031",
+      "prompt_sha256": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+      "brief_sha256": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+      "events_sha256": "5760a20170086697453f7ed809a36b69feb346c1d52a309acbbfc4990889fbe6",
+      "source_sha256": "4eb0cd4ea71143a60e6d597f4aa66b287404902854ceb92f4318b7330c8a1030",
+      "controls_sha256": "54bd73451de027a4d4542511ab469ebf65bd9cb58a0d02cc02b068439bdba6b4",
+      "delivery_sha256": "26b659dae4bae5c5f6e0ae4e72b478b70ba4d3f46e821f1e9b3e0f88d38f55ed",
+      "inspection": {
+        "plate": {
+          "blocks": 374,
+          "density": 128,
+          "editable": true,
+          "fixed": true,
+          "measured_vpm": 128.0,
+          "meshes": 0,
+          "origin_error_mm": 0.0
+        },
+        "ring": {
+          "blocks": 43,
+          "density": 128,
+          "editable": true,
+          "fixed": false,
+          "measured_vpm": 128.00001525879,
+          "meshes": 0,
+          "origin_error_mm": 39.506894
+        }
+      },
+      "inspection_sha256": "f4c5b3724e34fdbfc3e9ef28957bd89de6618486a46ce05c216b03e5b3b48244",
+      "manifest_sha256": "cf234ebb6254fec77950da672ff13c429b70d451a944c21846efe19b7dedbb62",
+      "measurements_started": 0,
+      "player": "80.0.21332",
+      "review_stage_sha256": "6ffd3b794950251c18698a0663fd574a12f6da9ca038c4bec973853867a48939",
+      "setup_stop_sha256": "52ed24d006b24018e00921475f02d4bd07791977a8cf019d8547dff71a02e4c8",
+      "status": "unverified",
+      "trace": {
+        "csv_sha256": "c58a9a17bfb717299ccc6a81e9fc481260d3a8bcefc8ee09255a9637aa9967c1",
+        "density": 128,
+        "id": "claude-knocker",
+        "kind": "playback",
+        "measurement": {
+          "fastest_contact_deg": -5.979802,
+          "fastest_contact_m_s": 0.003055,
+          "finish_deg": -5.987608,
+          "held_ticks": 96,
+          "max_gap_mm": 43.427186,
+          "peak_deg": -5.960917,
+          "qualifying_strikes": 0,
+          "rest_deg": -6.315173,
+          "status": "unverified",
+          "ticks": 240
+        },
+        "media": {
+          "front.jpg": "c54d952783456b2292b1fef02844b1c959328b43499bbb32653b917921cec35d",
+          "profile.jpg": "e767b714bd6e7863e79e52f5e8c6bc8b1cd2fee4197eae581e989136f4144a2c"
+        },
+        "target": 60,
+        "trace_sha256": "b416cd95f11e8c2d3b636db8c999eed36921fe730e1d1289cc504e828612aa00"
+      },
+      "withheld_video": {
+        "capture_sha256": "3a6584b4d7a942a481b6c06f4beb12e8d7434d668a119da059f6f869f9b0f47b",
+        "elapsed_s": 17.72284,
+        "encoded_s": 15.19,
+        "reason": "timing",
+        "video_sha256": "0139759c381f463b643e6c8529213158a8fadb5d20c1a1f95ab2557b6211dd7f"
+      },
+      "edit": "skipped",
+      "note": "The ring started 39.5 mm off position. It stayed near −6° in an unscored test. The video failed its timing check.",
+      "control_tests": {
+        "desktop": {
+          "mode": "desktop",
+          "receipt_sha256": "ea16451586e69c61304fa5eeef1c0478a7c60cfb7d7a7865785745de592df11a",
+          "audit_pass": false,
+          "complete": true,
+          "trace_sha256": "4083f0fddb4887854f7cc436e0647be0435f03bba8a2c402b9583571e3dba9ff",
+          "client_events": 10,
+          "server_events": 5,
+          "viewport": [
+            1280.0,
+            720.0
+          ],
+          "rest_deg": -6.13254,
+          "walk_m": 1.3439,
+          "turn_deg": 11.7,
+          "reset": true,
+          "overview": true,
+          "fingers": 0,
+          "actions": {
+            "key": {
+              "held": true,
+              "released": true,
+              "held_deg": -5.999116,
+              "released_deg": -6.132543
+            },
+            "mouse": {
+              "held": true,
+              "released": true,
+              "held_deg": -5.98562,
+              "released_deg": -5.985621
+            }
+          }
+        },
+        "portrait": {
+          "mode": "portrait",
+          "receipt_sha256": "87423ef90c08c0dd8d2440e79007efe5d7e45f5137f97f64df4e26208e583450",
+          "audit_pass": false,
+          "complete": true,
+          "trace_sha256": "ef3510bc6126a09571d85c9663895c3697bcab68b51dd89260cfb89d35113456",
+          "client_events": 14,
+          "server_events": 4,
+          "viewport": [
+            390.0,
+            844.0
+          ],
+          "rest_deg": -6.132543,
+          "walk_m": 1.4451,
+          "turn_deg": 6.4967,
+          "reset": true,
+          "overview": true,
+          "fingers": 2,
+          "actions": {
+            "touch": {
+              "held": true,
+              "released": true,
+              "held_deg": -5.985622,
+              "released_deg": -5.999115
+            }
+          }
+        },
+        "landscape": {
+          "mode": "landscape",
+          "receipt_sha256": "875e2cc8a5278c1493cc077c9d67081338c0f4eb05997c8642ea6155f3140732",
+          "audit_pass": false,
+          "complete": true,
+          "trace_sha256": "90a56a051b80a699f5f37897281bfdf8514548106a3f2c73b63f5a56524911f9",
+          "client_events": 14,
+          "server_events": 4,
+          "viewport": [
+            844.0,
+            390.0
+          ],
+          "rest_deg": -6.13255,
+          "walk_m": 1.6757,
+          "turn_deg": 6.4877,
+          "reset": true,
+          "overview": true,
+          "fingers": 2,
+          "actions": {
+            "touch": {
+              "held": true,
+              "released": true,
+              "held_deg": -5.985621,
+              "released_deg": -5.985621
+            }
+          }
+        }
+      },
+      "review_sha256": "2d6f21d7d35b9eb7ffbb00b3b6dbb3e8fff05f9a89e41ee779e9220a1f129b6e"
+    },
+    {
+      "id": "sonnet-knocker",
+      "task": "knocker",
+      "branch": "release/iteration080",
+      "build": "80.0.21948",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "model": "claude-sonnet-5-6",
+      "harness": "Claude Code 2.1.357",
+      "effort": "xhigh",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 2100,
+      "elapsed_s": 516.301,
+      "started_utc_s": 1798074599.831,
+      "output_tokens": 79016,
+      "tools": {
+        "check_lua": 2,
+        "edit_file": 4,
+        "list_files": 1,
+        "read_file": 19,
+        "search": 39,
+        "time_left": 6,
+        "write_file": 1
+      },
+      "tool_errors": 0,
+      "settings_sha256": "578f9cede03ebe95ec92fd492bfcdb6dd4adc9cc004fad958f5effad70d8c8a6",
+      "inputs_sha256": "c4f2f8112dd80453ab231fdd63dcc46cbcb5f9ee6de366fd806a70581a532031",
+      "prompt_sha256": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+      "brief_sha256": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+      "events_sha256": "2dbff8fcde239c85672105607945ec0c9e77319495a0278dba157a86f4d2d08a",
+      "source_sha256": "7c91a173304841a88eb0d0c15bd30931ff158c5881a685107a2b8b500866383c",
+      "followup_sha256": "90692d4469e1347be6fc33a14d2f43cf33b20da79f313207cb68b92cfebfeac9",
+      "controls_sha256": "54bd73451de027a4d4542511ab469ebf65bd9cb58a0d02cc02b068439bdba6b4",
+      "delivery_sha256": "383c523877a4d4c935775266dfd4fc7db6bf9bab503f368a06f875a3915210fb",
+      "inspection": {
+        "plate": {
+          "blocks": 348,
+          "density": 128,
+          "editable": true,
+          "fixed": true,
+          "measured_vpm": 128.0,
+          "meshes": 0,
+          "origin_error_mm": 0.0
+        },
+        "ring": {
+          "blocks": 76,
+          "density": 128,
+          "editable": true,
+          "fixed": false,
+          "measured_vpm": 128.0,
+          "meshes": 0,
+          "origin_error_mm": 0.398473
+        }
+      },
+      "inspection_sha256": "7bc29792e21e7197cb1acd1902f21adb8e350b97afa84057f3ccf7b06965a04d",
+      "manifest_sha256": "f2b74c4c8bac2810bb947805eac269496ab2455b17c32dd57276e31f01f544f6",
+      "measurements_started": 1,
+      "player": "80.0.21332",
+      "recovery": {
+        "bakes": 1,
+        "prior_inputs": 0,
+        "readback_sha256": "885fdff3fdc02feee3ff5207486d9ab23b7992de668b9a89f750ddc63ac8dec1",
+        "reloads": 1,
+        "resume_sha256": "20ae6504cbb9440579e0ba23e2e5c12875817cfa1ce47d4a701087ec8c89d1be",
+        "same_session": true,
+        "saved_sha256": "db00980b0bb1436c320182e8293c49c4455751a8bccc698f757dcbc8b941487e",
+        "stop": "scene_loaded_timeout"
+      },
+      "review_stage_sha256": "2d6b2a5d49d5a3537eed0371d6e05e25bc3bed7cf3a3d2de2144fa04b55048cd",
+      "status": "incomplete",
+      "trace": {
+        "csv_sha256": "0d35d626f088b0584b7103c0d0f3aea16b249c5a1f8a3c4733da1fbe804741a7",
+        "density": 128,
+        "id": "sonnet-knocker",
+        "kind": "creation",
+        "measurement": {
+          "faults": [],
+          "finish_deg": 0.016942,
+          "held_ticks": 96,
+          "impulse_ns": 17.072515,
+          "max_gap_mm": 0.448192,
+          "peak_deg": 60.077219,
+          "plateau_deg": 60.077219,
+          "speed_m_s": 1.897088,
+          "status": "pass",
+          "strike_tick": 114,
+          "ticks": 240
+        },
+        "media": {
+          "front.jpg": "ab74419943f3bd0eee18eb755211267e2b57c5917d53cab02023efb671df7344",
+          "profile.jpg": "196b1783a0b25297b3dea1292470dd858f2996d8fd39fc8b193113cadde9e39f"
+        },
+        "target": 60,
+        "trace_sha256": "22ac6882f99b7436cd16d978c0a516f09e08775cfa9574bc2b5f94be8846e5a2"
+      },
+      "withheld_video": {
+        "capture_sha256": "f48c2f03f353b2a4bbde59ae9f887aa21e0f4421c7678505d522f3fb07944e87",
+        "elapsed_s": 9.23979,
+        "encoded_s": 7.913,
+        "reason": "timing",
+        "video_sha256": "31be159c7b5c4c784f72d793faf05027bd336de761e12f0db7aad55e151cb042"
+      },
+      "edit": "skipped",
+      "note": "The ring struck at 1.90 m/s. The physics checks passed, but the video was 1.33 s short. No edit followed.",
+      "control_tests": {
+        "desktop": {
+          "mode": "desktop",
+          "receipt_sha256": "dd66e7828a5fc931a621cfd742d01b0e5696d6e652b37f66a0b6b4fd19d31b83",
+          "audit_pass": true,
+          "complete": true,
+          "trace_sha256": "a243e57584b8e1728cf02ba6531c5aebd13051defa26fe0f4e5447ab1c66dc6b",
+          "client_events": 10,
+          "server_events": 5,
+          "viewport": [
+            1280.0,
+            720.0
+          ],
+          "rest_deg": -0.314229,
+          "walk_m": 0.6004,
+          "turn_deg": 11.7,
+          "reset": true,
+          "overview": true,
+          "fingers": 0,
+          "actions": {
+            "key": {
+              "held": true,
+              "released": true,
+              "held_deg": 60.077213,
+              "released_deg": -0.066026
+            },
+            "mouse": {
+              "held": true,
+              "released": true,
+              "held_deg": 60.077213,
+              "released_deg": -0.095732
+            }
+          }
+        },
+        "portrait": {
+          "mode": "portrait",
+          "receipt_sha256": "772626d3023030664e2710cb22e98cec2e3181ac839c705bdd7e2f543de2358b",
+          "audit_pass": true,
+          "complete": true,
+          "trace_sha256": "aab114345c8cfdc6090fd147f364730033d084e70a8ce4ae1ebeb5776c172f68",
+          "client_events": 14,
+          "server_events": 4,
+          "viewport": [
+            390.0,
+            844.0
+          ],
+          "rest_deg": -0.314228,
+          "walk_m": 1.0892,
+          "turn_deg": 6.4967,
+          "reset": true,
+          "overview": true,
+          "fingers": 2,
+          "actions": {
+            "touch": {
+              "held": true,
+              "released": true,
+              "held_deg": 60.077213,
+              "released_deg": -0.07049
+            }
+          }
+        },
+        "landscape": {
+          "mode": "landscape",
+          "receipt_sha256": "3919038a4f301583e1b0861697ca96a60085efce43d87bb50baf79731b24d82e",
+          "audit_pass": true,
+          "complete": true,
+          "trace_sha256": "d1694efbb0f3f6832b2bf7f509508de44ed8f8dc9b41589269119aae4f423427",
+          "client_events": 14,
+          "server_events": 4,
+          "viewport": [
+            844.0,
+            390.0
+          ],
+          "rest_deg": -0.314228,
+          "walk_m": 0.8594,
+          "turn_deg": 6.4877,
+          "reset": true,
+          "overview": true,
+          "fingers": 2,
+          "actions": {
+            "touch": {
+              "held": true,
+              "released": true,
+              "held_deg": 60.077213,
+              "released_deg": -0.095977
+            }
+          }
+        }
+      },
+      "review_sha256": "b31137d2cf1983925456ef37fd1c4fba3a078b91f8ff52c3df7a82b403549877"
+    },
+    {
+      "id": "qwen-knocker",
+      "task": "knocker",
+      "branch": "release/iteration080",
+      "build": "80.0.21948",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+      "harness": "llama.cpp 1.1.0 b12774",
+      "effort": "not configurable",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 2100,
+      "elapsed_s": 265.41,
+      "started_utc_s": 1798070277.78,
+      "output_tokens": 1949,
+      "tools": {
+        "check_lua": 1,
+        "list_files": 1,
+        "read_file": 4,
+        "search": 2,
+        "write_file": 1
+      },
+      "tool_errors": 2,
+      "settings_sha256": "9254eb8e04dbaa1bc1e6c9a1b7ced9f28861284963dbc88ca183e2bced472d5b",
+      "inputs_sha256": "c4f2f8112dd80453ab231fdd63dcc46cbcb5f9ee6de366fd806a70581a532031",
+      "prompt_sha256": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+      "brief_sha256": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+      "events_sha256": "a3a53785ced47097daefdbc257c145880d6801fcf96eb35a4461f302e042310e",
+      "weights_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "source_sha256": "3fdd9de6ffa05c06cdd1da15be63e96c577566a9fc00a492b8ce73e5afcf4d7b",
+      "controls_sha256": "54bd73451de027a4d4542511ab469ebf65bd9cb58a0d02cc02b068439bdba6b4",
+      "delivery_sha256": "360d04ddefb26d93f7e574f242f2b1e85f7b5cfbfda351ec173791d0567a841c",
+      "inspection": null,
+      "manifest_sha256": "7ea2c4794bac11de6f1bbe2de411c9c7bde563de90b40dd6a65058c6eb8bb9c2",
+      "measurements_started": 0,
+      "player": "80.0.21332",
+      "review_stage_sha256": "a536b0a1ef6092a007d1ae2445ca0e142a7d7e8c0c53e9d4ce01dfa74fe1424b",
+      "status": "no_build",
+      "stop_reason": "missing_schema",
+      "trace": null,
+      "edit": "skipped",
+      "note": "The manifest lacked its schema field. Studio stopped before building the ring. No lift or edit followed.",
+      "control_tests": {},
+      "review_sha256": "1e0a3e0e2f40d48c0a0313cde87356e0ebcfae9fc9b3841ff8e12eae9344d053"
+    }
+  ],
+  "unavailable": [
+    {
+      "model": "claude-fable-5-2",
+      "harness": "Claude Code 2.1.357",
+      "status": "quota_blocked",
+      "request": "knocker",
+      "not_started": [
+        "lighthouse",
+        "village"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "brief_sha256": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+      "inputs_sha256": "c4f2f8112dd80453ab231fdd63dcc46cbcb5f9ee6de366fd806a70581a532031",
+      "events_sha256": "37a3978a04e09bbf075cf2bef3fb00342c31941e5b9af3b2cedaf9818f13d246",
+      "settings_sha256": "e6c4b37fac5d4667bc4ed6b1446511b15e7923c253682d31ef35b91ad1640f71",
+      "followup_sha256": "90692d4469e1347be6fc33a14d2f43cf33b20da79f313207cb68b92cfebfeac9"
+    }
+  ],
+  "lift_views": {
+    "astra-63-playback": {
+      "receipt_sha256": "3c197395259ef84edbdab45c238c8570a7d1945f044722fb6c0096562a696d3b",
+      "trace_sha256": "4a82bf7f5b4987b17612bcd4ecc0f32130d739eeffe5b803d13cabeb1a1fbe74",
+      "frames": {
+        "held": {
+          "sha256": "d029169a17e52902729462bd091ebacee80d60a335e096afc7d3177e7b53b711",
+          "wait_ms": 5754,
+          "angle_deg": 53.532841,
+          "camera": [
+            1.519,
+            21.029,
+            1.715,
+            41.53,
+            -24.21
+          ]
+        },
+        "released": {
+          "sha256": "a67fd3dc4dcab3e8baf4b6339f71d831209d5d6fdb757ac15b3f075fa41f2326",
+          "wait_ms": 5837,
+          "angle_deg": -9.249994,
+          "camera": [
+            1.519,
+            21.029,
+            1.715,
+            41.53,
+            -24.21
+          ]
+        }
+      }
+    },
+    "claude-knocker": {
+      "receipt_sha256": "ea16451586e69c61304fa5eeef1c0478a7c60cfb7d7a7865785745de592df11a",
+      "trace_sha256": "4083f0fddb4887854f7cc436e0647be0435f03bba8a2c402b9583571e3dba9ff",
+      "frames": {
+        "held": {
+          "sha256": "1449204471469759677bcbde37376840180924f4f69487d8c376d9f4d54760e3",
+          "wait_ms": 11151,
+          "angle_deg": -5.98562,
+          "camera": [
+            1.519,
+            21.029,
+            1.715,
+            41.53,
+            -24.21
+          ]
+        },
+        "released": {
+          "sha256": "8ce93f80de28245c853bde497a64a0c3fdc9683a1ce2118744e57e6e881b8076",
+          "wait_ms": 12679,
+          "angle_deg": -5.985621,
+          "camera": [
+            1.519,
+            21.029,
+            1.715,
+            41.53,
+            -24.21
+          ]
+        }
+      }
+    },
+    "sonnet-knocker": {
+      "receipt_sha256": "dd66e7828a5fc931a621cfd742d01b0e5696d6e652b37f66a0b6b4fd19d31b83",
+      "trace_sha256": "a243e57584b8e1728cf02ba6531c5aebd13051defa26fe0f4e5447ab1c66dc6b",
+      "frames": {
+        "held": {
+          "sha256": "1dfc565b556a06423ae668d47538e58d7edc452845c633957cc141f16008846e",
+          "wait_ms": 7627,
+          "angle_deg": 60.077213,
+          "camera": [
+            1.519,
+            21.029,
+            1.715,
+            41.53,
+            -24.21
+          ]
+        },
+        "released": {
+          "sha256": "1d98abc79cda0388567205809b312b15b2ec9a36429170e5b80af574e7623b45",
+          "wait_ms": 7692,
+          "angle_deg": -0.095732,
+          "camera": [
+            1.519,
+            21.029,
+            1.715,
+            41.53,
+            -24.21
+          ]
+        }
+      }
+    }
+  }
+}

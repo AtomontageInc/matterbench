@@ -1,0 +1,62 @@
+{
+  "turn": 2,
+  "summary": {
+    "edited_files": 2,
+    "edited_bytes_after": 68557,
+    "bytes_before_edited_or_removed": 56805,
+    "inserted": 359,
+    "deleted": 37,
+    "deleted_in_existing": 37,
+    "added_in_existing": 299,
+    "inserted_in_new_files": 60,
+    "new_files": 1,
+    "new_bytes_after": 2699,
+    "previous_custom_lines": 1638,
+    "previous_custom_bytes": 66974,
+    "current_custom_lines": 1960,
+    "current_custom_bytes": 79966
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 1,
+    "code": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 3674,
+      "after_bytes": 5133,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 1317243,
+      "after_bytes": 1348589,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 53131,
+      "after_bytes": 63424,
+      "path": "src/main.js",
+      "added": 299,
+      "removed": 37,
+      "before_lines": 1349,
+      "after_lines": 1611
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2699,
+      "path": "src/river.js",
+      "added": 60,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 60
+    }
+  ]
+}

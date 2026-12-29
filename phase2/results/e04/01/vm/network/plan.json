@@ -1,0 +1,62 @@
+{
+  "steps": [
+    [
+      "landing",
+      0,
+      10
+    ],
+    [
+      "west",
+      -5.8,
+      7.5
+    ],
+    [
+      "apiary",
+      -7,
+      1
+    ],
+    [
+      "weaver",
+      -6,
+      -5
+    ],
+    [
+      "clock",
+      0,
+      -9
+    ],
+    [
+      "botanist",
+      6,
+      -5
+    ],
+    [
+      "bakery",
+      7,
+      1
+    ],
+    [
+      "east",
+      5.8,
+      7.5
+    ],
+    [
+      "complete",
+      0,
+      10
+    ]
+  ],
+  "mode": "Separate actor. Reset with the submitted function, then call its travel function at 60 Hz with direction inputs. Record every sixth step and every endpoint. No position writes after reset. The direction is recomputed at each step. No contact with the actual guest controls.",
+  "reached_legs": [
+    "spawn",
+    "landing",
+    "west",
+    "apiary",
+    "weaver",
+    "clock",
+    "botanist",
+    "bakery",
+    "east",
+    "complete"
+  ]
+}

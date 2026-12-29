@@ -1,0 +1,134 @@
+[
+  {
+    "player": 1,
+    "clock": "Controlled requestAnimationFrame",
+    "device": "portrait",
+    "observer": "Chromium with ANGLE Metal enabled for additional observation"
+  },
+  {
+    "tag": "start",
+    "frame": 10,
+    "simulation_ms": 2116.6667,
+    "wall_s": 3.47,
+    "file": "start.jpg",
+    "sha256": "c75ad07a98670cfef350edabc6fc2b433b9bdfe8255a5524ace7c6d485e97111"
+  },
+  {
+    "after": 10,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 10,
+    "stick": [
+      81.0,
+      740.0,
+      84.60561751396436,
+      692.0152740724405
+    ],
+    "held_ms": 2671.232876712329
+  },
+  {
+    "after": 43,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 43,
+    "stick": [
+      81.0,
+      740.0,
+      42.01144620210877,
+      711.7966833023323
+    ],
+    "held_ms": 868.3503013331248
+  },
+  {
+    "after": 55,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 55,
+    "stick": [
+      81.0,
+      740.0,
+      32.924553799673674,
+      737.9297650762463
+    ],
+    "held_ms": 247.74830412601185
+  },
+  {
+    "after": 59,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 59,
+    "stick": [
+      81.0,
+      740.0,
+      33.01527209615864,
+      736.3944087871323
+    ],
+    "held_ms": 154.79452054796843
+  },
+  {
+    "after": 62,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 62,
+    "stick": [
+      81.0,
+      740.0,
+      33.01527411223163,
+      736.3943819564835
+    ],
+    "held_ms": 154.7945205479452
+  },
+  {
+    "tag": "halted",
+    "frame": 65,
+    "simulation_ms": 6368.5872,
+    "wall_s": 5.348,
+    "file": "halted.jpg",
+    "sha256": "b18db5d9ea883c8294f87b9e0e5eca864ed14e8b1940c0d43adc95f8c11c4649"
+  }
+]

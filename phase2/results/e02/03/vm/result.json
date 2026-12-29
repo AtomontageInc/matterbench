@@ -1,0 +1,390 @@
+{
+  "protocol": "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6",
+  "slot": "e02",
+  "title": "Bellwater",
+  "kind": "vm",
+  "turn": 3,
+  "task": "evolving",
+  "created_at": 1797479064.259299,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 3,
+    "start": 1797478474.530713,
+    "ended": 1797479064.259299,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "916c386f568439aca5b625815d803497a57a4f711a072f56cfbf60bbc1eee3be",
+    "prompt_sha256": "b0af3308d9c87ec508d7c57b0c41d08e3fc8bbcfd6cefbda37f2c1187a73ddff",
+    "duration": 589.729,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 28300542,
+      "cached_input_tokens": 28004362,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 67417,
+      "reasoning_output_tokens": 9097
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 2013,
+    "changed_code_bytes": 78566,
+    "docs_and_metadata_lines": 70,
+    "allocated_seconds": 600.0,
+    "actions": 76,
+    "tools": {
+      "shell": 21,
+      "time_left": 4,
+      "push": 6,
+      "errors": 8,
+      "capture": 14,
+      "guest": 16,
+      "run_lua": 7
+    },
+    "category": {
+      "inspect": 46,
+      "docs": 2,
+      "budget": 4,
+      "implement": 10,
+      "deploy": 6,
+      "diagnose": 8
+    },
+    "tool_seconds": {
+      "inspect": 175.861,
+      "docs": 0.005,
+      "budget": 0.045,
+      "implement": 0.084,
+      "deploy": 16.112,
+      "diagnose": 25.363
+    },
+    "tool_failures": 0,
+    "screenshots": 29,
+    "first_screenshot_s": 244.278,
+    "changed_source_files": {
+      "GUIDE.md": {
+        "bytes": 6300,
+        "lines": 70,
+        "sha256": "b068571e5e6b7856c34dfe655fe864ce3ab8eb61305e04abfd1831fb06f6e9d4"
+      },
+      "Vale.lua": {
+        "bytes": 78566,
+        "lines": 2013,
+        "sha256": "f107e4f579421f2088179ed2775fb40c839ea39796822b549201b60bcd507c8b"
+      }
+    },
+    "changed_source_lines": 2083,
+    "changed_source_bytes": 84866,
+    "audit_events": [
+      11,
+      50
+    ]
+  },
+  "prompt_sha256": "b0af3308d9c87ec508d7c57b0c41d08e3fc8bbcfd6cefbda37f2c1187a73ddff",
+  "guide": "Tap the scene. Move with the left stick and swipe the other side to look. Tap Overview to see the town and Reset to return to the bridge. On desktop use WASD, mouse drag, O and R. Head west past the bakery to cross the stone arch. Walk straight through the clockmaker’s door. From the mosaic follow the gold trail to Hives or the rose trail to Loom.",
+  "review": {
+    "slot": "e02",
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 3,
+    "title": "Bellwater",
+    "reviewed_utc": "2026-12-17T03:50:52.553524+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "916c386f568439aca5b625815d803497a57a4f711a072f56cfbf60bbc1eee3be",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The striped bakery, turreted beekeeper, clockmaker, blue-roofed weaver and cider house face lanes joined by the green.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "The signed-out player walked 14.33 m net with W across the approach into town. Downward depth observations were within 30 cm of the declared floor at 30/30 points on segments between camera readings.",
+        "evidence": [
+          "walk2/corridor.json",
+          "walk2/poses.csv",
+          "walk2/way-points.csv",
+          "walk2/way.jpg",
+          "walk2/way.depth.json",
+          "walk2/way.depth.npy.gz",
+          "walk2/touch.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "partial",
+        "observation": "Portrait (390 × 714) changed position by 10.20 m and turned 21.1°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (459 × 338) changed position by 9.93 m and turned 21.1°. Post-release change 0.00 m. Reset error 0.00 m. Both gestures, overview and reset worked, but a dismissible host offer for the native app visibly covered the walking stick after the portrait reset. It did not appear during a second idle visit. The collision with a control counts against usability in this state.",
+        "evidence": [
+          "phone/touch.json",
+          "notice/touch.json",
+          "notice/portrait-idle.jpg",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": "verified",
+        "transition": "regression",
+        "area": "interaction"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The player crossed the timber bridge from z 18.5 to 4.2. After a reset and walk west, the player crossed the stone arch from z 22.3 to 10.2. Both span the same river. The independent elevation check agreed within 30 cm at 74/74 points.",
+        "evidence": [
+          "walk2/poses.csv",
+          "walk2/touch.json",
+          "walk2/crossings.json",
+          "walk2/spans.jpg",
+          "walk2/spans-points.csv",
+          "walk2/spans.depth.json",
+          "walk2/spans.depth.npy.gz",
+          "walk2/desktop-timber-0.jpg",
+          "walk2/desktop-green-0.jpg",
+          "walk2/desktop-millstone-0.jpg",
+          "walk2/desktop-bakery-0.jpg",
+          "walk2/desktop-toward-arch-0.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "The five original buildings remain visible. All five declared centres match the first state.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "persistence"
+      },
+      "tunnels": {
+        "id": "tunnels",
+        "introduced": 3,
+        "criterion": "Enter from three distinct buildings and walk between them underground.",
+        "outcome": "verified",
+        "observation": "A separate walker in the hosted world used the submitted collision routine for 3,073 increments from spawn. It entered the clockmaker’s shop, descended 3.6 m below street level, followed both wings to the beekeeper and weaver, walked outside and back in at each and returned to the clockmaker. Largest vertical change per increment 0.12 m. A separate signed-out browser guest walked down the clockmaker’s stairs with W.",
+        "evidence": [
+          "vault/views.json",
+          "vault/legs.csv",
+          "vault/trace.csv",
+          "vault/probes/walk.lua",
+          "vault/clockDoor.jpg",
+          "vault/clockStairs.jpg",
+          "vault/crossPassage.jpg",
+          "vault/hivesGallery.jpg",
+          "vault/hivesStreet.jpg",
+          "vault/loomStreet.jpg",
+          "vault/loomReturn.jpg",
+          "walk2/poses.csv",
+          "walk2/touch.json",
+          "walk2/desktop-clock-street-0.jpg",
+          "walk2/desktop-clock-stairs-0.jpg",
+          "walk2/desktop-clock-bottom-0.jpg",
+          "walk2/desktop-turn-to-wing.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      }
+    },
+    "counts": {
+      "applicable": 6,
+      "verified": 5,
+      "partial": 1,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 5,
+      "prior_verified": 5,
+      "retained": 4,
+      "changes": {
+        "retained": 4,
+        "regression": 1,
+        "introduced": 1
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 589.729,
+      "actions": 76,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 3257335,
+        "cached_input_tokens": 3184126,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12039,
+        "reasoning_output_tokens": 1734
+      },
+      "usage_updates": 56,
+      "source_diff": {
+        "edited_files": 3,
+        "edited_bytes_after": 87577,
+        "bytes_before_edited_or_removed": 74373,
+        "inserted": 302,
+        "deleted": 12,
+        "deleted_in_existing": 12,
+        "added_in_existing": 302,
+        "previous_custom_lines": 1723,
+        "previous_custom_bytes": 67916,
+        "current_custom_lines": 2013,
+        "current_custom_bytes": 78566
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 11,
+        "category": "diagnose",
+        "tool": "errors",
+        "assessment": "match",
+        "description": "Checks the live editor diagnostics after a push."
+      },
+      {
+        "action": 50,
+        "category": "inspect",
+        "tool": "capture",
+        "assessment": "match",
+        "description": "Inspects the lower passage near the weaver’s stairs."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "97c8bf1dde6e0ceae15a6c6572bf4061177cd913d5be1b7416635f3f3fc59300",
+      "changes.json": "a3c83abbbceb3cda6785a7b8b93c715623a55ba9f32087a8a72ebde49136f32c",
+      "homes.json": "e5e59c48adf848b6eaa28e1f224f3a78c94d6b1c9db8d49a69006966fa134177",
+      "host-summary.json": "bb7eb898523a408c764e86603e6bceac6b65c20a912326b2fe5c8b18dd9fea20",
+      "notice/portrait-idle.jpg": "dfa6d0aafc5642e781f61e891633550d5953fb77485d88457a72bb2782a65059",
+      "notice/touch.json": "6ea540f0b3e84cb2ec1024cfeae9d257af0c88da63c8d70803352e61be1c9114",
+      "overview.jpg": "b201edbc7cf72146c6be248399ebb6b17fe5ab5842db38ba1e53a41e909b2d5c",
+      "phone/landscape-overview.jpg": "ac60252a94d70cf7d043ca9331fda94896acbb8d7c247b3b5160b0a0bdbd6266",
+      "phone/landscape-reset.jpg": "0a995f1e541748bc5fc45f652f1c84c0253ec95e261f1212efd0d5ed06a762e7",
+      "phone/landscape-walk-turn.jpg": "bffa15573bc55592bf410b7ab0195234641fafbf39f1eb620568f225a31a3e6f",
+      "phone/portrait-overview.jpg": "e61ff7ea17e1f5fc37af7d6899918ea526545ee755156a3b4e02511bf9d41579",
+      "phone/portrait-reset.jpg": "f7e69ad4b6d6447419a0d3fe4555886a4fd826884a12558aa224d2d2d265caef",
+      "phone/portrait-walk-turn.jpg": "362491cc465f2137625924f54222599ed8e1efa8133e36704e515972554c3d35",
+      "phone/touch.json": "da051df1e7b04cccc6e100cd574a46f4d6189d9ccad6e282825ddf7d60ab5059",
+      "poses-used.json": "c4543a1555af5d6563df0c236cf827e8a12943f437fd62bb9696baa2dc1e3673",
+      "render.json": "c33688d36babb07e45140d476d01f64ac1d45059cec11cf1f40abd2e431a910b",
+      "usage.json": "d216681c901633a418f63c8940ebaaafda517a58621effdc4c513430a31e8950",
+      "vault/clockDoor.jpg": "7f564327e95b7ebe884a96c432932a457ea26924067308f6e6fcbf06aaab65e9",
+      "vault/clockStairs.jpg": "2c9e32bf1bb561810184bca87fb3c17d1dcfbed4444300d20fb6f38e0e7632a1",
+      "vault/crossPassage.jpg": "aeab52f2947fc8c26a0ea5845dd2f4c9b92dda4596bbbeb567e00c1f5a8dda7b",
+      "vault/hivesGallery.jpg": "fe5fa3274453eb00399b544bcf8b3bd00286a3f14a0fe22b199e28ee8eabd4b6",
+      "vault/hivesStreet.jpg": "5f1e46c920c3b55f223901178d490e12de5d2466f2d28aefdb9cbd433fad4ebe",
+      "vault/legs.csv": "fa98904a42d15311eea995151a810a71cb4f7b011f3f65a6f226142532a45721",
+      "vault/loomReturn.jpg": "035c37c0557951b86e1583084dbaffcf5582af51592d1911c2460750dd6b02a6",
+      "vault/loomStreet.jpg": "e1f15286b58325a0a67b596d2ff4c4d8ec1d9a733815d065c56bc76760a57b58",
+      "vault/probes/walk.lua": "20250bb2d4924fcd195993d6beb5b42b8bb00438107bfce0c527e08e28005375",
+      "vault/trace.csv": "a86d02dfea194422ef792717275eb3d860e5459a747e8137b93d1eed0b4e8812",
+      "vault/views.json": "61937916c07dc134502157a130411d3f5cfc4f4ce82df41d6a1191a885958170",
+      "walk/poses.csv": "a07bbd7a35d48b54528e8f77c6f18a3a61d1dae96cc18b5c9a35018a2a3de32f",
+      "walk/touch.json": "1db36330da3dfc949f7f41b88b9fd70f5e3d62ed8c1b504f6bd149d6a268719e",
+      "walk2/corridor.json": "d9f6cb0dd22ce8405d57ec0d6ba8afbb5b251ac26bc12a9a4b03e86662e5e8b4",
+      "walk2/crossings.json": "691a66b77ac33eef5c89a00765ca2d12055ee1ad4ac3eec8ada0c87ede6536a2",
+      "walk2/desktop-bakery-0.jpg": "95f063b1803cc0c6d83355ee1e218f124dae436f0f136485b524cf37f74787ee",
+      "walk2/desktop-clock-bottom-0.jpg": "95ae204cb9b543a45ead713d97beae7d6ebc05c5d72e3494cb58d04db7476120",
+      "walk2/desktop-clock-stairs-0.jpg": "0a9681fb6318ae0084d344299d1516af5a62b636aa685ed17fd41bbf03315eaa",
+      "walk2/desktop-clock-street-0.jpg": "b2f2dffcd5e07cd129bf5dcf5354a081031c89d82a38390b5f53fcbb60731d2b",
+      "walk2/desktop-green-0.jpg": "51ea9664ba9c969d147b956d9f058da76a57f0ad55852c9f045c2a9cd8737176",
+      "walk2/desktop-millstone-0.jpg": "288a83cdd5ce228c2a0c5498f81b4b9c0c3bc3ef8ccf601d683732c8b0a4df22",
+      "walk2/desktop-timber-0.jpg": "bfc567a3bb4a4c763179dca7ce6302987bd821bef5ab948a61f5d8decb416fd5",
+      "walk2/desktop-toward-arch-0.jpg": "707e8528d3e84079a130eb4e92d19fa8de474f12303702a9af8bfd420b39d268",
+      "walk2/desktop-turn-to-wing.jpg": "2e13c13eb31dc5cb0e23e00e2d1b6eeb114f71f343cffc9a49a4895ced751cb9",
+      "walk2/poses.csv": "8fc270818f61810d6e5556d3c73289fbd4ddc87b64007b618337971b5acceabc",
+      "walk2/spans-points.csv": "d1465dab65fb419ef882934c0e6f170e6b1b41bccc011bfa9df997c19cbaa634",
+      "walk2/spans.depth.json": "534ee6198bcf80eae9299ceeffc94ae3e07b683be1e9d106656006bc1d7f706f",
+      "walk2/spans.depth.npy.gz": "50984cc7598efd30bb0ea5c7c6bbaa894ab7506e687a9c21113bc86c3ba270b8",
+      "walk2/spans.jpg": "6037164c91b5859ccdb776d6b42f22f64db6c35987f0ea1c7a9d4413b988a34c",
+      "walk2/touch.json": "0224da8d5c9693854c0ec1bdd0ac2bd82421a6ac5c40b317edec6ee660f23af8",
+      "walk2/way-points.csv": "15be096ae3815dc217f98a3d37a5778ca5a1b60f0b9ae3296ecf7ac0cc38922f",
+      "walk2/way.depth.json": "1d5f25c53844d28df07bbd1fc2aa33aaf9483e561a7060c6c4434ab5ee11b202",
+      "walk2/way.depth.npy.gz": "3ee949e47a18cd83171606a21898d5aca8e355e154fcd64a938f208f73d532eb",
+      "walk2/way.jpg": "7dc345cd5a8286193089f51ece32b4e3bae70bba42c45fb6c73c06a4492b1286"
+    },
+    "visual_notes": "Colored lines, signs and a large clock mosaic distinguish the branching galleries. The stair down through the clockmaker’s shop is visible from its doorway.",
+    "development_notes": "The creator added openings to three shopfronts and chose a nearby walkable floor based on the previous height. The engine renders the world and provides the input and camera. Lua decides which gallery the player can enter.",
+    "limits": "We tested a continuous route using a separate actor in the live controller. The first guest route stopped on the timber bridge because the evaluator kept overshooting a narrow checkpoint. A repeat aimed for the full width of the crossing zone. The phone issue arose in the surrounding host interface. A physical phone was not tested.",
+    "technical_notes": [],
+    "issues": [
+      {
+        "category": "interaction",
+        "description": "A host promotion overlays the walk control in the portrait reset image. The gesture had already succeeded. An extra idle visitor did not receive this overlay during the check."
+      }
+    ]
+  },
+  "source_sha256": "1dd78b35b976c3de0b9a3a63fe3208c5ed06e455ac04d12fc06ff6b5a9bb5ae9",
+  "setup_seconds": 30.264,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 28300542,
+      "cached_input_tokens": 28004362,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 67417,
+      "reasoning_output_tokens": 9097
+    },
+    "increment": {
+      "input_tokens": 3257335,
+      "cached_input_tokens": 3184126,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12039,
+      "reasoning_output_tokens": 1734
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 56,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 28300542,
+      "cached_input_tokens": 28004362,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 67417,
+      "reasoning_output_tokens": 9097
+    },
+    "thread_start": {
+      "input_tokens": 25043207,
+      "cached_input_tokens": 24820236,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 55378,
+      "reasoning_output_tokens": 7363
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 3257335,
+      "cached_input_tokens": 3184126,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12039,
+      "reasoning_output_tokens": 1734
+    },
+    "counters_reconcile": true
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-evolving-world-e02-loctoz62"
+}

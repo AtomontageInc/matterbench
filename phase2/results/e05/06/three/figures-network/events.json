@@ -1,0 +1,357 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.711
+  },
+  {
+    "target": [
+      0,
+      14.4
+    ],
+    "from_frame": 2,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "landing",
+    "frame": 21,
+    "simulation_ms": 2849.1954,
+    "wall_s": 1.898
+  },
+  {
+    "target": [
+      -3.12,
+      11.86
+    ],
+    "from_frame": 21,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "stripe",
+    "frame": 32,
+    "simulation_ms": 4424.4087,
+    "wall_s": 1.969
+  },
+  {
+    "target": [
+      -6.24,
+      11.5
+    ],
+    "from_frame": 32,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "baker",
+    "frame": 42,
+    "simulation_ms": 5767.4768,
+    "wall_s": 2.023,
+    "file": "baker.jpg",
+    "sha256": "670df47c1bc01deb4273518c6302d0e538202de2d3f2db8abf7c5db980a4ece2"
+  },
+  {
+    "target": [
+      -3.3,
+      10.4
+    ],
+    "from_frame": 42,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "west",
+    "frame": 52,
+    "simulation_ms": 7133.234,
+    "wall_s": 2.104
+  },
+  {
+    "target": [
+      -3.2,
+      6.6
+    ],
+    "from_frame": 52,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "path",
+    "frame": 62,
+    "simulation_ms": 8594.234,
+    "wall_s": 2.144
+  },
+  {
+    "target": [
+      -3.55,
+      2
+    ],
+    "from_frame": 62,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "west-square",
+    "frame": 75,
+    "simulation_ms": 10356.7838,
+    "wall_s": 2.198
+  },
+  {
+    "target": [
+      -5.34,
+      -3.14
+    ],
+    "from_frame": 75,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 90,
+    "simulation_ms": 12468.1459,
+    "wall_s": 2.26
+  },
+  {
+    "target": [
+      -8.28,
+      -2.97
+    ],
+    "from_frame": 90,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "roses",
+    "frame": 100,
+    "simulation_ms": 13717.6238,
+    "wall_s": 2.306,
+    "file": "roses.jpg",
+    "sha256": "03a10446472de67b519d75f2d978fc69ede7e97a75dc4e86229b7db29eadb5e4"
+  },
+  {
+    "target": [
+      -5,
+      -3.5
+    ],
+    "from_frame": 100,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "corner",
+    "frame": 110,
+    "simulation_ms": 15088.0069,
+    "wall_s": 2.367
+  },
+  {
+    "target": [
+      -0.6,
+      -4
+    ],
+    "from_frame": 110,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "clock-lane",
+    "frame": 122,
+    "simulation_ms": 16812.4173,
+    "wall_s": 2.414
+  },
+  {
+    "target": [
+      -0.6,
+      -7.02
+    ],
+    "from_frame": 122,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "clock",
+    "frame": 131,
+    "simulation_ms": 18105.7242,
+    "wall_s": 2.458,
+    "file": "clock.jpg",
+    "sha256": "0958321bf05c6bee186765497a6466994b6d52f4847567537d7a9e409414b0c1"
+  },
+  {
+    "target": [
+      -0.32,
+      -4.28
+    ],
+    "from_frame": 131,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "north",
+    "frame": 140,
+    "simulation_ms": 19316.4081,
+    "wall_s": 2.52
+  },
+  {
+    "target": [
+      5.18,
+      -3.42
+    ],
+    "from_frame": 140,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "east-corner",
+    "frame": 154,
+    "simulation_ms": 21379.6072,
+    "wall_s": 2.566
+  },
+  {
+    "target": [
+      8.77,
+      -3.16
+    ],
+    "from_frame": 154,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "honey",
+    "frame": 164,
+    "simulation_ms": 22830.9222,
+    "wall_s": 2.615,
+    "file": "honey.jpg",
+    "sha256": "e45dcda7c3eb4f974cff49e0b507020c8940e3fd4bcd39e320a9d214184054b3"
+  },
+  {
+    "target": [
+      5.35,
+      -3.19
+    ],
+    "from_frame": 164,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "right",
+    "frame": 174,
+    "simulation_ms": 24191.4106,
+    "wall_s": 2.674
+  },
+  {
+    "target": [
+      3.65,
+      2.1
+    ],
+    "from_frame": 174,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "east-square",
+    "frame": 189,
+    "simulation_ms": 26302.267,
+    "wall_s": 2.742
+  },
+  {
+    "target": [
+      3.15,
+      7.19
+    ],
+    "from_frame": 189,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "by-shop",
+    "frame": 202,
+    "simulation_ms": 28199.7233,
+    "wall_s": 2.809
+  },
+  {
+    "target": [
+      6.42,
+      10.9
+    ],
+    "from_frame": 202,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "inn",
+    "frame": 215,
+    "simulation_ms": 30038.3206,
+    "wall_s": 2.872,
+    "file": "inn.jpg",
+    "sha256": "eb322b9eb94d3e32fb726267afd940bc37ab2bf552ba9e36bb399ab383a7b48e"
+  },
+  {
+    "target": [
+      3.41,
+      11.32
+    ],
+    "from_frame": 215,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "leave",
+    "frame": 224,
+    "simulation_ms": 31338.0758,
+    "wall_s": 2.943
+  },
+  {
+    "target": [
+      0,
+      14.4
+    ],
+    "from_frame": 224,
+    "speed": 3.48,
+    "max_step_ms": 153,
+    "keys": []
+  },
+  {
+    "tag": "complete",
+    "frame": 236,
+    "simulation_ms": 33066.4622,
+    "wall_s": 3.008,
+    "file": "complete.jpg",
+    "sha256": "28cd964eb01db39ac40baab4ea29259ba87fce3fa613452da4b156917910276f"
+  },
+  {
+    "tag": "later-1",
+    "frame": 262,
+    "simulation_ms": 36966.4622,
+    "wall_s": 4.769
+  },
+  {
+    "tag": "later-2",
+    "frame": 319,
+    "simulation_ms": 45666.4622,
+    "wall_s": 5.021
+  }
+]

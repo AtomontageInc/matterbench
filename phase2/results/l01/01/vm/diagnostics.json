@@ -1,0 +1,135 @@
+{
+  "scope": "Bounded diagnostics matched to the recorded actions. A server timeout leaves the command outcome unknown.",
+  "events": [
+    {
+      "action": 45,
+      "tool": "run_lua",
+      "start_s": 308.871,
+      "end_s": 320.72,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "The engine did not answer the Lua command within the request window."
+    },
+    {
+      "action": 53,
+      "tool": "guest",
+      "start_s": 416.978,
+      "end_s": 461.371,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture the guest game surface at this step."
+    },
+    {
+      "action": 64,
+      "tool": "guest",
+      "start_s": 550.54,
+      "end_s": 563.817,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture the guest game surface at this step."
+    },
+    {
+      "action": 74,
+      "tool": "capture",
+      "start_s": 602.138,
+      "end_s": 613.489,
+      "status": "completed",
+      "code": "1",
+      "term": "Screenshot failed: HTTP 504",
+      "note": "The requested editor screenshot timed out."
+    },
+    {
+      "action": 95,
+      "tool": "run_lua",
+      "start_s": 717.894,
+      "end_s": 729.273,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "The engine did not answer the Lua command within the request window."
+    },
+    {
+      "action": 127,
+      "tool": "guest",
+      "start_s": 1001.389,
+      "end_s": 1021.591,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture the guest game surface at this step."
+    },
+    {
+      "action": 150,
+      "tool": "guest",
+      "start_s": 1161.236,
+      "end_s": 1181.425,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture the guest game surface at this step."
+    },
+    {
+      "action": 173,
+      "tool": "guest",
+      "start_s": 1436.177,
+      "end_s": 1453.068,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture the guest game surface at this step."
+    },
+    {
+      "action": 178,
+      "tool": "run_lua",
+      "start_s": 1514.045,
+      "end_s": 1540.375,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "The engine did not answer the Lua command within the request window."
+    },
+    {
+      "action": 181,
+      "tool": "run_lua",
+      "start_s": 1557.72,
+      "end_s": 1569.612,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "The engine did not answer the Lua command within the request window."
+    },
+    {
+      "action": 186,
+      "tool": "guest",
+      "start_s": 1606.996,
+      "end_s": 1655.756,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture the guest game surface at this step."
+    },
+    {
+      "action": 191,
+      "tool": "run_lua",
+      "start_s": 1697.884,
+      "end_s": 1709.807,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "The engine did not answer the Lua command within the request window."
+    },
+    {
+      "action": 194,
+      "tool": "run_lua",
+      "start_s": 1723.081,
+      "end_s": 1734.512,
+      "status": "completed",
+      "code": "3",
+      "term": "HTTP 504",
+      "note": "The engine did not answer the Lua command within the request window."
+    }
+  ]
+}

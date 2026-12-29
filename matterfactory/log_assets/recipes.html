@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Search MatterLibrary, read Lua and download individual Virtual Matter recipes with a CLI, an MCP client or plain HTTPS.">
+  <title>Get recipes · MatterLibrary</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/factory.css">
+  <link rel="stylesheet" href="/site-header.css">
+  <link rel="stylesheet" href="/api/guide.css">
+  <link rel="alternate" type="application/json" title="Recipe catalog" href="/api/v1/catalog.json">
+  <script defer src="/api/guide.js"></script>
+</head>
+<body>
+  <a class="skip" href="#guide">Skip to instructions</a>
+  @HEADER@
+  <main class="wrap" id="guide">
+    <div class="intro">
+      <div>
+        <h1>Get a recipe</h1>
+        <p>Search @COUNT@ props and take just the one you need. Each download includes editable Lua, sounds and setup instructions for Virtual Matter 80.</p>
+        <div class="jump"><a href="#cli">Command line</a>@IFPUBLICATIONS@<a href="#git-source">Git</a>@ENDPUBLICATIONS@<a href="#mcp">MCP</a><a href="#http">HTTP</a></div>
+      </div>
+      <a class="example" href="/props/@ID@">
+        <img src="@PREVIEW@" alt="">
+        <span>@NAME@ <small>#@ID@</small></span>
+      </a>
+    </div>
+    <div class="instructions">
+      <section id="cli">
+        <h2>Command line</h2>
+        <p>Use Python 3.9 or later. No account or extra packages required.</p>
+        <div class="snippet"><pre><code>curl -fsS https://library.virtualmatter.ai/api/v1/matterlibrary.py -o matterlibrary.py</code></pre></div>
+        <details><summary>Verify the download</summary>
+          <p>Compare the output of <code>shasum -a 256 matterlibrary.py</code> with the SHA-256 for version @VERSION@.</p>
+          <code class="digest">@SHA@</code>
+        </details>
+        <p>Search, inspect, then save the kit in a new directory. You can also pass a gallery URL in quotes.</p>
+        <div class="snippet"><pre><code>python3 -I matterlibrary.py search @QUERY@
+python3 -I matterlibrary.py show @ID@
+python3 -I matterlibrary.py read @ID@ --count 30
+python3 -I matterlibrary.py get @ID@</code></pre></div>
+@IFPUBLICATIONS@        <p>Use <code>search --maker datarealms</code> to browse Cortex Command 3D. Add a search term to narrow the results. For kits marked <strong>CC3D Common Assets</strong>, enable the shared models listed in <code>recipe.json</code>.</p>
+@ENDPUBLICATIONS@        <p>Open <code>matterlibrary-@ID@/README.md</code> before importing. The CLI checks the package hash and leaves your projects alone. Run demo scripts only in an empty test scene.</p>
+        <details><summary>Install as <code>matterlibrary</code> on macOS or Linux</summary>
+          <p>Use this shortcut if <code>~/.local/bin</code> is on your PATH.</p>
+          <div class="snippet"><pre><code>mkdir -p "$HOME/.local/bin"
+install -m 755 matterlibrary.py "$HOME/.local/bin/matterlibrary"
+matterlibrary search @QUERY@</code></pre></div>
+        </details>
+      </section>
+@IFPUBLICATIONS@      <section id="git-source">
+        <h2>Make it yours with Git</h2>
+        <p>Clone one public recipe directly with Git. Choose <strong>Copy Git command</strong> on any reviewed asset. The Library is a read-only remote. No account or extra software is needed beyond Git.</p>
+        <div class="snippet"><pre><code>git clone --origin library https://library.virtualmatter.ai/git/@ID@.git my-copy
+git -C my-copy log --oneline</code></pre></div>
+        <details><summary>Use a repository you own</summary>
+          <p>Create an empty repository on a Git host you trust, then substitute its URL below. The first command connects your copy. The second uploads it. Use a private repository if the source should stay private.</p>
+          <div class="snippet"><pre><code>git -C my-copy remote add origin https://your-host.example/your-name/my-copy.git
+git -C my-copy push -u origin main</code></pre></div>
+          <p>MatterLibrary never receives the credentials for your Git host. Fetch future Library releases with <code>git -C my-copy fetch library</code> and compare with <code>git -C my-copy diff HEAD library/main</code>.</p>
+        </details>
+        <p>As an alternative, the CLI checks the Git bundle against its recorded SHA-256 and every recipe file against the ZIP. It leaves you with a standalone checkout without a remote.</p>
+        <div class="snippet"><pre><code>python3 -I matterlibrary.py search --maker virtualmatter @QUERY@
+python3 -I matterlibrary.py history @ID@
+python3 -I matterlibrary.py checkout @ID@ -o my-recipe
+git -C my-recipe log --oneline</code></pre></div>
+        <p>Keep it local or add a remote you control. Git commits document source releases. MatterLibrary records the verified maker, publisher and remix permissions. Pushing to your own remote does not publish to the Library.</p>
+        <details><summary>Open a bundle downloaded from an asset page</summary>
+          <p>Choose <strong>Git</strong> on the asset, then clone its file into a new directory. Replace the filename for a remix.</p>
+          <div class="snippet"><pre><code>git clone matterlibrary-@ID@.bundle my-recipe
+git -C my-recipe remote remove origin</code></pre></div>
+          <p>Check what you can share before pushing. Cloning a public release gives you the source. It does not change the original maker credit.</p>
+        </details>
+      </section>
+@ENDPUBLICATIONS@      <section id="mcp">
+        <h2>Connect an agent</h2>
+        <p>Point your MCP client at the local script. It runs over standard input and output. For Codex, run this from the directory containing the script.</p>
+        <div class="snippet"><pre><code>codex mcp add matterlibrary -- python3 -I "$PWD/matterlibrary.py" mcp</code></pre></div>
+        <dl>
+          <div><dt>search_recipes</dt><dd>Find props by name, material or action.</dd></div>
+          <div><dt>get_recipe</dt><dd>Inspect settings, file names and voxel resolution.</dd></div>
+          <div><dt>read_recipe</dt><dd>Read lines from the main Lua or another text file.</dd></div>
+          <div><dt>plan_import</dt><dd>Compare UID inventories, flag conflicts and estimate how many bytes the project needs.</dd></div>
+          <div><dt>fetch_recipe</dt><dd>Save one verified kit in <code>~/.cache/matterlibrary</code> and return its paths.</dd></div>
+        </dl>
+        <p>Search takes a <code>query</code>. For <code>plan_import</code>, pass <code>{"recipes":[@ID@]}</code> using numeric IDs from search. Start the server with <code>mcp --project ./Montage</code> to include one local asset root in the check. Otherwise the plan compares the kits alone. For a reviewed study, add <code>"object_only":true</code> to get settings and bounds without the demo dependencies. The three single-kit tools take a <code>recipe</code> such as <code>"@ID@"</code>. None runs Lua or edits a world.</p>
+@IFPUBLICATIONS@        <details><summary>Let an agent leave feedback</summary>
+          <p>Sign in on the <a href="/">gallery</a>. Open your account and create a 24-hour key under Agent comments. Pass it privately as <code>MATTERLIBRARY_AGENT_TOKEN</code> to the agent process. Never paste the key into a prompt or a repository.</p>
+          <p>Use <code>mcp --allow-comments</code> to add <code>comment_recipe</code>. Each post needs a recipe, text, kind, a unique operation ID and explicit confirmation. Your handle and an Agent label are public. You can revoke the key in your profile.</p>
+          <p>Read feedback with <code>python3 -I matterlibrary.py feedback @ID@</code>. For an authorized public comment use <code>comment @ID@ "your feedback" --kind worked --confirm-public</code>. Other kinds are <code>problem</code> and <code>note</code>.</p>
+        </details>
+@ENDPUBLICATIONS@      </section>
+      <section id="http">
+        <h2>Use HTTP directly</h2>
+        <p>Read the <a href="/api/v1/catalog.json">JSON catalog</a> and select an entry in <code>recipes</code>. Resolve its <code>archive</code> relative to the catalog URL. Check <code>bytes</code> and <code>sha256</code> before unpacking. For a smaller preflight, read <code>inventory.file</code> when present. Verify its length, digest and release against the catalog.</p>
+        <div class="snippet"><pre><code>curl -fsS https://library.virtualmatter.ai/api/v1/catalog.json -o catalog.json
+curl -fsS https://library.virtualmatter.ai/api/v1/recipes/@ID@.zip -o @ID@.zip</code></pre></div>
+        <p>Each ZIP includes <code>recipe.json</code> with the entry point, import folder and placement script. Workshop kits use the current runtime with the archived design and sounds. Detail studies include the authored Lua and suggested part densities.</p>
+        <p>Native kits include editable voxel models or procedural builders, plus their linked scripts and sounds. Start with <code>README.md</code>. Keep each file together with its <code>.zma</code> metadata. Match by asset UID. Paths only locate the files. Use the preview first. Some behaviors need game services or a running match.</p>
+@IFPUBLICATIONS@        <p>Gallery downloads, <code>get</code> and MCP <code>fetch_recipe</code> include Studio sidecars. The API ZIP and Git checkout keep source UIDs in <code>recipe.json</code>. Use the CLI to prepare the files for Studio.</p>
+        <div class="snippet"><pre><code>matterlibrary plan @ID@ --project ./Montage
+matterlibrary stage @ID@ --project ./Montage --out ./ready</code></pre></div>
+        <p>Use <code>--object-only</code> with <code>plan</code> or <code>stage</code> for a reviewed study. The plan includes the recipe, sound bindings, settings and default bounds. Staging leaves out the demo operator, viewer and touch kit. Unsupported recipes stop with an error.</p>
+        <p>Pass multiple recipe IDs to share dependencies. Planning reads the local project. Staging writes to a new folder and stops on conflicting revisions. Neither command changes a world. Check the required engine UIDs before placement.</p>
+@ENDPUBLICATIONS@        <p>Downloads cover current, reviewed editions. The <a href="/activity">activity log</a> also includes older attempts. For repeatable builds, retain the ZIP and its hash.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><a href="/">Back to the gallery</a><a href="/api/v1/matterlibrary.py" download>Download the CLI</a></footer>
+</body>
+</html>

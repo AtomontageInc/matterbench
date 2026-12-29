@@ -1,0 +1,189 @@
+[
+  {
+    "player": 1,
+    "clock": "Controlled requestAnimationFrame",
+    "device": "portrait",
+    "observer": "Chromium with ANGLE Metal enabled for additional observation"
+  },
+  {
+    "tag": "start",
+    "frame": 10,
+    "simulation_ms": 1376.6667,
+    "wall_s": 7.984,
+    "file": "start.jpg",
+    "sha256": "cdbaffd5fe121de082ec6c881861dcbcc304109543921ecc5118cb4f3b7c4d6c"
+  },
+  {
+    "after": 10,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 10,
+    "stick": [
+      88.0,
+      739.0,
+      83.09206944148328,
+      687.9071844421079
+    ],
+    "held_ms": 1307.2719598418769
+  },
+  {
+    "tag": "peer-1",
+    "frame": 21,
+    "simulation_ms": 4004.9386,
+    "wall_s": 10.346,
+    "file": "peer-1.jpg",
+    "sha256": "a8e5c12f5daadaf5ff1de3238dd7972ccb3616d7a4a98d7f61409e1d5d8f01b2"
+  },
+  {
+    "after": 21,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 21,
+    "stick": [
+      88.0,
+      739.0,
+      87.99999327811793,
+      687.6720000000005
+    ],
+    "held_ms": 753.2051187299531
+  },
+  {
+    "tag": "peer-2",
+    "frame": 30,
+    "simulation_ms": 6079.1437,
+    "wall_s": 12.176,
+    "file": "peer-2.jpg",
+    "sha256": "4c370ff15eee048dc77ce9221441e89715786a70306e2c94f98f12b28f19229e"
+  },
+  {
+    "tag": "peer-3",
+    "frame": 49,
+    "simulation_ms": 10480.0101,
+    "wall_s": 14.854,
+    "file": "peer-3.jpg",
+    "sha256": "86b25f01e58cb983edf4d1bc10860ba041c5f68a887277c1126fd134a8f2aa62"
+  },
+  {
+    "tag": "peer-4",
+    "frame": 58,
+    "simulation_ms": 12647.164,
+    "wall_s": 16.586,
+    "file": "peer-4.jpg",
+    "sha256": "536e8620352e682bfccaba442c132b329e9694ef1b4c7902f499d1a5daf0ae32"
+  },
+  {
+    "after": 58,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 58,
+    "stick": [
+      88.0,
+      739.0,
+      90.4237081713275,
+      687.72925568416
+    ],
+    "held_ms": 2647.183666517301
+  },
+  {
+    "after": 71,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 71,
+    "stick": [
+      88.0,
+      739.0,
+      37.58557188860508,
+      729.3589926770594
+    ],
+    "held_ms": 819.0653539348294
+  },
+  {
+    "tag": "reach-1",
+    "frame": 80,
+    "simulation_ms": 17035.413,
+    "wall_s": 18.501,
+    "file": "reach-1.jpg",
+    "sha256": "adde125dfbf7491059ff3490dc7a8ed385c022ea32e48c0b8b071cc5698ae7c6"
+  },
+  {
+    "after": 80,
+    "name": "#collect",
+    "box": {
+      "x": 254,
+      "y": 708,
+      "width": 120,
+      "height": 60
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 80,
+    "touch": [
+      314.0,
+      738.0
+    ],
+    "control": "#collect",
+    "label": "Collect Sun"
+  },
+  {
+    "tag": "collect-1",
+    "frame": 84,
+    "simulation_ms": 18525.413,
+    "wall_s": 19.32,
+    "file": "collect-1.jpg",
+    "sha256": "164f964d9778160be9b8a5013dd08cf5dd3b9ed5c87066f22eede5fab3e42b72"
+  },
+  {
+    "tag": "reach-2",
+    "frame": 98,
+    "simulation_ms": 21051.4033,
+    "wall_s": 20.58,
+    "file": "reach-2.jpg",
+    "sha256": "2e3222fe824b436287207f67258d074228537363061208852c41a46dd418ae54"
+  },
+  {
+    "tag": "collect-2",
+    "frame": 102,
+    "simulation_ms": 22541.4033,
+    "wall_s": 21.29,
+    "file": "collect-2.jpg",
+    "sha256": "5459adfc0f8271d7235974c09fd25dd79b207789fe196a9e14166a39863cefd1"
+  }
+]

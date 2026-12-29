@@ -1,0 +1,21 @@
+{
+  "hidden": [
+    {
+      "name": "Cast iron stair",
+      "end": 50,
+      "vertices": 2960
+    },
+    {
+      "name": "Cast iron stair",
+      "end": 82,
+      "vertices": 2960
+    }
+  ],
+  "emissions": [
+    "Light haze",
+    "Amber sweep"
+  ],
+  "meshes": 121,
+  "from_walk": "climb",
+  "note": "Static checks at the starting camera, including stored stairs hidden at this location. Light haze and Amber sweep are additive shader effects. Confirm motion and skin visibility separately."
+}

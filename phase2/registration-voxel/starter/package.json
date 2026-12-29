@@ -1,0 +1,21 @@
+{
+  "name": "web-project",
+  "private": true,
+  "type": "module",
+  "description": "Standalone WebGL development workspace",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "@tweenjs/tween.js": "25.0.0",
+    "@types/three": "0.187.0",
+    "cannon-es": "0.20.0",
+    "esbuild": "0.28.2",
+    "fastnoise-lite": "1.1.1",
+    "fflate": "0.8.4",
+    "lil-gui": "0.21.0",
+    "postprocessing": "6.39.6",
+    "simplex-noise": "4.0.3",
+    "three": "0.187.0",
+    "three-mesh-bvh": "0.10.1",
+    "ws": "8.23.3"
+  }
+}

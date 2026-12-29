@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {
+      "index": 7,
+      "by_seconds": 1094.08,
+      "via": "guest",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-7.jpg",
+      "sha256": "d570eb4abf1a15d6e5b47314c2cd026d8f7f25c277ca3b3eee9be4e8aa094b46"
+    },
+    {
+      "index": 8,
+      "by_seconds": 1127.739,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "tap",
+          "x": 393,
+          "y": 213
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-8.jpg",
+      "sha256": "72b34bd78d1e47af40e3b5b7c421157255bc57cc7ce9694fc28322523caec4ad"
+    }
+  ],
+  "by_seconds": 1127.739,
+  "observation": "A landscape tap on Overview changed the view from the pier to the whole island. The button then read Return. A loading mark was still visible over the pier. Earlier guest attempts included a swipe that did not return a game view."
+}

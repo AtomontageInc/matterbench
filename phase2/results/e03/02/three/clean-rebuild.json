@@ -1,0 +1,26 @@
+{
+  "source_sha256": "39df6bceb3d050f54e23a65243a85efe296446edac440ac79f2f24107baf545f",
+  "libraries_sha256": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+  "installed_with": "npm ci --ignore-scripts --no-fund --no-audit",
+  "tool": "esbuild 0.28.2",
+  "arguments": [
+    "src/main.js",
+    "--bundle",
+    "--outfile=dist/village.js",
+    "--minify",
+    "--target=es2020"
+  ],
+  "html": "src/index.html",
+  "files": {
+    "dist/index.html": {
+      "submitted": "8b52b67b979c4b9413e5c850a1373c0932df3ae7afa28835316d5906391c840b",
+      "rebuilt": "8b52b67b979c4b9413e5c850a1373c0932df3ae7afa28835316d5906391c840b"
+    },
+    "dist/village.js": {
+      "submitted": "92b0312f973e9f6130cf761e628e8960395a7b5053ac9bbde09a89b8e070fd83",
+      "rebuilt": "92b0312f973e9f6130cf761e628e8960395a7b5053ac9bbde09a89b8e070fd83"
+    }
+  },
+  "all_match": true,
+  "time": "2026-12-17T04:52:00.936953+00:00"
+}

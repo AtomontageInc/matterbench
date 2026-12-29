@@ -1,0 +1,85 @@
+{
+  "kind": "three",
+  "task": "lighthouse",
+  "turn": 1,
+  "start": 1797496606.212959,
+  "ended": 1797498333.773653,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+  "prompt_sha256": "d3802e5b5d731981d256b87536ee91e4e8bc44598c49e73f1dfcd23e00a90ee5",
+  "duration": 1727.561,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 10432338,
+    "cached_input_tokens": 10324665,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 46313,
+    "reasoning_output_tokens": 8949
+  },
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 1096,
+  "changed_code_bytes": 49575,
+  "docs_and_metadata_lines": 57,
+  "allocated_seconds": 1800.0,
+  "actions": 118,
+  "tools": {
+    "shell": 30,
+    "time_left": 13,
+    "preview": 72,
+    "errors": 3
+  },
+  "category": {
+    "inspect": 78,
+    "budget": 13,
+    "build": 17,
+    "implement": 6,
+    "docs": 1,
+    "diagnose": 3
+  },
+  "tool_seconds": {
+    "inspect": 528.159,
+    "budget": 27.842,
+    "build": 6.796,
+    "implement": 0.195,
+    "docs": 0.074,
+    "diagnose": 0.005
+  },
+  "tool_failures": 1,
+  "screenshots": 45,
+  "first_screenshot_s": 367.344,
+  "changed_source_files": {
+    "index.html": {
+      "bytes": 4398,
+      "lines": 41,
+      "sha256": "7b857955ea60df19ec3c71801f556d28ca1ccb4acc4c5f4d4a45b8ee2449157a"
+    },
+    "main.js": {
+      "bytes": 45026,
+      "lines": 1050,
+      "sha256": "b7d7828a8e56b2f1871f492dfdf3fa777298b26e696319c7cae90387fe7c2d62"
+    },
+    "build.sh": {
+      "bytes": 151,
+      "lines": 5,
+      "sha256": "850f20b44910ca5c8514bc6c02350ead6c72e9aabc7f381c5388d575494b65a7"
+    },
+    "GUIDE.md": {
+      "bytes": 4449,
+      "lines": 57,
+      "sha256": "a9f3beedbd01565c4cbac8739f2fe2749ab4f6adb4e2d68ede17f05b1456e3cd"
+    }
+  },
+  "changed_source_lines": 1153,
+  "changed_source_bytes": 54024,
+  "audit_events": [
+    35,
+    43,
+    56,
+    68,
+    114,
+    116
+  ]
+}

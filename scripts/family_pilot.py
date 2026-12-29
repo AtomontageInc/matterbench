@@ -6,7 +6,7 @@ from pathlib import Path
 import shutil
 import sys
 
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import read
 from matterbench.offline import checked_weights
 from matterbench.plan import allocate, plan

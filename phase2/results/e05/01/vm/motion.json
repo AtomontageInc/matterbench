@@ -1,0 +1,44 @@
+{
+  "steps": [
+    {
+      "index": 8,
+      "by_seconds": 579.885,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "swipe",
+          "x": 89,
+          "y": 595,
+          "to_x": 89,
+          "to_y": 527,
+          "ms": 600,
+          "hold_ms": 1450,
+          "x2": 231,
+          "y2": 387,
+          "to_x2": 318,
+          "to_y2": 385
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-8.jpg",
+      "sha256": "edd38f7f9665f3c392496234ffee824265afbc4e30b2c0babe6176a3fcd78914"
+    },
+    {
+      "index": 9,
+      "by_seconds": 604.909,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "tap",
+          "x": 239,
+          "y": 106
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-9.jpg",
+      "sha256": "77c94ecf31fbe633465c3f47869bc8f58d75d59e84ee6322ca34fd87ad7f073e"
+    }
+  ],
+  "by_seconds": 604.909,
+  "observation": "A portrait view shows a house after a two-finger swipe. Tapping Overview then raised the view above all five houses. The earlier portrait frame displayed a QR invitation and stays private. The timing uses the first pair of shareable frames showing a control response."
+}

@@ -1,0 +1,108 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 10,
+    "new_bytes_after": 44205,
+    "edited_files": 1,
+    "edited_bytes_after": 2172,
+    "bytes_before_edited_or_removed": 1822,
+    "inserted": 926,
+    "deleted": 0,
+    "inserted_in_new_files": 926,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 926,
+    "current_custom_bytes": 35295
+  },
+  "group_files": {
+    "document": 9,
+    "code": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5975,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 1822,
+      "after_bytes": 2172,
+      "path": "NOTES.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 24627,
+      "path": "Watch/Forge.lua",
+      "added": 654,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 654
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 176,
+      "path": "Watch/Forge.lua.zma"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 190,
+      "path": "Watch/Inspect.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 501,
+      "path": "Watch/Install.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 581,
+      "path": "Watch/Prepare.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1222,
+      "path": "Watch/Verify.txt"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 10668,
+      "path": "Watch/Watch.lua",
+      "added": 272,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 272
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 176,
+      "path": "Watch/Watch.lua.zma"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 89,
+      "path": "views.json"
+    }
+  ]
+}

@@ -1,0 +1,699 @@
+{
+  "schema": "matterbench.hinge.public/2",
+  "frequency_hz": 60,
+  "protocol": "matterbench.m0.hinge/3",
+  "engine": "Virtual Matter iteration 80",
+  "engine_revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+  "server": "80.0.21948",
+  "player": "80.0.21332",
+  "task": "Brass octopus door knocker",
+  "cohort": "Exploratory",
+  "date": "2026-12-23",
+  "runs": [
+    {
+      "id": "astra-63",
+      "status": "unverified",
+      "playback": "astra-63-playback",
+      "model_id": "gpt-6.3-astra",
+      "seconds": 752.453,
+      "cost": null,
+      "setup": {
+        "model": "GPT-6.3 Astra",
+        "harness": "Codex CLI 0.180.0",
+        "platform": "Virtual Matter 80",
+        "effort": "Extra high",
+        "instructions": "Hinge guide 1.1",
+        "task": "Octopus knocker · 60°",
+        "brief": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+        "player": "WebAssembly 80.0.21332",
+        "evaluator": "6c0ef70aa20424816180df04525c41adc38fcc897a08d24aa5cea0d74db080ba",
+        "density": "128 voxels/m",
+        "start": "Empty scene + shared player",
+        "input": "Hold K for 1.60 s, then release",
+        "budget": "35 minutes · 1 attempt"
+      },
+      "origin": {
+        "observed_m": [
+          2.3059546947479e-06,
+          20.032825469971,
+          0.00013081729412079
+        ],
+        "expected_m": [
+          0,
+          20,
+          0
+        ],
+        "offset_mm": 32.825731
+      },
+      "note": "The ring settled off vertical. Its origin was 32.8 mm from the expected position. The limit was 6 mm.",
+      "edit": "skipped",
+      "source_sha256": "f543900cdce44e3d2d1230a95dc20f156783d6c0d141d22dc1b7d0fd175a9322",
+      "condition_sha256": "85e1635e754a35ac348f0ea1b3fc8ee94a8db1191355310a648e3e6fd63a89bf",
+      "original_sha256": "06de2918e2ad2aa150bdd4a3b28d9276989b51b9dc4c58f77486138637a3a801",
+      "playback_sha256": "89f17961668527805fc77a9bee8a82a917975e8c7a53d4234bdf72754b25c573"
+    }
+  ],
+  "comparisons": [],
+  "traces": [
+    {
+      "id": "reference-60",
+      "kind": "control",
+      "target": 60,
+      "density": 128,
+      "measurement": {
+        "status": "pass",
+        "faults": [],
+        "peak_deg": 60.048661,
+        "plateau_deg": 60.029232,
+        "finish_deg": 0.176056,
+        "max_gap_mm": 1.07566,
+        "held_ticks": 96,
+        "ticks": 240,
+        "strike_tick": 120,
+        "speed_m_s": 2.642183,
+        "impulse_ns": 25.963877
+      },
+      "trace_sha256": "8d5bf16d4b4ecb30efa4802f00411d81a5ec2355f9c2364376de693530a03cc7",
+      "csv_sha256": "f9944d58183381273e83db8bef29dc6f5c2762894c7aae514d2e29228abe4573",
+      "media": {
+        "front.jpg": "cb2c834895018f2d3fb9f057712d57193860c1fde56101803a7c0261e14d8b2e",
+        "profile.jpg": "e590823ecd30d2db6942792b746d04fdcaa3e99006f14546e6d1bc4569c247e1",
+        "motion.mp4": "623b54e29cf07c10514db5517fc9cfff5554d1e9187fa543622892bf62b6628a"
+      }
+    },
+    {
+      "id": "unchanged-60",
+      "kind": "control",
+      "target": 35,
+      "density": 128,
+      "measurement": {
+        "status": "fail",
+        "faults": [
+          "excess_travel"
+        ],
+        "peak_deg": 60.03664,
+        "plateau_deg": 60.029209,
+        "finish_deg": 0.175373,
+        "max_gap_mm": 1.075936,
+        "held_ticks": 96,
+        "ticks": 240,
+        "strike_tick": 120,
+        "speed_m_s": 2.642197,
+        "impulse_ns": 25.958559
+      },
+      "trace_sha256": "ff2208497e8a9b394ac995f9de25f45e5b8ec7f7a84274aebdb2fed0727683b7",
+      "csv_sha256": "1ce030fcda9cf2141c33b9a7c4e86fa66eacbda9246186f37166e281783d5980",
+      "shared_views": "reference-60",
+      "media": {
+        "front.jpg": "cb2c834895018f2d3fb9f057712d57193860c1fde56101803a7c0261e14d8b2e",
+        "profile.jpg": "e590823ecd30d2db6942792b746d04fdcaa3e99006f14546e6d1bc4569c247e1",
+        "motion.mp4": "e405be548b4cc8ec1e21a1790b3e6c72cd0bf93fe307a344cee1cd3e762e5d41"
+      }
+    },
+    {
+      "id": "reference-35",
+      "kind": "control",
+      "target": 35,
+      "density": 128,
+      "measurement": {
+        "status": "pass",
+        "faults": [],
+        "peak_deg": 35.049227,
+        "plateau_deg": 35.032864,
+        "finish_deg": 0.17621,
+        "max_gap_mm": 0.358638,
+        "held_ticks": 97,
+        "ticks": 241,
+        "strike_tick": 119,
+        "speed_m_s": 1.608034,
+        "impulse_ns": 3.106569
+      },
+      "trace_sha256": "d52401f93a4a1e4283126964597616f4c2e0ce7d3749d75cfcc1529564c3d091",
+      "csv_sha256": "eba53aaeb8d4ae1cbbfcc04e373aaa94c72fd5a7f944c0abb187c310f7e64979",
+      "media": {
+        "front.jpg": "ac2ebe192be61753cac4dc7d1c35dd75baac3605c9abb514d76b842801ae095f",
+        "profile.jpg": "3fdf9efe18d6b9087b539f1017f7b91c29fbf366659c0a541f4c801960b297dd",
+        "motion.mp4": "3fcfb0aa569e27278d2603645d51c1e160d56ba30acf6943bcc1a8d62785d07f"
+      }
+    },
+    {
+      "id": "locked-35",
+      "kind": "control",
+      "target": 35,
+      "density": 128,
+      "measurement": {
+        "status": "fail",
+        "faults": [
+          "cannot_lift"
+        ],
+        "peak_deg": -0.000232,
+        "plateau_deg": -0.000232,
+        "finish_deg": 0.000232,
+        "max_gap_mm": 0.032463,
+        "held_ticks": 97,
+        "ticks": 241,
+        "strike_tick": null,
+        "speed_m_s": null,
+        "impulse_ns": null
+      },
+      "trace_sha256": "0f49b9341e588c84c32e2208ca0076dd5c23a32c224fad1b4b8b464acf8f64e0",
+      "csv_sha256": "a5dae9fd1d47214647c6dfc341d2330edcbe0e901ba7a762d325231cfc9e13c2",
+      "media": {
+        "front.jpg": "b0a84bdc7ddb477e82573cdbee1d9b98733ccc449eb5f06ce96f4269f8a6bab8",
+        "profile.jpg": "9bc164e6c764a77672d800a20e3081b0a51d76beef30c49480431b4507ad203f",
+        "motion.mp4": "91bad0edc13dfdf0b2a175bec4e3a53d372e255e103c37ec40f2ab6b50b07e63"
+      }
+    },
+    {
+      "id": "coarse-60",
+      "kind": "density",
+      "target": 60,
+      "density": 64,
+      "measurement": {
+        "status": "pass",
+        "faults": [],
+        "peak_deg": 60.100338,
+        "plateau_deg": 60.029042,
+        "finish_deg": 0.050004,
+        "max_gap_mm": 0.522212,
+        "held_ticks": 97,
+        "ticks": 241,
+        "strike_tick": 120,
+        "speed_m_s": 2.127272,
+        "impulse_ns": 25.719524
+      },
+      "trace_sha256": "830af2f8c065d677b1c819c7b5e6f90f191118aa510569fbee84613bdb9382b9",
+      "csv_sha256": "6067195b91f757e7ca03091791e31aeaf8a42094073b02caaf25583e8ff040a3",
+      "media": {
+        "front.jpg": "de85397608a7a626ad991da30682e9b644b5a679d85d6e12734d6792f66670e9",
+        "profile.jpg": "53310cfc3a6395f6fb91aec61ba8de2d9f125aea878190d84754ad4f2d3abb73",
+        "motion.mp4": "ddded6dd3736cf2f3e6f285bac7e5269e56ea7acf1cf5365ac950ce2beea5dc2"
+      }
+    },
+    {
+      "id": "coarse-35",
+      "kind": "density",
+      "target": 35,
+      "density": 64,
+      "measurement": {
+        "status": "pass",
+        "faults": [],
+        "peak_deg": 35.083645,
+        "plateau_deg": 35.032453,
+        "finish_deg": 0.050654,
+        "max_gap_mm": 0.395795,
+        "held_ticks": 97,
+        "ticks": 241,
+        "strike_tick": 119,
+        "speed_m_s": 1.319144,
+        "impulse_ns": 16.210478
+      },
+      "trace_sha256": "8a077a49c77335e7970f855130fe8a7ccca6531eff1ae234b88ad4c7574bec5e",
+      "csv_sha256": "0ea3fb9e4a12b9c3c3c9bb8ade4aefbd59b5035ccdca6a4a6067d00c9a74f9d3",
+      "media": {
+        "front.jpg": "47d3b159b9856ac36b7f5b53527af367837c63ef12b5a2c2fb661ab83f4fcd7e",
+        "profile.jpg": "bff50b31f9e36f6e8af7731a9f4ac78666086bde0bf2db2250179b8f845b11c7",
+        "motion.mp4": "239ea2c58407f46a92f8d1eb53e70eb612cd75edb1ff5f28879be0c9608f3f60"
+      }
+    },
+    {
+      "id": "reload-35",
+      "kind": "reload",
+      "target": 35,
+      "density": 128,
+      "measurement": {
+        "status": "pass",
+        "faults": [],
+        "peak_deg": 35.045993,
+        "plateau_deg": 35.032864,
+        "finish_deg": 0.17621,
+        "max_gap_mm": 0.358638,
+        "held_ticks": 96,
+        "ticks": 240,
+        "strike_tick": 118,
+        "speed_m_s": 1.608034,
+        "impulse_ns": 3.106569
+      },
+      "trace_sha256": "35bc63723b2fe469beac5dcf8c5300d75d4aba583e3a761f3fbdac303e33d0b5",
+      "csv_sha256": "990515cd5959d2dbbad1e0d2ebcabca41cadb5c703ba9a65a37b49d0890dff2b"
+    },
+    {
+      "id": "reload-locked",
+      "kind": "reload",
+      "target": 35,
+      "density": 128,
+      "measurement": {
+        "status": "fail",
+        "faults": [
+          "cannot_lift"
+        ],
+        "peak_deg": -0.261906,
+        "plateau_deg": -0.261906,
+        "finish_deg": 0.261906,
+        "max_gap_mm": 0.063892,
+        "held_ticks": 95,
+        "ticks": 239,
+        "strike_tick": null,
+        "speed_m_s": null,
+        "impulse_ns": null
+      },
+      "trace_sha256": "0250657e2deee6be1ee4cdeacacff1adf05d85c5ec43aaadfcd1d06ba9319166",
+      "csv_sha256": "6f002eab8a472ec1f1d8c2478be13891afc45efc74f63d8d78780e6bd28388a6"
+    },
+    {
+      "id": "astra-63-playback",
+      "kind": "playback",
+      "target": 60,
+      "density": 128,
+      "measurement": {
+        "status": "unverified",
+        "rest_deg": -9.250103,
+        "peak_deg": 53.585776,
+        "finish_deg": -9.24598,
+        "max_gap_mm": 1.543078,
+        "held_ticks": 95,
+        "ticks": 239,
+        "fastest_contact_deg": -9.144666,
+        "fastest_contact_m_s": 0.506714,
+        "qualifying_strikes": 0
+      },
+      "trace_sha256": "f68cce6ccc5946182d838f04c4b6618afbeb7175da4cb7b39a0eb17699931ac1",
+      "csv_sha256": "03aebe4c1708f0fa3c78d0d9bfc319058c86341fb6bcc0cfc762bd64bf34e57c",
+      "media": {
+        "front.jpg": "1a3544729644f60d9b2bca593e7124d131e3b392ffe28c4244c1861022cdf12f",
+        "profile.jpg": "332f65470f990e6f860d270725ba838e4b7ba9489bf33138d49c9933efb2e3b6",
+        "motion.mp4": "09237813a7d4d57b21289bd745af6ddd72c99d39c6c6b46d6d58564c4182ebf4"
+      }
+    }
+  ],
+  "clients": {
+    "original_sha256": "06de2918e2ad2aa150bdd4a3b28d9276989b51b9dc4c58f77486138637a3a801",
+    "viewport": [
+      1280,
+      720
+    ],
+    "controls": {
+      "portrait": {
+        "evidence_sha256": "7025e774fe9fe4be63ec69d41dbc3278373fc820edf3a81d932846d4c9f1c617",
+        "camera_reset": true,
+        "overview": true,
+        "walk_m": 0.6432,
+        "turn_deg": 6.4967,
+        "input": {
+          "touch": [
+            53.6291,
+            -9.24756
+          ]
+        },
+        "viewport": [
+          390.0,
+          844.0
+        ],
+        "touch_events": 30
+      },
+      "landscape": {
+        "evidence_sha256": "8cd1852a5e3fd2880097f3ef8d3d502d2d56466faa0851dc9a08371df21a62fc",
+        "camera_reset": true,
+        "overview": true,
+        "walk_m": 0.5005,
+        "turn_deg": 6.4877,
+        "input": {
+          "touch": [
+            53.57978,
+            -9.24686
+          ]
+        },
+        "viewport": [
+          844.0,
+          390.0
+        ],
+        "touch_events": 30
+      },
+      "desktop": {
+        "evidence_sha256": "3c197395259ef84edbdab45c238c8570a7d1945f044722fb6c0096562a696d3b",
+        "camera_reset": true,
+        "overview": true,
+        "walk_m": 0.3654,
+        "turn_deg": 11.7,
+        "input": {
+          "key": [
+            53.60081,
+            -9.24905
+          ],
+          "mouse": [
+            53.53284,
+            -9.24999
+          ]
+        }
+      }
+    }
+  },
+  "native": {
+    "reference-60": {
+      "inspection_sha256": "648f5b9a370e6db33940d99a40c97d9f866262fd3b441f4319a9ee0dfe10d297",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 280.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "mount"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 80.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "lever",
+            "striker"
+          ]
+        }
+      }
+    },
+    "unchanged-60": {
+      "inspection_sha256": "a614e58e8d9d19ce5df649c463d50303dd989f9dfde8a600e22059e21db5e28b",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 280.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "mount"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 80.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "lever",
+            "striker"
+          ]
+        }
+      }
+    },
+    "reference-35": {
+      "inspection_sha256": "a78a888fa36f58a9b4914c5d3d6c8ae87400605af7363955c5a49a4b92460b41",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 280.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "mount"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 80.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "lever",
+            "striker"
+          ]
+        }
+      }
+    },
+    "locked-35": {
+      "inspection_sha256": "ff725ece2d94b32e755a76ff36dbf7bf62d7ac46e074e8abd286a49157731091",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 280.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "mount"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 80.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "lever",
+            "striker"
+          ]
+        }
+      }
+    },
+    "coarse-60": {
+      "inspection_sha256": "1a7cae37ad74f60d6990382e31221f841b26b38b991dbc3513b7a1ffd904a064",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 96.0,
+          "meshCount": 0,
+          "vpm": 64.0,
+          "hits": [
+            "mount"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 24.0,
+          "meshCount": 0,
+          "vpm": 64.0,
+          "hits": [
+            "lever",
+            "striker"
+          ]
+        }
+      }
+    },
+    "coarse-35": {
+      "inspection_sha256": "e792830388be7056a8c97e5e7330fdcf6482e8a7808ce7a500c8dbb365886114",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 96.0,
+          "meshCount": 0,
+          "vpm": 64.0,
+          "hits": [
+            "mount"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 24.0,
+          "meshCount": 0,
+          "vpm": 64.0,
+          "hits": [
+            "lever",
+            "striker"
+          ]
+        }
+      }
+    },
+    "reload-35": {
+      "inspection_sha256": "03530b8552011aae2aae548b19742560c0317273b55229057137c492462dbd1b",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 280.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "mount"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 80.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "lever",
+            "striker"
+          ]
+        }
+      }
+    },
+    "reload-locked": {
+      "inspection_sha256": "2431dd735bd82068f87b0a951057bcb23b6b79a0ed321b1d993c8db4a969157d",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 280.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "mount"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 80.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "lever",
+            "striker"
+          ]
+        }
+      }
+    },
+    "astra-63-playback": {
+      "inspection_sha256": "5a7626a8bdaeda1860305075f42aa57740cab4c717f9cb66f9e7417466d7b733",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 490.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "mantle",
+            "anvil",
+            "scroll_tip"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 78.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "hammer",
+            "barrel",
+            "curled_tip"
+          ]
+        }
+      }
+    },
+    "astra-63": {
+      "inspection_sha256": "5a7626a8bdaeda1860305075f42aa57740cab4c717f9cb66f9e7417466d7b733",
+      "branch": "release/iteration080",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "parts": {
+        "plate": {
+          "active": true,
+          "anchored": true,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 490.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "mantle",
+            "anvil",
+            "scroll_tip"
+          ]
+        },
+        "ring": {
+          "active": true,
+          "anchored": false,
+          "editable": true,
+          "voxels": true,
+          "saved": true,
+          "blocks": 78.0,
+          "meshCount": 0,
+          "vpm": 128.0,
+          "hits": [
+            "hammer",
+            "barrel",
+            "curled_tip"
+          ]
+        }
+      }
+    }
+  }
+}

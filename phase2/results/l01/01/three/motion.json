@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 367.338,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "7ad31c8e42f2d3d98627e7e9db2792f138fcf0e70b79f2250b88c6db771b0803"
+    },
+    {
+      "index": 1,
+      "by_seconds": 410.212,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "o"
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-1.jpg",
+      "sha256": "b8b29576e6d1b42edbbfc986762e39c630d7ae4fb96d551a9b3ccfa802fe7548"
+    }
+  ],
+  "by_seconds": 410.212,
+  "observation": "O switched from a pier view to a high view. The extra JavaScript only read renderer statistics."
+}

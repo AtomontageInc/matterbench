@@ -1,0 +1,310 @@
+[
+  {
+    "player": 1,
+    "clock": "Controlled requestAnimationFrame",
+    "device": "portrait",
+    "observer": "Chromium with ANGLE Metal enabled for additional observation"
+  },
+  {
+    "tag": "start",
+    "frame": 10,
+    "simulation_ms": 2116.6667,
+    "wall_s": 3.216,
+    "file": "start.jpg",
+    "sha256": "b852aecb714f9cf19fcd86ec8291a8cc5ab0134ca2464d3428bac2b282b23593"
+  },
+  {
+    "after": 10,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 10,
+    "stick": [
+      81.0,
+      740.0,
+      78.83010370270114,
+      691.9289489395233
+    ],
+    "held_ms": 800.2861188481393
+  },
+  {
+    "tag": "before-1",
+    "frame": 25,
+    "simulation_ms": 4237.9528,
+    "wall_s": 4.082,
+    "file": "before-1.jpg",
+    "sha256": "3fae29cf4c274b0086dfb07ede06d5be66396620e8f4651c9946e5d75f0d2fcf"
+  },
+  {
+    "after": 25,
+    "name": "#wave",
+    "box": {
+      "x": 231.5,
+      "y": 600,
+      "width": 100,
+      "height": 52
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 25,
+    "touch": [
+      281.5,
+      626.0
+    ],
+    "control": "#wave",
+    "label": "Wave"
+  },
+  {
+    "tag": "wave-1",
+    "frame": 29,
+    "simulation_ms": 4827.9528,
+    "wall_s": 4.586,
+    "file": "wave-1.jpg",
+    "sha256": "2bf602cb08ec7cc6a60910fb0bab40ff029b2a91ec4ca865a3e644e4350307b4"
+  },
+  {
+    "tag": "after-1",
+    "frame": 33,
+    "simulation_ms": 7147.9528,
+    "wall_s": 5.072,
+    "file": "after-1.jpg",
+    "sha256": "96e3b661a33b6a615519d47ddd09cbe1ab9cb724d4778421b5e8cf9e52e6d1dd"
+  },
+  {
+    "tag": "before-2",
+    "frame": 60,
+    "simulation_ms": 10172.7082,
+    "wall_s": 6.289,
+    "file": "before-2.jpg",
+    "sha256": "b93f05db38a4fd7db8fec45f355cce6e780face0ad122a9763fc7c64249b6c4b"
+  },
+  {
+    "tag": "wave-2",
+    "frame": 64,
+    "simulation_ms": 10762.7082,
+    "wall_s": 6.783,
+    "file": "wave-2.jpg",
+    "sha256": "88bd0a1f7aa231b37003c8928950e6e75dd1808354d2f160557de2bae73944a5"
+  },
+  {
+    "tag": "after-2",
+    "frame": 68,
+    "simulation_ms": 13082.7082,
+    "wall_s": 7.27,
+    "file": "after-2.jpg",
+    "sha256": "7de3ef820dd068dea1cbb76980e6fb4a9c8a3b26edfbd888ba6647346e5c95f8"
+  },
+  {
+    "after": 68,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 68,
+    "stick": [
+      81.0,
+      740.0,
+      79.36715940591358,
+      788.0922886915803
+    ],
+    "held_ms": 2178.3621076678414
+  },
+  {
+    "after": 95,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 680,
+      "width": 120,
+      "height": 120
+    },
+    "canvas": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 95,
+    "stick": [
+      81.0,
+      740.0,
+      79.36719376089883,
+      788.0922898579965
+    ],
+    "held_ms": 150.0000000000635
+  },
+  {
+    "tag": "platform-1",
+    "frame": 102,
+    "simulation_ms": 15903.0703,
+    "wall_s": 8.655,
+    "file": "platform-1.jpg",
+    "sha256": "2b25f2dc1d38ff5341f7cbec80c95f549a343dce8f358af6e711accbc0d10bb9"
+  },
+  {
+    "after": 102,
+    "name": "#action",
+    "box": {
+      "x": 150.0078125,
+      "y": 606,
+      "width": 89.984375,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 102,
+    "touch": [
+      195.0,
+      634.5
+    ],
+    "control": "#action",
+    "label": "Board train"
+  },
+  {
+    "tag": "board-1",
+    "frame": 106,
+    "simulation_ms": 16353.0703,
+    "wall_s": 9.172,
+    "file": "board-1.jpg",
+    "sha256": "b38bbf6d04255a647e010eddc8e90d9f0626a21462bcdfef13a459ccc38955d5"
+  },
+  {
+    "tag": "platform-2",
+    "frame": 150,
+    "simulation_ms": 20041.9556,
+    "wall_s": 10.84,
+    "file": "platform-2.jpg",
+    "sha256": "205898a41d5279e6d0d16fe82071e09ee64e5b66b696a40feb7a4871bf8e7073"
+  },
+  {
+    "tag": "board-2",
+    "frame": 154,
+    "simulation_ms": 20491.9556,
+    "wall_s": 11.368,
+    "file": "board-2.jpg",
+    "sha256": "e8ff6fe9002f7e246d1bd94e510743cb316633925994a2652fe1f4a42b9e4068"
+  },
+  {
+    "after": 154,
+    "name": "#action",
+    "box": {
+      "x": 15,
+      "y": 771,
+      "width": 84.125,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 154,
+    "touch": [
+      57.0625,
+      799.5
+    ],
+    "control": "#action",
+    "label": "Start train"
+  },
+  {
+    "tag": "start-1",
+    "frame": 158,
+    "simulation_ms": 21141.9556,
+    "wall_s": 11.915,
+    "file": "start-1.jpg",
+    "sha256": "a443f5ff9a829bfacac5a252d7ef9645164fe2d9542a6606f5051ab1526b3d8c"
+  },
+  {
+    "tag": "ride-1",
+    "frame": 165,
+    "simulation_ms": 24061.9556,
+    "wall_s": 12.506,
+    "file": "ride-1.jpg",
+    "sha256": "5077c500dcabcc02196e7e1b46e2c2aa91f15c59b6ec0d3b6ca9a7e50f9e6b4b"
+  },
+  {
+    "tag": "arrive-1",
+    "frame": 179,
+    "simulation_ms": 30841.9556,
+    "wall_s": 13.261,
+    "file": "arrive-1.jpg",
+    "sha256": "e4a78602c51a2ada5c880badd168c0df060fe9b25d4a9f8ace7cdab78be05613"
+  },
+  {
+    "tag": "start-2",
+    "frame": 183,
+    "simulation_ms": 31491.9556,
+    "wall_s": 13.776,
+    "file": "start-2.jpg",
+    "sha256": "6c43432e7a30bd3d6f53a81d7213a67b0974e7a380c0881e56d677100c36598e"
+  },
+  {
+    "tag": "ride-2",
+    "frame": 190,
+    "simulation_ms": 34411.9556,
+    "wall_s": 14.364,
+    "file": "ride-2.jpg",
+    "sha256": "aecd717b3c88a421eb90a7ef07a1047a0f601f5426e9485e00e3ee06abb65242"
+  },
+  {
+    "tag": "arrive-2",
+    "frame": 204,
+    "simulation_ms": 41191.9556,
+    "wall_s": 15.137,
+    "file": "arrive-2.jpg",
+    "sha256": "8f9150854a375daf9bcbe4e955f7ea0643342e0acb278a2a66ee407829b330bd"
+  },
+  {
+    "after": 204,
+    "name": "#leave",
+    "box": {
+      "x": 109.125,
+      "y": 771,
+      "width": 89.21875,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 204,
+    "touch": [
+      153.734375,
+      799.5
+    ],
+    "control": "#leave",
+    "label": "Leave train"
+  },
+  {
+    "tag": "left-1",
+    "frame": 208,
+    "simulation_ms": 42051.9556,
+    "wall_s": 15.644,
+    "file": "left-1.jpg",
+    "sha256": "54bb8cad2a3e000670a8e518ec578c76b4fb2094f305d9e72ee3d13f14620405"
+  },
+  {
+    "tag": "left-2",
+    "frame": 212,
+    "simulation_ms": 42911.9556,
+    "wall_s": 16.161,
+    "file": "left-2.jpg",
+    "sha256": "3c181d4d5249e4d9d3e61df917ebe43d780e12f75cc3a374831affaad41eb415"
+  }
+]

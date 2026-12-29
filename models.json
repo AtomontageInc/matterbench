@@ -67,5 +67,12 @@
     "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
     "max_output": 4096,
     "temperature": 0.45
+  },
+  "qwen3-4b-short": {
+    "provider": "llama.cpp",
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+    "max_output": 256,
+    "temperature": 0.45
   }
 }

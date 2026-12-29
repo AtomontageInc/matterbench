@@ -1,0 +1,88 @@
+{
+  "vm": {
+    "title": "Eider Light",
+    "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-c01-g9wl86y5",
+    "visible_by_s": 247.224,
+    "public_by_s": 1844.82,
+    "avg_beam_deg_s": 21.2,
+    "support": {
+      "observed": 48,
+      "within_30cm": 48
+    },
+    "session": {
+      "duration": 1772.06,
+      "actions": 329,
+      "usage": {
+        "input_tokens": 17343413,
+        "cached_input_tokens": 17124578,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 47381,
+        "reasoning_output_tokens": 7804
+      },
+      "screenshots": 67,
+      "tool_failures": 4,
+      "tool_seconds": {
+        "docs": 0.405,
+        "inspect": 217.295,
+        "implement": 129.552,
+        "deploy": 60.414,
+        "diagnose": 81.867,
+        "budget": 0.024
+      },
+      "category": {
+        "docs": 26,
+        "inspect": 177,
+        "implement": 51,
+        "deploy": 31,
+        "diagnose": 42,
+        "budget": 2
+      },
+      "changed_code_lines": 1137,
+      "changed_code_bytes": 42021,
+      "docs_and_metadata_lines": 137
+    }
+  },
+  "three": {
+    "title": "Vesper Light",
+    "play": "https://bench.virtualmatter.ai/generated/vesper-light/",
+    "visible_by_s": 305.361,
+    "public_by_s": 2270.35,
+    "avg_beam_deg_s": 24.064,
+    "support": {
+      "observed": 48,
+      "within_30cm": 48
+    },
+    "session": {
+      "duration": 1776.064,
+      "actions": 156,
+      "usage": {
+        "input_tokens": 15914060,
+        "cached_input_tokens": 15752296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 55448,
+        "reasoning_output_tokens": 9389
+      },
+      "screenshots": 56,
+      "tool_failures": 2,
+      "tool_seconds": {
+        "inspect": 386.858,
+        "budget": 16.39,
+        "docs": 0.0,
+        "build": 349.522,
+        "implement": 1.77,
+        "diagnose": 85.799
+      },
+      "category": {
+        "inspect": 80,
+        "budget": 30,
+        "docs": 3,
+        "build": 17,
+        "implement": 17,
+        "diagnose": 9
+      },
+      "changed_code_lines": 1465,
+      "changed_code_bytes": 71848,
+      "docs_and_metadata_lines": 47
+    }
+  }
+}

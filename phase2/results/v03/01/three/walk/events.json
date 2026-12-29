@@ -1,0 +1,257 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 3.476
+  },
+  {
+    "tag": "pier",
+    "frame": 9,
+    "simulation_ms": 1866.6667,
+    "wall_s": 3.905,
+    "file": "pier.jpg",
+    "sha256": "e295d2c7e87ecaa548c75547957c4178eade841aeec9ab373f685870d2e03f35"
+  },
+  {
+    "after": 9,
+    "leg": "approach"
+  },
+  {
+    "target": [
+      0,
+      5.63
+    ],
+    "from_frame": 9,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "quay",
+    "frame": 52,
+    "simulation_ms": 6784.8736,
+    "wall_s": 4.145,
+    "file": "quay.jpg",
+    "sha256": "ab65e476c7e80a15396d0a6ae8e02ef060011f81e76e7dd0e81f06e2f0365be9"
+  },
+  {
+    "target": [
+      0,
+      -0.66
+    ],
+    "from_frame": 52,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 70,
+    "simulation_ms": 8820.0568,
+    "wall_s": 4.256,
+    "file": "square.jpg",
+    "sha256": "08ba3454146f7aab0e1db88b034212524d429bafed9b63ea47bf38fb7cfed217"
+  },
+  {
+    "after": 70,
+    "leg": "net"
+  },
+  {
+    "target": [
+      -2,
+      -0.96
+    ],
+    "from_frame": 70,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.65,
+      -0.4
+    ],
+    "from_frame": 76,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.68,
+      0.51
+    ],
+    "from_frame": 81,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 86,
+    "drag": [
+      896,
+      307,
+      661,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      -5.2516793,
+      1.5031455
+    ],
+    "from_frame": 87,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "net-outside",
+    "frame": 91,
+    "simulation_ms": 10999.5833,
+    "wall_s": 4.56,
+    "file": "net-outside.jpg",
+    "sha256": "bc4c07e489d89ec4ae6a0fa411a4a21c27db5c5cb3e1e942528d406c38053481"
+  },
+  {
+    "target": [
+      -6.2306525,
+      0.9799711
+    ],
+    "from_frame": 91,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "net-door",
+    "frame": 95,
+    "simulation_ms": 11447.0314,
+    "wall_s": 4.602,
+    "file": "net-door.jpg",
+    "sha256": "53b8b78496f9ce5733ba7bff22d14da0e9b4072030e09466b01d2714e81f7635"
+  },
+  {
+    "target": [
+      -7.7917178,
+      0.1457199
+    ],
+    "from_frame": 95,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "net-inside",
+    "frame": 101,
+    "simulation_ms": 12094.8825,
+    "wall_s": 4.652,
+    "file": "net-inside.jpg",
+    "sha256": "e1108d426aa5ff8b4fde0cad58e687c7761804448a934fbe425d96d732eb63d6"
+  },
+  {
+    "target": [
+      -5.2516793,
+      1.5031455
+    ],
+    "from_frame": 101,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "after": 109,
+    "drag": [
+      384,
+      307,
+      619,
+      307
+    ],
+    "orbit": false
+  },
+  {
+    "target": [
+      -4.68,
+      0.51
+    ],
+    "from_frame": 110,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.65,
+      -0.4
+    ],
+    "from_frame": 113,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      -2,
+      -0.96
+    ],
+    "from_frame": 118,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      -0.66
+    ],
+    "from_frame": 123,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "net-return",
+    "frame": 130,
+    "simulation_ms": 15166.6048,
+    "wall_s": 4.988
+  },
+  {
+    "after": 130,
+    "leg": "tea"
+  },
+  {
+    "target": [
+      2,
+      -0.9
+    ],
+    "from_frame": 130,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "target": [
+      4.59,
+      -0.54
+    ],
+    "from_frame": 136,
+    "speed": 3.48,
+    "max_step_ms": 116,
+    "keys": []
+  },
+  {
+    "tag": "missed-143",
+    "frame": 143,
+    "simulation_ms": 16619.8701,
+    "wall_s": 5.068,
+    "file": "missed-143.jpg",
+    "sha256": "15bd90ff3ae8bd599360b77698ccfc65fe378c6c548c6ac9977490e27bbf696e"
+  }
+]

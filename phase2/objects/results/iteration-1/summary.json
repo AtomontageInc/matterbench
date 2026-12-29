@@ -1,0 +1,76 @@
+{
+  "model_id": "claude-sonnet-5",
+  "harness_id": "claude-code",
+  "harness_version": "2.1.282 (Claude Code)",
+  "max_context_tokens": 1000000,
+  "max_output_tokens": 64000,
+  "object_count": 1,
+  "scaffold_mode": "coldstart",
+  "turn": 2,
+  "source_bytes": 609,
+  "source_sha256": "5a16e12d665e3351e52d32d9570d89cfa23c9913c4937c194ce962062e12d4cf",
+  "family": "iteration",
+  "trial_id": "iteration-1",
+  "comparison": "iteration-pilot-1",
+  "title": "Quayside bench 1",
+  "task": "Quayside bench",
+  "environment": "Three.js",
+  "output_tokens": 1301,
+  "token_limit_source": "model metadata",
+  "condition_id": "objects-01",
+  "brief_sha256": "0e418d469055f1c16b073a300874a9c7aab7d827f7b7f9409bd718471c45258c",
+  "record": "/phase2/objects/results/iteration-1/summary.json",
+  "url": "/phase2/objects/results/iteration-1/",
+  "prompt": "/phase2/objects/results/iteration-1/2/prompt.txt",
+  "render": null,
+  "complete": false,
+  "planned": 3,
+  "valid": false,
+  "earned": 0,
+  "possible": 1,
+  "review": "The player shows three short boards side by side, with the center board unsupported. The overall seat spans about 1.8 × 0.5 m and gaps are visible. The fixed checks require three long boards running along X. That orientation rule also excludes this seat from the size and gap checks. The first edit omitted the outer list. The second edit had no input.",
+  "retained": 0,
+  "previous": 1,
+  "history": [
+    {
+      "turn": 1,
+      "valid": true,
+      "verified": 1,
+      "applicable": 4,
+      "retained": 0,
+      "previous": 0,
+      "lost": [],
+      "checks": {
+        "three wooden slats": false,
+        "seat dimensions": false,
+        "open gaps": false,
+        "four corner legs": true
+      },
+      "source_bytes": 427,
+      "output_tokens": 883,
+      "duration_s": 12.753,
+      "source_sha256": "a08a330efe479d456fad6e7beeef5f926b58646eb03a2b36c5e233fe21fa4bad",
+      "prompt_sha256": "25fb0246f57eed5ffb5a64d261c78c054cac50b074a0c2ad0711f41cc33bba7c"
+    },
+    {
+      "turn": 2,
+      "valid": false,
+      "verified": 0,
+      "applicable": 6,
+      "retained": 0,
+      "previous": 1,
+      "lost": [
+        "four corner legs"
+      ],
+      "checks": {},
+      "source_bytes": 609,
+      "output_tokens": 418,
+      "duration_s": 5.638,
+      "source_sha256": "5a16e12d665e3351e52d32d9570d89cfa23c9913c4937c194ce962062e12d4cf",
+      "prompt_sha256": "03692987eabab04e16c755c6f1318c8e1bb740831d2f83132656543b07e46668"
+    }
+  ],
+  "unrun": [
+    3
+  ]
+}

@@ -4,7 +4,7 @@ import shlex
 
 import pytest
 
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import read
 from matterbench.offline import context_tokens, pinned
 from matterbench.plan import plan

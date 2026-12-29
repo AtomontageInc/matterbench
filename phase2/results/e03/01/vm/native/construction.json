@@ -1,0 +1,79 @@
+{
+  "search": {
+    "volume": "\\bVoxelData\\b|\\.voxelData\\b",
+    "brush": "\\bVox\\b",
+    "shape": "\\b(Box|Sphere|Cylinder|Capsule|Polyhedron|Torus|Cone)\\s*\\(",
+    "mesh": "\\bMesh\\b|AddVertex|AddIndex|PrimitiveTopology|\\.mesh\\b",
+    "other": "Billboard|Impostor|Sprite|RenderTexture|CustomShader|Voxelizer|DrawLine|ModelFile|VertexBuffer|LoadModel"
+  },
+  "changed_files": {
+    "Bellwater.lua": {
+      "sha256": "b533b1b865639a3d058ac0be82cb6f575133509fa639c44526af527c4a069015",
+      "lines": {
+        "volume": [
+          44,
+          1195
+        ],
+        "brush": [
+          57
+        ],
+        "shape": [
+          65,
+          68,
+          71,
+          77,
+          139,
+          1034
+        ],
+        "mesh": [
+          1020
+        ]
+      }
+    },
+    "Bellwater/Base.txt": {
+      "sha256": "9950639403f56b5953e2cb8dccfbcf63efd6373ff2729bc426a57206e821e8d6",
+      "lines": {
+        "volume": [
+          44
+        ],
+        "brush": [
+          57
+        ],
+        "shape": [
+          65,
+          68,
+          71,
+          77
+        ]
+      }
+    },
+    "Bellwater/Hills.txt": {
+      "sha256": "25a658f2f08f61247b1ffa4ae39b3ba402f8e7689fd75d08f9573a97617aee95",
+      "lines": {
+        "shape": [
+          15
+        ],
+        "mesh": [
+          1
+        ]
+      }
+    },
+    "Bellwater/Homes.txt": {
+      "sha256": "79f66bca96b3e2c6bc991d9640e96189615c7e6f03c0c0c2eafdd31bc1372c57",
+      "lines": {
+        "shape": [
+          5
+        ]
+      }
+    },
+    "Bellwater/Walk.txt": {
+      "sha256": "2880daafd514c937bc8ba3db021834ef58fb3cd822a171447e708fa158ba6846",
+      "lines": {
+        "volume": [
+          67
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

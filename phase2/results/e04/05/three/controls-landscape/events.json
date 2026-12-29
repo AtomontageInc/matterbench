@@ -1,0 +1,402 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "landscape",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.224
+  },
+  {
+    "tag": "arrival",
+    "frame": 7,
+    "simulation_ms": 436.6667,
+    "wall_s": 1.29,
+    "file": "arrival.jpg",
+    "sha256": "9f3d8c2ece6ac872376787e90f8459c956c26b7f463b0e83d6b95c3ff042df0e"
+  },
+  {
+    "after": 7,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 226,
+      "width": 120,
+      "height": 120
+    },
+    "receiver": {
+      "target": "CANVAS",
+      "canvas": true,
+      "events": "none"
+    },
+    "layout": "landscape"
+  },
+  {
+    "after": 7,
+    "stick": [
+      81.0,
+      286.0,
+      77.39438248603564,
+      333.98472592755945
+    ],
+    "held_ms": 1435.616438356164
+  },
+  {
+    "tag": "platform",
+    "frame": 30,
+    "simulation_ms": 2328.2831,
+    "wall_s": 1.753,
+    "file": "platform.jpg",
+    "sha256": "345151d9d6eabd7aea4bd98200c21aef0a353d1e8ef8423735eb2e8e33504e5e"
+  },
+  {
+    "after": 30,
+    "name": "#action",
+    "box": {
+      "x": 377.0078125,
+      "y": 317,
+      "width": 89.984375,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 30,
+    "touch": [
+      422.0,
+      345.5
+    ],
+    "control": "#action",
+    "label": "Board train"
+  },
+  {
+    "tag": "board",
+    "frame": 36,
+    "simulation_ms": 2788.2831,
+    "wall_s": 1.879,
+    "file": "board.jpg",
+    "sha256": "0bde9dd6fb054240f8adf5288a399f4ccfead13983dcc18e08ec22d0d0cf41b8"
+  },
+  {
+    "after": 36,
+    "name": "#changeView",
+    "box": {
+      "x": 15,
+      "y": 317,
+      "width": 76.265625,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 36,
+    "touch": [
+      53.1328125,
+      345.5
+    ],
+    "control": "#changeView",
+    "label": "See train"
+  },
+  {
+    "tag": "outside",
+    "frame": 42,
+    "simulation_ms": 3248.2831,
+    "wall_s": 2.011,
+    "file": "outside.jpg",
+    "sha256": "fce43dc7cdb8efc8cc61bccfa872291db8e9972371c625c4bc76824fe27cc0ca"
+  },
+  {
+    "after": 42,
+    "name": "#action",
+    "box": {
+      "x": 330.328125,
+      "y": 317,
+      "width": 84.125,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 42,
+    "touch": [
+      372.390625,
+      345.5
+    ],
+    "control": "#action",
+    "label": "Start train"
+  },
+  {
+    "tag": "start-train",
+    "frame": 50,
+    "simulation_ms": 3888.2831,
+    "wall_s": 2.174,
+    "file": "start-train.jpg",
+    "sha256": "9829c2173981ef8fca01131dcfb42a225146d27fa859ebc65e5770197ab85077"
+  },
+  {
+    "tag": "journey",
+    "frame": 98,
+    "simulation_ms": 8008.2831,
+    "wall_s": 2.833,
+    "file": "journey.jpg",
+    "sha256": "1ba4f158bae26546f8c77e3a840786b6c349398e1fc21f3d1ad783ff22c09caa"
+  },
+  {
+    "tag": "destination",
+    "frame": 154,
+    "simulation_ms": 12808.2831,
+    "wall_s": 3.647,
+    "file": "destination.jpg",
+    "sha256": "474545bbd18ac08ea6f03762690483588df08320bc3783898d640bd622ed5490"
+  },
+  {
+    "after": 154,
+    "name": "#changeView",
+    "box": {
+      "x": 15,
+      "y": 317,
+      "width": 90.671875,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 154,
+    "touch": [
+      60.3359375,
+      345.5
+    ],
+    "control": "#changeView",
+    "label": "Inside train"
+  },
+  {
+    "tag": "inside",
+    "frame": 160,
+    "simulation_ms": 13268.2831,
+    "wall_s": 3.776,
+    "file": "inside.jpg",
+    "sha256": "99f4d7e8e678be594f2f390e788af36960d63ad6f57138e56aea11f951cb0cbc"
+  },
+  {
+    "after": 160,
+    "name": "#leave",
+    "box": {
+      "x": 424.453125,
+      "y": 317,
+      "width": 89.21875,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 160,
+    "touch": [
+      469.0625,
+      345.5
+    ],
+    "control": "#leave",
+    "label": "Leave train"
+  },
+  {
+    "tag": "leave",
+    "frame": 166,
+    "simulation_ms": 13728.2831,
+    "wall_s": 3.9,
+    "file": "leave.jpg",
+    "sha256": "86e57c29c5feed09abf765b763aa88c7124faf5c0bd17ebde5e960e7a5e7e0b0"
+  },
+  {
+    "after": 166,
+    "name": "#reset",
+    "box": {
+      "x": 673.859375,
+      "y": 14,
+      "width": 66,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 166,
+    "touch": [
+      706.859375,
+      42.5
+    ],
+    "control": "#reset",
+    "label": "Reset"
+  },
+  {
+    "tag": "reset",
+    "frame": 172,
+    "simulation_ms": 14188.2831,
+    "wall_s": 4.03,
+    "file": "reset.jpg",
+    "sha256": "5a042eb48a6bc172ff34bd35371ac75e3774d937c00f8e40095403790270259f"
+  },
+  {
+    "after": 172,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 226,
+      "width": 120,
+      "height": 120
+    },
+    "receiver": {
+      "target": "CANVAS",
+      "canvas": true,
+      "events": "none"
+    },
+    "layout": "landscape"
+  },
+  {
+    "after": 172,
+    "stick": [
+      81.0,
+      286.0,
+      77.39438248603564,
+      333.98472592755945
+    ],
+    "held_ms": 534.2465753424656
+  },
+  {
+    "after": 180,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 226,
+      "width": 120,
+      "height": 120
+    },
+    "receiver": {
+      "target": "CANVAS",
+      "canvas": true,
+      "events": "none"
+    },
+    "layout": "landscape"
+  },
+  {
+    "after": 180,
+    "stick": [
+      81.0,
+      286.0,
+      33.015274072440576,
+      282.3943824860356
+    ],
+    "held_ms": 2191.7808513755017
+  },
+  {
+    "after": 207,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 226,
+      "width": 120,
+      "height": 120
+    },
+    "receiver": {
+      "target": "CANVAS",
+      "canvas": true,
+      "events": "none"
+    },
+    "layout": "landscape"
+  },
+  {
+    "after": 207,
+    "stick": [
+      81.0,
+      286.0,
+      33.01527380983643,
+      282.3943859808584
+    ],
+    "held_ms": 2383.5616438356356
+  },
+  {
+    "after": 236,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 226,
+      "width": 120,
+      "height": 120
+    },
+    "receiver": {
+      "target": "CANVAS",
+      "canvas": true,
+      "events": "none"
+    },
+    "layout": "landscape"
+  },
+  {
+    "after": 236,
+    "stick": [
+      81.0,
+      286.0,
+      77.39438248603678,
+      333.9847259275595
+    ],
+    "held_ms": 945.2058418410517
+  },
+  {
+    "tag": "orchard",
+    "frame": 253,
+    "simulation_ms": 20777.078,
+    "wall_s": 5.488,
+    "file": "orchard.jpg",
+    "sha256": "0d98e0cc1b2e0bd5052c30b4e3a1bc20cda88bc237646093e748bc66cbd0f66f"
+  },
+  {
+    "after": 253,
+    "name": "#action",
+    "box": {
+      "x": 383.7265625,
+      "y": 317,
+      "width": 76.546875,
+      "height": 57
+    },
+    "unobscured": true,
+    "layout": "landscape"
+  },
+  {
+    "after": 253,
+    "touch": [
+      422.0,
+      345.5
+    ],
+    "control": "#action",
+    "label": "Call train"
+  },
+  {
+    "tag": "call",
+    "frame": 260,
+    "simulation_ms": 21317.078,
+    "wall_s": 5.625,
+    "file": "call.jpg",
+    "sha256": "78808333829f680b4b7ed42aac758f46395298a7fadf2bfa75c9e0642d5ffc08"
+  },
+  {
+    "tag": "incoming",
+    "frame": 306,
+    "simulation_ms": 25237.078,
+    "wall_s": 6.224,
+    "file": "incoming.jpg",
+    "sha256": "d3858dbec171679bf1e1fb4a1520d9bf4cc1a27fd3130756002006d75e8e70af"
+  },
+  {
+    "tag": "called",
+    "frame": 365,
+    "simulation_ms": 30287.078,
+    "wall_s": 6.992,
+    "file": "called.jpg",
+    "sha256": "d0cc2e33d4fe685e805ed0ca97891c6bc8699ddc9f959cd6dd67abdad65b1af6"
+  }
+]

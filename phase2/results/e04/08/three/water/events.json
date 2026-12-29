@@ -1,0 +1,57 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.229
+  },
+  {
+    "tag": "arrival",
+    "frame": 8,
+    "simulation_ms": 416.6667,
+    "wall_s": 1.301,
+    "file": "arrival.jpg",
+    "sha256": "f0bbf5abd46c1904e0a2199d68a7334fc728fb640515a1d81bb16932fe9abcca"
+  },
+  {
+    "press": "o",
+    "after": 8
+  },
+  {
+    "tag": "map",
+    "frame": 16,
+    "simulation_ms": 966.6667,
+    "wall_s": 1.548,
+    "file": "map.jpg",
+    "sha256": "b39eb10052eafc0e40e7c8ef693fb0224a53859a074da4d185b4ef86942cf8e7"
+  },
+  {
+    "press": "n",
+    "after": 16
+  },
+  {
+    "tag": "dark",
+    "frame": 72,
+    "simulation_ms": 5266.6667,
+    "wall_s": 2.255,
+    "file": "dark.jpg",
+    "sha256": "2fc0f65e589984ff209e3478acdec7f38da1954f732afd5001c99334feb1b36e"
+  },
+  {
+    "press": "n",
+    "after": 72
+  },
+  {
+    "tag": "back",
+    "frame": 128,
+    "simulation_ms": 9566.6667,
+    "wall_s": 2.914,
+    "file": "back.jpg",
+    "sha256": "9192960d27ea02f191d62ebc1bd9c3cc0c5220d55e2dbf264f1ab33c620d725d"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "turn": 3,
+  "summary": {
+    "edited_files": 5,
+    "edited_bytes_after": 86560,
+    "bytes_before_edited_or_removed": 72121,
+    "inserted": 292,
+    "deleted": 8,
+    "deleted_in_existing": 8,
+    "added_in_existing": 292,
+    "previous_custom_lines": 1660,
+    "previous_custom_bytes": 62448,
+    "current_custom_lines": 1944,
+    "current_custom_bytes": 72791
+  },
+  "group_files": {
+    "document": 3,
+    "code": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 1368,
+      "after_bytes": 2807,
+      "path": "CheckWalk.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 7875,
+      "after_bytes": 10532,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 14185,
+      "after_bytes": 17072,
+      "path": "Ramble.lua",
+      "added": 87,
+      "removed": 7,
+      "before_lines": 348,
+      "after_lines": 428
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 652,
+      "after_bytes": 652,
+      "path": "Save.txt"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 48041,
+      "after_bytes": 55497,
+      "path": "Vale.lua",
+      "added": 205,
+      "removed": 1,
+      "before_lines": 1304,
+      "after_lines": 1508
+    }
+  ]
+}

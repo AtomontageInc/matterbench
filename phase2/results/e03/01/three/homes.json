@@ -1,0 +1,48 @@
+{
+  "file": "src/world.js",
+  "sha256": "72987caa762d941e14d7bb1a737996fbdde772e1d959faa1abc1e521accd9003",
+  "placements": [
+    {
+      "name": "Watermill",
+      "x": -8.8,
+      "z": 4.7,
+      "a": 0.96,
+      "w": 7.6,
+      "d": 6.3
+    },
+    {
+      "name": "Bakery",
+      "x": 8.9,
+      "z": 4.75,
+      "a": -0.91,
+      "w": 7.5,
+      "d": 6.5
+    },
+    {
+      "name": "Weaver’s House",
+      "x": -13.0,
+      "z": -8.0,
+      "a": 1.04,
+      "w": 8.3,
+      "d": 6.0
+    },
+    {
+      "name": "Clock House",
+      "x": 0.0,
+      "z": -15.3,
+      "a": 0.0,
+      "w": 8.5,
+      "d": 6.6
+    },
+    {
+      "name": "Florist",
+      "x": 12.9,
+      "z": -8.15,
+      "a": -1.07,
+      "w": 7.55,
+      "d": 6.0
+    }
+  ],
+  "match_first": 5,
+  "method": "House plan in submitted JavaScript source. Angles in radians and full extents in metres. Compare with independent geometry and visual checks."
+}

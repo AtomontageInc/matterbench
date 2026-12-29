@@ -1,0 +1,432 @@
+{
+  "arm": "three",
+  "slot": "e04",
+  "turn": 8,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "portrait-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "portrait"
+      },
+      "device": "portrait",
+      "frame": "portrait-load0.jpg",
+      "sha256": "d597e57ac4b1e211ce9344eb87cbcb4d09361fd38080c189ee268b80a782f26c",
+      "reading": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "overview": false,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 3.682
+    },
+    {
+      "step": "portrait-town",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 335.43,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-town.jpg",
+      "sha256": "6499e0488c9467bb4a87e795e431c4b7d48896b754a7be7cb18051be259db56f",
+      "reading": {
+        "x": 8.180307692307693,
+        "y": 46.35507692307692,
+        "z": 43.62830769230769,
+        "yaw": 0.17854618524780874,
+        "pitch": -0.7885852939911335,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "overview": true,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 4.801
+    },
+    {
+      "step": "portrait-copper",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 63.375,
+            "y": 108.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-copper.jpg",
+      "sha256": "e3f16e69f700e89e848c6e1e53fb4ea1b2910d2ce43500d7100b4dc965e38a05",
+      "reading": {
+        "x": -13.550769230769234,
+        "y": 30.969230769230773,
+        "z": 9.684615384615388,
+        "yaw": -1.2679114584199251,
+        "pitch": -0.5426092502157795,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "overview": true,
+        "copper": true,
+        "action": "Old town",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 5.828
+    },
+    {
+      "step": "portrait-back",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 53.18,
+            "y": 108.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-back.jpg",
+      "sha256": "2ba42ee942217a3c19e956cfd2a25db34b32ea248f1fa1ce53e3120ce0f722c8",
+      "reading": {
+        "x": 8.180307692307693,
+        "y": 46.35507692307692,
+        "z": 43.62830769230769,
+        "yaw": 0.17854618524780874,
+        "pitch": -0.7885852939911335,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "overview": true,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 6.848
+    },
+    {
+      "step": "portrait-resume",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 342.0,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-resume.jpg",
+      "sha256": "93c02f1bdddf2f237b3f9f7bc2943bbd23cc2b6a4ac4f41e648e1912081ffa99",
+      "reading": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "overview": false,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 7.873
+    },
+    {
+      "step": "portrait-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 255.859,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "portrait",
+      "frame": "portrait-reset.jpg",
+      "sha256": "b1cd796628a3ae64ffef6d5a0cf3b7267abb4819cf847dc9739941a230a03b40",
+      "reading": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 390,
+        "height": 844,
+        "document_width": 390,
+        "document_height": 844,
+        "overview": false,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 8.902
+    },
+    {
+      "step": "landscape-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 2900,
+        "image": true,
+        "device": "landscape"
+      },
+      "device": "landscape",
+      "frame": "landscape-load0.jpg",
+      "sha256": "2edc4a180d0daefc100e54d067750430c679ff09860a4d54607b8b699f66d566",
+      "reading": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 12.57
+    },
+    {
+      "step": "landscape-town",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 789.43,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-town.jpg",
+      "sha256": "b6af74a25a84084d5b7e1dcc12dc53953f9f3230f9880e9bdd6a110f98e9d2f9",
+      "reading": {
+        "x": 6,
+        "y": 34,
+        "z": 32,
+        "yaw": 0.17619529818585108,
+        "pitch": -0.7820278437207857,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": true,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 13.622
+    },
+    {
+      "step": "landscape-copper",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 63.375,
+            "y": 108.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-copper.jpg",
+      "sha256": "0d2d509237efaecab1e6e8a0b9993cc263ee7d96227b9b97bc360b364d79ccbb",
+      "reading": {
+        "x": 4,
+        "y": 20,
+        "z": 4.2,
+        "yaw": -1.2679114584199251,
+        "pitch": -0.5460515102530048,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": true,
+        "copper": true,
+        "action": "Old town",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 14.646
+    },
+    {
+      "step": "landscape-back",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 53.18,
+            "y": 108.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-back.jpg",
+      "sha256": "7b3687f86a84468c510b6ff140034c3d420ee734019d4001da94a5b7ebaa84d7",
+      "reading": {
+        "x": 6,
+        "y": 34,
+        "z": 32,
+        "yaw": 0.17619529818585108,
+        "pitch": -0.7820278437207857,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": true,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 15.673
+    },
+    {
+      "step": "landscape-resume",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 796.0,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-resume.jpg",
+      "sha256": "8a8095646af3e9109c6b72677b042042b7e252fba25272bf09d95b60631e346f",
+      "reading": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 16.694
+    },
+    {
+      "step": "landscape-reset",
+      "args": {
+        "actions": [
+          {
+            "op": "tap",
+            "x": 706.859,
+            "y": 42.5
+          }
+        ],
+        "wait_ms": 980,
+        "image": true
+      },
+      "device": "landscape",
+      "frame": "landscape-reset.jpg",
+      "sha256": "d6280e055227def4838d0b7ead8cb69745479bfb6f7c1d1ae95a8495b5ae396c",
+      "reading": {
+        "x": 0,
+        "y": 1.8348249999999997,
+        "z": 18.1,
+        "yaw": 0.075,
+        "pitch": 0.055,
+        "width": 844,
+        "height": 390,
+        "document_width": 844,
+        "document_height": 390,
+        "overview": false,
+        "copper": false,
+        "action": "Copper Row",
+        "xz": [
+          0,
+          18.1
+        ]
+      },
+      "elapsed": 17.715
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation"
+}

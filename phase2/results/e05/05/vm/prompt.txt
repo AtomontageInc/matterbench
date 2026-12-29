@@ -1,0 +1,40 @@
+Introduce NPCs that move around the town.
+
+Make this playable on a phone in portrait and landscape, while keeping desktop controls. Show an on-screen stick or directional pad for walking and let me drag to look around at the same time. Give every player action a clearly labelled, thumb-sized touch control, including reset and an overview. Keep instructions readable and controls clear of each other and the screen edges. Touch play must work without a keyboard, mouse or pointer lock, and gestures must not scroll the page. Test walking, turning and the actions on a touch screen.
+
+Build the physical world in the native medium specified for your environment. Keep the terrain, buildings, interiors, props and moving objects editable in that medium. Use genuine spatial geometry wherever I can walk, enter or interact.
+
+Give at least two visible characters recognizable routes through the town. Make them feel as though they belong there.
+
+Continue working in the same project. Keep the existing layout, controls, art direction and working features unless I ask to change them. Recheck earlier activities after this change. Preserve the arrival and overview camera poses for a consistent visual record. Give the new content the same care as the original creation.
+
+Use familiar keyboard and mouse controls. Provide WASD walking, R to return to the original arrival view and O to toggle a stable elevated overview of the scene. The overview should have a repeatable starting angle. Keep the camera and interface legible at 1280 × 720. Aim for continuous movement at human scale and clearly signpost any special controls. In GUIDE.md give concise directions, controls, the locations of key landmarks and a way to inspect the live player position and interactive state with standard developer tools. Include enough details to rebuild from the original starter. Save your actual runnable work during the session, even if some features are unfinished.
+
+For touch testing use the same project browser tool with device="portrait" (390 × 844) or "landscape" (844 × 390). Switching device opens a fresh player. Omit device to keep it. Send actions with op="tap", x, y or op="swipe", x, y, to_x, to_y, ms and optional hold_ms. For two simultaneous fingers add x2, y2, to_x2, to_y2 on the same swipe. Coordinates are relative to the shown game area, in pixels. Use device="desktop" to return to a regular window.
+
+You are the sole developer. Produce the best working interactive 3D experience you can for this assignment, with a high standard of craft and visual polish. You have 10 minutes of wall time for this request, beginning at 2026-12-18 00:50:08 UTC and ending at 2026-12-18 01:00:08 UTC. You may finish early. Use the time to iterate on quality. Save changes incrementally and get a working version running early. Check the real result visually from more than one view, test the controls and address issues. The project time_left tool reports seconds remaining. Limit yourself to this workspace, its included documentation, installed libraries, native assets and the project tools. Shell access is local and network restricted. Create original content. No account access, external services, paid generation, other AI tools, task delegation or external asset downloads. No player tracking. Do not look for files outside the project. Documentation about account features, separate agents and uploading logs is out of scope. I will handle distributing the finished build. Do not modify external projects or publish anything yourself.
+
+When done, leave your final runnable creation and editable source in place. In a short handoff give exact controls, directions to key features, steps to reproduce the build or load the scene, anything unverified, and any known defects. Include your preferred overview camera or how to reach a good overview so I can show it to someone else. Be honest about tests performed.
+
+Required construction medium for Virtual Matter
+
+Build the actual world with the native Vox API and editable voxel data. Read the supplied Skills/voxel-editing.md and relevant terrain guidance. Use server-side Vox operations with primitives such as Box, Cylinder, Sphere and Capsule. You may combine additions, cuts and painting, work on the static terrain and use VoxelData objects with transforms for individual, moving or reusable parts. Use only native voxel geometry for the terrain, buildings, walls, roofs, floors, stairs, plants, props, solid characters and vehicles, including every later addition. Preserve editable world data or the procedural source needed to reconstruct it in a fresh scene.
+
+Do not construct or draw the physical world with Mesh components, triangles, polygon models, a custom renderer, sprites, impostors, a voxel-looking shader or a voxelizer import. A voxel foundation beneath mesh buildings does not meet this assignment. Ordinary interface text, controls, lighting, atmosphere, non-solid water effects and transient effects may use their normal APIs. These exceptions cannot stand in for physical scenery or game objects. This constraint applies on every request.
+
+Test the actual voxel result after edits settle and check it in a fresh guest. Include the construction entry point, landmark coordinates in engine world space and any non-voxel effects in your handoff.
+
+Environment: Virtual Matter. This is a mirror of your dedicated hosted editor with its public SDK. Read AGENTS.md and relevant local SDK documentation. Work with the normal Virtual Matter Lua and scene formats. Use the project tools in place of calling the CLI directly. They invoke the official virtualmatter CLI for this editor only. The shell can edit local files but does NOT auto-sync. project.push with relative paths sends saved files to the live editor and hot-reloads, project.run_lua executes live server or client code, project.errors and project.logs show diagnostics, and project.capture returns live screenshots. Use project.fetch for new generated files. The engine is hosted even if no human client is connected. Do not rely on an open editor, a temporary command or writable host files to maintain your world. Make it load on a fresh play session. If the running scene needs to be saved for playback, do that via the supported public SDK and explain the required scene choice. Record any one-time construction commands in your project for reconstruction. No CLI login, git sync, unscoped tools or other agents. Use built-in assets or your own procedural content.
+
+Use project.guest to try the actual game as a signed-out browser player. It can take time to load. Reuse an open guest without reload, click the center of the canvas to focus, and close idle players with close=true. Each of player 1 and 2 has its own browser context. project.capture is a separate, fast live editor view. It can use --at/--rot style poses without a player. In views.json record the arrival and overview poses for the editor renderer using this structure with numeric world metres and degrees, {"arrival":{"at":[x,y,z],"rot":[yaw,pitch,roll]},"overview":{"at":[x,y,z],"rot":[yaw,pitch,roll]}}. Use the actual positions for your creation. Document any construction or save commands. Keep your scripted project reconstructable. Use only this project’s supported engine features. Do not opt into an engine stall, destructive operation, billing or a service outside this editor.
+
+Release movement after a turn, reset, change of camera or edit. Inspect both
+nearby edges and distant rooflines. The guest tool waits at least two seconds after
+input for images. The editor capture tool renders twice at the same pose with a
+two-second pause. Allow more loading time for a guest if detail still looks coarse.
+
+Use project.skill with topic="index" to open the indexed Virtual Matter
+guides. On the first request read topic="lua-authoring/05" before editing voxels.
+Consult the other listed topics as needed. These are draft technical references.
+Verify calls against your local SDK and running project. CLI examples describe the
+underlying service. Use only the scoped project tools and this project's files.

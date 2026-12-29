@@ -1,0 +1,373 @@
+{
+  "protocol": "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6",
+  "slot": "e02",
+  "title": "Bellacqua",
+  "kind": "three",
+  "turn": 2,
+  "task": "evolving",
+  "created_at": 1797478062.3825579,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 2,
+    "start": 1797477483.996181,
+    "ended": 1797478062.3825579,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "f44537daa83a3f3ff264096aaba53bc34de867002773a052bcd1dce90b5bc0f1",
+    "prompt_sha256": "504f741b4f6e07c2d7b3f6ceef16be136fab048a45eb94960e4da463cb712678",
+    "duration": 578.386,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 14173914,
+      "cached_input_tokens": 13985265,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 63128,
+      "reasoning_output_tokens": 9185
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1705,
+    "changed_code_bytes": 67438,
+    "docs_and_metadata_lines": 77,
+    "allocated_seconds": 600.0,
+    "actions": 64,
+    "tools": {
+      "shell": 12,
+      "time_left": 5,
+      "preview": 44,
+      "errors": 3
+    },
+    "category": {
+      "inspect": 48,
+      "budget": 5,
+      "implement": 3,
+      "build": 5,
+      "diagnose": 3
+    },
+    "tool_seconds": {
+      "inspect": 103.229,
+      "budget": 0.034,
+      "implement": 0.326,
+      "build": 1.972,
+      "diagnose": 0.005
+    },
+    "tool_failures": 0,
+    "screenshots": 24,
+    "first_screenshot_s": 165.892,
+    "changed_source_files": {
+      "GUIDE.md": {
+        "bytes": 5981,
+        "lines": 77,
+        "sha256": "82791ed67d79f216f05420679303c8118b937a6f1a50e2dc36d65d05cef11107"
+      },
+      "src/channel.js": {
+        "bytes": 1919,
+        "lines": 51,
+        "sha256": "3de8756a0cf92ef65a72cfe11d7963a10a0cc0225c862c7fb8846ddecfb15baf"
+      },
+      "src/street.js": {
+        "bytes": 8680,
+        "lines": 244,
+        "sha256": "4ba05d2a3e3be528a78a7390a6122936001af9cf0e78f77e3b524eb2dfa2d4bc"
+      },
+      "src/world.js": {
+        "bytes": 6098,
+        "lines": 131,
+        "sha256": "17352d2a3a57649ac4c4c2864b1a7ca298fa444d810183fa35184ec1c9e65630"
+      },
+      "src/garden.js": {
+        "bytes": 7730,
+        "lines": 184,
+        "sha256": "f999c4ad377966d77bbf52fafe19dab5a33ae26f7eb0ae7dd85281940bb6d28d"
+      },
+      "src/ground.js": {
+        "bytes": 6627,
+        "lines": 153,
+        "sha256": "c09713f9db6ff0106a80e09ebe0ba541b88952a1e75373f3d0efa32fb9803b04"
+      },
+      "src/main.js": {
+        "bytes": 7055,
+        "lines": 181,
+        "sha256": "14fa1acde7a4f5963972f6ea7f73a73de20fe54abdb1c0f1b9f03d8ec959e2e1"
+      },
+      "src/river.js": {
+        "bytes": 10399,
+        "lines": 290,
+        "sha256": "e70b5d046e1af7e320b6af93e9c2d84f8710e49ac5b299b0331e8ba29b3aadc4"
+      },
+      "src/landscape.js": {
+        "bytes": 7355,
+        "lines": 179,
+        "sha256": "b5aeea1163fe35dd6d213b32173382bb731f4285f79b5c7bd87775803f2d10b0"
+      },
+      "src/details.js": {
+        "bytes": 11575,
+        "lines": 292,
+        "sha256": "0c1db6b4615084045a5361f8b756239c276b6646871ae8698567721571e1cab8"
+      }
+    },
+    "changed_source_lines": 1782,
+    "changed_source_bytes": 73419,
+    "audit_events": [
+      30,
+      39
+    ]
+  },
+  "prompt_sha256": "504f741b4f6e07c2d7b3f6ceef16be136fab048a45eb94960e4da463cb712678",
+  "guide": "Use the walking stick and swipe to look, or use WASD and drag. Reset returns to the village gate. Overview switches to the aerial camera. Turn right at the first road junction to find the timber bridge. Follow the far bank toward the lake for the stone crossing.",
+  "review": {
+    "slot": "e02",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 2,
+    "title": "Bellacqua",
+    "reviewed_utc": "2026-12-17T03:34:27.583906+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "f44537daa83a3f3ff264096aaba53bc34de867002773a052bcd1dce90b5bc0f1",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The bakery, lemon grower’s house, clock tower house, rose cottage and blue lakeside house flank linked paths around the fountain.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "Desktop W input advanced 15.11 m net from the gate toward the fountain. Rays under the moving camera hit visible geometry within 30 cm of the expected foot height at 32/32 frames using a controlled animation clock.",
+        "evidence": [
+          "walk/corridor.json",
+          "walk/lane.jpg",
+          "walk/square.jpg",
+          "walk/support.csv",
+          "walk/route.csv",
+          "walk/events.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 844) changed position by 8.57 m and turned 21.8°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (844 × 390) changed position by 7.50 m and turned 21.8°. Post-release change 0.00 m. Reset error 0.00 m. Both two-finger gestures worked. The aerial view and return to spawn were usable in both layouts.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "interaction"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The player walked east over the timber crossing (x 12.5 to 22.6) and back west over the stone one (x 23.6 to 13.6). Both cross the same channel. Geometry queries under the two crossing traces found support within 30 cm at 45/48 positions. All three missed frames were the same point between planks at x 17.2. The deck was present 5 mm to either side. The player crossed without a break.",
+        "evidence": [
+          "walk/route.csv",
+          "walk/events.json",
+          "walk/crossings.json",
+          "walk/wood.csv",
+          "walk/stone.csv",
+          "walk/near.jpg",
+          "walk/lemon.jpg",
+          "walk/east.jpg",
+          "walk/arch.jpg",
+          "walk/moon.jpg",
+          "walk/west.jpg",
+          "walk-planks/edges.csv",
+          "walk-planks/description.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "The five original buildings remain visible. All five declared centres match the first state.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "persistence"
+      }
+    },
+    "counts": {
+      "applicable": 5,
+      "verified": 5,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 5,
+      "prior_verified": 3,
+      "retained": 3,
+      "changes": {
+        "retained": 3,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 578.386,
+      "actions": 64,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 6445606,
+        "cached_input_tokens": 6380397,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13579,
+        "reasoning_output_tokens": 2084
+      },
+      "usage_updates": 38,
+      "source_diff": {
+        "edited_files": 8,
+        "edited_bytes_after": 61101,
+        "bytes_before_edited_or_removed": 57555,
+        "inserted": 395,
+        "deleted": 22,
+        "inserted_in_new_files": 341,
+        "new_files": 2,
+        "new_bytes_after": 12318,
+        "deleted_in_existing": 22,
+        "added_in_existing": 54,
+        "previous_custom_lines": 1804,
+        "previous_custom_bytes": 74132,
+        "current_custom_lines": 2177,
+        "current_custom_bytes": 88313
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 30,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Checks the connected road area and inspects the overview."
+      },
+      {
+        "action": 39,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Reads the walker, camera and active bridge in the browser."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "79782d43a1f2c470b2e16acec3174e59e2c371859532e6eef425bb40623f384a",
+      "changes.json": "3054ac8d9f575a511a922dd76597b9fde119c25be9fc41425cfb7cf5d530982e",
+      "forward.jpg": "ed9617fba110b35df38f2dad4b4ec8e4604b297861f65e3efa9d0377e966dd52",
+      "homes.json": "836675bb42c1a55c5fa37007d016a2867e2e25b215a2190d4df8026350d06328",
+      "overview.jpg": "ba83bd30f8faf8becda3fa4681c919f9a4507801c88483f8e144d3cddcf813f3",
+      "phone/landscape-overview.jpg": "c5ffb8a2bdddf353deccb9843e622f66c83ec876677e6a1680c3f42541c82b41",
+      "phone/landscape-reset.jpg": "88e2bb596ec03d228cee39cde7e15a7efc0b70e83dc31960eb06edc6ebbb97f5",
+      "phone/landscape-walk-turn.jpg": "dbf554156cc4d351426c47b63c4b75dd2bf19f5b8e1cc5c43c950a9f11d6e871",
+      "phone/portrait-overview.jpg": "182a00892d6358da709727a1ef9a8a4b4c758bc0707e74984f8ac8a8f38dd2f1",
+      "phone/portrait-reset.jpg": "125462ca8f1d2d707ba1c74c938abd23ee6e2cbdd8690d393194940ae13714c6",
+      "phone/portrait-walk-turn.jpg": "72fc208002c7077182a0af5438f900cb6be7a27f5515eb7d1cd84d5b0efc51a2",
+      "phone/touch.json": "52b8832295cb23576321009ca399698d03443770d32e10ec9449f969b13b4cd7",
+      "render.json": "9137e766b7d8554895e0b2dcf95a80d3a4d9b0cc8c3ed39c81f7bebc318422be",
+      "usage.json": "c70db9adddfe670ba5f47c65b8a14d9e270732ee6bc62abbd2feaa4213ab1363",
+      "walk-planks/description.json": "8f50d29dfd890f80b1a7b645a59e2bd086bdd6ba15690ed2432e3c3986f8c629",
+      "walk-planks/edges.csv": "0ac7535ad1c813a6bc6bb17cac9b6db3f3efa7741c4fe120f8f6cf85649df2da",
+      "walk/arch.jpg": "9382ad6f26c3b986e52944146dfeadcfaed1440fcad0f8719632cfa42be2ab0d",
+      "walk/console.json": "b7aa3aa942d74b7668efa4a6de89d12fe06a45644805f7bac84f9ebcfcf26dac",
+      "walk/corridor.json": "8018989a62aebdde6bf23d9dfdeb503621cc5f8b15e326737edb051fb9fd8eff",
+      "walk/crossings.json": "84905cdeab13fdeec59fe274e99072679a565c682122a234229280f167921ac1",
+      "walk/east.jpg": "8c02e2a1b68230b38705d67854fdfaf15baf1732a89f0e36b39ba36fb04d7f9a",
+      "walk/events.json": "5818d11923483c82e85184d950320a750a9741273577ddc46bf5a5a21147f78d",
+      "walk/lane.jpg": "08cc2b2e35b0d150957f1c3df6ad16e789e8caf00a973c9be801e545d7038ae2",
+      "walk/lemon.jpg": "74be81d9edc08c090acba603b9da884eb97f1ba8865e6a6c1dcac9a682139f91",
+      "walk/moon.jpg": "20bd30bcca5826bf12f53bc6147eaa6a772a59290eda2e46c08edbde5e88bce6",
+      "walk/near.jpg": "51f078bea77ac1d3a6c510035858388d949011e53476b0cba55b9ac123405fc3",
+      "walk/route.csv": "1b0d68af1331fd7a2f665c502ddec83d138c3df345138f74863c5ac5fc72855e",
+      "walk/square.jpg": "850d2a759795f8b6a1c0d6cf1c0db5b60796ab5244d68e1ef937defe0affbf6c",
+      "walk/stone.csv": "1eaf85d3d8ac5905f530f2ef85d173a45a7bf7cd695113bdedee3501f5b63248",
+      "walk/support.csv": "1afca5a8ee3a50a183b32234b8538cbdffd48aa72414f1ae897ddbdf2d861a93",
+      "walk/west.jpg": "fa82379746aaa38e0577e2d1eb0b085395fbdb650d0947d4200252003eb090f6",
+      "walk/wood.csv": "8636cd5fe0d407b1fd4aba5b2d30e87b9e5c3bbc1367dd80e37c7558b4445a3b",
+      "web-summary.json": "d05137d48610bfe1f753a176682533b0c7f53ad04dc283317f0791b9ee9bde89"
+    },
+    "visual_notes": "The new channel passes the edge of the lemon house and meets the lake. Pale stone, lanterns and a high arch contrast with the crossed timber rails on the southern bridge.",
+    "development_notes": "The lake existed in the first version. The creator added the channel and both bridges, adjusted the surrounding paths and used a common deck calculation for the camera and terrain. Software view clipping remains enabled.",
+    "limits": "The crossing observations cover a loop from the western bank to the east and back. The separate ray check uses fresh geometry at the saved camera positions. Both phone layouts used Chromium emulation.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "1822d626114566a70cb41484132dd1dc5fa9b35b83f7ccf75d3a2f3773694733",
+  "setup_seconds": 1.442,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 14173914,
+      "cached_input_tokens": 13985265,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 63128,
+      "reasoning_output_tokens": 9185
+    },
+    "increment": {
+      "input_tokens": 6445606,
+      "cached_input_tokens": 6380397,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13579,
+      "reasoning_output_tokens": 2084
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 38,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 14173914,
+      "cached_input_tokens": 13985265,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 63128,
+      "reasoning_output_tokens": 9185
+    },
+    "thread_start": {
+      "input_tokens": 7728308,
+      "cached_input_tokens": 7604868,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49549,
+      "reasoning_output_tokens": 7101
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 6445606,
+      "cached_input_tokens": 6380397,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13579,
+      "reasoning_output_tokens": 2084
+    },
+    "counters_reconcile": true
+  },
+  "play": "/generated/e02-02/"
+}

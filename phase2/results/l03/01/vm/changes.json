@@ -1,0 +1,79 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 4,
+    "new_bytes_after": 39809,
+    "edited_files": 2,
+    "edited_bytes_after": 130667,
+    "bytes_before_edited_or_removed": 129332,
+    "inserted": 907,
+    "deleted": 1,
+    "inserted_in_new_files": 884,
+    "deleted_in_existing": 1,
+    "added_in_existing": 23,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 3501,
+    "current_custom_bytes": 161960
+  },
+  "group_files": {
+    "document": 3,
+    "code": 3
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6187,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 1822,
+      "after_bytes": 2211,
+      "path": "NOTES.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 11280,
+      "path": "Skerry Walk.lua",
+      "added": 279,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 279
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 22224,
+      "path": "Skerry Works.lua",
+      "added": 605,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 605
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 127510,
+      "after_bytes": 128456,
+      "path": "Starter Experience/Starting Experience.lua",
+      "added": 23,
+      "removed": 1,
+      "before_lines": 2595,
+      "after_lines": 2617
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 118,
+      "path": "views.json"
+    }
+  ]
+}

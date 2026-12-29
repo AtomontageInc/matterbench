@@ -1,0 +1,111 @@
+{
+  "search": {
+    "geometry": "Geometry|Mesh|Instanced|setAttribute",
+    "shader": "ShaderMaterial|onBeforeCompile|fragShader|vertexShader",
+    "other": "Billboard|Sprite|Impostor|PointsMaterial|loadModel|GLTFLoader|TextureLoader|createElementNS|backgroundImage|createImageBitmap"
+  },
+  "changed_files": {
+    "src/cellars.js": {
+      "sha256": "04f209bfd7fd8c70291ac7d48849d2adb78e23a97a5c85dc99fa71f030435ad2",
+      "lines": {
+        "geometry": [
+          101,
+          139
+        ],
+        "shader": [
+          103,
+          105
+        ]
+      }
+    },
+    "src/lake.js": {
+      "sha256": "fdad83d8f499780cbfba6e58b854bf6bbbccbd8e9cc3f48d90e0b0647880b079",
+      "lines": {
+        "shader": [
+          96,
+          97
+        ]
+      }
+    },
+    "src/light.js": {
+      "sha256": "dda8cc3cd7b6afc8d456fead5c88914318d035c3ca38cc9834f3ec7ab03e0fec",
+      "lines": {
+        "geometry": [
+          71
+        ],
+        "shader": [
+          10,
+          16
+        ]
+      }
+    },
+    "src/main.js": {
+      "sha256": "2afe0eb4e84f01dbee2a8673ca072544c73063c105b2640a1f04cf43630af4c6",
+      "lines": {
+        "geometry": [
+          33
+        ],
+        "shader": [
+          33,
+          35
+        ]
+      }
+    },
+    "src/model.js": {
+      "sha256": "082f997775aa028bef8d4248abb211ad1bfa235dc12a6889b8ecebb7542a3c7b",
+      "lines": {
+        "geometry": [
+          31,
+          43,
+          44,
+          46,
+          66,
+          76
+        ]
+      }
+    },
+    "src/rail.js": {
+      "sha256": "3be32a6a9728adba60490fa20460cb5c8429eabc96629beaca76baf808077f11",
+      "lines": {
+        "geometry": [
+          19
+        ]
+      }
+    },
+    "src/residents.js": {
+      "sha256": "b2d1059848ab97689cb66b7831eefeacba9714cd760ecf023af123b9ddb9d8a7",
+      "lines": {
+        "geometry": [
+          271,
+          274
+        ]
+      }
+    },
+    "src/summer.js": {
+      "sha256": "feb50b02bee50ff6778edae960ebe10d1865d307b08590537f65b9f95f86a9bc",
+      "lines": {
+        "geometry": [
+          36,
+          38,
+          39
+        ]
+      }
+    },
+    "src/valley.js": {
+      "sha256": "f90c437567def8831fbb8fa952a5b57383f66c742ba2095137d208ca05dd5bda",
+      "lines": {
+        "geometry": [
+          61,
+          80,
+          84,
+          91,
+          92,
+          93,
+          94,
+          177
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

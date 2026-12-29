@@ -1,0 +1,84 @@
+{
+  "kind": "vm",
+  "task": "evolving",
+  "turn": 1,
+  "start": 1797475477.104934,
+  "ended": 1797477246.664948,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "4e4e256fd0669eddb761fbaffba8d27b2e353074ca0bb1ddb5c149134b6920b8",
+  "prompt_sha256": "53b39fdaa2a216029d135628bde7ae8dc4731f9cf36e7ad40afe5f6f4fcf7d06",
+  "duration": 1769.56,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 16256908,
+    "cached_input_tokens": 16090474,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 43121,
+    "reasoning_output_tokens": 5478
+  },
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 1419,
+  "changed_code_bytes": 55651,
+  "docs_and_metadata_lines": 57,
+  "allocated_seconds": 1800.0,
+  "actions": 200,
+  "tools": {
+    "shell": 63,
+    "run_lua": 30,
+    "push": 13,
+    "errors": 21,
+    "guest": 46,
+    "capture": 22,
+    "time_left": 3,
+    "fetch": 2
+  },
+  "category": {
+    "docs": 25,
+    "inspect": 110,
+    "implement": 26,
+    "deploy": 15,
+    "diagnose": 21,
+    "budget": 3
+  },
+  "tool_seconds": {
+    "docs": 0.135,
+    "inspect": 344.991,
+    "implement": 12.523,
+    "deploy": 42.363,
+    "diagnose": 65.868,
+    "budget": 0.018
+  },
+  "tool_failures": 1,
+  "screenshots": 63,
+  "first_screenshot_s": 165.548,
+  "changed_source_files": {
+    "views.json": {
+      "bytes": 110,
+      "lines": 4,
+      "sha256": "f5b8499a888284b12ba3e383546f047267d281c60804b939e2cae9f9c6fd3947"
+    },
+    "GUIDE.md": {
+      "bytes": 3593,
+      "lines": 53,
+      "sha256": "2ef409c0fdeb9676d925c085a410509da235df6e10aec7e3e9eecc2dd3eabe71"
+    },
+    "Vale.lua": {
+      "bytes": 55651,
+      "lines": 1419,
+      "sha256": "2ff82e8ac7b6c0a6b9046ac809aac2274f30bb38ef63377998bac4f0bfb85602"
+    }
+  },
+  "changed_source_lines": 1476,
+  "changed_source_bytes": 59354,
+  "audit_events": [
+    69,
+    86,
+    112,
+    135,
+    136,
+    197
+  ]
+}

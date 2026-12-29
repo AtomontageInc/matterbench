@@ -62,3 +62,104 @@ button {
   outline: 2px solid #ffc477;
   outline-offset: 1px;
 }
+
+/* Phone player. Preserve left and right safe areas when Safari is rotated. */
+#hud.phone {
+  --x-left: max(14px, env(safe-area-inset-left));
+  --x-right: max(14px, env(safe-area-inset-right));
+  --y-top: max(12px, env(safe-area-inset-top));
+  --y-bottom: max(16px, env(safe-area-inset-bottom));
+  --stick: clamp(94px, min(29vw,32dvh), 128px);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  font-size: 13px;
+}
+.phone button {
+  min-width: 46px;
+  min-height: 46px;
+  margin: 0;
+  padding: 8px 11px;
+  border-radius: 14px;
+  background: #102629ec;
+  color: #effcf8;
+  border: 1px solid #bcf6e180;
+}
+.phone button:active { background: #046854; }
+.phone button:disabled { opacity: .8; }
+.phone .row {
+  top: var(--y-top);
+  right: var(--x-right);
+  display: flex;
+  gap: 7px;
+  max-width: calc(100vw - var(--x-left) - var(--x-right));
+}
+.phone .keys {
+  left: auto;
+  right: var(--x-right);
+  bottom: var(--y-bottom);
+  width: min(174px, 51vw);
+  display: flex;
+  gap: 7px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+.phone .keys [data-key="w"], .phone .keys [data-key="a"],
+.phone .keys [data-key="s"], .phone .keys [data-key="d"],
+.phone .keys br, .phone .help { display: none; }
+.phone .keys [data-key="e"] { color: #10241d; background: #74ddc1; }
+.phone .goals {
+  left: var(--x-left);
+  top: calc(var(--y-top) + 56px);
+  max-width: min(420px, 86vw);
+  padding: 7px 10px;
+  max-height: min(16dvh, 105px);
+  overflow: auto;
+  touch-action: pan-y;
+}
+.phone .goals:not(:has(#goal:not(:empty), #state:not(:empty), [data-floor-notice])) { display: none; }
+.phone .move-stick {
+  display: grid;
+  place-items: center;
+  left: calc(var(--x-left) + 4px);
+  bottom: var(--y-bottom);
+  width: var(--stick);
+  height: var(--stick);
+  background: radial-gradient(circle, #0c202a46, #081d26aa);
+  border-radius: 50%;
+  border: 1.5px solid #e5fff7bd;
+  box-shadow: inset 0 0 0 7px #c5f6e811, 0 2px 8px #0004;
+  touch-action: none;
+}
+.phone .move-stick[hidden], .phone [hidden] { display: none; }
+.phone .move-stick i {
+  width: 40%;
+  aspect-ratio: 1;
+  background: #89f0d7e8;
+  border-radius: 50%;
+  border: 2px solid #d5fff3d4;
+  box-shadow: 0 2px 12px #041e1d73;
+  pointer-events: none;
+}
+.phone .mobile-tip {
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(var(--y-bottom) + var(--stick) + 14px);
+  width: max-content;
+  max-width: 90vw;
+  padding: 7px 13px;
+  font-weight: 580;
+  color: #f0fff9;
+  background: #0c242ada;
+  border-radius: 18px;
+  pointer-events: none;
+}
+@media (orientation: landscape) and (min-width: 530px) {
+  .phone .goals { top: var(--y-top); max-width: min(42vw, 370px); }
+  .phone .mobile-tip { bottom: var(--y-bottom); }
+}
+@media (max-height: 360px) {
+  .phone .mobile-tip { display: none; }
+}

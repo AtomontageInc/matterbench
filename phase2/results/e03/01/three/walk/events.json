@@ -1,0 +1,44 @@
+[
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 2.576
+  },
+  {
+    "target": [
+      0,
+      14.2
+    ],
+    "from_frame": 2,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 16,
+    "simulation_ms": 2922.0513,
+    "wall_s": 9.516,
+    "file": "bridge.jpg",
+    "sha256": "07ade0dbd568b74c06e87008e5a947b8b9673cde67db0ac2c9a4f48c80905197"
+  },
+  {
+    "target": [
+      0,
+      1.3
+    ],
+    "from_frame": 16,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 36,
+    "simulation_ms": 7346.6667,
+    "wall_s": 14.56,
+    "file": "square.jpg",
+    "sha256": "eba73223bea8f601dbe976f98dc1b9c00ff11dde242a587eeff068f9c9cdb088"
+  }
+]

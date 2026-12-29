@@ -37,6 +37,9 @@ def test_vm_sequence_and_semantic_errors(checkout, monkeypatch):
     setup(monkeypatch, checkout)
     commands = []
     error = []
+    captures = []
+    waits = []
+    monkeypatch.setattr("matterbench.vm_capture.time.sleep", waits.append)
 
     def mock(args, seconds, env, cwd):
         commands.append(args[1])
@@ -51,6 +54,7 @@ def test_vm_sequence_and_semantic_errors(checkout, monkeypatch):
             )
         elif args[1] == "screenshot":
             out = args[args.index("--out") + 1]
+            captures.append((args[2:6], Path(out), len(waits)))
             im = Image.new("RGB", (64, 64), "white")
             im.paste("#000", (0, 0, 32, 32))
             im.save(out)
@@ -77,11 +81,16 @@ def test_vm_sequence_and_semantic_errors(checkout, monkeypatch):
         "push",
         "atomo",
         "atomo",
-        "screenshot",
-        "screenshot",
-        "screenshot",
+        *(["screenshot"] * 6),
         "errors",
     ]
+    assert waits == [2, 2, 2]
+    for i, name in enumerate(("overview", "ground", "detail")):
+        warm, still = captures[2 * i : 2 * i + 2]
+        assert warm[0] == still[0]
+        assert warm[1] == checkout / "shot" / "warmup" / (name + ".png")
+        assert still[1] == checkout / "shot" / (name + ".png")
+        assert (warm[2], still[2]) == (i, i + 1)
     error.append("script failed")
     assert not vm.deploy("error('x')", checkout / "shot2")["runtime"]
     assert commands.count("make") == 1 and "publish" not in commands

@@ -1,0 +1,714 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 3.273
+  },
+  {
+    "target": [
+      0,
+      5
+    ],
+    "from_frame": 2,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.7,
+      1.3
+    ],
+    "from_frame": 22,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      -6.8,
+      -5.7
+    ],
+    "from_frame": 30,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "after": 40,
+    "drag": [
+      770.0,
+      378,
+      510.0,
+      378
+    ]
+  },
+  {
+    "tag": "toward-weaver",
+    "frame": 42,
+    "simulation_ms": 10319.6657,
+    "wall_s": 4.369
+  },
+  {
+    "target": [
+      -9.722863936475314,
+      -6.076363022515443
+    ],
+    "from_frame": 42,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      -12.655038309102665,
+      -7.797511897106888
+    ],
+    "from_frame": 46,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      -14.06938124178174,
+      -8.627713118968645
+    ],
+    "from_frame": 50,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "weaver",
+    "frame": 53,
+    "simulation_ms": 13167.3722,
+    "wall_s": 4.67
+  },
+  {
+    "target": [
+      -12.99619429644825,
+      -10.456010080724523
+    ],
+    "from_frame": 53,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "after": 56,
+    "drag": [
+      443.65045915063797,
+      378,
+      836.349540849362,
+      378
+    ]
+  },
+  {
+    "after": 57,
+    "drag": [
+      443.65045915063797,
+      378,
+      836.349540849362,
+      378
+    ]
+  },
+  {
+    "tag": "weaver-turn",
+    "frame": 59,
+    "simulation_ms": 14066.8594,
+    "wall_s": 5.045
+  },
+  {
+    "target": [
+      -9.857042909282498,
+      -8.61336834439721
+    ],
+    "from_frame": 59,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "weaver-down",
+    "frame": 64,
+    "simulation_ms": 15355.8594,
+    "wall_s": 5.123
+  },
+  {
+    "target": [
+      -7.494055326635752,
+      -7.226324839579398
+    ],
+    "from_frame": 64,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "weaver-below",
+    "frame": 69,
+    "simulation_ms": 16386.7312,
+    "wall_s": 5.183
+  },
+  {
+    "target": [
+      -1.9565744065172943,
+      -3.9758943253827024
+    ],
+    "from_frame": 69,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      1,
+      -2
+    ],
+    "from_frame": 77,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "weaver-hall",
+    "frame": 83,
+    "simulation_ms": 19799.0134,
+    "wall_s": 5.52
+  },
+  {
+    "after": 83,
+    "drag": [
+      863.9862286118805,
+      378,
+      416.0137713881194,
+      378
+    ]
+  },
+  {
+    "tag": "clock-mouth",
+    "frame": 85,
+    "simulation_ms": 19979.0134,
+    "wall_s": 5.842
+  },
+  {
+    "target": [
+      2.12,
+      -5.5
+    ],
+    "from_frame": 85,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "after": 90,
+    "drag": [
+      678.7128753662109,
+      378,
+      601.2871246337891,
+      378
+    ]
+  },
+  {
+    "tag": "clock-steps",
+    "frame": 92,
+    "simulation_ms": 21336.8446,
+    "wall_s": 5.953
+  },
+  {
+    "target": [
+      2.12,
+      -10.05
+    ],
+    "from_frame": 92,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      2.12,
+      -13.200000000000001
+    ],
+    "from_frame": 98,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "clock-climb",
+    "frame": 103,
+    "simulation_ms": 23944.7934,
+    "wall_s": 6.094
+  },
+  {
+    "target": [
+      2.12,
+      -16.54
+    ],
+    "from_frame": 103,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "clock-landing",
+    "frame": 108,
+    "simulation_ms": 25185.3062,
+    "wall_s": 6.164
+  },
+  {
+    "target": [
+      0.0,
+      -16.54
+    ],
+    "from_frame": 108,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      0.0,
+      -15.0
+    ],
+    "from_frame": 111,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "clock-inside",
+    "frame": 114,
+    "simulation_ms": 26528.3827,
+    "wall_s": 6.256
+  },
+  {
+    "target": [
+      0.0,
+      -16.54
+    ],
+    "from_frame": 114,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      2.12,
+      -16.54
+    ],
+    "from_frame": 116,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "after": 119,
+    "drag": [
+      836.3495332199675,
+      378,
+      443.6504667800325,
+      378
+    ]
+  },
+  {
+    "after": 120,
+    "drag": [
+      836.3495332199675,
+      378,
+      443.6504667800325,
+      378
+    ]
+  },
+  {
+    "tag": "clock-turn",
+    "frame": 122,
+    "simulation_ms": 27921.4596,
+    "wall_s": 6.434
+  },
+  {
+    "target": [
+      2.12,
+      -12.9
+    ],
+    "from_frame": 122,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "clock-down",
+    "frame": 127,
+    "simulation_ms": 29210.4596,
+    "wall_s": 6.515
+  },
+  {
+    "target": [
+      2.12,
+      -10.16
+    ],
+    "from_frame": 127,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "clock-below",
+    "frame": 132,
+    "simulation_ms": 30241.3315,
+    "wall_s": 6.586
+  },
+  {
+    "target": [
+      2.12,
+      -5.550000000000001
+    ],
+    "from_frame": 132,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      1,
+      -2
+    ],
+    "from_frame": 138,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "clock-hall",
+    "frame": 144,
+    "simulation_ms": 33155.4085,
+    "wall_s": 6.727
+  },
+  {
+    "after": 144,
+    "drag": [
+      822.8796850622664,
+      378,
+      457.12031493773367,
+      378
+    ]
+  },
+  {
+    "tag": "florist-mouth",
+    "frame": 146,
+    "simulation_ms": 33335.4085,
+    "wall_s": 7.022
+  },
+  {
+    "target": [
+      5.241078429292097,
+      -1.5412101212029992
+    ],
+    "from_frame": 146,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "after": 151,
+    "drag": [
+      716.0693517519403,
+      378,
+      563.9306482480596,
+      378
+    ]
+  },
+  {
+    "tag": "florist-steps",
+    "frame": 153,
+    "simulation_ms": 34882.659,
+    "wall_s": 7.147
+  },
+  {
+    "target": [
+      9.312560718098414,
+      -3.7696827285378713
+    ],
+    "from_frame": 153,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      12.075742306563662,
+      -5.282074049977753
+    ],
+    "from_frame": 159,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "florist-climb",
+    "frame": 164,
+    "simulation_ms": 37519.9186,
+    "wall_s": 7.302
+  },
+  {
+    "target": [
+      15.005591990841097,
+      -6.885688974933057
+    ],
+    "from_frame": 164,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "florist-landing",
+    "frame": 169,
+    "simulation_ms": 38760.4314,
+    "wall_s": 7.371
+  },
+  {
+    "target": [
+      13.987728625300605,
+      -8.745354043995382
+    ],
+    "from_frame": 169,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      12.636839848717596,
+      -8.00596273129144
+    ],
+    "from_frame": 172,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "florist-inside",
+    "frame": 175,
+    "simulation_ms": 40103.5087,
+    "wall_s": 7.453
+  },
+  {
+    "target": [
+      13.987728625300605,
+      -8.745354043995382
+    ],
+    "from_frame": 175,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      15.005591990841097,
+      -6.885688974933057
+    ],
+    "from_frame": 177,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "after": 180,
+    "drag": [
+      443.6504670578581,
+      378,
+      836.3495329421419,
+      378
+    ]
+  },
+  {
+    "after": 181,
+    "drag": [
+      443.6504670578581,
+      378,
+      836.3495329421419,
+      378
+    ]
+  },
+  {
+    "tag": "florist-turn",
+    "frame": 183,
+    "simulation_ms": 41496.5856,
+    "wall_s": 7.638
+  },
+  {
+    "target": [
+      11.812582155281257,
+      -5.138036781269193
+    ],
+    "from_frame": 183,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "florist-down",
+    "frame": 188,
+    "simulation_ms": 42785.5856,
+    "wall_s": 7.718
+  },
+  {
+    "target": [
+      9.409052773568629,
+      -3.82249639373101
+    ],
+    "from_frame": 188,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "florist-below",
+    "frame": 193,
+    "simulation_ms": 43816.4573,
+    "wall_s": 7.773
+  },
+  {
+    "target": [
+      5.284938454505832,
+      -1.5652163326544262
+    ],
+    "from_frame": 193,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      1,
+      -2
+    ],
+    "from_frame": 199,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "florist-hall",
+    "frame": 206,
+    "simulation_ms": 46934.9159,
+    "wall_s": 7.965
+  },
+  {
+    "after": 206,
+    "drag": [
+      503.65449998314966,
+      378,
+      776.3455000168503,
+      378
+    ]
+  },
+  {
+    "tag": "return-mouth",
+    "frame": 208,
+    "simulation_ms": 47114.9159,
+    "wall_s": 8.358
+  },
+  {
+    "target": [
+      -1.9134541951551292,
+      -3.950583312521064
+    ],
+    "from_frame": 208,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "after": 212,
+    "drag": [
+      647.3964233398436,
+      378,
+      632.6035766601564,
+      378
+    ]
+  },
+  {
+    "tag": "return-steps",
+    "frame": 214,
+    "simulation_ms": 48418.6775,
+    "wall_s": 8.482
+  },
+  {
+    "target": [
+      -7.399190861638984,
+      -7.170640611283792
+    ],
+    "from_frame": 214,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      -10.1157641774555,
+      -8.765234421567044
+    ],
+    "from_frame": 222,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "return-climb",
+    "frame": 227,
+    "simulation_ms": 51607.0687,
+    "wall_s": 8.992
+  },
+  {
+    "target": [
+      -12.99619429644825,
+      -10.456010080724523
+    ],
+    "from_frame": 227,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "return-landing",
+    "frame": 232,
+    "simulation_ms": 52847.5815,
+    "wall_s": 9.178
+  },
+  {
+    "target": [
+      -14.06938124178174,
+      -8.627713118968645
+    ],
+    "from_frame": 232,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "target": [
+      -12.741278731826998,
+      -7.848133922830167
+    ],
+    "from_frame": 235,
+    "speed": 3.12,
+    "max_step_ms": 286,
+    "keys": []
+  },
+  {
+    "tag": "return-inside",
+    "frame": 238,
+    "simulation_ms": 54190.6585,
+    "wall_s": 9.989
+  }
+]

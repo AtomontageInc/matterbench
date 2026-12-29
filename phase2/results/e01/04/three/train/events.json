@@ -1,0 +1,126 @@
+[
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 6.573
+  },
+  {
+    "target": [
+      1.4000000000000001,
+      9.95
+    ],
+    "from_frame": 3,
+    "speed": 2.73,
+    "max_step_ms": 255,
+    "keys": []
+  },
+  {
+    "target": [
+      6.720000000000001,
+      3.509999999999998
+    ],
+    "from_frame": 21,
+    "speed": 2.73,
+    "max_step_ms": 255,
+    "keys": []
+  },
+  {
+    "target": [
+      12.040000000000001,
+      -0.41000000000000014
+    ],
+    "from_frame": 34,
+    "speed": 2.73,
+    "max_step_ms": 255,
+    "keys": []
+  },
+  {
+    "target": [
+      16.8,
+      -0.6900000000000013
+    ],
+    "from_frame": 46,
+    "speed": 2.73,
+    "max_step_ms": 255,
+    "keys": []
+  },
+  {
+    "target": [
+      21.69,
+      -3
+    ],
+    "from_frame": 54,
+    "speed": 2.73,
+    "max_step_ms": 255,
+    "keys": []
+  },
+  {
+    "tag": "platform",
+    "frame": 66,
+    "simulation_ms": 15085.6919,
+    "wall_s": 20.475,
+    "file": "platform.jpg",
+    "sha256": "07c2d91322e15b82e49a2a54a8003eb917dadf832f70d0d8d7baeb28e9c9ffe7"
+  },
+  {
+    "press": "f",
+    "after": 66
+  },
+  {
+    "tag": "board",
+    "frame": 68,
+    "simulation_ms": 15385.6919,
+    "wall_s": 21.116,
+    "file": "board.jpg",
+    "sha256": "19c190fbab1dd7caf798afa6c4fe6f3e3d8dcc446db97ebba95baf461eaa5467"
+  },
+  {
+    "press": "Space",
+    "after": 68
+  },
+  {
+    "tag": "depart",
+    "frame": 70,
+    "simulation_ms": 15685.6919,
+    "wall_s": 21.814,
+    "file": "depart.jpg",
+    "sha256": "8076c2c680e33ac022bd1f0e96f6c72002442bdcbcc658d54e7285e922857685"
+  },
+  {
+    "tag": "travel",
+    "frame": 85,
+    "simulation_ms": 19285.6919,
+    "wall_s": 24.091,
+    "file": "travel.jpg",
+    "sha256": "fba2378f7162f12dee84d8c58dcbda5b59441bce27492459d1966ad0e3696b99"
+  },
+  {
+    "tag": "approach",
+    "frame": 100,
+    "simulation_ms": 22885.6919,
+    "wall_s": 26.015,
+    "file": "approach.jpg",
+    "sha256": "4c8aa6426ea9d977493ddd4bbb1b52a1782fd362a0deec53fbf8e0cfd82d562c"
+  },
+  {
+    "tag": "arrive",
+    "frame": 103,
+    "simulation_ms": 23405.6919,
+    "wall_s": 26.462,
+    "file": "arrive.jpg",
+    "sha256": "0fe36ec920ba56cd406cc9772d8b31e52ea97fc8f41e265e387c724d6a4dc4fe"
+  },
+  {
+    "press": "f",
+    "after": 103
+  },
+  {
+    "tag": "alight",
+    "frame": 105,
+    "simulation_ms": 23705.6919,
+    "wall_s": 27.336,
+    "file": "alight.jpg",
+    "sha256": "83794d4874475b03d7c67a514b0c72f3e4c4b1969d5530a17c447ca6bc8ecb10"
+  }
+]

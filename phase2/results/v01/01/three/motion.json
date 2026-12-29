@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "by_seconds": 251.089,
+      "via": "preview",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-0.jpg",
+      "sha256": "28be6fb1f5f61bc1e9f46f346f410743077708e50c860823852ae4e88c37eb79"
+    },
+    {
+      "index": 1,
+      "by_seconds": 260.434,
+      "via": "preview",
+      "actions": [
+        {
+          "op": "press",
+          "key": "o"
+        }
+      ],
+      "additional_script": true,
+      "file": "motion-1.jpg",
+      "sha256": "9449192e4f268915baa805c6b9e96950dce2c9aa9247fbd7d86b056cf5ac1d8b"
+    }
+  ],
+  "by_seconds": 260.434,
+  "observation": "The first frame shows a wooden dock, buildings and boats ahead. Pressing O changes to an elevated view of the same harbor. The accompanying script reads renderer counts only. Walking was not measured in this pair of frames."
+}

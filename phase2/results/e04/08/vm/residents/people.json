@@ -1,0 +1,26 @@
+{
+  "method": "A sample counts as active when the named torso is active in the guest. The accompanying images test whether people are visible. Captures and poses are separate observations. The maximum span is the largest separation in the horizontal plane between observed positions. It is not a path length.",
+  "measurements": {
+    "Nell": {
+      "observations": 14,
+      "max_span_m": 18.0424,
+      "active_samples": 14,
+      "active_span_m": 18.0424,
+      "elapsed": 93.7092
+    },
+    "Bram": {
+      "observations": 14,
+      "max_span_m": 19.4066,
+      "active_samples": 14,
+      "active_span_m": 19.4066,
+      "elapsed": 93.7092
+    },
+    "Ida": {
+      "observations": 14,
+      "max_span_m": 15.567,
+      "active_samples": 14,
+      "active_span_m": 15.567,
+      "elapsed": 93.7092
+    }
+  }
+}

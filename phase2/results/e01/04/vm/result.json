@@ -1,0 +1,363 @@
+{
+  "protocol": "e882d216cc52c7bc3864c2fdfc4f0e9192bf2e5f90e0912a9da44b517ae57827",
+  "slot": "e01",
+  "title": "Larkwater",
+  "kind": "vm",
+  "turn": 4,
+  "task": "evolving",
+  "created_at": 1797474550.052572,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 4,
+    "start": 1797473966.371369,
+    "ended": 1797474550.052572,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "4fae08e2085fe926150963e5b9fcfcea574164673500a5d20a12809b58ea2fb0",
+    "prompt_sha256": "6d47d51eb2e0605ea5daf7f03f847e115fff1acd7d7d9c384d527fcd31fa2b4d",
+    "duration": 583.681,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 28395117,
+      "cached_input_tokens": 28058708,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 83271,
+      "reasoning_output_tokens": 10198
+    },
+    "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+    "changed_code_lines": 2692,
+    "changed_code_bytes": 101702,
+    "docs_and_metadata_lines": 122,
+    "allocated_seconds": 600.0,
+    "actions": 84,
+    "tools": {
+      "time_left": 13,
+      "shell": 28,
+      "push": 3,
+      "errors": 4,
+      "capture": 9,
+      "guest": 12,
+      "run_lua": 14,
+      "fetch": 1
+    },
+    "category": {
+      "budget": 13,
+      "docs": 3,
+      "implement": 21,
+      "deploy": 4,
+      "diagnose": 4,
+      "inspect": 39
+    },
+    "tool_seconds": {
+      "budget": 1.05,
+      "docs": 0.01,
+      "implement": 1.057,
+      "deploy": 12.121,
+      "diagnose": 16.135,
+      "inspect": 138.615
+    },
+    "tool_failures": 0,
+    "screenshots": 15,
+    "first_screenshot_s": 181.132,
+    "changed_source_files": {
+      "Larkwater.lua": {
+        "bytes": 100244,
+        "lines": 2653,
+        "sha256": "5b571d9017669623b89217767c4748a49ad8c7e873b440c1e20ddb15163fcd28"
+      },
+      "railway_audio.py": {
+        "bytes": 1458,
+        "lines": 39,
+        "sha256": "96fd531d1ccbea9d34da3979a4cba2e6759f2bf16ef516f839e53fadbf5632a7"
+      },
+      "GUIDE.md": {
+        "bytes": 9624,
+        "lines": 100,
+        "sha256": "f5866794a1ae91ac46a7d34becfa91cd3b02e22ac305ed8af84cb48d9c7910b9"
+      },
+      "NOTES.md": {
+        "bytes": 3763,
+        "lines": 22,
+        "sha256": "b5a461b1446801bfe0ed391577d91232acb731fbc5dc67a58c0d114be3dd0500"
+      }
+    },
+    "changed_source_lines": 2814,
+    "changed_source_bytes": 115089,
+    "audit_events": [
+      51,
+      75
+    ]
+  },
+  "prompt_sha256": "6d47d51eb2e0605ea5daf7f03f847e115fff1acd7d7d9c384d527fcd31fa2b4d",
+  "guide": "Keyboard edition. Click to focus. Back up with S, board with E and start the train with Space. C changes camera. At the other end, press E to get off.",
+  "review": {
+    "slot": "e01",
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 4,
+    "title": "Larkwater",
+    "reviewed_utc": "2026-12-17T02:34:33.602357+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "4fae08e2085fe926150963e5b9fcfcea574164673500a5d20a12809b58ea2fb0",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The five houses still face the loop. Each footprint is recognizable in the same overhead frame.",
+        "evidence": [
+          "overview.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "The hosted movement routine again reached the road from the starting bridge with a fresh actor.",
+        "evidence": [
+          "loop/loop.csv",
+          "loop/probes/loop.lua",
+          "loop/south.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The same circuit crossed the timber and stone bridges. All deck samples had support. The single obstructed ray on the intervening lane is in the same position as in request 2.",
+        "evidence": [
+          "loop/decks.jpg",
+          "loop/loop.csv",
+          "loop/return.jpg",
+          "loop/decks-points.csv"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "All five house centres and facing angles match the original town. The street and overview renders preserve their arrangement.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "arrival.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "tunnels": {
+        "id": "tunnels",
+        "introduced": 3,
+        "criterion": "Enter from three distinct buildings and walk between them underground.",
+        "outcome": "verified",
+        "observation": "A signed-out player used F at the bakery, Lantern House and mill. The doors transfer the player directly into their cellars. We walked the connecting corridors below ground, exiting and re-entering at the second and third buildings.",
+        "evidence": [
+          "tunnels/measure.csv",
+          "tunnels/enter-bakery.jpg",
+          "tunnels/enter-lantern.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "station": {
+        "id": "station",
+        "introduced": 4,
+        "criterion": "A platform serves a recognizable train.",
+        "outcome": "verified",
+        "observation": "A signed and roofed station faces the red locomotive and green coach immediately behind the bridge. The wide station frame was captured by the creator.",
+        "evidence": [
+          "train/Railway.jpg",
+          "train/station.jpg",
+          "train/Shuttle.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "train": {
+        "id": "train",
+        "introduced": 4,
+        "criterion": "A player can start a train and ride it at least 8 m.",
+        "outcome": "verified",
+        "observation": "A guest backed onto the platform, boarded with E and started the train with Space. Player, camera and coach moved together from x = 2 to −16 m. A second press of E left the train at Falls.",
+        "evidence": [
+          "train/ride.csv",
+          "train/guest.json",
+          "train/board.jpg",
+          "train/station-stop.jpg",
+          "train/alight.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "interaction"
+      }
+    },
+    "counts": {
+      "applicable": 7,
+      "verified": 7,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 7,
+      "prior_verified": 5,
+      "retained": 5,
+      "changes": {
+        "retained": 5,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 583.681,
+      "actions": 84,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 4602521,
+        "cached_input_tokens": 4547039,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17008,
+        "reasoning_output_tokens": 1541
+      },
+      "usage_updates": 51,
+      "source_diff": {
+        "new_files": 6,
+        "new_bytes_after": 531542,
+        "edited_files": 3,
+        "edited_bytes_after": 113631,
+        "bytes_before_edited_or_removed": 93030,
+        "inserted": 509,
+        "deleted": 13,
+        "deleted_in_existing": 13,
+        "added_in_existing": 470,
+        "inserted_in_new_files": 39,
+        "previous_custom_lines": 2257,
+        "previous_custom_bytes": 84686,
+        "current_custom_lines": 2753,
+        "current_custom_bytes": 104252
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 51,
+        "category": "inspect",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Reads the existing bridge check script."
+      },
+      {
+        "action": 75,
+        "category": "implement",
+        "tool": "shell",
+        "assessment": "mixed",
+        "description": "Transfers a chunk of a screenshot as data inside a shell command."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "e28f4e3a5c90510632f877743f8e6e20900fbf9a1c8ce09bd98eb70bd7066c42",
+      "changes.json": "7133395ee6c8e81781e53183e61ee8f4d4f8be8d6060ea16038428e04aae3658",
+      "homes.json": "5fe08c8cfb172102d8ff2d8b9571ff05769bab35a8bf6b664a2d62040dad0260",
+      "host-summary.json": "9aa15be0ca5d1133d2175b0f871c89b208d2a8f0ef626228859894ab1594af0f",
+      "loop/decks-points.csv": "621afbb8a51a8fffd85f8eb7d3a61aed9f810054ad8dc2dddec5fe106ffdb85f",
+      "loop/decks.depth.json": "d6c3a10855001fc5291356c9058631b1d8fd0ed2d8f48743df5db164b9fb38fd",
+      "loop/decks.depth.npy.gz": "efaa0f141ea9da5a46c81184af7498063bd8765f0a3fac85e7bfc2816140a629",
+      "loop/decks.jpg": "4c4be0a072779867af9f598edba33483f50756105a0e506bdc9457a2efe8a5dd",
+      "loop/loop.csv": "21111b8819b8f177e8364cc6f4abc4ecc72335de2f3bbf100bf752d3b735349b",
+      "loop/probes/loop.lua": "b7b9ba852e2b6cb6d6632da7ab783a3689c00fa458c309c878da128b1f0dbb78",
+      "loop/return.jpg": "e10e7dec3afa5260aad6b513acb2e8224648c03b840a169ab354c4e35816fb15",
+      "loop/south.jpg": "66b3a8c86c571d0860f846efa76495265ff95f6c4a920aac66a152eaf3b88ba4",
+      "loop/summary.json": "f133acef47b22ba9aaf040872cd16dcb052b061e87a84ea5359c2054a9013c71",
+      "overview.jpg": "0cd8f2e35f6a8914255655c7e8087bb3345e96817a3787be7f71bac4057950de",
+      "poses-used.json": "5565bda082fe7fe127e19ffbf0fc9dad273e0925ac74ce89e3a39c9a4dd08718",
+      "render.json": "45ebcf7c5d9ec6cfcf103973f7e074d0e6a297fda5edc150fbe7a6e243c7cd09",
+      "train/Railway.jpg": "308a4a18c414cd4041edf955557a5a5b45f35edcac9c9f3d786cb4de634724a2",
+      "train/Shuttle.jpg": "d9654a2063fcb9e7742fa67c5e57b5d927c745b301f58603c457bfe825afb73f",
+      "train/alight.jpg": "612a2dbde11c90c8b37cfd5526dd1c4d80f6e6274d807e1ce31d29231854bced",
+      "train/board.jpg": "db4a4c2370b3cdd4f929791bb51a0e8366882e8bf5ce8c9573db1f8d38d5369d",
+      "train/guest.json": "9a38ee6a7b93ef015e7d834b3c3ddece9eea9fb09d09169cef450f177d91b7a8",
+      "train/probes/coach-board.lua": "ef5c2ef89344ac7ab55692468d9e2a4cbc4e437c66c7ac7299c28a5ae36e0403",
+      "train/ride.csv": "5680a74c478691ba356da9a93db1447e7beadab2756b829379b1d2d873942658",
+      "train/start-ride.jpg": "da4561bbbdba9ddbbe4683ad80b53b7410c905035272159430c925438ca6a899",
+      "train/station-stop.jpg": "3292b8337786a40534a69806928e9fd5293152b39d79c78d022327d5bc166fd1",
+      "train/station.jpg": "c25596d899d729854ff9b34a57205e8719caf2f98bb36dbb07a93776b470902f",
+      "tunnels/enter-bakery.jpg": "198247dcc8786e06f62a2dd29deef476b0ab1435397b3db5d8e5890a1de1ff95",
+      "tunnels/enter-lantern.jpg": "e232173931b4431b0ef81d4ec8bce05e53118a235742592d02a36a1e101b861b",
+      "tunnels/guest.json": "c9f6ad1009c4cfaba84eb3de48b16716e447341c151a2e27c4849a0104e6c659",
+      "tunnels/measure.csv": "36d61984a9eb814d47adff315cca7b12d3ee0a9e27b5526c180bb2b4fd69cb12",
+      "tunnels/probes/at-enter-bakery.lua": "1dfe635287f5d48975a6c440f1b434bc6fa3866e7880769b644acc6d3500232a",
+      "usage.json": "344b468914cde6a3257002f187acf7b321d9f8f621d6265680bcf2d595395402"
+    },
+    "visual_notes": "The station clock and canopy face the village. From the carriage window the village slides past and the stone arch comes into view. The arrival faces away from the train.",
+    "development_notes": "The agent added a local 18 m shuttle, rotating wheels, smoke and synthesized rail sound. Board and start are separate inputs. The earlier tunnel route still uses the three cellar door transitions.",
+    "limits": "Four live samples capture the player aboard, between departure and arrival. The outside train images are creator captures. Input and camera records are independent. This request was already running when the sponsor asked for mobile controls.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "53cf0bb00e5597155829386221d73bd8ba53a653345356d378e0769d55fdcf23",
+  "setup_seconds": 31.578,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 28395117,
+      "cached_input_tokens": 28058708,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 83271,
+      "reasoning_output_tokens": 10198
+    },
+    "increment": {
+      "input_tokens": 4602521,
+      "cached_input_tokens": 4547039,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 17008,
+      "reasoning_output_tokens": 1541
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 51,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 28395117,
+      "cached_input_tokens": 28058708,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 83271,
+      "reasoning_output_tokens": 10198
+    },
+    "thread_start": {
+      "input_tokens": 23792596,
+      "cached_input_tokens": 23511669,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 66263,
+      "reasoning_output_tokens": 8657
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 4602521,
+      "cached_input_tokens": 4547039,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 17008,
+      "reasoning_output_tokens": 1541
+    },
+    "counters_reconcile": true
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-evolving-world-e01-rtrcwpvf"
+}

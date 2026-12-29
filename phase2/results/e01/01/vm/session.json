@@ -1,0 +1,94 @@
+{
+  "kind": "vm",
+  "task": "evolving",
+  "turn": 1,
+  "start": 1797470498.3387468,
+  "ended": 1797472276.9515672,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "f8076c5d5e9576c1d3ae68eb12bf3c2810682d847ca1d94d50d02b0d1b7d153b",
+  "prompt_sha256": "04aa1fe28f6a171241050f5a2da7106d5e83392e8f2f7ac55af0b0427026269d",
+  "duration": 1778.613,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 14567853,
+    "cached_input_tokens": 14381187,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 48150,
+    "reasoning_output_tokens": 6537
+  },
+  "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+  "changed_code_lines": 1780,
+  "changed_code_bytes": 65574,
+  "docs_and_metadata_lines": 73,
+  "allocated_seconds": 1800.0,
+  "actions": 191,
+  "tools": {
+    "shell": 48,
+    "run_lua": 44,
+    "push": 14,
+    "errors": 23,
+    "capture": 27,
+    "guest": 31,
+    "time_left": 2,
+    "fetch": 2
+  },
+  "category": {
+    "docs": 16,
+    "inspect": 111,
+    "implement": 23,
+    "deploy": 16,
+    "diagnose": 23,
+    "budget": 2
+  },
+  "tool_seconds": {
+    "docs": 0.194,
+    "inspect": 360.384,
+    "implement": 18.569,
+    "deploy": 39.106,
+    "diagnose": 65.534,
+    "budget": 0.006
+  },
+  "tool_failures": 0,
+  "screenshots": 50,
+  "first_screenshot_s": 90.398,
+  "changed_source_files": {
+    "views.json": {
+      "bytes": 109,
+      "lines": 4,
+      "sha256": "1c60bf26cee5007e07c0554003eacc0a432802b83dffed7870d9cef95abddc52"
+    },
+    "Larkwater.lua": {
+      "bytes": 63024,
+      "lines": 1719,
+      "sha256": "889377e5cdda4fcc4eae20718b7f300942240ee78b0a30871940ba44c01f545d"
+    },
+    "soundscape.py": {
+      "bytes": 2550,
+      "lines": 61,
+      "sha256": "82a3b6ad8b48181a0d74232046ddc134c1e7f4e64d6bf59de6bfd29c1d564d05"
+    },
+    "GUIDE.md": {
+      "bytes": 4602,
+      "lines": 53,
+      "sha256": "ff1ee3c3c87a4c77694edc6d78ba6932610f7f4b04598f5930879bf1f7ef283f"
+    },
+    "NOTES.md": {
+      "bytes": 2966,
+      "lines": 16,
+      "sha256": "ebe442bb54ed7c1943790accb330f8118c247dbf21d85fc02d0f90d489726f35"
+    }
+  },
+  "changed_source_lines": 1853,
+  "changed_source_bytes": 73251,
+  "audit_events": [
+    69,
+    86,
+    112,
+    135,
+    136,
+    178
+  ]
+}

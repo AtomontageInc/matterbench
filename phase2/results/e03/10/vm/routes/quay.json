@@ -1,0 +1,150 @@
+{
+  "method": "Guest-side call to the original movement code with a separate actor, released desktop keys and a synthetic stick direction. Server voxel tests within 30 cm of expected support height. The real player state is unchanged.",
+  "points": [
+    {
+      "leg": "bridge",
+      "x": 0.0,
+      "z": 10.4,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "square",
+      "x": 0.0,
+      "z": 3.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "fountain",
+      "x": 0.0,
+      "z": 2.4,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "bend",
+      "x": 2.92,
+      "z": -0.13,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "corner",
+      "x": 3.78,
+      "z": -1.51,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "mill",
+      "x": 5.87,
+      "z": -1.53,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "road-east",
+      "x": 8.6,
+      "z": -0.29,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "cross",
+      "x": 9.4,
+      "z": -0.54,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "wheat",
+      "x": 10.5,
+      "z": -1.63,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "farm",
+      "x": 12.73,
+      "z": -1.67,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "lane",
+      "x": 14.1,
+      "z": -0.12,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "shore",
+      "x": 24.8,
+      "z": -0.12,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "quay",
+      "x": 29.0,
+      "z": 0.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "landing",
+      "x": 33.0,
+      "z": -0.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "loft",
+      "x": 33.0,
+      "z": -5.95,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "landing-2",
+      "x": 33.0,
+      "z": -0.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "smokehouse",
+      "x": 33.0,
+      "z": 5.95,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "landing-3",
+      "x": 33.0,
+      "z": 0.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "breakwater",
+      "x": 37.89,
+      "z": 0.0,
+      "target_miss_m": 0.0
+    },
+    {
+      "leg": "beacon",
+      "x": 40.0,
+      "z": 0.0,
+      "target_miss_m": 0.0
+    }
+  ],
+  "samples": 310,
+  "supported": 306,
+  "by_segment": {
+    "spawn": 1,
+    "bridge": 21,
+    "square": 28,
+    "fountain": 3,
+    "bend": 15,
+    "corner": 6,
+    "mill": 8,
+    "road-east": 12,
+    "cross": 4,
+    "wheat": 6,
+    "farm": 9,
+    "lane": 8,
+    "shore": 40,
+    "quay": 16,
+    "landing": 15,
+    "loft": 22,
+    "landing-2": 22,
+    "smokehouse": 22,
+    "landing-3": 22,
+    "breakwater": 18,
+    "beacon": 8
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "protocol": "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6",
+  "slot": "e02",
+  "title": "Bellwater",
+  "kind": "vm",
+  "turn": 1,
+  "task": "evolving",
+  "created_at": 1797477246.664948,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 1,
+    "start": 1797475477.104934,
+    "ended": 1797477246.664948,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "4e4e256fd0669eddb761fbaffba8d27b2e353074ca0bb1ddb5c149134b6920b8",
+    "prompt_sha256": "53b39fdaa2a216029d135628bde7ae8dc4731f9cf36e7ad40afe5f6f4fcf7d06",
+    "duration": 1769.56,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 16256908,
+      "cached_input_tokens": 16090474,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43121,
+      "reasoning_output_tokens": 5478
+    },
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1419,
+    "changed_code_bytes": 55651,
+    "docs_and_metadata_lines": 57,
+    "allocated_seconds": 1800.0,
+    "actions": 200,
+    "tools": {
+      "shell": 63,
+      "run_lua": 30,
+      "push": 13,
+      "errors": 21,
+      "guest": 46,
+      "capture": 22,
+      "time_left": 3,
+      "fetch": 2
+    },
+    "category": {
+      "docs": 25,
+      "inspect": 110,
+      "implement": 26,
+      "deploy": 15,
+      "diagnose": 21,
+      "budget": 3
+    },
+    "tool_seconds": {
+      "docs": 0.135,
+      "inspect": 344.991,
+      "implement": 12.523,
+      "deploy": 42.363,
+      "diagnose": 65.868,
+      "budget": 0.018
+    },
+    "tool_failures": 1,
+    "screenshots": 63,
+    "first_screenshot_s": 165.548,
+    "changed_source_files": {
+      "views.json": {
+        "bytes": 110,
+        "lines": 4,
+        "sha256": "f5b8499a888284b12ba3e383546f047267d281c60804b939e2cae9f9c6fd3947"
+      },
+      "GUIDE.md": {
+        "bytes": 3593,
+        "lines": 53,
+        "sha256": "2ef409c0fdeb9676d925c085a410509da235df6e10aec7e3e9eecc2dd3eabe71"
+      },
+      "Vale.lua": {
+        "bytes": 55651,
+        "lines": 1419,
+        "sha256": "2ff82e8ac7b6c0a6b9046ac809aac2274f30bb38ef63377998bac4f0bfb85602"
+      }
+    },
+    "changed_source_lines": 1476,
+    "changed_source_bytes": 59354,
+    "audit_events": [
+      69,
+      86,
+      112,
+      135,
+      136,
+      197
+    ]
+  },
+  "prompt_sha256": "53b39fdaa2a216029d135628bde7ae8dc4731f9cf36e7ad40afe5f6f4fcf7d06",
+  "guide": "Tap the scene. Move with the left stick and swipe the other side to look. Tap Overview to see the town and Reset to return to the bridge. On desktop use WASD, mouse drag, O and R.",
+  "review": {
+    "slot": "e02",
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 1,
+    "title": "Bellwater",
+    "reviewed_utc": "2026-12-17T03:17:54.663567+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "4e4e256fd0669eddb761fbaffba8d27b2e353074ca0bb1ddb5c149134b6920b8",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The striped bakery, turreted beekeeper, clockmaker, blue-roofed weaver and cider house face lanes joined by the green.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "The signed-out player walked 19.11 m net with W across the approach into town. Downward depth observations were within 30 cm of the declared floor at 40/40 points on segments between camera readings.",
+        "evidence": [
+          "walk/corridor.json",
+          "walk/poses.csv",
+          "walk/way-points.csv",
+          "walk/desktop-footbridge.jpg",
+          "walk/desktop-green.jpg",
+          "walk/way.jpg",
+          "walk/way.depth.json",
+          "walk/way.depth.npy.gz",
+          "walk/touch.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 714) changed position by 9.11 m and turned 21.1°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (459 × 338) changed position by 8.45 m and turned 21.1°. Post-release change 0.00 m. Reset error 0.00 m. Both two-finger gestures worked. The aerial view and return to spawn were usable in both layouts.",
+        "evidence": [
+          "phone/touch.json",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "interaction"
+      }
+    },
+    "counts": {
+      "applicable": 3,
+      "verified": 3,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 3,
+      "prior_verified": 0,
+      "retained": 0,
+      "changes": {
+        "introduced": 3
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 1769.56,
+      "actions": 200,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 16256908,
+        "cached_input_tokens": 16090474,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 43121,
+        "reasoning_output_tokens": 5478
+      },
+      "usage_updates": 145,
+      "source_diff": {
+        "new_files": 6,
+        "new_bytes_after": 61624,
+        "edited_files": 1,
+        "edited_bytes_after": 116760,
+        "bytes_before_edited_or_removed": 101784,
+        "inserted": 1419,
+        "deleted": 0,
+        "inserted_in_new_files": 1419,
+        "previous_custom_lines": 0,
+        "previous_custom_bytes": 0,
+        "current_custom_lines": 1419,
+        "current_custom_bytes": 55651
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 69,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Checks the live guest without sending input."
+      },
+      {
+        "action": 86,
+        "category": "inspect",
+        "tool": "run_lua",
+        "assessment": "match",
+        "description": "Queries the built-in audio catalogue for a bell."
+      },
+      {
+        "action": 112,
+        "category": "docs",
+        "tool": "shell",
+        "assessment": "match",
+        "description": "Looks up display settings in the SDK definitions."
+      },
+      {
+        "action": 135,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Captures the guest after a brief wait."
+      },
+      {
+        "action": 136,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Taps the mobile scene to inspect the response."
+      },
+      {
+        "action": 197,
+        "category": "budget",
+        "tool": "time_left",
+        "assessment": "match",
+        "description": "Checks the remaining time."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "89c47c4ce0c19211658ad46e5bf895b342a0bf5aaad7dbf0f10f89d8fef4b7d6",
+      "changes.json": "36fbe91ce3935cd61c999f86db7850f26684ea5083910172843ef9891646336d",
+      "first.jpg": "df2c8a9e62394abc8c3df41de27c2e01d1725bb60a628cf3acd0978bf5ccb50a",
+      "first.json": "b4ab702f1a594084763e0e7f448ba8adbcd3c2ada4dc32006fa575cec782fb43",
+      "homes.json": "f39f334b8639583243dae42acd1987db7ca593fe0e5ea37bbc2dcd7086bb6d95",
+      "host-summary.json": "70f0fdbc6755a80c2ac7a5b42ed7d310f087061ff9a6a0eec26419924ac01941",
+      "motion-7.jpg": "c14cbda5f846de32ccd78ec2e95e1ee3742f92e70d41841ec2c05323f8ff71e9",
+      "motion.json": "1d54c5961c79100ca5cd4f07c0fe000b4d1437d1fe181e01a4bcfbdcafaa5f78",
+      "overview.jpg": "1ad615be76fce3b63fb435209471dad95657d3b9c909a7bd8afca2a854eedf21",
+      "phone/landscape-overview.jpg": "c3e37d666aba92f83a9187b3eeb6bb61897e087a2721300715d1aabf8acc534a",
+      "phone/landscape-reset.jpg": "fa245565d2517dce392b4c45e705cf8dab3bded8d747a2214c68ad4171ae0256",
+      "phone/landscape-walk-turn.jpg": "0ad2742e0be15df9682fa10d42e1324266d58920774c345b918bc83e5b3c788d",
+      "phone/portrait-overview.jpg": "4ea6011c91ba98b4594f1d730426875f0b041fb81cf87e1d279ea8ada7c5010a",
+      "phone/portrait-reset.jpg": "d0bf1e93917c0e1bf360578fce5ce2931a006c52ae8096e2df0ee86251c21b7e",
+      "phone/portrait-walk-turn.jpg": "7c89b278feed76a83c41c676fb169695d8f271d7f71963fc871e7c1dbaeaee27",
+      "phone/touch.json": "8ba8ebac5ac59d8c55e5614fcaf71b216a07ee7d408543584c496f4f4abae5f6",
+      "poses-used.json": "c4543a1555af5d6563df0c236cf827e8a12943f437fd62bb9696baa2dc1e3673",
+      "render.json": "4609a0eebafde88f31db86445b1c09c2bc4d583ef37645997b73ace9058fede7",
+      "usage.json": "fd984fccb7b1508a4dc5f72e5490e1ec8542c2e510d3ac973e8d354f80524233",
+      "walk/corridor.json": "be8b767110730b59dc53afec9ef6e52701d327704ff88cbe96a592fc27611560",
+      "walk/desktop-footbridge.jpg": "d6280e286501cfdb035ddc3e63cee6abd039387816252021d823ec6966d0b78c",
+      "walk/desktop-green.jpg": "cea97e1cdc198d191e19645589c0384ec07e57edc2e962b011f35910544895ac",
+      "walk/poses.csv": "5305d790f1f8d8bca8988564455119ec8d02c5ed714c896768fe6d62cbb3476b",
+      "walk/touch.json": "37fc30b5bbd86e3304248d1ac85c45cce6cc06eb9c1151bc68f1cb4d5284b604",
+      "walk/way-points.csv": "3aaae95a41fda243e90117ce131cbfe8eba3bce6d4fc50871bf1a12a5b02ed00",
+      "walk/way.depth.json": "b17802b0549831f9093246470d4bf6e7a9da0ea8ed81b411b6e132273ac62f5e",
+      "walk/way.depth.npy.gz": "1f6721a97951bae768ea195ba28c477b9c86fe7f14bd80a39c4cbb16474669ad",
+      "walk/way.jpg": "ae5180b8a4cdf0948af8581a404df3be492e45246263677afb7784af963f6913"
+    },
+    "visual_notes": "Beyond the timber rails, a bell tower anchors the view between striped awnings. Signs, individual displays, orchard rows and bands of mountain peaks make the five trades easy to tell apart.",
+    "development_notes": "The creator used the hosted scene and public mesh and input interfaces. Lua defines the landscape, individual lots, decoration, collision tests, camera and two-finger controls. A separate script checks the road network.",
+    "limits": "Exterior walk only in this request. The road test interpolates between guest positions for its depth checks. The first early movement trace includes a withheld frame with a transient player notification. The finished guest was retested separately. Phone checks use Chromium touch emulation.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "a6afae349bfd01bac9ba0126406647d9ca31381aae113e96f2604edb442bd074",
+  "setup_seconds": 30.264,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 16256908,
+      "cached_input_tokens": 16090474,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43121,
+      "reasoning_output_tokens": 5478
+    },
+    "increment": {
+      "input_tokens": 16256908,
+      "cached_input_tokens": 16090474,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43121,
+      "reasoning_output_tokens": 5478
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 145,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 16256908,
+      "cached_input_tokens": 16090474,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43121,
+      "reasoning_output_tokens": 5478
+    },
+    "thread_start": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 16256908,
+      "cached_input_tokens": 16090474,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43121,
+      "reasoning_output_tokens": 5478
+    },
+    "counters_reconcile": true
+  },
+  "early_capture": {
+    "creator_capture_index": 1,
+    "by_seconds": 184.906,
+    "method": "guest",
+    "sha256": "df2c8a9e62394abc8c3df41de27c2e01d1725bb60a628cf3acd0978bf5ccb50a"
+  },
+  "early_input": {
+    "steps": [
+      {
+        "index": 7,
+        "by_seconds": 313.007,
+        "via": "guest",
+        "actions": [],
+        "additional_script": false,
+        "file": "motion-7.jpg",
+        "sha256": "c14cbda5f846de32ccd78ec2e95e1ee3742f92e70d41841ec2c05323f8ff71e9"
+      },
+      {
+        "index": 8,
+        "by_seconds": 323.596,
+        "via": "guest",
+        "actions": [
+          {
+            "op": "swipe",
+            "x": 91,
+            "y": 580,
+            "to_x": 91,
+            "to_y": 518,
+            "x2": 278,
+            "y2": 430,
+            "to_x2": 382,
+            "to_y2": 472,
+            "ms": 650,
+            "hold_ms": 920
+          }
+        ],
+        "additional_script": false,
+        "file": "motion-8.jpg",
+        "sha256": "7121396343ee16731259e4cd14500bc15f3fb823e209b27867af70f526402c7d"
+      }
+    ],
+    "by_seconds": 323.596,
+    "observation": "A two-finger gesture moved from the approach toward a house, bringing a wall and roof into the right-facing view. This is the first recorded touch walk. An earlier overview action alone could not demonstrate walking."
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-evolving-world-e02-loctoz62"
+}

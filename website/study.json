@@ -1,0 +1,36 @@
+{
+  "recorded_calibration_pairs": 1,
+  "calibration": "/phase2/calibration/pair.json",
+  "published_scored_creations": 0,
+  "planned_creations": 18,
+  "submitted_independent_ratings": 0,
+  "protocol_url": "/phase2/voxel/protocol.json",
+  "protocol_sha256": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+  "presentation_players": {
+    "vm": {
+      "original": "https://play.virtualmatter.ai/p/matterbench-lighthouse-c01-g9wl86y5",
+      "touch_player": "https://play.virtualmatter.ai/p/matterbench-eider-light-touch-uirkj50t"
+    },
+    "three": {
+      "original": "https://bench.virtualmatter.ai/generated/vesper-light/",
+      "touch_player": "/generated/vesper-touch/"
+    }
+  },
+  "earlier_keyboard_study": {
+    "slot": "e01",
+    "requests_per_world": 4,
+    "url": "/phase2/results/e01/",
+    "counted_in_revised_study": false
+  },
+  "previous_protocol": "/phase2/mobile/protocol.json",
+  "task_index": "/phase2/tasks/index.json",
+  "presentation_controls": "Archive playback supports touch. Archived trials retain their original input conditions.",
+  "prior_keyboard_registration": "/phase2/protocol/protocol.json",
+  "earlier_mobile_study": {
+    "slot": "e02",
+    "requests_per_world": 4,
+    "url": "/phase2/results/e02/",
+    "counted_in_revised_study": false
+  },
+  "medium_inspections": "/phase2/voxel/checks/index.json"
+}

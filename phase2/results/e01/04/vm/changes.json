@@ -1,0 +1,97 @@
+{
+  "turn": 4,
+  "summary": {
+    "new_files": 6,
+    "new_bytes_after": 531542,
+    "edited_files": 3,
+    "edited_bytes_after": 113631,
+    "bytes_before_edited_or_removed": 93030,
+    "inserted": 509,
+    "deleted": 13,
+    "deleted_in_existing": 13,
+    "added_in_existing": 470,
+    "inserted_in_new_files": 39,
+    "previous_custom_lines": 2257,
+    "previous_custom_bytes": 84686,
+    "current_custom_lines": 2753,
+    "current_custom_bytes": 104252
+  },
+  "group_files": {
+    "document": 4,
+    "content": 3,
+    "code": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 836,
+      "path": "CheckRail.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 7698,
+      "after_bytes": 9624,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 110880,
+      "path": "LarkRail.mp3"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 184,
+      "path": "LarkRail.mp3.zma"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 82136,
+      "after_bytes": 100244,
+      "path": "Larkwater.lua",
+      "added": 470,
+      "removed": 13,
+      "before_lines": 2196,
+      "after_lines": 2653
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 3196,
+      "after_bytes": 3763,
+      "path": "NOTES.md"
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 196066,
+      "path": "Postcards/Railway.jpg"
+    },
+    {
+      "category": "content",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 222118,
+      "path": "Postcards/Shuttle.jpg"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1458,
+      "path": "railway_audio.py",
+      "added": 39,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 39
+    }
+  ]
+}

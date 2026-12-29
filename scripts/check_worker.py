@@ -1,76 +1,37 @@
-"""Verify the offline worker with known-good and intentionally broken local programs."""
+"""Parse the Virtual Matter guides and iteration probes in an offline, read-only worker."""
 
 import argparse
+import hashlib
 import json
-import tempfile
 from pathlib import Path
 
-from matterbench.adapters import GUIDES, IMAGE, isolated_parse, practical
+from matterbench.adapters import GUIDES, SYNTAX_IMAGE, isolated_parse
 from matterbench.budget import Clock
 from matterbench.core import command, write
 
+PROBES = Path(__file__).resolve().with_name("iteration_tools")
+
 
 def check():
-    image = command(["docker", "image", "inspect", "--format", "{{.Id}}", IMAGE])
+    image = command(["docker", "image", "inspect", "--format", "{{.Id}}", SYNTAX_IMAGE])
     if not image:
-        raise ValueError("Build the trusted offline worker image first")
-    observed = {"image_id": image, "parsers": [], "browser": []}
-    for language, valid, broken in (
-        ("lua", 'error("must never execute")', "local x ="),
-        ("javascript", 'throw new Error("must never execute")', "function broken("),
-    ):
-        for source, expected in ((valid, True), (broken, False)):
-            result = isolated_parse(source, language, Clock(30))
-            assert result["syntax"] is expected and bool(result["errors"]) != expected
-            observed["parsers"].append(dict(language=language, source=source, **result))
-
-    cases = [
-        ("invalid", "function missing(", (False, False, None, None), "SyntaxError"),
-        ("throw", 'throw new Error("runtime marker")', (True, True, False, False), "runtime marker"),
-        (
-            "missing add-on",
-            "import * as T from './three.module.js'; new T.OrbitControls();",
-            (True, True, False, False),
-            "OrbitControls",
-        ),
-        ("signal control", (GUIDES / "control.js").read_text(), (True, True, True, True), None),
+        raise ValueError(f"Build {SYNTAX_IMAGE} from Dockerfile.syntax first")
+    scripts = [
+        *(GUIDES / name for name in ("attach.lua", "control.lua", "native_state.lua")),
+        *(PROBES / name for name in ("tools.lua", "ring.lua", "inspect.lua", "depth.lua")),
     ]
-    with tempfile.TemporaryDirectory() as td:
-        for i, (name, js, expected, message) in enumerate(cases):
-            folder = Path(td) / str(i)
-            result = practical(js, folder, Clock(60))
-            states = tuple(result.get(k) for k in ("syntax", "build", "runtime", "render"))
-            assert states == expected and not result.get("probes"), (name, result)
-            if message:
-                assert any(message in e for e in result["errors"]), (name, result)
-            else:
-                assert not result["errors"] and (folder / "ground.png").exists()
-            observed["browser"].append(dict(control=name, **result))
-        # A separate import and a namespace lookup exercise different module layouts.
-        original = (GUIDES / "control.js").read_text()
-        for layout in ("mapped", "namespace"):
-            for binding in ("import", "namespace"):
-                declaration = (
-                    "import {OrbitControls} from 'three/addons/controls/OrbitControls.js';"
-                    if binding == "import"
-                    else "const OrbitControls=T.OrbitControls;"
-                )
-                probe = (
-                    original
-                    + "\n"
-                    + declaration
-                    + "\nnew OrbitControls(camera,renderer.domElement).dispose();"
-                )
-                result = practical(probe, Path(td) / layout / binding, Clock(60), controls=layout)
-                expected = binding == "import" or layout == "namespace"
-                assert result["runtime"] is expected, (layout, binding, result)
-                assert not result.get("probes")
-                if expected:
-                    assert result["render"]
-                else:
-                    assert any("OrbitControls" in message for message in result["errors"])
-                observed["browser"].append(dict(control=binding, layout=layout, **result))
-    return observed
+    cases = [
+        ("parse without executing", 'error("must never execute")', True),
+        ("broken syntax", "local x =", False),
+        *((path.name, path.read_text(encoding="utf-8"), True) for path in scripts),
+    ]
+    checks = []
+    for name, source, expected in cases:
+        result = isolated_parse(source, "lua", Clock(30), parser_only=True)
+        if result["syntax"] is not expected or bool(result["errors"]) == expected:
+            raise ValueError(f"Unexpected parser response for {name}: {result}")
+        checks.append(dict(name=name, sha256=hashlib.sha256(source.encode()).hexdigest(), **result))
+    return dict(image_id=image, language="lua", checks=checks)
 
 
 if __name__ == "__main__":

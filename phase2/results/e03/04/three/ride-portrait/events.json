@@ -1,0 +1,126 @@
+[
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 3.174
+  },
+  {
+    "after": 2,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 2,
+    "stick": [
+      88.0,
+      739.0,
+      88.0,
+      687.672
+    ],
+    "held_ms": 3945.51282051282
+  },
+  {
+    "after": 16,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 16,
+    "stick": [
+      88.0,
+      739.0,
+      139.328,
+      739.0
+    ],
+    "held_ms": 5612.179487179487
+  },
+  {
+    "after": 36,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 36,
+    "stick": [
+      88.0,
+      739.0,
+      139.328,
+      739.0
+    ],
+    "held_ms": 5206.7307692307695
+  },
+  {
+    "after": 54,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 54,
+    "stick": [
+      88.0,
+      739.0,
+      139.328,
+      739.0
+    ],
+    "held_ms": 5206.7307692307695
+  },
+  {
+    "after": 72,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 72,
+    "stick": [
+      88.0,
+      739.0,
+      139.328,
+      739.0
+    ],
+    "held_ms": 5206.7307692307695
+  },
+  {
+    "tag": "halted",
+    "frame": 90,
+    "simulation_ms": 25349.5513,
+    "wall_s": 32.618,
+    "file": "halted.jpg",
+    "sha256": "e4aaa0421b50fb6c58608e4567ef84b96a97ae9104a5b3e2b483d560324df57e"
+  }
+]

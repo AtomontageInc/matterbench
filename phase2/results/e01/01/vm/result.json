@@ -1,0 +1,366 @@
+{
+  "protocol": "e882d216cc52c7bc3864c2fdfc4f0e9192bf2e5f90e0912a9da44b517ae57827",
+  "slot": "e01",
+  "title": "Larkwater",
+  "kind": "vm",
+  "turn": 1,
+  "task": "evolving",
+  "created_at": 1797472276.9515672,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 1,
+    "start": 1797470498.3387468,
+    "ended": 1797472276.9515672,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "f8076c5d5e9576c1d3ae68eb12bf3c2810682d847ca1d94d50d02b0d1b7d153b",
+    "prompt_sha256": "04aa1fe28f6a171241050f5a2da7106d5e83392e8f2f7ac55af0b0427026269d",
+    "duration": 1778.613,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 14567853,
+      "cached_input_tokens": 14381187,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48150,
+      "reasoning_output_tokens": 6537
+    },
+    "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+    "changed_code_lines": 1780,
+    "changed_code_bytes": 65574,
+    "docs_and_metadata_lines": 73,
+    "allocated_seconds": 1800.0,
+    "actions": 191,
+    "tools": {
+      "shell": 48,
+      "run_lua": 44,
+      "push": 14,
+      "errors": 23,
+      "capture": 27,
+      "guest": 31,
+      "time_left": 2,
+      "fetch": 2
+    },
+    "category": {
+      "docs": 16,
+      "inspect": 111,
+      "implement": 23,
+      "deploy": 16,
+      "diagnose": 23,
+      "budget": 2
+    },
+    "tool_seconds": {
+      "docs": 0.194,
+      "inspect": 360.384,
+      "implement": 18.569,
+      "deploy": 39.106,
+      "diagnose": 65.534,
+      "budget": 0.006
+    },
+    "tool_failures": 0,
+    "screenshots": 50,
+    "first_screenshot_s": 90.398,
+    "changed_source_files": {
+      "views.json": {
+        "bytes": 109,
+        "lines": 4,
+        "sha256": "1c60bf26cee5007e07c0554003eacc0a432802b83dffed7870d9cef95abddc52"
+      },
+      "Larkwater.lua": {
+        "bytes": 63024,
+        "lines": 1719,
+        "sha256": "889377e5cdda4fcc4eae20718b7f300942240ee78b0a30871940ba44c01f545d"
+      },
+      "soundscape.py": {
+        "bytes": 2550,
+        "lines": 61,
+        "sha256": "82a3b6ad8b48181a0d74232046ddc134c1e7f4e64d6bf59de6bfd29c1d564d05"
+      },
+      "GUIDE.md": {
+        "bytes": 4602,
+        "lines": 53,
+        "sha256": "ff1ee3c3c87a4c77694edc6d78ba6932610f7f4b04598f5930879bf1f7ef283f"
+      },
+      "NOTES.md": {
+        "bytes": 2966,
+        "lines": 16,
+        "sha256": "ebe442bb54ed7c1943790accb330f8118c247dbf21d85fc02d0f90d489726f35"
+      }
+    },
+    "changed_source_lines": 1853,
+    "changed_source_bytes": 73251,
+    "audit_events": [
+      69,
+      86,
+      112,
+      135,
+      136,
+      178
+    ]
+  },
+  "prompt_sha256": "04aa1fe28f6a171241050f5a2da7106d5e83392e8f2f7ac55af0b0427026269d",
+  "guide": "Click the canvas. Use WASD to walk, the mouse or arrows to look and E near a door or fountain. O switches views and R resets.",
+  "review": {
+    "slot": "e01",
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 1,
+    "title": "Larkwater",
+    "reviewed_utc": "2026-12-17T01:53:10.331626+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "f8076c5d5e9576c1d3ae68eb12bf3c2810682d847ca1d94d50d02b0d1b7d153b",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "Five distinct frontages face the loop around the fountain. The house table fixes five different locations. The windmill belongs to the northern house.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "In a signed-out guest, W took the player from the plank bridge to the fountain, advancing 14.43 m. A separate replay of the hosted walk routine stepped back to the bank, then forward. All 35 depth samples were within 30 cm of the foot plane.",
+        "evidence": [
+          "player/measure.csv",
+          "player/start.jpg",
+          "player/walk.jpg",
+          "walk/lark-approach.csv",
+          "walk/overhead-points.csv",
+          "walk/road.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      }
+    },
+    "counts": {
+      "applicable": 2,
+      "verified": 2,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 2,
+      "prior_verified": 0,
+      "retained": 0,
+      "changes": {
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 1778.613,
+      "actions": 191,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 14567853,
+        "cached_input_tokens": 14381187,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 48150,
+        "reasoning_output_tokens": 6537
+      },
+      "usage_updates": 124,
+      "source_diff": {
+        "new_files": 17,
+        "new_bytes_after": 382664,
+        "inserted": 1780,
+        "deleted": 0,
+        "inserted_in_new_files": 1780,
+        "edited_files": 2,
+        "edited_bytes_after": 117417,
+        "bytes_before_edited_or_removed": 103606,
+        "previous_custom_lines": 0,
+        "previous_custom_bytes": 0,
+        "current_custom_lines": 1780,
+        "current_custom_bytes": 65574
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 69,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Resets a guest and checks mouse look."
+      },
+      {
+        "action": 86,
+        "category": "inspect",
+        "tool": "capture",
+        "assessment": "match",
+        "description": "Renders the village from a high camera."
+      },
+      {
+        "action": 112,
+        "category": "inspect",
+        "tool": "capture",
+        "assessment": "match",
+        "description": "Tries a closer angle on the town."
+      },
+      {
+        "action": 135,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Exercises the guest camera, audio, movement and interaction."
+      },
+      {
+        "action": 136,
+        "category": "inspect",
+        "tool": "run_lua",
+        "assessment": "match",
+        "description": "Reads local player state and frame statistics."
+      },
+      {
+        "action": 178,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Focuses the guest canvas, then exercises in-game controls."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "8ea8d351e421305155f790811be7d0edb33d97dee67f26e381f32ebba84c5691",
+      "changes.json": "57d6d16bd75f264e26c7af8f03133de741fe299239183d4c829eab80c5e6b2d7",
+      "first.jpg": "1b5a1c8cc424758f8dd4694bae0bc6b3517612c36f4199b3ebb01d44869ef925",
+      "first.json": "4a19c3f0ba15f3e06695757007d99567fbbd8b29222df0d2ce18e36b5adb5ac7",
+      "homes.json": "a8a871b95ae34eb73ac1607734f5fa575bcd09779dbfaa8160baba29d3e97dc7",
+      "host-summary.json": "1dca94bbb01e386738ba3a5ca6bad7172594ef017d480595a76670125bd81038",
+      "motion-7.jpg": "2ee131c7d005f754caf1e5ccc43a9c3ba8731d115c921b65303921b5119533ae",
+      "motion-8.jpg": "2e79670fb4a477d742b13aef1a5b318128b132b1bb92e655b73a49ce6474132b",
+      "motion.json": "a04eefd39238e86a6e63dfb432937db7f10b24651821fcbacd4e185862a25f3b",
+      "overview.jpg": "2b92166a18476aeb196cf415b57b25de7a4f0de7a2b4ab442d4cc4d379bbdc30",
+      "player/guest.json": "19fa32f4672c5c5446f678296585804c4c5864a40fcdafeeb254e0d981d721d8",
+      "player/measure.csv": "809c588a4213c2180da00c60f85c702b456870fbda5e5120c48cbf027b29f198",
+      "player/probes/after-walk.lua": "b70c5defb630a9496dc876bc7f84f79eae4c91cf134abe8d20771216fb97c60e",
+      "player/sky.jpg": "911567682d7400e4ed5f0de3bd038f4e52140636eb5e4ba22bdc6a871f12c472",
+      "player/start.jpg": "093c975fc1055fe8dfc8dbbfdeffa251d3c9a2cbeda8664551c7100f0e5bf55c",
+      "player/walk.jpg": "d49dc244d39da32bec4d2e6060721c102d47f41d6d104e10d38954f6a50281f8",
+      "poses-used.json": "5565bda082fe7fe127e19ffbf0fc9dad273e0925ac74ce89e3a39c9a4dd08718",
+      "render.json": "11532638d8337bdb820740ff24fd9c29179b07294507e3b7ffd9090523eb0231",
+      "usage.json": "96f7b458a22642445b605beef4956b9dee424a87d4b351b5ebc959f2f91382e6",
+      "walk/lark-approach.csv": "a6c09770d421627311165fdb3f712399a9668d1206a17c087c4d71183bebb647",
+      "walk/overhead-points.csv": "d589b1b6e4683dda1157dd4aa583cb92682669654fee533db008dc0ed63a6c20",
+      "walk/overhead.depth.json": "b09fcb4b4dd61f34cffe96e85c6d19797413ecbd5fd5cbf0604c70c9e506a41b",
+      "walk/overhead.depth.npy.gz": "ebe4ca15bff4be86f0dbea80f47cf81b0c00c81cc52fb2cef3ca7f3caaba2f44",
+      "walk/overhead.jpg": "72bd05715d57477fb705d8518e059e6eea4cc55e75d260ff5b92e585f4944090",
+      "walk/probes/lark-approach.lua": "23a7de7300f30e995a3e638d7439bbcef596658f1748cd40db9aa03ac3a6c23e",
+      "walk/road.jpg": "c805cbaf7172e1577cb6a362549f9f07f1093b92d46f3b8a9d43df8333307005",
+      "walk/summary.json": "614ac16adcd68a6430105d5e7d5d40e041ac1bebd8213e285bb31f99d3e648fe"
+    },
+    "visual_notes": "Red and blue rooflines frame the turning sails. Bunting and flower boxes draw the eye along the planks to the fountain. Steep hills enclose a compact square.",
+    "development_notes": "Lua constructs colored meshes at runtime. The creator wrote a walking disc controller, flat river limits, interactions and synthesized audio. The starter provides hosting and a footstep sample. There is no voxel sculpting in the town geometry.",
+    "limits": "The five fronts are closed at this stage. The web player and editor have different overlays. The 35 samples come from the separate controller replay. A walk to the fountain does not test every road branch.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "f3828b7f695b0c648a38fdc6881d5772caf6bfd5e239a7713f5677e3adec7ec3",
+  "setup_seconds": 31.578,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 14567853,
+      "cached_input_tokens": 14381187,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48150,
+      "reasoning_output_tokens": 6537
+    },
+    "increment": {
+      "input_tokens": 14567853,
+      "cached_input_tokens": 14381187,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48150,
+      "reasoning_output_tokens": 6537
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 124,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 14567853,
+      "cached_input_tokens": 14381187,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48150,
+      "reasoning_output_tokens": 6537
+    },
+    "thread_start": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 14567853,
+      "cached_input_tokens": 14381187,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48150,
+      "reasoning_output_tokens": 6537
+    },
+    "counters_reconcile": true
+  },
+  "early_capture": {
+    "creator_capture_index": 3,
+    "by_seconds": 236.827,
+    "method": "capture",
+    "sha256": "1b5a1c8cc424758f8dd4694bae0bc6b3517612c36f4199b3ebb01d44869ef925"
+  },
+  "early_input": {
+    "steps": [
+      {
+        "index": 7,
+        "by_seconds": 362.397,
+        "via": "guest",
+        "actions": [],
+        "additional_script": false,
+        "file": "motion-7.jpg",
+        "sha256": "2ee131c7d005f754caf1e5ccc43a9c3ba8731d115c921b65303921b5119533ae"
+      },
+      {
+        "index": 8,
+        "by_seconds": 373.085,
+        "via": "guest",
+        "actions": [
+          {
+            "op": "click",
+            "x": 640,
+            "y": 360
+          },
+          {
+            "op": "down",
+            "key": "w"
+          },
+          {
+            "op": "wait",
+            "ms": 2200
+          },
+          {
+            "op": "up",
+            "key": "w"
+          }
+        ],
+        "additional_script": false,
+        "file": "motion-8.jpg",
+        "sha256": "2e79670fb4a477d742b13aef1a5b318128b132b1bb92e655b73a49ce6474132b"
+      }
+    ],
+    "by_seconds": 373.085,
+    "observation": "A signed-out player clicks and holds W for 2.2 seconds. It moves along the bridge toward the street."
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-evolving-world-e01-rtrcwpvf"
+}

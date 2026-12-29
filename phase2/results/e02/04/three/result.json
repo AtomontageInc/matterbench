@@ -1,0 +1,456 @@
+{
+  "protocol": "f5d01d87fb8901e2706e99bc348c397fdbb0abf5cbe9fd50c2a5c8c989ff48b6",
+  "slot": "e02",
+  "title": "Bellacqua",
+  "kind": "three",
+  "turn": 4,
+  "task": "evolving",
+  "created_at": 1797480058.966461,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "three",
+    "task": "evolving",
+    "turn": 4,
+    "start": 1797479458.629153,
+    "ended": 1797480058.966461,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "bd1362d7228167400408281864f228be7adb60e4a99a2f0f58c69cbeb868d296",
+    "prompt_sha256": "6f9eb3a7a159e05b7ea4eee139400e58f8868a507bf816c6a41707e9b6b2dc24",
+    "duration": 600.337,
+    "timeout": true,
+    "exit": 1,
+    "usage": null,
+    "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+    "changed_code_lines": 1502,
+    "changed_code_bytes": 62823,
+    "docs_and_metadata_lines": 111,
+    "allocated_seconds": 600.0,
+    "actions": 68,
+    "tools": {
+      "shell": 19,
+      "preview": 42,
+      "time_left": 6,
+      "errors": 1
+    },
+    "category": {
+      "inspect": 52,
+      "diagnose": 2,
+      "budget": 6,
+      "implement": 3,
+      "build": 5
+    },
+    "tool_seconds": {
+      "inspect": 138.341,
+      "diagnose": 0.002,
+      "budget": 8.489,
+      "implement": 0.014,
+      "build": 3.148
+    },
+    "tool_failures": 2,
+    "screenshots": 32,
+    "first_screenshot_s": 27.487,
+    "changed_source_files": {
+      "GUIDE.md": {
+        "bytes": 9528,
+        "lines": 111,
+        "sha256": "e1a3b043cd622c208be1f2bdc9be055702d257e5f523b37acc0804621a0d9083"
+      },
+      "src/street.js": {
+        "bytes": 8681,
+        "lines": 244,
+        "sha256": "775582f433bb4225a314bdad604efbfa237964cde3f0492cbca1544d87e0cac8"
+      },
+      "src/index.html": {
+        "bytes": 6172,
+        "lines": 75,
+        "sha256": "8a8b422a781cf869702ec919ee70f0f86eaf456a80e86a0738398b436c037cb2"
+      },
+      "src/world.js": {
+        "bytes": 6487,
+        "lines": 140,
+        "sha256": "4812dbaab79276203ded7b8f00ea0e9f84d91387aa52339f180bd50cf2cbaba8"
+      },
+      "src/garden.js": {
+        "bytes": 8092,
+        "lines": 192,
+        "sha256": "9b55c141a82fc6f7a25abaa482e3a198be0f91c5eecbe828d20c88b24dbd85f2"
+      },
+      "src/rail.js": {
+        "bytes": 17433,
+        "lines": 465,
+        "sha256": "85e7d2c7efd4f07005a7eacf5e827ae8f812c1fa4ca56a0a1aa72a1190fd0323"
+      },
+      "src/main.js": {
+        "bytes": 8558,
+        "lines": 206,
+        "sha256": "00339b534172ace37e57c42bdec3a92b969c0e1c97221eb8371094cb0698df77"
+      },
+      "src/landscape.js": {
+        "bytes": 7400,
+        "lines": 180,
+        "sha256": "03e41cc0100f3f57811562e1f17909693940f1ba83f6ee1259f8e9013dfef88f"
+      }
+    },
+    "changed_source_lines": 1613,
+    "changed_source_bytes": 72351,
+    "audit_events": [
+      14,
+      51
+    ]
+  },
+  "prompt_sha256": "6f9eb3a7a159e05b7ea4eee139400e58f8868a507bf816c6a41707e9b6b2dc24",
+  "guide": "Use the walking stick and swipe to look, or use WASD and drag. Reset returns to the village gate. Overview switches to the aerial camera. Turn right at the first road junction to find the timber bridge. Follow the far bank toward the lake for the stone crossing. Descend into Moon Hall through the bakery, Lemon House or Clock House. Pull the stick down from the start until Board train appears. Tap it, then Start train. On desktop use S, E and E. Use V for the scenic view and F to leave at a stop.",
+  "review": {
+    "slot": "e02",
+    "kind": "three",
+    "task": "evolving",
+    "turn": 4,
+    "title": "Bellacqua",
+    "reviewed_utc": "2026-12-17T04:16:08.160564+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "bd1362d7228167400408281864f228be7adb60e4a99a2f0f58c69cbeb868d296",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The bakery, lemon grower’s house, clock tower house, rose cottage and blue lakeside house flank linked paths around the fountain.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "Desktop W input advanced 15.11 m net from the gate toward the fountain. Rays under the moving camera hit visible geometry within 30 cm of the expected foot height at 32/32 frames using a controlled animation clock.",
+        "evidence": [
+          "walk/corridor.json",
+          "walk/lane.jpg",
+          "walk/square.jpg",
+          "walk/support.csv",
+          "walk/route.csv",
+          "walk/events.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "touch": {
+        "id": "touch",
+        "introduced": 1,
+        "criterion": "Walk and turn together by touch, reset, inspect an overview and operate gameplay controls without a keyboard or mouse on a phone.",
+        "outcome": "verified",
+        "observation": "Portrait (390 × 844) changed position by 9.79 m and turned 21.8°. Post-release change 0.00 m. Reset error 0.00 m. Landscape (844 × 390) changed position by 7.52 m and turned 21.8°. Post-release change 0.00 m. Reset error 0.00 m. Reset, overview and boarding worked in both layouts. The start control becomes a running distance display. The camera in portrait shows just part of the cab.",
+        "evidence": [
+          "phone/touch.json",
+          "rail/touch.json",
+          "rail/landscape-travel.jpg",
+          "rail/portrait-travel.jpg",
+          "phone/portrait-walk-turn.jpg",
+          "phone/portrait-overview.jpg",
+          "phone/portrait-reset.jpg",
+          "phone/landscape-walk-turn.jpg",
+          "phone/landscape-overview.jpg",
+          "phone/landscape-reset.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "interaction"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The player walked east over the timber crossing (x 12.5 to 22.6) and back west over the stone one (x 23.6 to 13.6). Both cross the same channel. Geometry queries under the two crossing traces found support within 30 cm at 45/48 positions. The timber misses coincide at the plank joint at x 17.2. The deck is present 5 mm either way.",
+        "evidence": [
+          "walk/route.csv",
+          "walk/events.json",
+          "walk/crossings.json",
+          "walk/wood.csv",
+          "walk/stone.csv",
+          "walk/near.jpg",
+          "walk/lemon.jpg",
+          "walk/east.jpg",
+          "walk/arch.jpg",
+          "walk/moon.jpg",
+          "walk/west.jpg",
+          "walk-planks/edges.csv",
+          "walk-planks/description.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "The five original buildings remain visible. All five declared centres match the first state.",
+        "evidence": [
+          "overview.jpg",
+          "arrival.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "persistence"
+      },
+      "tunnels": {
+        "id": "tunnels",
+        "introduced": 3,
+        "criterion": "Enter from three distinct buildings and walk between them underground.",
+        "outcome": "verified",
+        "observation": "Keyboard and mouse input led from the bakery down to Moon Hall. The player reached the street through Lemon House, re-entered, repeated this through Clock House and returned to the hall. The floor is 4.18 m below the reference plane. Independent geometry queries found support within 30 cm at 426/436 recorded positions.  On those outside tolerance the first ray can hit a higher surface. A ray started 30 cm above the foot found a surface at 10/10 of those positions. The original count is unchanged.",
+        "evidence": [
+          "vault/route.csv",
+          "vault/events.json",
+          "vault/places.csv",
+          "vault/landmarks.json",
+          "vault/foot.csv",
+          "vault/summary.json",
+          "vault/bakery-front.jpg",
+          "vault/bakery-down.jpg",
+          "vault/bakery-aisle.jpg",
+          "vault/bakery-arrival.jpg",
+          "vault/lemon-up.jpg",
+          "vault/lemon-outside.jpg",
+          "vault/lemon-down.jpg",
+          "vault/clock-outside.jpg",
+          "vault/clock-down.jpg",
+          "vault/clock-arrival.jpg",
+          "vault-steps/report.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "station": {
+        "id": "station",
+        "introduced": 4,
+        "criterion": "A platform serves a recognizable train.",
+        "outcome": "verified",
+        "observation": "A turn from the gate reveals the Bellacqua station sign, ticket office, platform and train with destination board.",
+        "evidence": [
+          "platform/landscape-station-view.jpg",
+          "platform/touch.json",
+          "rail/landscape-station.jpg",
+          "rail/landscape-board.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      },
+      "train": {
+        "id": "train",
+        "introduced": 4,
+        "criterion": "A player can start a train and ride it at least 8 m.",
+        "outcome": "verified",
+        "observation": "With the stick pulled back toward the platform, tapping Board train and Start train took the guest from x 1.48 to 25.73 m in the cab. The 24.25 m journey to Selva completed in both layouts.",
+        "evidence": [
+          "rail/touch.json",
+          "rail/portrait-station.jpg",
+          "rail/portrait-board.jpg",
+          "rail/portrait-start.jpg",
+          "rail/portrait-travel.jpg",
+          "rail/portrait-ride.jpg",
+          "rail/portrait-reset.jpg",
+          "rail/landscape-station.jpg",
+          "rail/landscape-board.jpg",
+          "rail/landscape-start.jpg",
+          "rail/landscape-travel.jpg",
+          "rail/landscape-ride.jpg",
+          "rail/landscape-reset.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "interaction"
+      }
+    },
+    "counts": {
+      "applicable": 8,
+      "verified": 8,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 8,
+      "prior_verified": 6,
+      "retained": 6,
+      "changes": {
+        "retained": 6,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 600.337,
+      "actions": 68,
+      "timeout": true,
+      "usage": {
+        "input_tokens": 4070701,
+        "cached_input_tokens": 3989576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16119,
+        "reasoning_output_tokens": 2006
+      },
+      "usage_updates": 51,
+      "source_diff": {
+        "edited_files": 7,
+        "edited_bytes_after": 54918,
+        "bytes_before_edited_or_removed": 50891,
+        "inserted": 519,
+        "deleted": 19,
+        "deleted_in_existing": 19,
+        "added_in_existing": 54,
+        "inserted_in_new_files": 465,
+        "new_files": 1,
+        "new_bytes_after": 17433,
+        "previous_custom_lines": 2672,
+        "previous_custom_bytes": 106457,
+        "current_custom_lines": 3172,
+        "current_custom_bytes": 126100
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 14,
+        "category": "budget",
+        "tool": "time_left",
+        "assessment": "match",
+        "description": "Checks the remaining request time."
+      },
+      {
+        "action": 51,
+        "category": "inspect",
+        "tool": "preview",
+        "assessment": "match",
+        "description": "Reads train and player state, visible buttons and screen positions."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "1d7f68e82680220986a67c5d956f694a5ebbe4d5afb2c6571a693cdeb49f6ae4",
+      "changes.json": "95db8757053bf5907afcc599f73591798981e6a401d7c24ef0cbe382cd2a1663",
+      "forward.jpg": "c55ca6e965af8b66d41a9fc6412ac22794460e57d9780e3b44200c29b2a91f33",
+      "homes.json": "72ff4b7dacf5bb89b584d064d39eba357ac8081716906223285a55637579afa3",
+      "overview.jpg": "f734333f7d77427b4d2d370de024fc2da82eff55ca385bd1fb919fcc2904a4ec",
+      "phone/landscape-overview.jpg": "ccfcd9062fe53e8160f7f544439a2c079436ed1845686d68ebeb29003fa63916",
+      "phone/landscape-reset.jpg": "8e8d59816f90f7200e4cef6cbc7b5e558fe6ff151d8968ae0dedc728a0c95cb6",
+      "phone/landscape-walk-turn.jpg": "e798b48704afe455672dd630c404e28dec340f94362df3f06b92db47152df452",
+      "phone/portrait-overview.jpg": "5f6e6b4e7601d91d1a20dbb076c27fd5cb7dba9b0d64a796565e8cfde200f749",
+      "phone/portrait-reset.jpg": "9c0d7c169c184fc1c530273ec915e9e2c45f984e89abf7f74fa4541bca730fbf",
+      "phone/portrait-walk-turn.jpg": "fc93d9cc1a6be86c97d2b7cfd53ed775d8fa0133a539bacc8d6fe81abc71f1c1",
+      "phone/touch.json": "f18543cabdea29108787cfe2496d71841bdc59f960c8d56e67ba2137f16e167d",
+      "platform/landscape-station-view.jpg": "7f7a080ab8c6302bcb98e93ac32f0e9189f07e068c1834b2a00dc11ceb4673d4",
+      "platform/touch.json": "b853616d72ac4a9c83558e51ae76b21ebe0c630e0d1447356a7b6ae071112f7f",
+      "rail/landscape-board.jpg": "7c5f8414a5cf51055f3196ef39d17e903abe63680b546d7f12047e079cf89563",
+      "rail/landscape-reset.jpg": "a6e166f906d52149a9afab188fa4b660f71e1ab02a10844b808423fc9bd1a100",
+      "rail/landscape-ride.jpg": "4c5a02ce92e598dc5238511348defce185ee723b7c967d21e2d3f3bac8b8ee6f",
+      "rail/landscape-start.jpg": "a1b0b092b8093c8eda155b2a1fa0f3d541400d5013ba302c7645cd23b0c26d0c",
+      "rail/landscape-station.jpg": "337fb36deeaa22de05779c4e49cada9cef74c4f07d8b00a2317ad424410e206d",
+      "rail/landscape-travel.jpg": "685072c431ac2102c20cc769fed63f931859ed6035f9fa9bb92375b85195576e",
+      "rail/portrait-board.jpg": "c6e4a4aabc81cbd464f86808abe0e308ca725b16a5eaae1b46cdf355f1d9507a",
+      "rail/portrait-reset.jpg": "652423705bf3cbccb3997049ac45dfe973bd6d8709644acfbc49a26b08f5fa0c",
+      "rail/portrait-ride.jpg": "207eb655bddb8b817e83da8650975901d355df3ea2c83d546e4ef0974593cd18",
+      "rail/portrait-start.jpg": "59bb5fa85efc0d1d503bd188e5162c2689d6c349e3f693ae5e43209c7b5234e3",
+      "rail/portrait-station.jpg": "997d8b73a312de0e8d8a1b8c25faa98ab9f3f2055f1ce75fcac49ccf0ecc9b56",
+      "rail/portrait-travel.jpg": "75ae15537678f5c5794181bd3dd7c2243178f4efab2f6c1d5a5c545a323c7c32",
+      "rail/touch.json": "b192b128a4c17ae65466dee30392e3735684ddd0b589e54f54a30356a1de792c",
+      "render.json": "854e9c18e6eb6102245e84653b78ee61245950ea23e3b1310ed73154abeb802b",
+      "usage.json": "7dec80a037b384a258d3f65e1aec670088aaf936c72bce82919259093274dd91",
+      "vault-steps/report.json": "3fb3b862c686ac7b7a763a1b2bda7337a91e76cbe4b29d8a7357bb090be077e1",
+      "vault/bakery-aisle.jpg": "f196e44bf5655b41aad66255779a8b32c72112e912c9cb0e9de24180e6ce2c70",
+      "vault/bakery-arrival.jpg": "c7cd8c3291d3c204ce5de682a1af3d665ff3e5471f19ab0c5abaef1976a4facc",
+      "vault/bakery-down.jpg": "2837989c0ca16692a923c6ca2f0205d1a51fd186981bee86abed300b3ac6c761",
+      "vault/bakery-front.jpg": "0983ea760e3b5f6be5a74505d55a2756f7fb3320772cb21219dd481081dc6815",
+      "vault/clock-arrival.jpg": "716ecad420bd9f8f69aa19cbbcec61db59639dcc64b1a1896533026363b40927",
+      "vault/clock-down.jpg": "90f1bcba0782ca87b909f282a4d9c45a254425f47f80a6323ab01a80485a1958",
+      "vault/clock-outside.jpg": "675a511cd72f9d82c8bf60f53b1253b745ac1ddaa33fc566ef56f66193456357",
+      "vault/events.json": "0e9c0662264385c154ab6243a7e7b5c32b8c30da80abdd2f4d875546aeabb8cb",
+      "vault/foot.csv": "d47f20308dee9e6219ac37cc8d842a38c383fb82fb7701cc86d016fb72e57c57",
+      "vault/landmarks.json": "76ace9b1ac44ce52fddb730273805ee16caa5892d77bf778468cc49969a6676d",
+      "vault/lemon-down.jpg": "ec4353c4444c6b5818497d13f68b390c84bb43d9744b8dc2ec171edb9e467547",
+      "vault/lemon-outside.jpg": "116052d8011a648792f993367553c22bfab8acad55647c8294de6ae3ac24d9bc",
+      "vault/lemon-up.jpg": "a8b3932244fcd3b6738af2a87b430fac3db0633edbfd260e9961b40cb2629305",
+      "vault/places.csv": "3a143b7411b0a36773947b41cbdef5bfd4a0f43c134451a0966496692e563d93",
+      "vault/route.csv": "afae198394c7e3d0bf9845bdbdb5694d131fc90c77d7b8c671ced4889aaa5fb8",
+      "vault/summary.json": "fd219844e0b00800071162a350e7515ed4e52ca5463cc0eb00a08dfe44063d7b",
+      "walk-planks/description.json": "8f70cf9536c7da29159802f120517d3f019f45d5fcc15cdf9a85a8122c9dfb44",
+      "walk-planks/edges.csv": "4dcd71a9521079a800ca047290a022ab2c98ef73378961101173839af1723093",
+      "walk/arch.jpg": "d01b58ba641275355f59b1f40cbf49a8a16e29e3fdacdefcd67fe942330213e9",
+      "walk/console.json": "5db493bea44e3f3ae2c89d95dea54b541f324e621c8644cbc43aecf02b41021f",
+      "walk/corridor.json": "8018989a62aebdde6bf23d9dfdeb503621cc5f8b15e326737edb051fb9fd8eff",
+      "walk/crossings.json": "f760b5febc2ee933d69b500e9cdf598c2936a281e2660e6307da297c2f72ef03",
+      "walk/east.jpg": "8c02e2a1b68230b38705d67854fdfaf15baf1732a89f0e36b39ba36fb04d7f9a",
+      "walk/events.json": "26aad21e538287707c5815f38d7cf7e163ccce70d679f5fe2b10045ec0ff6784",
+      "walk/lane.jpg": "c79af6ef2e0dc0a25aa5838af75d311ef2cef4d49191e7429f49a58236fadb37",
+      "walk/lemon.jpg": "f60b8379de5db00edff62220e07b3df5b09add47bda3038df00c86cd16292875",
+      "walk/moon.jpg": "18ee5e0fedf6caa6bf9879b7b2eb5f81de817088b93f888330b2bd39ab202800",
+      "walk/near.jpg": "cf06466f6b9fcdef98cdd103b86e485f0805ea6d9d27fd845b2a2adb1d95ddaa",
+      "walk/route.csv": "f2655e3cb9a70474963bad279a57c657f1b16b8131226d8c136fa10ab94355ee",
+      "walk/square.jpg": "c5cb38a4448e267125f02fd7862edc3e0fd9623ef33d2dfe5ca400124fff86c5",
+      "walk/stone.csv": "16786694eb50a04362984a5873c1e0d3bbbef9a7470a9d8300c8dfb42fbb5b31",
+      "walk/support.csv": "1afca5a8ee3a50a183b32234b8538cbdffd48aa72414f1ae897ddbdf2d861a93",
+      "walk/west.jpg": "053fbc7ed251deed1f74db1835f27151498bf5962d8fee43c5dc36c0ea535dbe",
+      "walk/wood.csv": "d6217dd04d3c8533fd0b07b9962b954f7b1c43c85e37f03bb513954046b4d737",
+      "web-summary.json": "256f066a5216619c51073710b98f7c544eca6b458e8bdd7c5be47ad9fd956dc3"
+    },
+    "visual_notes": "A ticket office, hanging signs, steel roof and green carriages frame the station. Through the cab windows, the patchwork shore and the second stop are easy to follow in landscape.",
+    "development_notes": "A new Three.js module constructs the track, stations and detailed carriage. It coordinates the moving train, doors, gauges, camera and touch buttons with the walking state. The creator rebuilt the browser bundle in time.",
+    "limits": "Both creators reached the deadline without a final handoff. Two shell calls on this side returned nonzero. The bundle existed and ran. The train used real-time browser touch events. The bridge and cellar routes used keyboard events and a controlled animation clock, with a second instance for support rays.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "9495bdc953339e65b3a55f0d4218074be0a4b61919ce13021d9b1f0e329a915b",
+  "setup_seconds": 1.442,
+  "usage": {
+    "version": 1,
+    "cli_reported": null,
+    "increment": {
+      "input_tokens": 4070701,
+      "cached_input_tokens": 3989576,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16119,
+      "reasoning_output_tokens": 2006
+    },
+    "unit": "tokens",
+    "source": "observed updates only, possible partial coverage",
+    "usage_updates": 51,
+    "raw_basis": "unavailable",
+    "thread_end": {
+      "input_tokens": 22944004,
+      "cached_input_tokens": 22598268,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 94542,
+      "reasoning_output_tokens": 13590
+    },
+    "thread_start": {
+      "input_tokens": 18873303,
+      "cached_input_tokens": 18608692,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78423,
+      "reasoning_output_tokens": 11584
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 4070701,
+      "cached_input_tokens": 3989576,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16119,
+      "reasoning_output_tokens": 2006
+    },
+    "counters_reconcile": true
+  },
+  "play": "/generated/e02-04/"
+}

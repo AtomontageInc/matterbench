@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "index": 9,
+      "by_seconds": 703.702,
+      "via": "guest",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-9.jpg",
+      "sha256": "cdc99150e3fe32b5a74eec2d933d33b3657f25a244d20b6cde6acd1807b29825"
+    },
+    {
+      "index": 10,
+      "by_seconds": 761.878,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "swipe",
+          "x": 98,
+          "y": 612,
+          "to_x": 98,
+          "to_y": 544,
+          "ms": 500,
+          "hold_ms": 1300,
+          "x2": 293,
+          "y2": 339,
+          "to_x2": 238,
+          "to_y2": 346
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-10.jpg",
+      "sha256": "49c757d8433eb5d22f53a7960eca0e7c22a662e5a611a5bff3c66f86e4fd0707"
+    }
+  ],
+  "by_seconds": 761.878,
+  "observation": "The portrait guest looks down South Pier. A two-contact gesture turns the view toward the sky, and a host app suggestion appears across the controls. The view response is visible but these images alone do not prove simultaneous forward movement. An earlier click coincided with the client loading and is inconclusive."
+}

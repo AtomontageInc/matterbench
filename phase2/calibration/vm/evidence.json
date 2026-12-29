@@ -1,0 +1,206 @@
+{
+  "version": "0.10.0",
+  "date": "2026-12-17T00:54:26.335235+00:00",
+  "source_sha256": "836fc5b5d4a8cae30149676972bf75895316c9bfd3e050b8ac11f4e596723b4a",
+  "directions": [
+    [
+      47.68629,
+      0.93625,
+      -0.0,
+      -0.351335
+    ],
+    [
+      48.85295,
+      0.703372,
+      -0.0,
+      -0.710822
+    ],
+    [
+      50.00295,
+      0.347243,
+      -0.0,
+      -0.937775
+    ]
+  ],
+  "deg_s": [
+    21.199702313034386,
+    21.199466761498076
+  ],
+  "support": {
+    "observed": 48,
+    "within_30cm": 48
+  },
+  "events": {
+    "start": {
+      "phase": "start",
+      "frame": "0",
+      "x": "-3.0000",
+      "y": "1.6300",
+      "z": "37.0000",
+      "heading": "0.0000",
+      "pitch": "14.000",
+      "step": "0.0000",
+      "climbing": "0",
+      "top": "0"
+    },
+    "pier": {
+      "phase": "pier",
+      "frame": "505",
+      "x": "-3.0000",
+      "y": "4.9400",
+      "z": "6.7000",
+      "heading": "0.0000",
+      "pitch": "14.000",
+      "step": "0.0000",
+      "climbing": "0",
+      "top": "0"
+    },
+    "align": {
+      "phase": "align",
+      "frame": "555",
+      "x": "-0.0000",
+      "y": "4.9400",
+      "z": "6.7000",
+      "heading": "0.0000",
+      "pitch": "14.000",
+      "step": "0.0000",
+      "climbing": "0",
+      "top": "0"
+    },
+    "door": {
+      "phase": "door",
+      "frame": "620",
+      "x": "-0.0000",
+      "y": "5.0000",
+      "z": "2.8000",
+      "heading": "0.0000",
+      "pitch": "14.000",
+      "step": "0.0000",
+      "climbing": "0",
+      "top": "0"
+    },
+    "enter": {
+      "phase": "enter",
+      "frame": "632",
+      "x": "0.0028",
+      "y": "5.1875",
+      "z": "2.2375",
+      "heading": "0.0092",
+      "pitch": "13.103",
+      "step": "0.1794",
+      "climbing": "1",
+      "top": "0"
+    },
+    "stairs": {
+      "phase": "stairs",
+      "frame": "1702",
+      "x": "0.0900",
+      "y": "23.0000",
+      "z": "1.8358",
+      "heading": "-15.7080",
+      "pitch": "-14.000",
+      "step": "96.0000",
+      "climbing": "0",
+      "top": "1"
+    },
+    "deck": {
+      "phase": "deck",
+      "frame": "1746",
+      "x": "0.0900",
+      "y": "23.0000",
+      "z": "3.4125",
+      "heading": "-15.7080",
+      "pitch": "-14.000",
+      "step": "96.0000",
+      "climbing": "0",
+      "top": "1"
+    }
+  },
+  "captures": [
+    {
+      "file": "approach.jpg",
+      "camera_m": [
+        -3,
+        43.25,
+        37
+      ],
+      "yaw_pitch_roll": [
+        0,
+        14,
+        0
+      ],
+      "sha256": "1793c522f89668e0de405099089ae836091f9df34bf5ac9bcbe83157b24bb641"
+    },
+    {
+      "file": "overview.jpg",
+      "camera_m": [
+        -27.67,
+        61,
+        34.2
+      ],
+      "yaw_pitch_roll": [
+        -38,
+        -11.6,
+        0
+      ],
+      "sha256": "e5a16ccb62f0a94a758fc3814f968a509122b38a67375eae374804df1be26ad6"
+    },
+    {
+      "file": "door.jpg",
+      "camera_m": [
+        -0.0,
+        46.62,
+        2.8
+      ],
+      "yaw_pitch_roll": [
+        -0.0,
+        14.0,
+        0
+      ],
+      "sha256": "56b5ffe7fb5fd0c6dba96baa440671f3c464260006da92b88c6ec790c681c6a8"
+    },
+    {
+      "file": "spiral.jpg",
+      "camera_m": [
+        1.4161,
+        54.87,
+        -1.0452
+      ],
+      "yaw_pitch_roll": [
+        429.6610505686043,
+        -6.0,
+        0
+      ],
+      "sha256": "09a83fda69891ce6d6f62971aee7bb62a235994d2a9b2dcfc1af6a07b75d62f6"
+    },
+    {
+      "file": "landing.jpg",
+      "camera_m": [
+        0.09,
+        64.62,
+        1.8358
+      ],
+      "yaw_pitch_roll": [
+        900.0021045914972,
+        -14.0,
+        0
+      ],
+      "sha256": "369107f52f3226f87f40cf62b0d959104fdecdf9902d2f8af19b26d5c9a5c7c4"
+    },
+    {
+      "file": "balcony.jpg",
+      "camera_m": [
+        0.09,
+        64.62,
+        3.4125
+      ],
+      "yaw_pitch_roll": [
+        900.0021045914972,
+        -14.0,
+        0
+      ],
+      "sha256": "f149d334e9c090515afdf44af634d2d2a6db42cb28d964cd0c4d961615a82a72"
+    }
+  ],
+  "errors_at_start_and_end": "No reported editor errors"
+}

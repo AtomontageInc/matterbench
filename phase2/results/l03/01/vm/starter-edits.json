@@ -1,0 +1,39 @@
+{
+  "note": "Only new lines from this submission are included. Each interval skips from_line through from_line + delete_lines - 1 in the original starter (one-based). Insert the given UTF-8 bytes at that position, processing the changes in reverse order. Verify both file hashes before using either version.",
+  "files": [
+    {
+      "path": "NOTES.md",
+      "before_sha256": "7af0c823115b7c204b867e8e8d02ff088426dc34b688d221d9d5a742c3fc9323",
+      "after_sha256": "d8f359e95e08fc50d66cca9982928b1b28ccaa9771e6e3b17b7613520ec88011",
+      "changes": [
+        {
+          "from_line": 11,
+          "delete_lines": 0,
+          "insert": "\n## Eider Light\n\nConstruction and navigation are in Skerry Works.lua and Skerry Walk.lua with the startup hook in Starter Experience/Starting Experience.lua. See GUIDE.md for survey, controls, rebuild and read-only inspection. The editable groups use scaled VoxelData, 256 metres east of the untouched starter terrain. The ocean, sky and volumetric light shafts are visible in guest play.\n"
+        }
+      ]
+    },
+    {
+      "path": "Starter Experience/Starting Experience.lua",
+      "before_sha256": "f2eb2d5cbe781b8709e860fa01e9f294da138b06f7f2a6c0ecd0107c364f4497",
+      "after_sha256": "498a6128cc13a0d45347baf4267f867eee74505574cbfe557511921ca3e2d3ed",
+      "changes": [
+        {
+          "from_line": 181,
+          "delete_lines": 0,
+          "insert": "-- Eider Light replaces the stock sandbox introduction on every starter load.\n"
+        },
+        {
+          "from_line": 182,
+          "delete_lines": 0,
+          "insert": "    self.ready=true\n    if self.onClient then return end\n    self.retired=true self.net.retired=true\n    if FPSGame then FPSGame.active=false end\n    for _,name in ipairs({'Agent Avatar','Starter Concrete Block','Item Power Glove','Player List','Mobile Chat Button'}) do\n        local o=Scene:GetObjectByName(name)\n        if o then o.active=false end\n    end\n    if not Scene:GetObjectByName(\"Ocean\") then\n        local o=Scene:CreateObject(\"Ocean\",true,true)\n        o:AddScript(self.oceanScript,true)\n        o:AddScript(self.oceanFoamScript,true)\n    end\n    for _,a in ipairs(AE:GetAssetsFiltered(\"Montage-Server\",\"*\",\"LuaFile\")) do\n        if a.name==\"Skerry Works\" or a.name==\"Skerry Walk\" then\n            if not self.obj:FindScript(a.name) then self.obj:AddScript(a,a.name==\"Skerry Walk\") end\n        end\n    end\nend\n\nfunction self:originalStart(...)\n"
+        },
+        {
+          "from_line": 1516,
+          "delete_lines": 1,
+          "insert": "function self:originalUpdate(dt)\n"
+        }
+      ]
+    }
+  ]
+}

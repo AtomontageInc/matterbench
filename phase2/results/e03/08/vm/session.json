@@ -1,0 +1,81 @@
+{
+  "kind": "vm",
+  "task": "evolving",
+  "turn": 8,
+  "start": 1797489740.1690419,
+  "ended": 1797490335.8596008,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "07ffac0e7f85af60d5911fd92cc4e00cc895e8b0238143dae2073dfa4ea362bb",
+  "prompt_sha256": "0e6b8bbb9c21edc3e9471698c960512dea2aa96d6057c6336cd7942af7570f16",
+  "duration": 595.691,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 94099262,
+    "cached_input_tokens": 93513056,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 141925,
+    "reasoning_output_tokens": 21581
+  },
+  "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+  "changed_code_lines": 3651,
+  "changed_code_bytes": 163253,
+  "docs_and_metadata_lines": 285,
+  "allocated_seconds": 600.0,
+  "actions": 88,
+  "tools": {
+    "shell": 41,
+    "run_lua": 22,
+    "capture": 11,
+    "push": 3,
+    "errors": 4,
+    "guest": 7
+  },
+  "category": {
+    "docs": 5,
+    "inspect": 65,
+    "implement": 11,
+    "deploy": 3,
+    "diagnose": 4
+  },
+  "tool_seconds": {
+    "docs": 0.012,
+    "inspect": 172.226,
+    "implement": 6.025,
+    "deploy": 5.066,
+    "diagnose": 10.886
+  },
+  "tool_failures": 2,
+  "screenshots": 13,
+  "first_screenshot_s": 41.768,
+  "changed_source_files": {
+    "assemble.sh": {
+      "bytes": 408,
+      "lines": 3,
+      "sha256": "30eba9f581aaed55e80b29a2e5243f61a69ab3c31785acc87116d9b2cb958fa5"
+    },
+    "Bellwater.lua": {
+      "bytes": 162845,
+      "lines": 3648,
+      "sha256": "a7d410ed4137fd0d1e92f33bf42e056e5fec26ec9e300a4c5091f680e991ec0e"
+    },
+    "GUIDE.md": {
+      "bytes": 33316,
+      "lines": 273,
+      "sha256": "9c286e764a6eaf3f2b0694d6e733901cd82933eb67422814f3cf71c40d081085"
+    },
+    "NOTES.md": {
+      "bytes": 2175,
+      "lines": 12,
+      "sha256": "4e9561bd81762908450abc8dd6d8a49496114e6e998267f85a16d78532b997a8"
+    }
+  },
+  "changed_source_lines": 3936,
+  "changed_source_bytes": 198744,
+  "audit_events": [
+    4,
+    82
+  ]
+}

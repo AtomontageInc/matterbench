@@ -1,0 +1,33 @@
+{
+  "source_sha256": "476eb8c9d05ececd53e27cf77063edbed3cc4e57a180397a7b715aac20612076",
+  "libraries_sha256": "984b1e26ff45cf1d45f3c95a40883078e716ebe159325a27b68fd5b8b75a46c3",
+  "installed_with": "npm ci --ignore-scripts --no-fund --no-audit",
+  "tool": "esbuild 0.28.2",
+  "arguments": [
+    "src/main.js",
+    "--bundle",
+    "--outfile=dist/village.js",
+    "--minify",
+    "--target=es2020"
+  ],
+  "html": "src/index.html",
+  "files": {
+    "dist/hunt.css": {
+      "submitted": "1718c9db03fd0f281865b301cdb636421647111a5fda47f1060ca0585d124e74",
+      "rebuilt": "1718c9db03fd0f281865b301cdb636421647111a5fda47f1060ca0585d124e74"
+    },
+    "dist/index.html": {
+      "submitted": "c0f6934548f0e215d37b2c06ce53bacb10b35970476b64b70a32be73861682cc",
+      "rebuilt": "c0f6934548f0e215d37b2c06ce53bacb10b35970476b64b70a32be73861682cc"
+    },
+    "dist/village.js": {
+      "submitted": "82f63ec2c011c411c6b99de1604b5306aa2c7cd6348b32a99b597b316ac8fa9e",
+      "rebuilt": "82f63ec2c011c411c6b99de1604b5306aa2c7cd6348b32a99b597b316ac8fa9e"
+    }
+  },
+  "all_match": true,
+  "time": "2026-12-17T07:08:22.440899+00:00",
+  "static_files": {
+    "src/hunt.css": "dist/hunt.css"
+  }
+}

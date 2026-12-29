@@ -1,0 +1,74 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 6,
+    "new_bytes_after": 44539,
+    "inserted": 1143,
+    "deleted": 0,
+    "inserted_in_new_files": 1143,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1143,
+    "current_custom_bytes": 37240
+  },
+  "group_files": {
+    "document": 3,
+    "code": 3
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2283,
+      "path": "Construction.txt"
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4898,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 8158,
+      "path": "Harbor Walk.lua",
+      "added": 211,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 211
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 28626,
+      "path": "Harbor Works.lua",
+      "added": 919,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 919
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 456,
+      "path": "Tide.lua",
+      "added": 13,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 13
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 118,
+      "path": "views.json"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>MatterFactory</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f7733d' d='M16 1L30 9V24L16 32L2 24V9Z'/%3E%3Cpath fill='%23163235' d='M16 17L30 9V24L16 32Z'/%3E%3C/svg%3E">
+  <style>/* ROOM CSS */</style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <button class="brand plain" data-action="home" aria-label="MatterFactory workbench">
+        <svg viewBox="0 0 46 43" width="43" height="42" aria-hidden="true">
+          <path fill="#ffb16f" d="M2 14 12 8l10 6-10 6zm22 0 10-6 10 6-10 6zM13 7 23 1l10 6-10 6z"/>
+          <path fill="#ff7342" d="m2 16 9 5v15l-9-5zm11 6 9 5v15l-9-5zm0-13 9 5v10l-9-5zm22 12 9-5v15l-9 5z"/>
+          <path fill="#ffd7a4" d="m24 14 9-5v10l-9 5zm0 13 9-5v15l-9 5z"/>
+        </svg>
+        <span>Matter<span>Factory</span></span>
+      </button>
+      <nav aria-label="Main navigation">
+        <button data-action="home" class="nav" id="nav-home"><i data-icon="bench"></i>Workbench</button>
+        <button data-action="library" class="nav" id="nav-library"><i data-icon="grid"></i>Library <small id="total"></small></button>
+        <button data-action="method" class="nav" id="nav-method"><i data-icon="flow"></i>Workflow</button>
+      </nav>
+      <div class="runbox" id="runbox">
+        <span id="power"><b class="light"></b><span id="status">Off</span></span>
+        <button class="plain iconbutton" id="settings" title="Production settings" aria-label="Production settings" data-action="settings"><i data-icon="tune"></i></button>
+        <button class="button hot" id="start" data-action="power">Turn on</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="notice" role="status" hidden></div>
+    <section id="home">
+      <div class="bar" id="bar">
+        <div class="bar-left">
+          <span class="overline" id="counter"></span><span class="dot">·</span><span id="pending"></span>
+        </div>
+        <div class="bar-right">
+          <button data-action="commission" class="button slim" id="brief"><i data-icon="plus"></i>New brief</button>
+          <div class="arrows">
+            <button data-action="prev" id="prev" title="Previous edition" aria-label="Previous edition"><i data-icon="left"></i></button>
+            <button data-action="next" id="next" title="Next edition" aria-label="Next edition"><i data-icon="right"></i></button>
+          </div>
+        </div>
+      </div>
+      <div id="focus"></div>
+      <div id="shelf"></div>
+    </section>
+    <section id="library" hidden>
+      <div class="bar">
+        <h1>Library</h1>
+        <button data-action="commission" class="button slim live"><i data-icon="plus"></i>New brief</button>
+      </div>
+      <div class="find">
+        <input id="query" type="search" placeholder="Find a name, material or action" aria-label="Search designs">
+        <select id="angle" aria-label="Thumbnail view">
+          <option value="drawing">At rest</option>
+          <option value="operate">In action</option>
+          <option value="section">Cutaway</option>
+          <option value="above">Inside</option>
+          <option value="rear">Rear view</option>
+        </select>
+        <span id="matches" aria-live="polite"></span>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div id="cards" class="cards"></div>
+      <div class="center"><button id="older" data-action="older" class="button" hidden>Older editions</button></div>
+    </section>
+    <footer><span id="footer"></span><button data-action="method" class="link">How this was made <i data-icon="right"></i></button></footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialogtop"><h2 id="dialog-title"></h2><button class="plain iconbutton" aria-label="Close" data-action="close"><i data-icon="x"></i></button></div>
+    <div id="panel"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <audio id="audio" preload="none"></audio>
+  <script>/* ROOM CONFIG */</script>
+  <script>/* VOLUME JS */</script>
+  <script>/* RIDE JS */</script>
+  <script>/* TRACK JS */</script>
+  <script>/* LAYERS JS */</script>
+  <script>/* ROOM JS */</script>
+</body>
+</html>

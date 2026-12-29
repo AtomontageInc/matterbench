@@ -1,0 +1,56 @@
+{
+  "turn": 3,
+  "summary": {
+    "edited_files": 3,
+    "edited_bytes_after": 74083,
+    "bytes_before_edited_or_removed": 62375,
+    "inserted": 220,
+    "deleted": 11,
+    "deleted_in_existing": 11,
+    "added_in_existing": 220,
+    "new_files": 1,
+    "new_bytes_after": 1041,
+    "previous_custom_lines": 1340,
+    "previous_custom_bytes": 51205,
+    "current_custom_lines": 1549,
+    "current_custom_bytes": 59463
+  },
+  "group_files": {
+    "document": 3,
+    "code": 1
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 6602,
+      "after_bytes": 8590,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 51205,
+      "after_bytes": 59463,
+      "path": "Vale/Brindle Vale.lua",
+      "added": 220,
+      "removed": 11,
+      "before_lines": 1340,
+      "after_lines": 1549
+    },
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1041,
+      "path": "Vale/Cellar checks.txt"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 4568,
+      "after_bytes": 6030,
+      "path": "Vale/Control checks.txt"
+    }
+  ]
+}

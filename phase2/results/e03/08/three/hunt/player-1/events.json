@@ -1,0 +1,113 @@
+[
+  {
+    "player": 1,
+    "clock": "Controlled requestAnimationFrame",
+    "device": "portrait",
+    "observer": "Chromium with ANGLE Metal enabled for additional observation"
+  },
+  {
+    "tag": "start",
+    "frame": 10,
+    "simulation_ms": 1376.6667,
+    "wall_s": 3.316,
+    "file": "start.jpg",
+    "sha256": "b81994cb476ee09710596250f37b21c225c7627773ea712300f78b958af40ae7"
+  },
+  {
+    "after": 10,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 10,
+    "stick": [
+      88.0,
+      739.0,
+      88.0,
+      687.672
+    ],
+    "held_ms": 4698.717948717949
+  },
+  {
+    "after": 32,
+    "name": "#pad",
+    "box": {
+      "x": 24,
+      "y": 675,
+      "width": 128,
+      "height": 128
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 32,
+    "stick": [
+      88.0,
+      739.0,
+      37.58557167639841,
+      729.3589937867234
+    ],
+    "held_ms": 819.065480295979
+  },
+  {
+    "tag": "reach-1",
+    "frame": 41,
+    "simulation_ms": 7816.4501,
+    "wall_s": 5.44,
+    "file": "reach-1.jpg",
+    "sha256": "e9a962aaa84f401e8c815b6fb0b9f2a3568b8e7f386da013acc12821879984f2"
+  },
+  {
+    "after": 41,
+    "name": "#collect",
+    "box": {
+      "x": 254,
+      "y": 708,
+      "width": 120,
+      "height": 60
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 41,
+    "touch": [
+      314.0,
+      738.0
+    ],
+    "control": "#collect",
+    "label": "Collect Sun"
+  },
+  {
+    "tag": "collect-1",
+    "frame": 45,
+    "simulation_ms": 9306.4501,
+    "wall_s": 6.213,
+    "file": "collect-1.jpg",
+    "sha256": "631878f5b66a9dab20bcdec36bcc94574f85960c08ab72c7318dc196831266ea"
+  },
+  {
+    "tag": "reach-2",
+    "frame": 76,
+    "simulation_ms": 15743.9225,
+    "wall_s": 7.796,
+    "file": "reach-2.jpg",
+    "sha256": "a7540d78de4704e6abd3207b71375df9a23d058a30d377020b228a74cac498c8"
+  },
+  {
+    "tag": "collect-2",
+    "frame": 80,
+    "simulation_ms": 17233.9225,
+    "wall_s": 8.605,
+    "file": "collect-2.jpg",
+    "sha256": "22b14171d05615ca183b82ed963ee21591ac90cbdd86a35b9e3e1df9b1577c48"
+  }
+]

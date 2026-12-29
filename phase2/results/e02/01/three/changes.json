@@ -1,0 +1,195 @@
+{
+  "turn": 1,
+  "summary": {
+    "new_files": 14,
+    "new_bytes_after": 78430,
+    "inserted": 1804,
+    "deleted": 0,
+    "inserted_in_new_files": 1804,
+    "edited_files": 1,
+    "edited_bytes_after": 575,
+    "bytes_before_edited_or_removed": 528,
+    "previous_custom_lines": 0,
+    "previous_custom_bytes": 0,
+    "current_custom_lines": 1804,
+    "current_custom_bytes": 74132
+  },
+  "group_files": {
+    "document": 2,
+    "code": 13,
+    "bundle": 2
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4298,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 168,
+      "path": "build.sh",
+      "added": 5,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 5
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 601282,
+      "path": "dist/bellacqua.js"
+    },
+    {
+      "category": "bundle",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4841,
+      "path": "dist/index.html"
+    },
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 528,
+      "after_bytes": 575,
+      "path": "package.json"
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 10569,
+      "path": "src/details.js",
+      "added": 275,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 275
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 7610,
+      "path": "src/garden.js",
+      "added": 183,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 183
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6279,
+      "path": "src/ground.js",
+      "added": 146,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 146
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 7221,
+      "path": "src/houses.js",
+      "added": 184,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 184
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4841,
+      "path": "src/index.html",
+      "added": 55,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 55
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 7322,
+      "path": "src/landscape.js",
+      "added": 179,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 179
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4806,
+      "path": "src/life.js",
+      "added": 124,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 124
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 6899,
+      "path": "src/main.js",
+      "added": 179,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 179
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 2033,
+      "path": "src/plaster.js",
+      "added": 54,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 54
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 8664,
+      "path": "src/street.js",
+      "added": 244,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 244
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1806,
+      "path": "src/visibility.js",
+      "added": 50,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 50
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 5914,
+      "path": "src/world.js",
+      "added": 126,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 126
+    }
+  ]
+}

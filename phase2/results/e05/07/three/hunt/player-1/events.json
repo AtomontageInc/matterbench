@@ -1,0 +1,194 @@
+[
+  {
+    "player": 1,
+    "clock": "Controlled requestAnimationFrame",
+    "device": "portrait",
+    "observer": "Chromium with ANGLE Metal enabled for additional observation"
+  },
+  {
+    "tag": "start",
+    "frame": 10,
+    "simulation_ms": 2776.6667,
+    "wall_s": 2.856,
+    "file": "start.jpg",
+    "sha256": "5ba50a05080d0d8660f4ba0f2e627ebefb770f2d23b3512533c946db75b034b1"
+  },
+  {
+    "after": 10,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 666,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 10,
+    "stick": [
+      88.0,
+      733.0,
+      88.0,
+      679.266
+    ],
+    "held_ms": 2724.1379310344823
+  },
+  {
+    "after": 43,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 666,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 43,
+    "stick": [
+      88.0,
+      733.0,
+      34.266,
+      732.9999999999962
+    ],
+    "held_ms": 724.1379310344828
+  },
+  {
+    "tag": "reach-1",
+    "frame": 57,
+    "simulation_ms": 7146.9425,
+    "wall_s": 4.9,
+    "file": "reach-1.jpg",
+    "sha256": "0b0cfb5ec437d27ea2da0b84029d40edc01f4987558594b7ee357aff727535f4"
+  },
+  {
+    "after": 57,
+    "name": "#gather",
+    "box": {
+      "x": 249.359375,
+      "y": 698,
+      "width": 126.640625,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 57,
+    "touch": [
+      312.6796875,
+      725.0
+    ],
+    "control": "#gather",
+    "label": "Collect Sun"
+  },
+  {
+    "tag": "collect-1",
+    "frame": 61,
+    "simulation_ms": 9216.9425,
+    "wall_s": 5.45,
+    "file": "collect-1.jpg",
+    "sha256": "51170b2836a5bfa32d341ee58211ddc676b8168024c7e00b1d68f11dec8a6c22"
+  },
+  {
+    "tag": "reach-2",
+    "frame": 108,
+    "simulation_ms": 13587.2184,
+    "wall_s": 7.131,
+    "file": "reach-2.jpg",
+    "sha256": "64639d5d91652a77450c207f2c32aa77ca5b593130311ab1a51392c80ac6f264"
+  },
+  {
+    "tag": "collect-2",
+    "frame": 112,
+    "simulation_ms": 15657.2184,
+    "wall_s": 7.669,
+    "file": "collect-2.jpg",
+    "sha256": "021742b838769f4779cfffbf6d3c5ee64b9939509185bb52d87dfd56bff294da"
+  },
+  {
+    "after": 112,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 666,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 112,
+    "stick": [
+      88.0,
+      733.0,
+      141.734,
+      732.9999999999962
+    ],
+    "held_ms": 724.1379310344828
+  },
+  {
+    "after": 122,
+    "name": "#stick",
+    "box": {
+      "x": 21,
+      "y": 666,
+      "width": 134,
+      "height": 134
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 122,
+    "stick": [
+      88.0,
+      733.0,
+      88.00000000000003,
+      679.266
+    ],
+    "held_ms": 1959.7701149425795
+  },
+  {
+    "tag": "crown",
+    "frame": 150,
+    "simulation_ms": 20623.1264,
+    "wall_s": 9.325,
+    "file": "crown.jpg",
+    "sha256": "ad66c32618a38e9b5648f4840b61ddea6303e8ef6c846cd5922bbe2bf9d44cea"
+  },
+  {
+    "after": 150,
+    "name": "#handoff",
+    "box": {
+      "x": 239.578125,
+      "y": 92,
+      "width": 60,
+      "height": 54
+    },
+    "unobscured": true,
+    "layout": "portrait"
+  },
+  {
+    "after": 150,
+    "touch": [
+      269.578125,
+      119.0
+    ],
+    "control": "#handoff",
+    "label": "Replay"
+  },
+  {
+    "tag": "replay",
+    "frame": 154,
+    "simulation_ms": 22743.1264,
+    "wall_s": 9.874,
+    "file": "replay.jpg",
+    "sha256": "af268ff046e26ef17668bb96d51a42240cb03b3856deb8e3c6464110ed7caa7c"
+  }
+]

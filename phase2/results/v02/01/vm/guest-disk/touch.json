@@ -1,0 +1,28 @@
+{
+  "arm": "vm",
+  "slot": "v02",
+  "turn": 1,
+  "mobile": "Chromium phone emulation at CSS pixel scale with touch input",
+  "clock": "Normal playback",
+  "steps": [
+    {
+      "step": "desktop-load0",
+      "args": {
+        "actions": [],
+        "wait_ms": 9400,
+        "image": true,
+        "device": "desktop"
+      },
+      "canvas": [
+        1280,
+        720
+      ],
+      "device": "desktop",
+      "frame": "desktop-load0.jpg",
+      "sha256": "876e9f10662d4dd6ba73384e1d0afb9c52af869e56a7cac78ad7ee694d6d6888",
+      "reading": null,
+      "elapsed": 25.627
+    }
+  ],
+  "browser": "Chromium with ANGLE Metal enabled for additional observation"
+}

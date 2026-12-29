@@ -1,0 +1,86 @@
+{
+  "source": "Selected observations from the E03 request 4 Three.js creator tests. Numbers refer to activity.csv. These snapshots describe tests during development. Assessment of the submitted player uses separate input traces.",
+  "events": [
+    {
+      "no": "27",
+      "tool": "shell",
+      "category": "implement",
+      "begin_s": "383.422",
+      "end_s": "385.126",
+      "elapsed_s": "1.704",
+      "status": "failed",
+      "cli_exit": "1",
+      "note": "",
+      "observed": "Bakery spur obstructed",
+      "observation": "The creator’s route test failed on the approach to the bakery.",
+      "position": {
+        "x": 4.3836443765384345,
+        "z": 8.154591134726987
+      }
+    },
+    {
+      "no": "31",
+      "tool": "shell",
+      "category": "build",
+      "begin_s": "410.085",
+      "end_s": "417.955",
+      "elapsed_s": "7.87",
+      "status": "failed",
+      "cli_exit": "1",
+      "note": "",
+      "observed": "Station approach blocked near",
+      "observation": "The straight path to the station stopped at the end of the bridge.",
+      "position": {
+        "x": 1.2650000000000001,
+        "z": 10.05999999999978
+      }
+    },
+    {
+      "no": "35",
+      "tool": "shell",
+      "category": "implement",
+      "begin_s": "434.772",
+      "end_s": "442.427",
+      "elapsed_s": "7.655",
+      "status": "failed",
+      "cli_exit": "1",
+      "note": "",
+      "observed": "Station approach blocked near",
+      "observation": "The approach via a bend in the road encountered a second obstruction.",
+      "position": {
+        "x": 4.304782585033412,
+        "z": 9.939030773954068
+      }
+    },
+    {
+      "no": "37",
+      "tool": "shell",
+      "category": "build",
+      "begin_s": "459.088",
+      "end_s": "470.061",
+      "elapsed_s": "10.973",
+      "status": "failed",
+      "cli_exit": "1",
+      "note": "",
+      "observed": "Station approach blocked near",
+      "observation": "The modified path got near the station but could not reach the stair approach. A text editing command also failed.",
+      "position": {
+        "x": 16.548833167464185,
+        "z": 10.821761705325004
+      }
+    },
+    {
+      "no": "45",
+      "tool": "shell",
+      "category": "build",
+      "begin_s": "525.431",
+      "end_s": "536.198",
+      "elapsed_s": "10.767",
+      "status": "completed",
+      "cli_exit": "0",
+      "note": "",
+      "observed": "Station walk, steps, boarding, all axles, 21 m each way, leave and return verified",
+      "observation": "The creator’s tests passed on a route with several bends."
+    }
+  ]
+}

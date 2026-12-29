@@ -1,0 +1,194 @@
+{
+  "decks": [
+    {
+      "name": "Original footbridge",
+      "bank_a": [
+        0,
+        14.4
+      ],
+      "bank_b": [
+        0,
+        20.6
+      ],
+      "half_width_m": 1.28,
+      "foot_y_range_m": [
+        1.78,
+        2.4
+      ],
+      "beside_m": 2.65
+    },
+    {
+      "name": "Apple Bridge",
+      "bank_a": [
+        -12,
+        14
+      ],
+      "bank_b": [
+        -12,
+        21
+      ],
+      "half_width_m": 1.09,
+      "foot_y_range_m": [
+        1.78,
+        2.4
+      ],
+      "beside_m": 2.54
+    }
+  ],
+  "channel": [
+    [
+      -19,
+      1.54,
+      17.5
+    ],
+    [
+      -18,
+      1.54,
+      17.5
+    ],
+    [
+      -17,
+      1.54,
+      17.5
+    ],
+    [
+      -16,
+      1.54,
+      17.5
+    ],
+    [
+      -15,
+      1.54,
+      17.5
+    ],
+    [
+      -14,
+      1.54,
+      17.5
+    ],
+    [
+      -13,
+      1.54,
+      17.5
+    ],
+    [
+      -12,
+      1.54,
+      17.5
+    ],
+    [
+      -11,
+      1.54,
+      17.5
+    ],
+    [
+      -10,
+      1.54,
+      17.5
+    ],
+    [
+      -9,
+      1.54,
+      17.5
+    ],
+    [
+      -8,
+      1.54,
+      17.5
+    ],
+    [
+      -7,
+      1.54,
+      17.5
+    ],
+    [
+      -6,
+      1.54,
+      17.5
+    ],
+    [
+      -5,
+      1.54,
+      17.5
+    ],
+    [
+      -4,
+      1.54,
+      17.5
+    ],
+    [
+      -3,
+      1.54,
+      17.5
+    ],
+    [
+      -2,
+      1.54,
+      17.5
+    ],
+    [
+      -1,
+      1.54,
+      17.5
+    ],
+    [
+      0,
+      1.54,
+      17.5
+    ],
+    [
+      1,
+      1.54,
+      17.5
+    ],
+    [
+      2,
+      1.54,
+      17.5
+    ],
+    [
+      3,
+      1.54,
+      17.5
+    ],
+    [
+      4,
+      1.54,
+      17.5
+    ],
+    [
+      5,
+      1.54,
+      17.5
+    ],
+    [
+      6,
+      1.54,
+      17.5
+    ],
+    [
+      7,
+      1.54,
+      17.5
+    ],
+    [
+      8,
+      1.54,
+      17.5
+    ],
+    [
+      9,
+      1.54,
+      17.5
+    ],
+    [
+      10,
+      1.54,
+      17.5
+    ]
+  ],
+  "construction": "Vale.lua builds the stream crossing at X 0 and the Apple Bridge at X -12. River Reach raises the water under both decks and cuts the banks in the west and east. Ramble.lua restricts motion between the rails.",
+  "scope": "On the server, a separate actor starts at the same entrance as a guest. It uses the submitted walk function. Go north off the first bridge before crossing from the north bank, then head west through the meadow to Apple Bridge. Channel observations start below the deck to avoid the railings.",
+  "geometry": "Each pair of X,Z coordinates defines two banks. We also cast down 13 times along each crossing and five times along either side. The first hit may be a plant, railing or moving object. The surface grid is distinct from the controller samples.",
+  "movement": "Observe consecutive controller positions within the marked width and height band with at most half a metre between samples. Record missed support and possible eye obstructions separately."
+}

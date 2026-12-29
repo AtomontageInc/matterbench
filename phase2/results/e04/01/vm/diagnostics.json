@@ -1,0 +1,65 @@
+{
+  "scope": "Bounded diagnostics matched to the recorded actions. A server timeout leaves the command outcome unknown.",
+  "events": [
+    {
+      "action": 27,
+      "tool": "guest",
+      "start_s": 253.829,
+      "end_s": 269.47,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture a playable surface at this step."
+    },
+    {
+      "action": 33,
+      "tool": "guest",
+      "start_s": 295.592,
+      "end_s": 319.627,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture a playable surface at this step."
+    },
+    {
+      "action": 52,
+      "tool": "guest",
+      "start_s": 456.452,
+      "end_s": 467.805,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture a playable surface at this step."
+    },
+    {
+      "action": 59,
+      "tool": "guest",
+      "start_s": 508.525,
+      "end_s": 513.971,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture a playable surface at this step."
+    },
+    {
+      "action": 68,
+      "tool": "guest",
+      "start_s": 565.514,
+      "end_s": 585.02,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture a playable surface at this step."
+    },
+    {
+      "action": 100,
+      "tool": "guest",
+      "start_s": 893.502,
+      "end_s": 965.727,
+      "status": "failed",
+      "code": null,
+      "term": "Hosted player has no game surface",
+      "note": "The creator could not capture a playable surface at this step."
+    }
+  ]
+}

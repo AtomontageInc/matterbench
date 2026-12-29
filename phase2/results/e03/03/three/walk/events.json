@@ -1,0 +1,188 @@
+[
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 3.056
+  },
+  {
+    "target": [
+      0,
+      14.2
+    ],
+    "from_frame": 2,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "bridge",
+    "frame": 16,
+    "simulation_ms": 2922.0513,
+    "wall_s": 15.277,
+    "file": "bridge.jpg",
+    "sha256": "a83a5353d7f5ccd655dd0a5219b5deabad5691d482ef0e66436b3b8bb107feb7"
+  },
+  {
+    "target": [
+      0,
+      1.3
+    ],
+    "from_frame": 16,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 36,
+    "simulation_ms": 7346.6667,
+    "wall_s": 28.7,
+    "file": "square.jpg",
+    "sha256": "d3f870e84ecaf1fea1ad684d42b23b4270c1665b3a7aa8bf98fc6a686f089324"
+  },
+  {
+    "press": "r",
+    "after": 36
+  },
+  {
+    "tag": "rose-reset",
+    "frame": 39,
+    "simulation_ms": 7856.6667,
+    "wall_s": 31.732
+  },
+  {
+    "target": [
+      0,
+      21.5
+    ],
+    "from_frame": 39,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.15,
+      21
+    ],
+    "from_frame": 41,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -3.4,
+      19.65
+    ],
+    "from_frame": 45,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -6,
+      19.05
+    ],
+    "from_frame": 48,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -9.55,
+      19.53
+    ],
+    "from_frame": 53,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -12.48,
+      20.33
+    ],
+    "from_frame": 59,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -13.25,
+      19.75
+    ],
+    "from_frame": 64,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -13.25,
+      19.05
+    ],
+    "from_frame": 66,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "rose-south",
+    "frame": 69,
+    "simulation_ms": 13499.9879,
+    "wall_s": 58.09,
+    "file": "rose-south.jpg",
+    "sha256": "7729288b744874a2e3460b2388ca714970540b9d97affe48ddf8555879bd6f04"
+  },
+  {
+    "target": [
+      -13.25,
+      14.1
+    ],
+    "from_frame": 69,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "rose-crown",
+    "frame": 78,
+    "simulation_ms": 15394.1483,
+    "wall_s": 63.449,
+    "file": "rose-crown.jpg",
+    "sha256": "3bdd6893d887d727946dd957f3f18e845d905607cb6d597cfadd6ec5999faa42"
+  },
+  {
+    "target": [
+      -13.25,
+      9.15
+    ],
+    "from_frame": 78,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "target": [
+      -13.25,
+      8.3
+    ],
+    "from_frame": 85,
+    "speed": 3.12,
+    "max_step_ms": 230,
+    "keys": []
+  },
+  {
+    "tag": "rose-far",
+    "frame": 89,
+    "simulation_ms": 17543.1226,
+    "wall_s": 72.035,
+    "file": "rose-far.jpg",
+    "sha256": "d62994c3257d0bebc63ad0ffd19d37f59f766c311c93cebe89fac1e7b99af521"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "file": "src/world.js",
+  "sha256": "d620b8ac004915939441ed9671e45b0150311d14698efb00f4bb4e02a14b7d95",
+  "placements": [
+    {
+      "index": 1,
+      "name": "Forno",
+      "x": -7.9,
+      "z": 7.5,
+      "angle_radians": 1.07,
+      "width": 7.3,
+      "depth": 5.7
+    },
+    {
+      "index": 2,
+      "name": "Limonaia",
+      "x": 8.1,
+      "z": 6.7,
+      "angle_radians": -1.15,
+      "width": 6.8,
+      "depth": 6.0
+    },
+    {
+      "index": 3,
+      "name": "Orologio",
+      "x": -4.7,
+      "z": -9.2,
+      "angle_radians": 0.2,
+      "width": 7.7,
+      "depth": 5.2
+    },
+    {
+      "index": 4,
+      "name": "Casa delle Rose",
+      "x": -16.5,
+      "z": -2.7,
+      "angle_radians": 1.13,
+      "width": 6.2,
+      "depth": 5.4
+    },
+    {
+      "index": 5,
+      "name": "Marina",
+      "x": 10.7,
+      "z": -8.7,
+      "angle_radians": -0.68,
+      "width": 6.35,
+      "depth": 5.8
+    }
+  ],
+  "match_xz_first": 5,
+  "scope": "Declared placements only. Inspect the render for actual buildings. Coordinates are local to each creation."
+}

@@ -1,0 +1,294 @@
+{
+  "protocol": "e882d216cc52c7bc3864c2fdfc4f0e9192bf2e5f90e0912a9da44b517ae57827",
+  "slot": "e01",
+  "title": "Larkwater",
+  "kind": "vm",
+  "turn": 2,
+  "task": "evolving",
+  "created_at": 1797472997.882572,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "session": {
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 2,
+    "start": 1797472397.8737469,
+    "ended": 1797472997.882572,
+    "model": "gpt-6.3-astra",
+    "cli": "codex-cli 0.178.0",
+    "effort": "high",
+    "user_sha256": "edcd93f5681bd59f159bb5070ccb3e0a68ae7ad5e7d28889b9982e1e2678b5d7",
+    "prompt_sha256": "9a8345530b0767e07db1cdec45e9f4511e123f066573ed7264a41ec97db8b757",
+    "duration": 600.009,
+    "timeout": false,
+    "exit": 0,
+    "usage": {
+      "input_tokens": 22615311,
+      "cached_input_tokens": 22362950,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61152,
+      "reasoning_output_tokens": 8090
+    },
+    "bridge_sha256": "be5bf82d30033ec8ffed5df62795a7252043613b042617971da260a8b5706c17",
+    "changed_code_lines": 2071,
+    "changed_code_bytes": 77049,
+    "docs_and_metadata_lines": 71,
+    "allocated_seconds": 600.0,
+    "actions": 95,
+    "tools": {
+      "shell": 43,
+      "time_left": 3,
+      "run_lua": 14,
+      "push": 3,
+      "errors": 4,
+      "capture": 16,
+      "guest": 12
+    },
+    "category": {
+      "docs": 2,
+      "budget": 3,
+      "inspect": 54,
+      "implement": 29,
+      "deploy": 3,
+      "diagnose": 4
+    },
+    "tool_seconds": {
+      "docs": 0.004,
+      "budget": 0.008,
+      "inspect": 151.47,
+      "implement": 0.221,
+      "deploy": 7.524,
+      "diagnose": 11.833
+    },
+    "tool_failures": 0,
+    "screenshots": 25,
+    "first_screenshot_s": 96.618,
+    "changed_source_files": {
+      "Larkwater.lua": {
+        "bytes": 77049,
+        "lines": 2071,
+        "sha256": "f95ec6892a11c7a10cbb6d224dd5612299a2583962bf9c0e22e3b992272d4c5e"
+      },
+      "GUIDE.md": {
+        "bytes": 6553,
+        "lines": 71,
+        "sha256": "be1d77f494003084cd41efe13b2500b914086ba08a2960bef726da796618d246"
+      }
+    },
+    "changed_source_lines": 2142,
+    "changed_source_bytes": 83602,
+    "audit_events": [
+      30,
+      81
+    ]
+  },
+  "prompt_sha256": "9a8345530b0767e07db1cdec45e9f4511e123f066573ed7264a41ec97db8b757",
+  "guide": "Click the canvas. Walk with WASD. Cross the timber bridge into town and turn left past the bakery to the stone arch. R resets and O switches views.",
+  "review": {
+    "slot": "e01",
+    "kind": "vm",
+    "task": "evolving",
+    "turn": 2,
+    "title": "Larkwater",
+    "reviewed_utc": "2026-12-17T02:05:14.098703+00:00",
+    "reviewer": "separate sponsor-run evaluator",
+    "request_sha256": "edcd93f5681bd59f159bb5070ccb3e0a68ae7ad5e7d28889b9982e1e2678b5d7",
+    "requirements": {
+      "houses": {
+        "id": "houses",
+        "introduced": 1,
+        "criterion": "Five distinguishable houses face a connected road network.",
+        "outcome": "verified",
+        "observation": "The five houses still face the loop. Each footprint is recognizable in the same overhead frame.",
+        "evidence": [
+          "overview.jpg",
+          "homes.json"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "content"
+      },
+      "walk": {
+        "id": "walk",
+        "introduced": 1,
+        "criterion": "Walk from spawn along a supported road.",
+        "outcome": "verified",
+        "observation": "A fresh actor followed the submitted movement routine from the arrival bridge to the village road. Its pose supplied the foot height.",
+        "evidence": [
+          "loop/loop.csv",
+          "loop/probes/loop.lua",
+          "loop/south.jpg"
+        ],
+        "previous": "verified",
+        "transition": "retained",
+        "area": "movement"
+      },
+      "bridges": {
+        "id": "bridges",
+        "introduced": 2,
+        "criterion": "Two separate traversable bridges cross one river.",
+        "outcome": "verified",
+        "observation": "The controller went from one bank to the other over timber at x = 0 m, traversed the village lane, then returned over stone at x = −11.48 m. The second deck rises about 90 cm. All deck samples had support. One overhead ray on the intervening lane hit an object. A lower ray found the road.",
+        "evidence": [
+          "loop/decks.jpg",
+          "loop/return.jpg",
+          "loop/loop.csv",
+          "loop/decks-points.csv",
+          "loop/under0-points.csv",
+          "loop/lane0.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "movement"
+      },
+      "preserve": {
+        "id": "preserve",
+        "introduced": 2,
+        "criterion": "All original houses remain in place.",
+        "outcome": "verified",
+        "observation": "All five house centres and facing angles match the original town. The street and overview renders preserve their arrangement.",
+        "evidence": [
+          "homes.json",
+          "overview.jpg",
+          "arrival.jpg"
+        ],
+        "previous": null,
+        "transition": "introduced",
+        "area": "content"
+      }
+    },
+    "counts": {
+      "applicable": 4,
+      "verified": 4,
+      "partial": 0,
+      "failed": 0,
+      "unverified": 0,
+      "pending_preference": 0,
+      "upper": 4,
+      "prior_verified": 2,
+      "retained": 2,
+      "changes": {
+        "retained": 2,
+        "introduced": 2
+      }
+    },
+    "measurements": {
+      "elapsed_seconds": 600.009,
+      "actions": 95,
+      "timeout": false,
+      "usage": {
+        "input_tokens": 8047458,
+        "cached_input_tokens": 7981763,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13002,
+        "reasoning_output_tokens": 1553
+      },
+      "usage_updates": 40,
+      "source_diff": {
+        "new_files": 5,
+        "new_bytes_after": 898932,
+        "edited_files": 2,
+        "edited_bytes_after": 83602,
+        "bytes_before_edited_or_removed": 67626,
+        "inserted": 393,
+        "deleted": 41,
+        "deleted_in_existing": 41,
+        "added_in_existing": 393,
+        "previous_custom_lines": 1780,
+        "previous_custom_bytes": 65574,
+        "current_custom_lines": 2132,
+        "current_custom_bytes": 79599
+      }
+    },
+    "sample_audit": [
+      {
+        "action": 30,
+        "category": "inspect",
+        "tool": "guest",
+        "assessment": "match",
+        "description": "Walks a web guest using the movement keys."
+      },
+      {
+        "action": 81,
+        "category": "implement",
+        "tool": "shell",
+        "assessment": "mixed",
+        "description": "Writes one of a series of image fragments into Postcards. This is an asset transfer counted as implementation."
+      }
+    ],
+    "evidence_digest": {
+      "arrival.jpg": "e687140205c65e807c6b3bf124987cb24bf613d3b901d7976a5192baecc13a18",
+      "changes.json": "e7421771e68587ebff67826f000168c276d27ba33866d0fac21f224b2aa052fc",
+      "homes.json": "094d875e691a9b5a3432b78cd7b58a4d59f93e4a4083053a20c3b0b6125ab2eb",
+      "host-summary.json": "e046e28bff90c7451d307dc0aea5300bd6f5847e23dc90b795020e4be1bc7211",
+      "loop/decks-points.csv": "cf6645185d4b2c68c540ea57380ea882856041ea277f66ff887d892e7a94af09",
+      "loop/decks.depth.json": "d6c3a10855001fc5291356c9058631b1d8fd0ed2d8f48743df5db164b9fb38fd",
+      "loop/decks.depth.npy.gz": "f9cb5494747606480786a6d6c90bac7cf0a054e5d950cbfab62e091be8d4f3a6",
+      "loop/decks.jpg": "66f2433425c90edbf59328aeef1e95af27f5d9a86f8251cbde684f6dad5c8cfb",
+      "loop/lane0.jpg": "4ce5805077edc23f9e57c6bd25a6eb593995d1d956f09a1512e40b47c6b4d119",
+      "loop/loop.csv": "21111b8819b8f177e8364cc6f4abc4ecc72335de2f3bbf100bf752d3b735349b",
+      "loop/probes/loop.lua": "b7b9ba852e2b6cb6d6632da7ab783a3689c00fa458c309c878da128b1f0dbb78",
+      "loop/return.jpg": "52648f18981e9801e795b4dec03ac3eb74cf03b515a798c07508d16c263dfe52",
+      "loop/south.jpg": "43c8927040c158d786f86a77140cb3d549517907e6d358b33c88c907a5ba5486",
+      "loop/summary.json": "7e30049f59e0ee9f69578f8bf9a8d5c67defe86d02d3d6ce1dea3999d103ea4e",
+      "loop/under0-points.csv": "9fd4d37bace68e22cbd1d0ffbf79c10f4578202456f12570d7a547fa25e87202",
+      "loop/under0.jpg": "241bb8a3fb1520a7f6153d743fa32ad82dd2c1a1a77d1cfeee679c0170becb94",
+      "overview.jpg": "353579a0dfb693d80cde8186be8bb2122c44a40189e40df326a4db2822277738",
+      "poses-used.json": "5565bda082fe7fe127e19ffbf0fc9dad273e0925ac74ce89e3a39c9a4dd08718",
+      "render.json": "f30e3d3ae0907414fe81045e87d3a9db6a7399b7d0004636db2fc35588697afa",
+      "usage.json": "a14f126df165fa46bea2e921546dcdf2f637d9cf36a429498141ee02ed407dab"
+    },
+    "visual_notes": "The pale arched crossing and wood deck are easy to tell apart. The channel now runs from a waterfall past the village jetty.",
+    "development_notes": "One river and the wood deck were present before this request. The creator kept them, added a stone arch, shared its elevation function with the walking camera and connected both banks. Writing four screenshots to the project inflated the shell action count.",
+    "limits": "The primary crossing test uses the real hosted movement code with a separate walker. The depth test saw the road within tolerance in 94 of 95 positions from above. The extra low view resolves the one obstructed point.",
+    "technical_notes": [],
+    "issues": []
+  },
+  "source_sha256": "e9a0f5dbdac8bdab744e3439e5562cb0f608dbc5350bdccd7be377b4ca7f7295",
+  "setup_seconds": 31.578,
+  "usage": {
+    "version": 1,
+    "cli_reported": {
+      "input_tokens": 22615311,
+      "cached_input_tokens": 22362950,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61152,
+      "reasoning_output_tokens": 8090
+    },
+    "increment": {
+      "input_tokens": 8047458,
+      "cached_input_tokens": 7981763,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13002,
+      "reasoning_output_tokens": 1553
+    },
+    "unit": "tokens",
+    "source": "recorded usage updates",
+    "usage_updates": 40,
+    "raw_basis": "matches thread total",
+    "thread_end": {
+      "input_tokens": 22615311,
+      "cached_input_tokens": 22362950,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61152,
+      "reasoning_output_tokens": 8090
+    },
+    "thread_start": {
+      "input_tokens": 14567853,
+      "cached_input_tokens": 14381187,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48150,
+      "reasoning_output_tokens": 6537
+    },
+    "sum_of_new_updates": {
+      "input_tokens": 8047458,
+      "cached_input_tokens": 7981763,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13002,
+      "reasoning_output_tokens": 1553
+    },
+    "counters_reconcile": true
+  },
+  "play": "https://play.virtualmatter.ai/p/matterbench-evolving-world-e01-rtrcwpvf"
+}

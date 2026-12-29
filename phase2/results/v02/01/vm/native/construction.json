@@ -1,0 +1,49 @@
+{
+  "search": {
+    "volume": "\\bVoxelData\\b|\\.voxelData\\b",
+    "brush": "\\bVox\\b",
+    "shape": "\\b(Box|Sphere|Cylinder|Capsule|Polyhedron|Torus|Cone)\\s*\\(",
+    "mesh": "\\bMesh\\b|AddVertex|AddIndex|PrimitiveTopology|\\.mesh\\b",
+    "other": "Billboard|Impostor|Sprite|RenderTexture|CustomShader|Voxelizer|DrawLine|ModelFile|VertexBuffer|LoadModel"
+  },
+  "changed_files": {
+    "Finish.txt": {
+      "sha256": "54751dcd5461fc085ec5cd8cadd5fc7499e2e0ed61732f4de54ec6f9aa2c4657",
+      "lines": {
+        "brush": [
+          2
+        ]
+      }
+    },
+    "Foundry.lua": {
+      "sha256": "89111b6b74000fb1b2700d032375190dd1a03604375f0739ab290f67c413ad25",
+      "lines": {
+        "volume": [
+          50
+        ],
+        "brush": [
+          61,
+          71
+        ],
+        "shape": [
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    "Ocean/Ocean.lua": {
+      "sha256": "2b5a8160c8eb3cfcb2189eff67ef2e38706b5f109ec0c712bc1425a02146d882",
+      "lines": {
+        "volume": [
+          313,
+          346
+        ],
+        "mesh": [
+          12
+        ]
+      }
+    }
+  },
+  "note": "Indices into changed source, one-based, for manual inspection. Includes comments and can count both an input file and its assembled script. This is a search aid, not a verdict."
+}

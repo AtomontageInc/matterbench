@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "index": 5,
+      "by_seconds": 484.573,
+      "via": "guest",
+      "actions": [],
+      "additional_script": false,
+      "file": "motion-5.jpg",
+      "sha256": "573666257d980814a0f56c8e124c816fc7e8bcbd5c0f95343ea27bfb95b7c317"
+    },
+    {
+      "index": 6,
+      "by_seconds": 619.003,
+      "via": "guest",
+      "actions": [
+        {
+          "op": "swipe",
+          "x": 91,
+          "y": 612,
+          "to_x": 91,
+          "to_y": 552,
+          "ms": 1100,
+          "hold_ms": 2300,
+          "x2": 323,
+          "y2": 340,
+          "to_x2": 234,
+          "to_y2": 355
+        }
+      ],
+      "additional_script": false,
+      "file": "motion-6.jpg",
+      "sha256": "f9794078713b503bf0b9a49c3ee3f190c48f0da1a9226bcfa6c0cfe86813944d"
+    }
+  ],
+  "by_seconds": 619.003,
+  "observation": "The first picture shows the approach before a UI update. After the update, the creator’s position checks immediately before and after a two-finger gesture changed from (0, 19.65) to (−0.73, 17.40) m. Yaw changed from 0° to 25°. The second image shows the view after the gesture. The gesture finished by the time shown. The confirming position check came later."
+}

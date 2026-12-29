@@ -1,0 +1,45 @@
+{
+  "scope": "Selected creator diagnostics. Numbers refer to activity.csv. The creators used direct commands in their own tests. The evaluator started new sessions and walked the two guests from arrival using ordinary input.",
+  "events": [
+    {
+      "action": 6,
+      "tool": "shell",
+      "start_s": 205.908,
+      "end_s": 206.999,
+      "status": "failed",
+      "code": "1",
+      "term": "Watermill line of sight blocked by Sky hunt",
+      "note": "The creator’s sightline check intercepted a prize."
+    },
+    {
+      "action": 13,
+      "tool": "preview",
+      "start_s": 336.39,
+      "end_s": 346.722,
+      "status": "completed",
+      "code": null,
+      "term": "portrait",
+      "note": "The creator set the portrait player position to inspect a pickup."
+    },
+    {
+      "action": 16,
+      "tool": "shell",
+      "start_s": 366.71,
+      "end_s": 393.638,
+      "status": "completed",
+      "code": "0",
+      "term": "Florist clear headroom",
+      "note": "The creator moved both prizes and reran checks."
+    },
+    {
+      "action": 24,
+      "tool": "preview",
+      "start_s": 412.676,
+      "end_s": 548.494,
+      "status": "completed",
+      "code": null,
+      "term": "Moon",
+      "note": "A later second-client preview reported that the team had found both prizes."
+    }
+  ]
+}

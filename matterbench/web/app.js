@@ -54,8 +54,13 @@ const tag = (s) => `<div class="eyebrow">${s}</div>`;
 const h = (s, k = '') => `<div>${k ? tag(k) : ''}<h2>${s}</h2></div>`;
 const head = (title, body, kicker) =>
   `<div class="page">${tag(kicker)}<h1>${title}</h1><p class="lead">${body}</p></div>`;
-const note = () =>
-  `<div class="note"><strong>${runs.filter((r) => r.kind === 'fixture').length} authored controls.</strong> We use these builds to test the benchmark. All model measurements are reported separately.</div>`;
+const note = () => {
+  const scope = window.MB.replay_scope;
+  const extra = scope
+    ? ` The before-and-after replay covers the pilots. The ${esc(scope.original_only_trials)} field trials show their original measurements.`
+    : '';
+  return `<div class="note"><strong>${runs.filter((r) => r.kind === 'fixture').length} authored controls.</strong> We use these builds to test the benchmark. All model measurements are reported separately.${extra}</div>`;
+};
 const option = (v, label, selected = false) =>
   `<option value="${esc(v)}"${selected ? ' selected' : ''}>${esc(label)}</option>`;
 const copy = (s) => `<div class="copy"><code>${esc(s)}</code><button data-copy>Copy command</button></div>`;

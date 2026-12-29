@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101215">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Browse MatterLibrary’s collection of interactive voxel props. Explore each mechanism, its materials, the original brief and its production history.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; form-action 'none'; object-src 'none'; connect-src 'none'">
+  <title>Prop collection · MatterLibrary</title>
+  <meta property="og:site_name" content="MatterLibrary">
+  <meta property="og:title" content="MatterLibrary · Interactive voxel props">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="public-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="factory.css">
+  <link rel="stylesheet" href="site-header.css">
+  <script defer src="records.js"></script>
+  <script defer src="factory.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5m4-1v5l3 2"/></symbol>
+    <symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></symbol>
+    <symbol id="glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="tune" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="m10 14 4-4m-6 1-2 2a4 4 0 1 0 5 6l3-3m2-3 3-3a4 4 0 1 0-5-6l-4 4"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="camera" viewBox="0 0 24 24"><path d="M8 6l1-2h6l1 2h3q2 0 2 2v10q0 2-2 2H5q-2 0-2-2V8q0-2 2-2z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="sort" viewBox="0 0 24 24"><path d="M3 6h18M3 12h13M3 18h8"/></symbol>
+  </svg>
+  <a class="skip" href="#results">Skip to results</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="./index.html"><img src="mark.svg" width="36" height="36" alt="">MatterLibrary</a>
+      <nav aria-labelledby="browse-label">
+        <span class="compare-label" id="browse-label">Browse:</span>
+        <a href="#gallery" data-mode="gallery" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg><span>Gallery</span></a>
+        <a href="#activity" data-mode="activity"><svg class="icon" aria-hidden="true"><use href="#history"/></svg><span>Activity</span></a>
+      </nav>
+      <div class="links">
+        <a class="vm" href="https://virtualmatter.ai/"><span>Make with<br>Virtual Matter</span></a>
+        <a class="peer" href="https://bench.virtualmatter.ai/" aria-label="MatterBench" title="MatterBench"><img src="bench-mark.svg" width="22" height="22" alt=""><span><span class="family">Matter</span>Bench</span></a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="heading">
+      <div>
+        <h1>Prop collection</h1>
+        <div class="collection-line"><p id="latest"></p><button id="account" hidden>Sign in</button></div>
+      </div>
+      <dl class="stats" id="collection-stats">
+        <div><dt>Props</dt><dd id="total">–</dd></div>
+        <div><dt>Baked in Studio</dt><dd id="baked">–</dd></div>
+        <div><dt>Refinements</dt><dd id="refined">–</dd></div>
+      </dl>
+      <dl class="stats" id="study-stats" hidden>
+        <div><dt>Props</dt><dd id="study-count">–</dd></div>
+        <div><dt>Voxel objects</dt><dd id="study-parts">–</dd></div>
+        <div><dt>Moving parts</dt><dd id="study-moving">–</dd></div>
+      </dl>
+    </div>
+    <div class="tools">
+      <label class="search">
+        <svg aria-hidden="true"><use href="#glass"/></svg>
+        <input id="query" type="search" placeholder="Search props" aria-label="Search names, parts, models, briefs and materials" maxlength="100" autocomplete="off">
+      </label>
+      <label class="select">
+        <svg aria-hidden="true"><use href="#tune"/></svg><select id="filter" aria-label="Filter props"></select>
+        <svg aria-hidden="true"><use href="#down"/></svg>
+      </label>
+      <label class="select by-maker" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 7 0 0 1 16 0"/></svg>
+        <select id="maker" aria-label="Filter by maker"><option value="">All makers</option></select>
+        <svg aria-hidden="true"><use href="#down"/></svg>
+      </label>
+      <label class="select">
+        <svg aria-hidden="true"><use href="#sort"/></svg>
+        <select id="sort-by" aria-label="Sort results">
+          <option value="latest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+          <option value="name">Name A–Z</option>
+        </select>
+        <svg aria-hidden="true"><use href="#down"/></svg>
+      </label>
+    </div>
+    <div class="result-bar">
+      <div class="summary"><span role="status" id="matches"></span><button id="clear" hidden>Clear filters</button></div>
+      <div class="angles" id="angles" role="group" aria-label="Gallery view">
+        <button data-angle="front" aria-pressed="true">Front</button>
+        <button data-angle="action" aria-pressed="false">In use</button>
+        <button data-angle="section" aria-pressed="false">Cutaway</button>
+        <button data-angle="back" aria-pressed="false">Back</button>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to browse the production log.</noscript>
+    <div id="results" class="grid" tabindex="-1"></div>
+    <div class="empty" id="empty" hidden><h2>No matches</h2><p>Try a different name, material or model.</p><button id="reset">Show everything</button></div>
+    <div class="more"><button id="more" hidden>Show more</button></div>
+  </main>
+  <footer class="wrap">
+    <p>Made with MatterFactory. In-game images show Virtual Matter. Drawings and silent animations illustrate the recipes.</p>
+    <a id="export-package" href="https://make.virtualmatter.ai/library?mode=export" hidden>Export a package</a>
+    <a id="manage-packages" href="https://make.virtualmatter.ai/library?mode=manage" hidden>Submissions</a>
+    <a class="api-link" hidden>CLI &amp; MCP</a>
+    <a href="#results">Back to results</a>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="name">
+    <div class="frame">
+      <div class="topline">
+        <span id="position"></span>
+        <button id="previous" title="Previous prop (left key)">Previous</button>
+        <button id="next" title="Next prop (right key)">Next</button>
+        <button class="dismiss" aria-label="Close details" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="split">
+        <div class="viewer">
+          <button id="picture" aria-label="Enlarge image"><img id="image" alt=""><svg aria-hidden="true"><use href="#expand"/></svg></button>
+          <video id="film" controls muted playsinline preload="none" hidden></video>
+          <div class="angles" role="group" aria-label="Prop view" id="views"></div>
+          <div id="frames" hidden>
+            <button type="button" class="rewind" aria-label="Previous view">‹</button>
+            <div class="strip" role="group" aria-label="Choose a view"></div>
+            <button type="button" class="advance" aria-label="Next view">›</button>
+          </div>
+          <p id="caption" aria-live="polite"></p>
+        </div>
+        <section class="info">
+          <div class="statusline"><span id="state"></span><span id="item-number"></span></div>
+          <h2 id="name"></h2>
+          <div id="byline" hidden></div>
+          <p id="story"></p>
+          <div class="package-actions" hidden>
+            <a id="try-world" rel="noreferrer" hidden><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M4 2.5 13.5 8 4 13.5z"/></svg>Try in a world</a>
+            <a id="add-package" rel="noreferrer" hidden>Add to project</a>
+          </div>
+          <p id="source-preview" hidden>Preview, measurements and play checks show the original. Bake this remix to see the changes.</p>
+          <p id="social-error" role="status" hidden></p>
+          <details id="community" hidden>
+            <summary><span>Ratings &amp; comments</span><strong></strong></summary>
+            <div class="feedback"></div>
+          </details>
+          <details id="fork" hidden>
+            <summary><span>Remix</span><strong></strong></summary>
+            <div class="editor"></div>
+          </details>
+          <dl id="metadata"></dl>
+          <details id="resolution" hidden>
+            <summary><span>Suggested resolution</span><strong></strong></summary>
+            <div class="guide"></div>
+          </details>
+          <details id="brief"><summary>Original brief</summary><p></p></details>
+          <details id="construction"><summary>Construction</summary><p></p><p></p></details>
+          <details id="related" hidden><summary>Related recipes</summary><div></div></details>
+          <details id="options" hidden><summary>What can change</summary><p></p></details>
+          <details id="evidence" hidden><summary>Tested in Virtual Matter</summary><p></p></details>
+          <details id="timeline"><summary>History</summary><div id="branches" hidden></div><div id="publication" hidden></div><ol></ol></details>
+          <div class="share">
+            <a id="recipe" hidden><svg aria-hidden="true"><use href="#download"/></svg>Download recipe</a>
+            <a id="git" hidden title="Download a standalone Git bundle"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M6 7.5v9M18 7.5c0 8-12 3.5-12 9"/></svg>Git</a>
+            <button id="copy"><svg aria-hidden="true"><use href="#link"/></svg><span>Copy link</span></button>
+          </div>
+          <div class="access" hidden>
+            <a class="api-link" hidden>CLI &amp; MCP</a>
+            <code></code>
+            <button type="button" id="clone" hidden>Copy Git command</button>
+          </div>
+          <p role="status" id="message"></p>
+        </section>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="identity" aria-labelledby="account-title">
+    <div class="topline">
+      <h2 id="account-title">Virtual Matter</h2>
+      <button class="dismiss" aria-label="Close account" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div id="account-content"></div>
+    <p id="account-status" role="status"></p>
+  </dialog>
+  <dialog id="zoom" aria-label="Expanded prop view">
+    <button class="dismiss" aria-label="Close enlarged image" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <img alt="">
+    <div class="angles" role="group" aria-label="Enlarged prop view"></div>
+  </dialog>
+</body>
+</html>

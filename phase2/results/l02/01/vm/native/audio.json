@@ -1,0 +1,37 @@
+{
+  "method": "Regenerated the mono PCM streams from the submitted formulas, sample order and seed without running the script. Compared each complete WAV including its header and each LAME-encoded MP3 using the stated bitrates. This check establishes the file contents. The reviewer did not measure audibility.",
+  "script": "Surf.py",
+  "recipe_sha256": "2b67fc1bd07b07b4f7fe2777e753262f1297eebf2943606f5a32d587aaf71164",
+  "samples": [
+    {
+      "file": "Saltwick/Saltwick Surf.wav",
+      "bytes": 793844,
+      "rate": 22050,
+      "frames": 396900,
+      "channels": 1,
+      "bits": 16,
+      "sha256": "445848b3f6af220bcd9830c9cdf0cdc5d76ae2998994c32d77ddaf06963974cc",
+      "entire_file_matches": true,
+      "mp3": "Saltwick/Shingle.mp3",
+      "mp3_kbps": 24,
+      "mp3_sha256": "b4dcb26dbcabe59f057c08fec5e1af9a7c0cb75d70988a891bd7d0a260f74eeb",
+      "mp3_bytes": 54216,
+      "mp3_matches": true
+    },
+    {
+      "file": "Saltwick/Saltwick Boot.wav",
+      "bytes": 12832,
+      "rate": 22050,
+      "frames": 6394,
+      "channels": 1,
+      "bits": 16,
+      "sha256": "875a03efc4ec816deca867f06ece19e96666cbea6507ba9b0a6434533ef011f0",
+      "entire_file_matches": true,
+      "mp3": "Saltwick/Tread.mp3",
+      "mp3_kbps": 80,
+      "mp3_sha256": "0deb272bb8a36103067e754a02d6ff7171d17941ffd58a1d09d3d6c9445b5f88",
+      "mp3_bytes": 3918,
+      "mp3_matches": true
+    }
+  ]
+}

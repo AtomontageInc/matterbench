@@ -1,0 +1,591 @@
+[
+  {
+    "observer": "Chromium with ANGLE Metal enabled for additional observation",
+    "device": "desktop",
+    "clock": "Controlled requestAnimationFrame"
+  },
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 1.867
+  },
+  {
+    "tag": "pier",
+    "frame": 3,
+    "simulation_ms": 151.6667,
+    "wall_s": 2.085,
+    "file": "pier.jpg",
+    "sha256": "528c025086cd52b98cd9398141b0c561bae0846e9c23d2f1e10438282c0fd416"
+  },
+  {
+    "tag": "sweep",
+    "frame": 14,
+    "simulation_ms": 1730.6667,
+    "wall_s": 2.138,
+    "file": "sweep.jpg",
+    "sha256": "7b85b51080ed4d0efc9454169ba93de351da64dd1fcc21b3c686744171d9aa85"
+  },
+  {
+    "target": [
+      -4,
+      20
+    ],
+    "from_frame": 14,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -4,
+      18
+    ],
+    "from_frame": 41,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "landfall",
+    "frame": 46,
+    "simulation_ms": 7227.5607,
+    "wall_s": 2.273,
+    "file": "landfall.jpg",
+    "sha256": "1ffb8d8d3eaf0ebf718d24262d7c04462a6af555716e36b4893ca2ad5972ed95"
+  },
+  {
+    "target": [
+      -4.576320668594469,
+      16
+    ],
+    "from_frame": 46,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -4.041316792003484,
+      14
+    ],
+    "from_frame": 50,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -2.4720228855640243,
+      12
+    ],
+    "from_frame": 55,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      -0.6502279085313714,
+      10
+    ],
+    "from_frame": 60,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      0.4618985936992984,
+      8
+    ],
+    "from_frame": 65,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      0.40200581568955895,
+      6
+    ],
+    "from_frame": 70,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      0.0,
+      5
+    ],
+    "from_frame": 73,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      0,
+      4.35
+    ],
+    "from_frame": 75,
+    "speed": 3.75,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "door",
+    "frame": 77,
+    "simulation_ms": 11672.5036,
+    "wall_s": 2.396,
+    "file": "door.jpg",
+    "sha256": "adad49cfbf8e98d24931c9ffb24e59f4b48ab4b4502e9fd7ae235aea4ce8dda1"
+  },
+  {
+    "tag": "threshold",
+    "frame": 83,
+    "simulation_ms": 12156.5036,
+    "wall_s": 2.435,
+    "file": "threshold.jpg",
+    "sha256": "e889d6c8fde28024d486a5f9e5ee44c47bf8419d0491a0cf9f76f3bcba466611"
+  },
+  {
+    "tag": "flight-0",
+    "frame": 97,
+    "simulation_ms": 13754.5036,
+    "wall_s": 2.48,
+    "file": "flight-0.jpg",
+    "sha256": "b872abd67059b6389bb49ba5c01725cb8c0cd063d29bc80f5da005d8194533dc"
+  },
+  {
+    "tag": "flight-1",
+    "frame": 132,
+    "simulation_ms": 18072.5036,
+    "wall_s": 2.569,
+    "file": "flight-1.jpg",
+    "sha256": "299aca2aae0bd39d582fa97dfae54ddbf737b1e19d0b1ef98dc38e40cde8476c"
+  },
+  {
+    "tag": "flight-2",
+    "frame": 168,
+    "simulation_ms": 22490.5036,
+    "wall_s": 2.656,
+    "file": "flight-2.jpg",
+    "sha256": "4db6d3fc5681a18cf1bf9f628af3a2ee9f9eba0110df5d1fa4a7d0b14d8a1283"
+  },
+  {
+    "tag": "flight-3",
+    "frame": 205,
+    "simulation_ms": 26978.5036,
+    "wall_s": 2.75,
+    "file": "flight-3.jpg",
+    "sha256": "7abba0a6f50bd3dc9f180a71d7a47deb6092d6f740c9964ed56682955bcafcb7"
+  },
+  {
+    "tag": "flight-4",
+    "frame": 240,
+    "simulation_ms": 31246.5036,
+    "wall_s": 2.833,
+    "file": "flight-4.jpg",
+    "sha256": "96b16f9a83400eb7b873ff2a2c2fc0194684e9923c4049234dd984cc2bd298ec"
+  },
+  {
+    "tag": "flight-5",
+    "frame": 266,
+    "simulation_ms": 34344.5036,
+    "wall_s": 2.908,
+    "file": "flight-5.jpg",
+    "sha256": "3fdc1db4f8d89b962a6fad523f7105302a882091348268d48699b26539f82c6e"
+  },
+  {
+    "tag": "flight-7",
+    "frame": 279,
+    "simulation_ms": 35630.5036,
+    "wall_s": 2.954,
+    "file": "flight-7.jpg",
+    "sha256": "5c07e8c5081b2827a8c7f9fa417dd70ce04b2e878384d1e0ebfcf1936953532c"
+  },
+  {
+    "tag": "lantern",
+    "frame": 281,
+    "simulation_ms": 35760.5036,
+    "wall_s": 2.983,
+    "file": "lantern.jpg",
+    "sha256": "1d6fb630ae1baa95deebb513d841bf103d50eb20faf07858c6056a16f82b6b1e"
+  },
+  {
+    "target": [
+      1.48,
+      1.25
+    ],
+    "from_frame": 281,
+    "speed": 2.54,
+    "max_step_ms": 127,
+    "keys": []
+  },
+  {
+    "target": [
+      1.92,
+      0.55
+    ],
+    "from_frame": 282,
+    "speed": 2.54,
+    "max_step_ms": 127,
+    "keys": []
+  },
+  {
+    "target": [
+      2.09,
+      0
+    ],
+    "from_frame": 286,
+    "speed": 2.54,
+    "max_step_ms": 127,
+    "keys": []
+  },
+  {
+    "tag": "gate",
+    "frame": 289,
+    "simulation_ms": 36570.7434,
+    "wall_s": 3.033,
+    "file": "gate.jpg",
+    "sha256": "81c1c5a337775654c7e698c24b86781a61265494bc22b6ebb9e43f028ba740f6"
+  },
+  {
+    "target": [
+      2.81,
+      0
+    ],
+    "from_frame": 289,
+    "speed": 2.54,
+    "max_step_ms": 127,
+    "keys": []
+  },
+  {
+    "target": [
+      3.75,
+      0
+    ],
+    "from_frame": 292,
+    "speed": 2.54,
+    "max_step_ms": 127,
+    "keys": []
+  },
+  {
+    "tag": "balcony",
+    "frame": 297,
+    "simulation_ms": 37346.6502,
+    "wall_s": 3.084,
+    "file": "balcony.jpg",
+    "sha256": "8b85a7679d0f9ffe0528281871b99ccf3e98bca2fc7cbb47f3865b64b34dce64"
+  },
+  {
+    "tag": "arc-1",
+    "frame": 304,
+    "simulation_ms": 37986.9869,
+    "wall_s": 3.127
+  },
+  {
+    "tag": "arc-2",
+    "frame": 309,
+    "simulation_ms": 38367.8385,
+    "wall_s": 3.148
+  },
+  {
+    "tag": "arc-3",
+    "frame": 313,
+    "simulation_ms": 38705.8344,
+    "wall_s": 3.17
+  },
+  {
+    "tag": "arc-4",
+    "frame": 317,
+    "simulation_ms": 39043.8304,
+    "wall_s": 3.195
+  },
+  {
+    "tag": "arc-5",
+    "frame": 321,
+    "simulation_ms": 39381.8263,
+    "wall_s": 3.219
+  },
+  {
+    "tag": "arc-6",
+    "frame": 325,
+    "simulation_ms": 39719.8222,
+    "wall_s": 3.245
+  },
+  {
+    "tag": "arc-7",
+    "frame": 329,
+    "simulation_ms": 40057.8181,
+    "wall_s": 3.266
+  },
+  {
+    "tag": "arc-8",
+    "frame": 333,
+    "simulation_ms": 40395.8141,
+    "wall_s": 3.287
+  },
+  {
+    "tag": "arc-9",
+    "frame": 337,
+    "simulation_ms": 40733.81,
+    "wall_s": 3.309
+  },
+  {
+    "tag": "arc-10",
+    "frame": 341,
+    "simulation_ms": 41071.8059,
+    "wall_s": 3.33
+  },
+  {
+    "tag": "ring-10",
+    "frame": 343,
+    "simulation_ms": 41201.8059,
+    "wall_s": 3.346,
+    "file": "ring-10.jpg",
+    "sha256": "cd64496aeaeed37e9f008f04ee859668a71840adf47e5153bad928c597d9d68f"
+  },
+  {
+    "tag": "arc-11",
+    "frame": 346,
+    "simulation_ms": 41524.8018,
+    "wall_s": 3.387
+  },
+  {
+    "tag": "arc-12",
+    "frame": 350,
+    "simulation_ms": 41862.7978,
+    "wall_s": 3.409
+  },
+  {
+    "tag": "arc-13",
+    "frame": 354,
+    "simulation_ms": 42200.7937,
+    "wall_s": 3.431
+  },
+  {
+    "tag": "arc-14",
+    "frame": 358,
+    "simulation_ms": 42538.7896,
+    "wall_s": 3.453
+  },
+  {
+    "tag": "arc-15",
+    "frame": 362,
+    "simulation_ms": 42876.7855,
+    "wall_s": 3.475
+  },
+  {
+    "tag": "arc-16",
+    "frame": 366,
+    "simulation_ms": 43214.7815,
+    "wall_s": 3.496
+  },
+  {
+    "tag": "arc-17",
+    "frame": 370,
+    "simulation_ms": 43552.7774,
+    "wall_s": 3.52
+  },
+  {
+    "tag": "arc-18",
+    "frame": 374,
+    "simulation_ms": 43890.7733,
+    "wall_s": 3.542
+  },
+  {
+    "tag": "arc-19",
+    "frame": 378,
+    "simulation_ms": 44228.7692,
+    "wall_s": 3.565
+  },
+  {
+    "tag": "arc-20",
+    "frame": 382,
+    "simulation_ms": 44566.7652,
+    "wall_s": 3.587
+  },
+  {
+    "tag": "ring-20",
+    "frame": 384,
+    "simulation_ms": 44696.7652,
+    "wall_s": 3.605,
+    "file": "ring-20.jpg",
+    "sha256": "092a28fd4f43cab825cf6cb89a3968e150f5d963be8e765de1e8a2b5ec47ee6d"
+  },
+  {
+    "tag": "arc-21",
+    "frame": 387,
+    "simulation_ms": 45019.7611,
+    "wall_s": 3.643
+  },
+  {
+    "tag": "arc-22",
+    "frame": 391,
+    "simulation_ms": 45357.757,
+    "wall_s": 3.665
+  },
+  {
+    "tag": "arc-23",
+    "frame": 395,
+    "simulation_ms": 45695.753,
+    "wall_s": 3.688
+  },
+  {
+    "tag": "arc-24",
+    "frame": 399,
+    "simulation_ms": 46033.7489,
+    "wall_s": 3.713
+  },
+  {
+    "tag": "arc-25",
+    "frame": 403,
+    "simulation_ms": 46371.7448,
+    "wall_s": 3.735
+  },
+  {
+    "tag": "arc-26",
+    "frame": 407,
+    "simulation_ms": 46709.7407,
+    "wall_s": 3.758
+  },
+  {
+    "tag": "arc-27",
+    "frame": 411,
+    "simulation_ms": 47047.7367,
+    "wall_s": 3.781
+  },
+  {
+    "tag": "arc-28",
+    "frame": 415,
+    "simulation_ms": 47385.7326,
+    "wall_s": 3.805
+  },
+  {
+    "tag": "arc-29",
+    "frame": 419,
+    "simulation_ms": 47723.7285,
+    "wall_s": 3.829
+  },
+  {
+    "tag": "arc-30",
+    "frame": 423,
+    "simulation_ms": 48061.7244,
+    "wall_s": 3.854
+  },
+  {
+    "tag": "ring-30",
+    "frame": 425,
+    "simulation_ms": 48191.7244,
+    "wall_s": 3.872,
+    "file": "ring-30.jpg",
+    "sha256": "c5978d932dce231336a126e7e25c078063eabd70505dc42338e3c903804d2528"
+  },
+  {
+    "tag": "arc-31",
+    "frame": 428,
+    "simulation_ms": 48514.7204,
+    "wall_s": 3.908
+  },
+  {
+    "tag": "arc-32",
+    "frame": 432,
+    "simulation_ms": 48852.7163,
+    "wall_s": 3.932
+  },
+  {
+    "tag": "arc-33",
+    "frame": 436,
+    "simulation_ms": 49190.7122,
+    "wall_s": 3.963
+  },
+  {
+    "tag": "arc-34",
+    "frame": 440,
+    "simulation_ms": 49528.7081,
+    "wall_s": 3.987
+  },
+  {
+    "tag": "arc-35",
+    "frame": 444,
+    "simulation_ms": 49866.7041,
+    "wall_s": 4.012
+  },
+  {
+    "tag": "arc-36",
+    "frame": 448,
+    "simulation_ms": 50204.7,
+    "wall_s": 4.037
+  },
+  {
+    "tag": "arc-37",
+    "frame": 452,
+    "simulation_ms": 50542.6959,
+    "wall_s": 4.062
+  },
+  {
+    "tag": "arc-38",
+    "frame": 456,
+    "simulation_ms": 50880.6918,
+    "wall_s": 4.089
+  },
+  {
+    "tag": "arc-39",
+    "frame": 460,
+    "simulation_ms": 51218.6878,
+    "wall_s": 4.114
+  },
+  {
+    "tag": "arc-40",
+    "frame": 464,
+    "simulation_ms": 51556.6837,
+    "wall_s": 4.14
+  },
+  {
+    "tag": "ring-40",
+    "frame": 466,
+    "simulation_ms": 51686.6837,
+    "wall_s": 4.161,
+    "file": "ring-40.jpg",
+    "sha256": "ba4df4497c78d23698b257c99339ef4069e095e3b16a041fd3dbab4478d83287"
+  },
+  {
+    "press": "o",
+    "after": 466
+  },
+  {
+    "tag": "map",
+    "frame": 468,
+    "simulation_ms": 51986.6837,
+    "wall_s": 7.209,
+    "file": "map.jpg",
+    "sha256": "43c94431b0029ffd163be7fd8fbe4a1cc200082cc9cc31cbe955d5cb11e21322"
+  },
+  {
+    "press": "o",
+    "after": 468
+  },
+  {
+    "tag": "return",
+    "frame": 470,
+    "simulation_ms": 52286.6837,
+    "wall_s": 7.261,
+    "file": "return.jpg",
+    "sha256": "aced924a20a4b15a7f84f48ed4f666ea7e750e31ff34730c7beea22455035b9e"
+  },
+  {
+    "press": "r",
+    "after": 470
+  },
+  {
+    "tag": "reset",
+    "frame": 472,
+    "simulation_ms": 52586.6837,
+    "wall_s": 7.304,
+    "file": "reset.jpg",
+    "sha256": "c89cfedeabfe6b85f39be025b9792382efccff270b99d80772eecdc28e0e3ad1"
+  }
+]

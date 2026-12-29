@@ -1,0 +1,97 @@
+{
+  "kind": "vm",
+  "task": "village",
+  "turn": 1,
+  "start": 1797510454.938905,
+  "ended": 1797512236.821078,
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.178.0",
+  "effort": "high",
+  "user_sha256": "0cab68145de6c93be1b1f408cdf123d577aa71ba81a66aab22d68bb4336c4c5c",
+  "prompt_sha256": "10ad748e82014edb4ea5d8fe6539379c928437da81d7e4d708460c4db791b553",
+  "duration": 1781.882,
+  "timeout": false,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 17818296,
+    "cached_input_tokens": 17671974,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 38182,
+    "reasoning_output_tokens": 5971
+  },
+  "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+  "changed_code_lines": 1558,
+  "changed_code_bytes": 57322,
+  "docs_and_metadata_lines": 92,
+  "allocated_seconds": 1800.0,
+  "actions": 225,
+  "tools": {
+    "shell": 63,
+    "skill": 2,
+    "run_lua": 53,
+    "push": 16,
+    "errors": 39,
+    "capture": 12,
+    "guest": 38,
+    "logs": 2
+  },
+  "category": {
+    "docs": 23,
+    "inspect": 105,
+    "implement": 40,
+    "deploy": 16,
+    "diagnose": 41
+  },
+  "tool_seconds": {
+    "docs": 0.58,
+    "inspect": 767.359,
+    "implement": 16.785,
+    "deploy": 31.721,
+    "diagnose": 87.124
+  },
+  "tool_failures": 8,
+  "screenshots": 32,
+  "first_screenshot_s": 199.795,
+  "changed_source_files": {
+    "views.json": {
+      "bytes": 276,
+      "lines": 26,
+      "sha256": "2cf617ebbe67049a93358c92b90942e53b649683cea96225e50eebc038f374b1"
+    },
+    "Foundry.lua": {
+      "bytes": 28952,
+      "lines": 884,
+      "sha256": "89111b6b74000fb1b2700d032375190dd1a03604375f0739ab290f67c413ad25"
+    },
+    "Tide.lua": {
+      "bytes": 849,
+      "lines": 26,
+      "sha256": "458e8c221c7879965881fc0cb213421e0e8aabb3ac046d936c0da72fa75d4518"
+    },
+    "Walk.lua": {
+      "bytes": 8112,
+      "lines": 212,
+      "sha256": "c57c62596d60560e900ef3b1f4afd9deb8d6bc3f7443937e6ef214c00bc93343"
+    },
+    "GUIDE.md": {
+      "bytes": 6437,
+      "lines": 66,
+      "sha256": "93b3cd2fa61a9fc72c0b77ac2d3f5bd4c13bfe8cc8b9a3156b598666cc7adcb0"
+    },
+    "Ocean/Ocean.lua": {
+      "bytes": 19409,
+      "lines": 436,
+      "sha256": "2b5a8160c8eb3cfcb2189eff67ef2e38706b5f109ec0c712bc1425a02146d882"
+    }
+  },
+  "changed_source_lines": 1650,
+  "changed_source_bytes": 64035,
+  "audit_events": [
+    69,
+    86,
+    112,
+    135,
+    136,
+    197
+  ]
+}

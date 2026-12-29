@@ -1,0 +1,126 @@
+[
+  {
+    "step": "after-dark",
+    "reading": {
+      "x": 0,
+      "y": 1.8348249999999997,
+      "z": 18.1,
+      "yaw": 0.075,
+      "pitch": 0.055,
+      "width": 844,
+      "height": 390,
+      "document_width": 844,
+      "document_height": 390,
+      "overview": false,
+      "inside": "",
+      "heading": 0.075,
+      "tilt": 0.055,
+      "xz": [
+        0,
+        18.1
+      ]
+    },
+    "lighting": {
+      "night": 1,
+      "blend": 1,
+      "sources": 251,
+      "sunlight": 0.3899999999999997,
+      "hemisphere": 0.26,
+      "night_uniforms": 5,
+      "night_max": 1
+    }
+  },
+  {
+    "step": "dark-step",
+    "reading": {
+      "x": -0.6332466914000671,
+      "y": 2.0962410927978254,
+      "z": 9.672547888487353,
+      "yaw": 0.075,
+      "pitch": 0.055,
+      "width": 844,
+      "height": 390,
+      "document_width": 844,
+      "document_height": 390,
+      "overview": false,
+      "inside": "",
+      "heading": 0.075,
+      "tilt": 0.055,
+      "xz": [
+        -0.6332466914000671,
+        9.672547888487353
+      ]
+    },
+    "lighting": {
+      "night": 1,
+      "blend": 1,
+      "sources": 251,
+      "sunlight": 0.3899999999999997,
+      "hemisphere": 0.26,
+      "night_uniforms": 5,
+      "night_max": 1
+    }
+  },
+  {
+    "step": "sunrise",
+    "reading": {
+      "x": -0.6332466914000671,
+      "y": 2.0962410927978254,
+      "z": 9.672547888487353,
+      "yaw": 0.075,
+      "pitch": 0.055,
+      "width": 844,
+      "height": 390,
+      "document_width": 844,
+      "document_height": 390,
+      "overview": false,
+      "inside": "",
+      "heading": 0.075,
+      "tilt": 0.055,
+      "xz": [
+        -0.6332466914000671,
+        9.672547888487353
+      ]
+    },
+    "lighting": {
+      "night": 0,
+      "blend": 0,
+      "sources": 251,
+      "sunlight": 2.55,
+      "hemisphere": 1.68,
+      "night_uniforms": 5,
+      "night_max": 0.0013193219201639295
+    }
+  },
+  {
+    "step": "walk-reset",
+    "reading": {
+      "x": 0,
+      "y": 1.8348249999999997,
+      "z": 18.1,
+      "yaw": 0.075,
+      "pitch": 0.055,
+      "width": 844,
+      "height": 390,
+      "document_width": 844,
+      "document_height": 390,
+      "overview": false,
+      "inside": "",
+      "heading": 0.075,
+      "tilt": 0.055,
+      "xz": [
+        0,
+        18.1
+      ]
+    },
+    "lighting": {
+      "night": 0,
+      "blend": 0,
+      "sources": 251,
+      "sunlight": 2.55,
+      "hemisphere": 1.68,
+      "night_uniforms": 5,
+      "night_max": 0.0013193219201639295
+    }
+  }
+]

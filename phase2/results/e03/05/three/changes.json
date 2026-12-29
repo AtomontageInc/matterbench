@@ -1,0 +1,117 @@
+{
+  "turn": 5,
+  "summary": {
+    "edited_files": 4,
+    "edited_bytes_after": 39308,
+    "bytes_before_edited_or_removed": 36729,
+    "inserted": 557,
+    "deleted": 2,
+    "deleted_in_existing": 2,
+    "added_in_existing": 8,
+    "inserted_in_new_files": 549,
+    "new_files": 4,
+    "new_bytes_after": 21239,
+    "previous_custom_lines": 3428,
+    "previous_custom_bytes": 131586,
+    "current_custom_lines": 3983,
+    "current_custom_bytes": 153051
+  },
+  "group_files": {
+    "document": 1,
+    "bundle": 1,
+    "code": 7
+  },
+  "files": [
+    {
+      "category": "document",
+      "change": "edited",
+      "before_bytes": 11581,
+      "after_bytes": 13934,
+      "path": "GUIDE.md"
+    },
+    {
+      "category": "bundle",
+      "change": "edited",
+      "before_bytes": 631452,
+      "after_bytes": 647040,
+      "path": "dist/village.js"
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 10331,
+      "after_bytes": 10460,
+      "path": "src/main.js",
+      "added": 4,
+      "removed": 2,
+      "before_lines": 226,
+      "after_lines": 228
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 11240,
+      "path": "src/people.js",
+      "added": 284,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 284
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4539,
+      "path": "src/rounds.js",
+      "added": 107,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 107
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 4091,
+      "path": "src/village.js",
+      "added": 114,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 114
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 5969,
+      "after_bytes": 6016,
+      "path": "src/world.js",
+      "added": 2,
+      "removed": 0,
+      "before_lines": 167,
+      "after_lines": 169
+    },
+    {
+      "category": "code",
+      "change": "new",
+      "before_bytes": 0,
+      "after_bytes": 1369,
+      "path": "test/residents.js",
+      "added": 44,
+      "removed": 0,
+      "before_lines": 0,
+      "after_lines": 44
+    },
+    {
+      "category": "code",
+      "change": "edited",
+      "before_bytes": 8848,
+      "after_bytes": 8898,
+      "path": "test/routes.js",
+      "added": 2,
+      "removed": 0,
+      "before_lines": 204,
+      "after_lines": 206
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+[
+  {
+    "tag": "start",
+    "frame": 2,
+    "simulation_ms": 16.6667,
+    "wall_s": 4.761
+  },
+  {
+    "target": [
+      0,
+      10.8
+    ],
+    "from_frame": 2,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "lane",
+    "frame": 17,
+    "simulation_ms": 2455.5473,
+    "wall_s": 8.789,
+    "file": "lane.jpg",
+    "sha256": "c79af6ef2e0dc0a25aa5838af75d311ef2cef4d49191e7429f49a58236fadb37"
+  },
+  {
+    "target": [
+      0,
+      3.2
+    ],
+    "from_frame": 17,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "square",
+    "frame": 32,
+    "simulation_ms": 4939.204,
+    "wall_s": 11.699,
+    "file": "square.jpg",
+    "sha256": "c5cb38a4448e267125f02fd7862edc3e0fd9623ef33d2dfe5ca400124fff86c5"
+  },
+  {
+    "press": "r",
+    "after": 32
+  },
+  {
+    "tag": "return",
+    "frame": 34,
+    "simulation_ms": 5189.204,
+    "wall_s": 12.339
+  },
+  {
+    "target": [
+      0,
+      13.7
+    ],
+    "from_frame": 34,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      6.7,
+      12.4
+    ],
+    "from_frame": 42,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      10.2,
+      11.38
+    ],
+    "from_frame": 54,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      12.48,
+      10.4
+    ],
+    "from_frame": 61,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "vineyard",
+    "frame": 69,
+    "simulation_ms": 10895.8173,
+    "wall_s": 17.702,
+    "file": "vineyard.jpg",
+    "sha256": "889fc425caee77637f9029aeaa020678fe6611d519adbea49c68d2bc35932197"
+  },
+  {
+    "after": 69,
+    "drag": [
+      421.8338435007088,
+      378,
+      858.1661564992912,
+      378
+    ]
+  },
+  {
+    "tag": "face-lemon",
+    "frame": 71,
+    "simulation_ms": 11085.8173,
+    "wall_s": 18.175
+  },
+  {
+    "tag": "near",
+    "frame": 73,
+    "simulation_ms": 11275.8173,
+    "wall_s": 18.183,
+    "file": "near.jpg",
+    "sha256": "cf06466f6b9fcdef98cdd103b86e485f0805ea6d9d27fd845b2a2adb1d95ddaa"
+  },
+  {
+    "target": [
+      17.2,
+      10.4
+    ],
+    "from_frame": 73,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "lemon",
+    "frame": 83,
+    "simulation_ms": 12899.7726,
+    "wall_s": 19.413,
+    "file": "lemon.jpg",
+    "sha256": "f60b8379de5db00edff62220e07b3df5b09add47bda3038df00c86cd16292875"
+  },
+  {
+    "target": [
+      22.68,
+      10.4
+    ],
+    "from_frame": 83,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "east",
+    "frame": 94,
+    "simulation_ms": 14734.7726,
+    "wall_s": 20.593,
+    "file": "east.jpg",
+    "sha256": "8c02e2a1b68230b38705d67854fdfaf15baf1732a89f0e36b39ba36fb04d7f9a"
+  },
+  {
+    "target": [
+      21.8,
+      8.2
+    ],
+    "from_frame": 94,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      21.83,
+      5.1
+    ],
+    "from_frame": 99,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      23.38,
+      1.6
+    ],
+    "from_frame": 105,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "target": [
+      23.64,
+      0
+    ],
+    "from_frame": 113,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "path",
+    "frame": 119,
+    "simulation_ms": 18397.1749,
+    "wall_s": 23.31
+  },
+  {
+    "after": 119,
+    "drag": [
+      858.1661547266964,
+      378,
+      421.83384527330355,
+      378
+    ]
+  },
+  {
+    "after": 120,
+    "drag": [
+      858.1661547266964,
+      378,
+      421.83384527330355,
+      378
+    ]
+  },
+  {
+    "tag": "face-moon",
+    "frame": 122,
+    "simulation_ms": 18627.1749,
+    "wall_s": 24.145
+  },
+  {
+    "tag": "arch",
+    "frame": 124,
+    "simulation_ms": 18857.1749,
+    "wall_s": 24.152,
+    "file": "arch.jpg",
+    "sha256": "d01b58ba641275355f59b1f40cbf49a8a16e29e3fdacdefcd67fe942330213e9"
+  },
+  {
+    "target": [
+      18.4,
+      0
+    ],
+    "from_frame": 124,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "moon",
+    "frame": 135,
+    "simulation_ms": 20636.354,
+    "wall_s": 26.799,
+    "file": "moon.jpg",
+    "sha256": "18ee5e0fedf6caa6bf9879b7b2eb5f81de817088b93f888330b2bd39ab202800"
+  },
+  {
+    "target": [
+      13.5,
+      0
+    ],
+    "from_frame": 135,
+    "speed": 3.35,
+    "max_step_ms": 180,
+    "keys": []
+  },
+  {
+    "tag": "west",
+    "frame": 145,
+    "simulation_ms": 22291.354,
+    "wall_s": 29.753,
+    "file": "west.jpg",
+    "sha256": "053fbc7ed251deed1f74db1835f27151498bf5962d8fee43c5dc36c0ea535dbe"
+  }
+]
