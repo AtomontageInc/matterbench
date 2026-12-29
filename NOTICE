@@ -1,0 +1,26 @@
+MatterBench
+Copyright 2026 Atomontage Inc. and the MatterBench contributors
+
+The benchmark runner, tasks, checks, documentation, comparison site and
+results in this repository are licensed under the Apache License, Version 2.0,
+to the extent the contributors hold the rights to them. See LICENSE.
+
+The following are not part of the licensed Work.
+
+MatterFactory and MatterLibrary. All rights are reserved in the files listed
+in matterfactory/LICENSE.
+
+The Virtual Matter engine. This repository contains no engine source code or
+binaries and no implementation of Atomontage's voxel streaming technology.
+MatterBench talks to the engine as a separate service through its public
+interfaces. The engine, its streaming technology, its editor and its hosted
+services have their own terms, and nothing here licenses them or any patent
+that covers them.
+
+Names and logos. The MatterBench, MatterLibrary, MatterFactory, Virtual Matter
+and Atomontage names, marks and logos are not licensed, including the artwork
+in matterbench/web/.
+
+Third-party components keep their own licenses. See THIRD_PARTY.md. Model
+responses and generated programs are kept as evidence. Rights in the models
+and services that produced them belong to their owners.

@@ -7,6 +7,8 @@ name = "matterbench"
 version = "0.1.0"
 description = "Reproducible experiments in interactive 3D world creation"
 requires-python = ">=3.11"
+license = "Apache-2.0 AND LicenseRef-MatterFactory"
+license-files = ["LICENSE", "NOTICE", "matterfactory/LICENSE"]
 dependencies = [
     "playwright==1.59.0",
     "pillow==13.0.0",
