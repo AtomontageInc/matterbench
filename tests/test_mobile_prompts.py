@@ -2,7 +2,7 @@
 
 from matterbench.core import archive_catalog, catalog, digest, read, suite
 from matterbench.plan import plan
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 
 
 def test_mobile_wording_matches_all_turns_and_planned_inputs():

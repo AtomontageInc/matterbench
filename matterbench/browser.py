@@ -520,7 +520,10 @@ class Probe:
         )
 
 
-def inspect(w, folder, tid, step):
+def inspect(w, folder, tid, step, *, client=None):
+    """Keep the original Chromium setup for trials. Other engines are opt-in replays."""
+    if client not in (None, "chromium", "firefox", "webkit"):
+        raise ValueError("Unsupported replay browser")
     start = time.monotonic()
     files = assets()
     files["world.json"] = encode(validate(w)).encode()
@@ -547,14 +550,21 @@ def inspect(w, folder, tid, step):
         )
 
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(
-            chromium_sandbox=os.environ.get("MB_CONTAINER") != "1",
-            args=[
-                "--enable-unsafe-swiftshader",
-                "--disable-background-networking",
-                "--disable-dev-shm-usage",
-            ],
-        )
+        if client in (None, "chromium"):
+            browser = pw.chromium.launch(
+                chromium_sandbox=os.environ.get("MB_CONTAINER") != "1",
+                args=[
+                    "--enable-unsafe-swiftshader",
+                    "--disable-background-networking",
+                    "--disable-dev-shm-usage",
+                ],
+            )
+        elif client == "firefox":
+            browser = pw.firefox.launch()
+        else:
+            browser = pw.webkit.launch()
+        if client:
+            write(folder / "client.json", {"browser": client, "version": browser.version, "size": SIZE})
         context = browser.new_context(viewport=SIZE, device_scale_factor=1, service_workers="block")
         context.route("**/*", route)
 
@@ -566,7 +576,13 @@ def inspect(w, folder, tid, step):
             page.goto(BASE + "index.html?capture")
             # The player hides the HUD in the same synchronous block that installs
             # the capture handles, only after it has drawn its first frame.
-            page.locator("#hud[hidden]").wait_for(state="attached")
+            try:
+                page.locator("#hud[hidden]").wait_for(state="attached")
+            except Exception:
+                if client:
+                    write(folder / "startup.json", {"errors": errors})
+                    page.screenshot(path=folder / "startup.png", timeout=2500)
+                raise
             if not page.evaluate("!!window.runtime"):
                 raise RuntimeError("Capture handles missing after the first frame")
             return page
@@ -621,4 +637,8 @@ def inspect(w, folder, tid, step):
 
 if __name__ == "__main__":
     job = json.load(sys.stdin)
-    print(encode(inspect(job["world"], Path(job["folder"]), job["task"], job["step"])))
+    print(
+        encode(
+            inspect(job["world"], Path(job["folder"]), job["task"], job["step"], client=job.get("client"))
+        )
+    )

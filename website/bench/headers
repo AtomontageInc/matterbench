@@ -1,0 +1,15 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; object-src 'none'
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Cross-Origin-Resource-Policy: same-origin
+  Cache-Control: public, max-age=0, must-revalidate
+/data/*
+  X-Robots-Tag: noindex
+/media/*
+  Accept-Ranges: bytes
+/matterbench-data.zip
+  X-Robots-Tag: noindex
+  Content-Disposition: attachment; filename="matterbench-data.zip"

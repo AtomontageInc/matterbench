@@ -1,0 +1,13 @@
+[brief]
+lighthouse = "Build a lighthouse with a turning beam and a staircase to the balcony."
+village = "Build a fishing village with five buildings, three boats and two open interiors."
+knocker = "Lift the hinged tentacle to 60°, then release it to strike the fixed plate."
+
+[question]
+instructions = "Does a searchable voxel guide help the agent finish the brief?"
+harness = "Does waiting for detail before each capture help the agent build?"
+platform = "Which of 49 native voxel tools can an agent use?"
+
+[detail]
+instructions = "Both agents had project files. The second also received an index, a guide lookup tool and directions to read the voxel guide. It used the tool twice."
+harness = "The original tool captured immediately. The revised tool rendered once and waited at least two seconds before capturing again. The time came out of the same budget. Tool directions changed with it."

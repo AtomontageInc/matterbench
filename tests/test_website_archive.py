@@ -5,8 +5,42 @@ import re
 from urllib.parse import unquote, urlparse
 from zipfile import ZipFile
 
+import pytest
+
 from matterbench import snapshot
-from matterbench.publish import link_guides
+from matterbench.core import digest, read
+from matterbench.publish import link_guides, replay_scope, validation_cases
+
+
+def test_pilot_replay_is_compatible_only_with_the_exact_recorded_field_extension():
+    observed = read("examples/transitions.json")
+    inventory = {p.stem: digest(p.read_bytes()) for p in Path("examples").glob("exp-*.zip")}
+    if not inventory:
+        pytest.skip("Source-only checkout without the recorded archives")
+    assert replay_scope(observed, observed["archives"]) == set()
+    assert replay_scope(observed, dict(list(observed["archives"].items())[:3])) is None
+    extension = replay_scope(observed, inventory)
+    if extension:
+        assert extension == {b["plan"] + "-001" for b in read("docs/field-plan.json")}
+        key = sorted(extension)[0]
+        with pytest.raises(ValueError):
+            replay_scope(observed, {**inventory, key: "0" * 64})
+        with pytest.raises(ValueError):
+            replay_scope({**observed, "transitions": []}, inventory)
+    with pytest.raises(ValueError):
+        replay_scope(observed, {**inventory, "exp-111111111111-001": "0" * 64})
+    with pytest.raises(ValueError):
+        replay_scope(observed, {**inventory, next(iter(observed["archives"])): "0" * 64})
+
+
+def test_original_browser_bytes_are_retained_with_the_controls(tmp_path):
+    log = read("docs/probe-controls.json")
+    data = {}
+    validation_cases(tmp_path, data)
+    source = tmp_path / "validation/browser.py.txt"
+    assert digest(source.read_bytes()) == log["inputs"]["matterbench/browser.py"]
+    assert data["validation"] == log["records"]
+    assert not list(tmp_path.rglob("*.py"))
 
 
 def test_site_editing_guide_uses_only_snapshot_entries(tmp_path):
@@ -18,11 +52,15 @@ def test_site_editing_guide_uses_only_snapshot_entries(tmp_path):
         archive.writestr(
             "website/README.md",
             "[text](copy/home.toml) [folder](copy/) [layout](templates/) "
-            "[licence](static/OFL.txt) [renderer](preview.py)",
+            "[licence](static/OFL.txt) [renderer](preview.py) [description](bench/copy.toml) "
+            "[method](bench/method.html) [results](bench/data/scenes.csv)",
         )
         archive.writestr("website/copy/home.toml", 'title = "Town"')
         archive.writestr("website/copy/../bad.toml", "private")
         archive.writestr("website/templates/card.html", "<script>throw 1</script>")
+        archive.writestr("website/bench/method.html", "<h2>Method</h2>")
+        archive.writestr("website/bench/copy.toml", 'title = "Lighthouse"')
+        archive.writestr("website/bench/data/scenes.csv", "id,rendered\n")
         archive.writestr("website/static/OFL.txt", "Font licence")
         archive.writestr("website/preview.py", "print('Preview')")
     link_guides(site, [])
@@ -32,6 +70,10 @@ def test_site_editing_guide_uses_only_snapshot_entries(tmp_path):
     assert (site / "website/copy/home.toml").read_text() == 'title = "Town"'
     assert (site / "website/static/OFL.txt").read_text() == "Font licence"
     assert (site / "website/preview.py.txt").read_text() == "print('Preview')"
+    assert "[method](bench/method.html.txt)" in guide
+    assert (site / "website/bench/method.html.txt").read_text() == "<h2>Method</h2>"
+    assert (site / "website/bench/copy.toml").read_text() == 'title = "Lighthouse"'
+    assert (site / "website/bench/data/scenes.csv").read_text() == "id,rendered\n"
     assert "home.toml" in (site / "website/copy/contents.txt").read_text()
     assert "bad.toml" not in (site / "website/copy/contents.txt").read_text()
     assert "card.html" in (site / "website/templates/contents.txt").read_text()

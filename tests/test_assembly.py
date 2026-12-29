@@ -6,7 +6,7 @@ import pytest
 from matterbench import offline, runner
 from matterbench.assembly import assemble, tool_digest
 from matterbench.browser import inspect
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import digest, encode, read, write
 from matterbench.plan import allocate, plan
 
@@ -87,6 +87,7 @@ def test_boundaries_and_no_unrequested_geometry():
         ),
     ],
 )
+@pytest.mark.archived_renderer
 def test_controlled_kit_browser(checkout, task, cmds, expected):
     _, scene = assemble(None, encode(cmds))
     observation = inspect(scene, checkout / "evidence", task, 1)

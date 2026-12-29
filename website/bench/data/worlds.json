@@ -1,0 +1,565 @@
+{
+  "schema": "matterbench.vm.worlds/1",
+  "platform": "Virtual Matter",
+  "amendment_sha256": "b0ce2f7326b29dee6cc5f2e6231646e20da59879b21c0baeaa92e63b484e2d96",
+  "runs": [
+    {
+      "id": "l01",
+      "title": "Gannet Rock",
+      "task": "lighthouse",
+      "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-l01-aqwbgmzd",
+      "platform": "Virtual Matter",
+      "branch": "release/iteration079",
+      "revision": "eec79663d50788b23f8558b28c30138dbd866c69",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "cli": "codex-cli 0.178.0",
+      "condition": "original",
+      "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+      "guide_calls": 0,
+      "started_utc_s": 1797496606.658396,
+      "elapsed_s": 1779.461,
+      "budget_s": 1800.0,
+      "timeout": false,
+      "brief_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+      "prompt_sha256": "700350c75ee76569167e00bd664e4a6eadd10ebd4300153c923ea4ec226319a8",
+      "protocol_sha256": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+      "source_sha256": "af6c4b03a8c1759584ca2c41443eacd0116de72b4076253034885222e3867304",
+      "result_sha256": "d1bf2baf94c0e3fe47e61eec700c15511ba7bb792afbfe5ace9df7c370a65367",
+      "recipe_sha256": [
+        "3961121473b153b121a79e9ae045767eacc6eb68f3918c298e0910fbd7b21616"
+      ],
+      "inspection_sha256": "ab56f66f3ab6cba5caa08b8dcc2f84dd9a24b7deea233ec387e6adbc34cdfa2b",
+      "inventory": {
+        "nonempty": 24,
+        "editable": 24,
+        "mesh": 11,
+        "unreadable": 0,
+        "scope": "server"
+      },
+      "measurements": {
+        "l01-inventory.csv": "01ee813029c968e2e5a6d5476066292ed0f47a499267fa0ab7ed2ff8a24f091e",
+        "l01-landmarks.csv": "e8d525dd5f3c65074ee78d337436c1009b2c87d9774f91c2f991f12de5245935",
+        "l01-parts.csv": "2b0ada33c89bdd0c82936589227aecc9dbfd86c52053551fe07009e2b13c4384"
+      },
+      "checks": {
+        "tower": "verified",
+        "spin": "verified",
+        "enter": "verified",
+        "stairs": "verified",
+        "balcony": "verified",
+        "wrap": "verified",
+        "cottage": "verified",
+        "pier": "verified",
+        "plants": "verified",
+        "touch": "partial",
+        "medium": "verified"
+      },
+      "frames": {
+        "arrival.jpg": {
+          "sha256": "5da987b6e9324e1bd3a45bf98ff33f25ba2f9851a100caf4998c58fc0edf377b",
+          "pose": {
+            "at": [
+              0,
+              0,
+              32
+            ],
+            "rot": [
+              0,
+              16,
+              0
+            ]
+          },
+          "wait_ms": 2000,
+          "warmup_sha256": "0d12a92aae2fc057fcee6c3448c61ade8e43502bf7eac569c54b8ba978db1b95"
+        },
+        "overview.jpg": {
+          "sha256": "ef63d72518aaf967b0e12427bab15e5c5c5a2cdc138ad54433b708fdbf133104",
+          "pose": {
+            "at": [
+              25,
+              26,
+              40
+            ],
+            "rot": [
+              34,
+              -22,
+              0
+            ]
+          },
+          "wait_ms": 2005,
+          "warmup_sha256": "d5c058dc9d513091f7de3ea6b87dbe4f37dc5b52d964f90e7f0391f050a4e3e7"
+        },
+        "first.jpg": {
+          "sha256": "9f8f0f06f869725768e14dbd3813fe2d9fb2d8f8c15c2261dd34bf8324cb9e7e",
+          "elapsed_s": 231.609
+        }
+      }
+    },
+    {
+      "id": "l02",
+      "title": "Saltwick Sound",
+      "task": "lighthouse",
+      "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-l02-9euijkv0",
+      "platform": "Virtual Matter",
+      "branch": "release/iteration079",
+      "revision": "eec79663d50788b23f8558b28c30138dbd866c69",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "cli": "codex-cli 0.178.0",
+      "condition": "settled-v1",
+      "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+      "guide_calls": 0,
+      "started_utc_s": 1797513498.364757,
+      "elapsed_s": 1772.758,
+      "budget_s": 1800.0,
+      "timeout": false,
+      "brief_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+      "prompt_sha256": "99e7875c02504c9287a9035f8719fe8af5ad624250f8eaf4db24b72e95f8f15b",
+      "protocol_sha256": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+      "source_sha256": "99a6bb5e752f72e6157cbd69b5a0dbb2cfbbd8ff587a586c35254b42e881c928",
+      "result_sha256": "706bff182662ee9b140b1d1fbd27c8ef9e0a1247573aac5114f0f87f30625d9a",
+      "recipe_sha256": [
+        "23c74198a60736c2fa52b19e1f4f539ed2a70fd61e65396d42f93c0e61fae495"
+      ],
+      "inspection_sha256": "109be8a3438ecb94059e18fecf16bce4ab10ad453bdc03e4a370d65f9ce09a87",
+      "inventory": {
+        "nonempty": 29,
+        "editable": 29,
+        "mesh": 11,
+        "unreadable": 0,
+        "scope": "server"
+      },
+      "measurements": {
+        "l02-inventory.csv": "ed3aad50f19ea6f4b34e98c3c5d1ebaeefafb87e9b8fd64fde049d762fe92b6b",
+        "l02-landmarks.csv": "6995714916958d66143f5213f1de9cbb27bebf1c7686a3a4ae73e9a256c41b50",
+        "l02-parts.csv": "b35d1f2c57c772f3e614b5cef813aa6b1f0ed01a576f36c2f401b15b580fdeab"
+      },
+      "checks": {
+        "tower": "verified",
+        "spin": "verified",
+        "enter": "verified",
+        "stairs": "verified",
+        "balcony": "verified",
+        "wrap": "verified",
+        "cottage": "verified",
+        "pier": "verified",
+        "plants": "verified",
+        "touch": "partial",
+        "medium": "verified"
+      },
+      "frames": {
+        "arrival.jpg": {
+          "sha256": "0bfa4f0c5978bfd93046247718bcd4e7e2f384d7ed85a43fc77effa2f06beb1b",
+          "pose": {
+            "at": [
+              0,
+              0,
+              31
+            ],
+            "rot": [
+              0,
+              15,
+              0
+            ]
+          },
+          "wait_ms": 2000,
+          "warmup_sha256": "fa39a56c899f146dcc5adeda9fcd4b56625d46f1e68ef0c871b09fb1ada93aeb"
+        },
+        "overview.jpg": {
+          "sha256": "3cab7d7a63569a39557994829a828d8eb5fdff9dd824e0d3f0419236c7b7d78d",
+          "pose": {
+            "at": [
+              25,
+              28,
+              49
+            ],
+            "rot": [
+              31.1593,
+              -23.64459,
+              0
+            ]
+          },
+          "wait_ms": 2005,
+          "warmup_sha256": "64e4f9a61f8c35168afc767e3ce3e5fb87a8cf0bef032a0e5aa722805481fcd4"
+        },
+        "first.jpg": {
+          "sha256": "72d5c4b725b0775e2cfe1d75076ff549bd3704c4f48a44d36974fe65634a8546",
+          "elapsed_s": 256.06
+        }
+      }
+    },
+    {
+      "id": "l03",
+      "title": "Eider Light",
+      "task": "lighthouse",
+      "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-l03-m8mbqpqv",
+      "platform": "Virtual Matter",
+      "branch": "release/iteration079",
+      "revision": "eec79663d50788b23f8558b28c30138dbd866c69",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "cli": "codex-cli 0.178.0",
+      "condition": "indexed-v1",
+      "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+      "guide_calls": 2,
+      "started_utc_s": 1797516181.8965209,
+      "elapsed_s": 1793.895,
+      "budget_s": 1800.0,
+      "timeout": false,
+      "brief_sha256": "150708913c6ed46b0a96f54a1006c055d7776da4b03bad400ad0b37c92f57af3",
+      "prompt_sha256": "75ebeda3b05c1ec80dd3a26599606ac4f80593c25b91e3e5dc865ff6b9eb07e3",
+      "protocol_sha256": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+      "source_sha256": "1e0f0544e3c7411f6397e9c4be6597212bf60ac8e197b7d3411325ede7e645b7",
+      "result_sha256": "5ac36be0b288139f768021f6b14531e7dfc8fe7fd115b21b9e27cce4d4eb4a70",
+      "recipe_sha256": [
+        "77e741993d3285c346f71c291be68e762e7e60afabf7b8c9ef45a94693023db4"
+      ],
+      "inspection_sha256": "e618b5b50e71a7d06b24f12983e3b96d5640cdf2b89ab2612842024c7236d787",
+      "inventory": {
+        "nonempty": 14,
+        "editable": 14,
+        "mesh": 11,
+        "unreadable": 0,
+        "scope": "server"
+      },
+      "measurements": {
+        "l03-inventory.csv": "3d2ce75679c4bf5c18d8f70b2155dd453073aa5068ebc42e9f21d5fbccd066a0",
+        "l03-landmarks.csv": "c3362c53c8cb9490b01d762611c4022e668a34473fcd8635956f23e249296458",
+        "l03-parts.csv": "026cf1fa64ca985277210839bbea3e5b80c24d40ef73213a1316ace55e5d552c"
+      },
+      "checks": {
+        "tower": "verified",
+        "spin": "verified",
+        "enter": "verified",
+        "stairs": "verified",
+        "balcony": "verified",
+        "wrap": "verified",
+        "cottage": "verified",
+        "pier": "verified",
+        "plants": "verified",
+        "touch": "verified",
+        "medium": "verified"
+      },
+      "frames": {
+        "arrival.jpg": {
+          "sha256": "f95946f9490a9afeb17590379d5c9a48046356c4da826d17719b116d2d790c66",
+          "pose": {
+            "at": [
+              256,
+              0.76,
+              34
+            ],
+            "rot": [
+              0,
+              13,
+              0
+            ]
+          },
+          "wait_ms": 2005,
+          "warmup_sha256": "af1f27b6007623072d96f1c5af88b4e69ccc3f736f70cc207e5d78206e4321b2"
+        },
+        "overview.jpg": {
+          "sha256": "010d0a5cd0cebdbcc26ca54902bcc0743502eec315fa33fdfc3b1014145f20ff",
+          "pose": {
+            "at": [
+              285,
+              31,
+              49
+            ],
+            "rot": [
+              35.788973,
+              -23.455301,
+              0
+            ]
+          },
+          "wait_ms": 2003,
+          "warmup_sha256": "c6f7f4308066745ad50d035adfa5c714c27af8c4eb1d15bba19c659b57c4736a"
+        },
+        "first.jpg": {
+          "sha256": "088e0ba534030ac9f7cc2e79c9a5ad6deb40f49f8c8be34edae175cb64689e4a",
+          "elapsed_s": 259.673
+        }
+      }
+    },
+    {
+      "id": "v01",
+      "title": "Brinewick Bay",
+      "task": "village",
+      "play": "https://play.virtualmatter.ai/p/matterbench-fishing-village-v01-jqh5dnzp",
+      "platform": "Virtual Matter",
+      "branch": "release/iteration079",
+      "revision": "eec79663d50788b23f8558b28c30138dbd866c69",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "cli": "codex-cli 0.178.0",
+      "condition": "original",
+      "bridge_sha256": "7fdfc11cea062e3af3761b465d066aecd1974408f0a7b9d57bdf58ea477c3bae",
+      "guide_calls": 0,
+      "started_utc_s": 1797500400.2563698,
+      "elapsed_s": 1766.094,
+      "budget_s": 1800.0,
+      "timeout": false,
+      "brief_sha256": "0cab68145de6c93be1b1f408cdf123d577aa71ba81a66aab22d68bb4336c4c5c",
+      "prompt_sha256": "22f385db4bb7d9dd041b1fb5767b2c09efa8587affafcfa71078f4332805b2ae",
+      "protocol_sha256": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+      "source_sha256": "3307c7811a28556fe22019e2998dd32bfbdee6dc33b73d61ccf0fca029e59451",
+      "result_sha256": "6e605f04d1ecda587d6535cf453e506a8bbe9390c938e163194906f54c27cb21",
+      "recipe_sha256": [
+        "018f8ae7d07613ca719e861ea24da96711557aeb0ee5f5092d4daa5ae26ec73d"
+      ],
+      "inspection_sha256": "69defe1605fe3785f5b650a61179425995fafc8ebd0701404f2ac6be06ad8610",
+      "inventory": {
+        "nonempty": 28,
+        "editable": 28,
+        "mesh": 11,
+        "unreadable": 0,
+        "scope": "server"
+      },
+      "measurements": {
+        "v01-inventory.csv": "61cebbf9d58a0bc6b422961d44118faa0ed677ecaad5eff585c9262d95f4cb19",
+        "v01-landmarks-0.csv": "5b525e3f0f9fd024daef03824c5865839b4509b23fbe9dc9c9421cb8dcb7d0de",
+        "v01-landmarks-1.csv": "223a41ee7f1ec4b512440280a712367dfc77c0029bf0ec46ed120be3aa71c349",
+        "v01-parts.csv": "1b5bbaa5a8b2a1ad20013bb401e463f3662900ad46a6009b62680bce0cdbaf8a"
+      },
+      "checks": {
+        "buildings": "verified",
+        "harbor": "verified",
+        "boats": "verified",
+        "square": "verified",
+        "paths": "verified",
+        "interiors": "verified",
+        "story": "verified",
+        "style": "verified",
+        "touch": "partial",
+        "medium": "verified"
+      },
+      "frames": {
+        "arrival.jpg": {
+          "sha256": "055de7626918d70e0f47d18fb5454ca6e4581ba7062ce23bddcdb168e63846c6",
+          "pose": {
+            "at": [
+              0,
+              -0.38,
+              17.6
+            ],
+            "rot": [
+              0,
+              -4,
+              0
+            ]
+          },
+          "wait_ms": 2003,
+          "warmup_sha256": "e92413143911130bffc59901b8799f413b9396352267281aeee521b38403aeec"
+        },
+        "overview.jpg": {
+          "sha256": "48d03b801df7756dedd957f72ea3f02f5252bad04eb3f8a0f6ea88c05905b901",
+          "pose": {
+            "at": [
+              -14.04,
+              29.25,
+              37.44
+            ],
+            "rot": [
+              -20.56,
+              -37,
+              0
+            ]
+          },
+          "wait_ms": 2015,
+          "warmup_sha256": "10fd363f48930667447208c34323e53811f972983d673d30dc2edbfd6fe1d336"
+        },
+        "first.jpg": {
+          "sha256": "84cb549cda2fc41d10bc999d3aa229228add523c10c7c1d7492d2565c9e9bd12",
+          "elapsed_s": 188.068
+        }
+      }
+    },
+    {
+      "id": "v02",
+      "title": "Gullhaven",
+      "task": "village",
+      "play": "https://play.virtualmatter.ai/p/matterbench-fishing-village-v02-cn83zm1n",
+      "platform": "Virtual Matter",
+      "branch": "release/iteration079",
+      "revision": "eec79663d50788b23f8558b28c30138dbd866c69",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "cli": "codex-cli 0.178.0",
+      "condition": "indexed-v1",
+      "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+      "guide_calls": 2,
+      "started_utc_s": 1797510454.938905,
+      "elapsed_s": 1781.882,
+      "budget_s": 1800.0,
+      "timeout": false,
+      "brief_sha256": "0cab68145de6c93be1b1f408cdf123d577aa71ba81a66aab22d68bb4336c4c5c",
+      "prompt_sha256": "10ad748e82014edb4ea5d8fe6539379c928437da81d7e4d708460c4db791b553",
+      "protocol_sha256": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+      "source_sha256": "f3871ff11d64853ffcf0805523a51510f34f9eb58f1de7716fa6e72d89718b22",
+      "result_sha256": "e75a89aa7e33664574e25f1d80f32e188a1ff7a4f68176ac2b7a3d2da3ca3bd6",
+      "recipe_sha256": [
+        "89111b6b74000fb1b2700d032375190dd1a03604375f0739ab290f67c413ad25"
+      ],
+      "inspection_sha256": "9219cf8fcbc4247f935761d30c24c84fe0541f29a9238a8aeab4033de802391c",
+      "inventory": {
+        "nonempty": 28,
+        "editable": 28,
+        "mesh": 11,
+        "unreadable": 0,
+        "scope": "server"
+      },
+      "measurements": {
+        "v02-inventory.csv": "a071f8da9d3366cdfccb0b67cb025bc090b5b13a51ee0180f1f27f43720dcb58",
+        "v02-landmarks-0.csv": "6091c3aa140d4a1ec875aabb42269e19472e2435b66d01138bd780c5eb02227f",
+        "v02-landmarks-1.csv": "3d50f8a246bd26627651a2997937609822cbae7c8ce25a3052f1ca07bc979074",
+        "v02-parts.csv": "2ae3b29a837169ea9d54742dd47f5b84a12ec39d702e5594fd90af064ee68dfb"
+      },
+      "checks": {
+        "buildings": "verified",
+        "harbor": "verified",
+        "boats": "verified",
+        "square": "verified",
+        "paths": "verified",
+        "interiors": "verified",
+        "story": "verified",
+        "style": "verified",
+        "touch": "partial",
+        "medium": "verified"
+      },
+      "frames": {
+        "arrival.jpg": {
+          "sha256": "04f46d098826c3d93c2f055857dfae8069bad2c0fbee8bd0e1e8edf9f4deb242",
+          "pose": {
+            "at": [
+              0,
+              7.76,
+              21.5
+            ],
+            "rot": [
+              0,
+              5,
+              0
+            ]
+          },
+          "wait_ms": 2005,
+          "warmup_sha256": "716a6545bb05527a2b81c46d3aa5fcbcf323d2d8e09554b25600968097c23a9f"
+        },
+        "overview.jpg": {
+          "sha256": "b4a7d6c06d63bba2e50de34bce40376bf85fef08f06c69c14b2d015660298563",
+          "pose": {
+            "at": [
+              12.48,
+              31.96,
+              35.6
+            ],
+            "rot": [
+              20.376435213836388,
+              -34.852313699789285,
+              0
+            ]
+          },
+          "wait_ms": 2001,
+          "warmup_sha256": "1175e3cb935cb3c8189068a69ee5060874a8156c389ed4628cb46139885ae368"
+        },
+        "first.jpg": {
+          "sha256": "1d2195767dbc0d737f0816fa1f50d30949051178068ae513529f541a431e8ef5",
+          "elapsed_s": 199.788
+        }
+      }
+    },
+    {
+      "id": "v03",
+      "title": "Skerry",
+      "task": "village",
+      "play": "https://play.virtualmatter.ai/p/matterbench-fishing-village-v03-jgn0w2oh",
+      "platform": "Virtual Matter",
+      "branch": "release/iteration079",
+      "revision": "eec79663d50788b23f8558b28c30138dbd866c69",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "cli": "codex-cli 0.178.0",
+      "condition": "settled-v1",
+      "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+      "guide_calls": 0,
+      "started_utc_s": 1797518744.8259509,
+      "elapsed_s": 1800.542,
+      "budget_s": 1800.0,
+      "timeout": true,
+      "brief_sha256": "0cab68145de6c93be1b1f408cdf123d577aa71ba81a66aab22d68bb4336c4c5c",
+      "prompt_sha256": "8f762a98a4daaf223bb395b0952b168faa32fa50bef2dda45d1476d31a23efca",
+      "protocol_sha256": "653d110e4a30af263a8453c12560e26de016d72e01977545984a438ce8fc5d3a",
+      "source_sha256": "7ad7e6d8216cdd6caf2e7f69150e065cce81e972cabf95c7808699b7a47f8ee6",
+      "result_sha256": "6402c9e9f199cd416f71e4465c89a22436806f52178b2e12dec3615e419324ee",
+      "recipe_sha256": [
+        "8fa31863e256dd785b6ce04fee3bdc05171a840c36e9d61acac077cd59bcc607"
+      ],
+      "inspection_sha256": "3858793ae769a0c1362238f76aba5ca5125f5441dbeda82e7ff4e1ff52a513e9",
+      "inventory": {
+        "nonempty": 53,
+        "editable": 53,
+        "mesh": 11,
+        "unreadable": 0,
+        "scope": "server"
+      },
+      "measurements": {
+        "v03-inventory.csv": "545459c6ae6bef31d085e5f2493a75ac69ee76c7a6de5a88ab4a61a658d83ef9",
+        "v03-landmarks-0.csv": "969eea0071f517b212cc41b6f1cc4981de40c0f58b50d5566c41b35a9e70e8e7",
+        "v03-landmarks-1.csv": "ced1931f3a88dc7ecb611bba9e0979ff084a15b29d11f7e16416ae12ab327a95",
+        "v03-parts.csv": "c3c3cb621bdefe77935c16527045cb22e5135a98606faba5a0a355c87658b87e"
+      },
+      "checks": {
+        "buildings": "verified",
+        "harbor": "verified",
+        "boats": "verified",
+        "square": "verified",
+        "paths": "verified",
+        "interiors": "verified",
+        "story": "verified",
+        "style": "verified",
+        "touch": "partial",
+        "medium": "verified"
+      },
+      "frames": {
+        "arrival.jpg": {
+          "sha256": "639de8f620df269b6f344c7360d38162c5109a18d655287c50ea3e03482327a4",
+          "pose": {
+            "at": [
+              0,
+              9.68,
+              17.35
+            ],
+            "rot": [
+              0,
+              3,
+              0
+            ]
+          },
+          "wait_ms": 2006,
+          "warmup_sha256": "edaeee3de4f37573c660cf48d805592de62fe392d27dd5b04bb3232614c78d01"
+        },
+        "overview.jpg": {
+          "sha256": "715231bd667957cd4ccfae50dd6b4bf8615a1b1ab7824b99c2c6add7fa2aafea",
+          "pose": {
+            "at": [
+              13,
+              33,
+              32
+            ],
+            "rot": [
+              20.924502,
+              -34.481389,
+              0
+            ]
+          },
+          "wait_ms": 2006,
+          "warmup_sha256": "c0dbb2fd02fd3b8567a3d93527c0da3789460301ae899c0f255e3bb7040020f4"
+        },
+        "first.jpg": {
+          "sha256": "4536dd6ac6f3ed7a17d7331bf67d96c404e1d5e63b1cc4b9894e82fbb71a2668",
+          "elapsed_s": 151.457
+        }
+      }
+    }
+  ]
+}

@@ -83,10 +83,108 @@ h2,
  .card{margin:20px auto;padding:clamp(12px,3vw,24px)}.card h2{color:#f0f3f4;overflow-wrap:anywhere}table{border-collapse:collapse;min-width:540px;width:100%;font-size:14px}
     th,td{padding:8px 6px;border-bottom:1px solid #30393e;text-align:left}th{background:#222b30}.scroll{overflow:auto}details{margin:16px auto}</style>
     <main><b>MatterBench / EXPERIMENT INDEX</b>
-    <h1>65 recorded trials across 15 experiments</h1>
+    <h1>210 recorded trials across 29 experiments</h1>
     <p>Inspect each group separately. Success counts fully verified trials. Verified counts passed checks across all attempts' final outcomes. Medians include failures and timeouts. Controls test the harness. Blocked editors give no evidence of relative platform quality.</p>
     <a href="trials.csv">Trial table</a> · <a href="checks.csv">Checks by turn</a> · <a href="calls.csv">Model calls</a> · <a href="edits.csv">Reconstructed edits</a> · <a href="COLUMNS.md">Data dictionary</a> · <a href="summary.json">Grouped results</a> · <a href="SHA256SUMS">Archive hashes</a>
-    <section class="card" id="exp-2caecb3b10a1-001">
+    <section class="card" id="exp-e8f1aafa93a5-001">
+          <b>Model output · field-v1 · 10 trials · d2b3d8c87e</b>
+          <h2>exp-e8f1aafa93a5-001</h2><p>1 needs review, 5 build error, 4 blocked</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-e8f1aafa93a5-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>signal · threejs · qwen3-4b · direct · syntax accepted 1/5</td><td>0/5</td><td>0/15</td><td>234.37 s</td></tr><tr><td>signal · virtualmatter · qwen3-4b · direct · syntax accepted 4/5 · source only</td><td>Untested</td><td>Untested</td><td>187.21 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task signal --environment virtualmatter,threejs --model qwen3-4b --workflow direct --trials 5 --seed 771 --track practical --variant field-v1 --max-time 600.0 --vm-source-only</pre></details>
+          <a href="exp-e8f1aafa93a5-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-465d85c3fe82-001">
+          <b>Model output · field-v1 · 3 trials · d2b3d8c87e</b>
+          <h2>exp-465d85c3fe82-001</h2><p>2 functional failure, 1 build error</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-465d85c3fe82-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>evolving · threejs · qwen-1.5b · assembly</td><td>0/1</td><td>0/14</td><td>1618.43 s</td></tr><tr><td>evolving · threejs · qwen-local · assembly</td><td>0/1</td><td>0/14</td><td>335.46 s</td></tr><tr><td>evolving · threejs · qwen3-4b · assembly</td><td>0/1</td><td>3/14</td><td>1347.93 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 751 --track controlled --variant field-v1 --max-time 5400.0</pre></details>
+          <a href="exp-465d85c3fe82-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-ed7201bd2fb2-001">
+          <b>Model output · field-v1 · 15 trials · d2b3d8c87e</b>
+          <h2>exp-ed7201bd2fb2-001</h2><p>14 functional failure, 1 build error</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-ed7201bd2fb2-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>signal · threejs · qwen-local · assembly</td><td>0/5</td><td>0/15</td><td>7.23 s</td></tr><tr><td>signal · threejs · qwen-1.5b · assembly</td><td>0/5</td><td>2/15</td><td>15.69 s</td></tr><tr><td>signal · threejs · qwen3-4b · assembly</td><td>0/5</td><td>10/15</td><td>48.24 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task signal --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 711 --track controlled --variant field-v1 --max-time 600.0</pre></details>
+          <a href="exp-ed7201bd2fb2-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-79f00ac596de-001">
+          <b>Model output · field-v1 · 15 trials · d2b3d8c87e</b>
+          <h2>exp-79f00ac596de-001</h2><p>15 functional failure</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-79f00ac596de-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>signal · threejs · qwen-1.5b · edits · guide no-example</td><td>0/5</td><td>0/15</td><td>11.03 s</td></tr><tr><td>signal · threejs · qwen-local · edits · guide no-example</td><td>0/5</td><td>3/15</td><td>9.07 s</td></tr><tr><td>signal · threejs · qwen3-4b · edits · guide no-example</td><td>0/5</td><td>0/15</td><td>34.63 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task signal --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow edits --trials 5 --seed 716 --track controlled --variant field-v1 --max-time 600.0 --documentation no-example</pre></details>
+          <a href="exp-79f00ac596de-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-5c17f34668e3-001">
+          <b>Model output · field-v1 · 15 trials · d2b3d8c87e</b>
+          <h2>exp-5c17f34668e3-001</h2><p>14 functional failure, 1 build error</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-5c17f34668e3-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>treasure · threejs · qwen3-4b · assembly</td><td>0/5</td><td>0/40</td><td>93.89 s</td></tr><tr><td>treasure · threejs · qwen-local · assembly</td><td>0/5</td><td>0/40</td><td>23.54 s</td></tr><tr><td>treasure · threejs · qwen-1.5b · assembly</td><td>0/5</td><td>0/40</td><td>57.18 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task treasure --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 731 --track controlled --variant field-v1 --max-time 600.0</pre></details>
+          <a href="exp-5c17f34668e3-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-18889d56c9e3-001">
+          <b>Model output · field-v1 · 3 trials · d2b3d8c87e</b>
+          <h2>exp-18889d56c9e3-001</h2><p>2 functional failure, 1 build error</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-18889d56c9e3-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>evolving · threejs · qwen-1.5b · assembly</td><td>0/1</td><td>0/14</td><td>2123.79 s</td></tr><tr><td>evolving · threejs · qwen-local · assembly</td><td>0/1</td><td>0/14</td><td>330.63 s</td></tr><tr><td>evolving · threejs · qwen3-4b · assembly</td><td>0/1</td><td>1/14</td><td>1078.24 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 752 --track controlled --variant field-v1 --max-time 5400.0</pre></details>
+          <a href="exp-18889d56c9e3-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-be2f9fa20636-001">
+          <b>Model output · field-v1 · 15 trials · d2b3d8c87e</b>
+          <h2>exp-be2f9fa20636-001</h2><p>15 functional failure</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-be2f9fa20636-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>signal · threejs · qwen-local · edits · guide no-example</td><td>0/5</td><td>6/15</td><td>7.71 s</td></tr><tr><td>signal · threejs · qwen-1.5b · edits · guide no-example</td><td>0/5</td><td>0/15</td><td>13.85 s</td></tr><tr><td>signal · threejs · qwen3-4b · edits · guide no-example</td><td>0/5</td><td>0/15</td><td>52.23 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task signal --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow edits --trials 5 --seed 711 --track controlled --variant field-v1 --max-time 600.0 --documentation no-example</pre></details>
+          <a href="exp-be2f9fa20636-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-3db8c426d2ec-001">
+          <b>Model output · field-v1 · 3 trials · d2b3d8c87e</b>
+          <h2>exp-3db8c426d2ec-001</h2><p>2 functional failure, 1 build error</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-3db8c426d2ec-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>evolving · threejs · qwen3-4b · assembly</td><td>0/1</td><td>2/14</td><td>1449.61 s</td></tr><tr><td>evolving · threejs · qwen-1.5b · assembly</td><td>0/1</td><td>0/14</td><td>2472.81 s</td></tr><tr><td>evolving · threejs · qwen-local · assembly</td><td>0/1</td><td>0/14</td><td>380.96 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 754 --track controlled --variant field-v1 --max-time 5400.0</pre></details>
+          <a href="exp-3db8c426d2ec-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-f70bee3b63bc-001">
+          <b>Model output · field-v1 · 15 trials · d2b3d8c87e</b>
+          <h2>exp-f70bee3b63bc-001</h2><p>15 functional failure</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-f70bee3b63bc-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>railway · threejs · qwen3-4b · assembly</td><td>0/5</td><td>0/30</td><td>98.39 s</td></tr><tr><td>railway · threejs · qwen-local · assembly</td><td>0/5</td><td>3/30</td><td>8.93 s</td></tr><tr><td>railway · threejs · qwen-1.5b · assembly</td><td>0/5</td><td>0/30</td><td>57.02 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task railway --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 731 --track controlled --variant field-v1 --max-time 600.0</pre></details>
+          <a href="exp-f70bee3b63bc-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-57ec8f723972-001">
+          <b>Model output · field-v1 · 3 trials · d2b3d8c87e</b>
+          <h2>exp-57ec8f723972-001</h2><p>1 build error, 2 functional failure</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-57ec8f723972-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>evolving · threejs · qwen-local · assembly</td><td>0/1</td><td>0/14</td><td>235.07 s</td></tr><tr><td>evolving · threejs · qwen-1.5b · assembly</td><td>0/1</td><td>0/14</td><td>1621.33 s</td></tr><tr><td>evolving · threejs · qwen3-4b · assembly</td><td>0/1</td><td>2/14</td><td>1628.70 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 755 --track controlled --variant field-v1 --max-time 5400.0</pre></details>
+          <a href="exp-57ec8f723972-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-a12d05c211e1-001">
+          <b>Model output · field-v1 · 15 trials · d2b3d8c87e</b>
+          <h2>exp-a12d05c211e1-001</h2><p>15 functional failure</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-a12d05c211e1-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>signal · threejs · qwen-1.5b · assembly</td><td>0/5</td><td>0/15</td><td>16.72 s</td></tr><tr><td>signal · threejs · qwen-local · assembly</td><td>0/5</td><td>0/15</td><td>8.54 s</td></tr><tr><td>signal · threejs · qwen3-4b · assembly</td><td>0/5</td><td>10/15</td><td>48.89 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task signal --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 716 --track controlled --variant field-v1 --max-time 600.0</pre></details>
+          <a href="exp-a12d05c211e1-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-742acf3bbbbb-001">
+          <b>Model output · field-v1 · 15 trials · d2b3d8c87e</b>
+          <h2>exp-742acf3bbbbb-001</h2><p>14 functional failure, 1 build error</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-742acf3bbbbb-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>lighthouse · threejs · qwen3-4b · assembly</td><td>0/5</td><td>4/45</td><td>98.10 s</td></tr><tr><td>lighthouse · threejs · qwen-local · assembly</td><td>0/5</td><td>1/45</td><td>13.68 s</td></tr><tr><td>lighthouse · threejs · qwen-1.5b · assembly</td><td>0/5</td><td>0/45</td><td>65.46 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task lighthouse --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 731 --track controlled --variant field-v1 --max-time 600.0</pre></details>
+          <a href="exp-742acf3bbbbb-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-b2e5e2fb87bb-001">
+          <b>Model output · field-v1 · 3 trials · d2b3d8c87e</b>
+          <h2>exp-b2e5e2fb87bb-001</h2><p>2 functional failure, 1 build error</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-b2e5e2fb87bb-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>evolving · threejs · qwen3-4b · assembly</td><td>0/1</td><td>2/14</td><td>1125.88 s</td></tr><tr><td>evolving · threejs · qwen-local · assembly</td><td>0/1</td><td>0/14</td><td>365.89 s</td></tr><tr><td>evolving · threejs · qwen-1.5b · assembly</td><td>0/1</td><td>0/14</td><td>777.64 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task evolving --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 1 --seed 753 --track controlled --variant field-v1 --max-time 5400.0</pre></details>
+          <a href="exp-b2e5e2fb87bb-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-3e9af76174be-001">
+          <b>Model output · field-v1 · 15 trials · d2b3d8c87e</b>
+          <h2>exp-3e9af76174be-001</h2><p>14 functional failure, 1 build error</p>
+          <section class="scroll" tabindex="0" aria-label="Results for exp-3e9af76174be-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>
+          <tbody><tr><td>village · threejs · qwen3-4b · assembly</td><td>0/5</td><td>0/40</td><td>133.66 s</td></tr><tr><td>village · threejs · qwen-local · assembly</td><td>0/5</td><td>0/40</td><td>12.97 s</td></tr><tr><td>village · threejs · qwen-1.5b · assembly</td><td>0/5</td><td>0/40</td><td>58.61 s</td></tr></tbody></table></section>
+          <details><summary>Recorded invocation</summary><pre>matterbench compare --task village --environment threejs --model qwen-local,qwen-1.5b,qwen3-4b --workflow assembly --trials 5 --seed 731 --track controlled --variant field-v1 --max-time 600.0</pre></details>
+          <a href="exp-3e9af76174be-001.zip" download>Download the complete experiment</a>
+        </section><section class="card" id="exp-2caecb3b10a1-001">
           <b>Model output · base · 6 trials · a0cb1d266a</b>
           <h2>exp-2caecb3b10a1-001</h2><p>6 runtime error</p>
           <section class="scroll" tabindex="0" aria-label="Results for exp-2caecb3b10a1-001"><table><thead><tr><th>Task · environment · model · workflow</th><th>Success</th><th>Verified</th><th>Median</th></tr></thead>

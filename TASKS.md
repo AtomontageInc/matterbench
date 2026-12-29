@@ -18,7 +18,7 @@ A task is one JSON document under `tasks/`, named after its stable ID. [The sche
 
 Starter 1.3.0, farm 1.2.0 and smoke 1.2.0 require touch and native construction in every request. Evolving World is now 1.3.0 and the other tasks are 1.2.0. Include the same two final paragraphs as Signal Rock in each new prompt, including every update to an existing world. Give each new gameplay action an on-screen control. Test two simultaneous touches and verify release, reset, overview, readable instructions and thumb access at 390 × 844 and 844 × 390. Keep desktop input working.
 
-The [active Phase 2 registration](https://bench.virtualmatter.ai/phase2/voxel/) checks phone access and construction separately. The controlled archive kit reports phone usability in the evaluation rubric and supplies player controls. Its existing automatic score covers the same original probes. A passing historical score is insufficient evidence of touch support. The [frozen task catalog](docs/history/keyboard/README.md) keeps archived prompts and hashes available offline.
+The [active Phase 2 registration](phase2/registration-voxel/PROTOCOL.md) checks phone access and construction separately. The controlled archive kit reports phone usability in the evaluation rubric and supplies player controls. Its existing automatic score covers the same original probes. A passing historical score is insufficient evidence of touch support. The [frozen task catalog](docs/history/keyboard/README.md) keeps archived prompts and hashes available offline.
 
 ## Construction in the assigned medium
 

@@ -1,0 +1,173 @@
+{
+  "scope": "Separate local reconstruction in Virtual Matter Studio",
+  "hosted": false,
+  "scored": false,
+  "source": {
+    "views.json": "0755c3932dfa5cb1741a4673d9be19024f034204aad369138168fbdd8501190f",
+    "GUIDE.md": "b41706b34d6576ce9b0b6b74406043aa306bdd5820ece468773650c6e2088d21",
+    "Lighthouse/Builder.lua": "a8e741d01f84963c2c15804e40e82231be2f4b1f4d49e33240e374bd38c7c215",
+    "Lighthouse/Isle.lua": "8fa86c71de8019e77997eaeb848e2cfae6997d8362b6a16bc48f3bd94a0cbe9a"
+  },
+  "plan": "f519a176f28a8f2ab823322a2ad5799d4838a8e04bb82d10596289f0fa27bf2b",
+  "engine": {
+    "branch": "release/iteration080",
+    "version": "80.0.21948",
+    "hash": "28152af6e6bce0e082d5e4677657c099ee5bba4a"
+  },
+  "visits": {
+    "phones": {
+      "portrait": {
+        "walk_m": 3.179,
+        "turn_deg": 19.936,
+        "reset": false,
+        "overview": false,
+        "return_to_walk": false,
+        "action": false,
+        "readings": 23,
+        "attempts": 23,
+        "run": false,
+        "door": false,
+        "help": false
+      },
+      "landscape": {
+        "walk_m": 3.082,
+        "turn_deg": 19.909,
+        "reset": false,
+        "overview": false,
+        "return_to_walk": false,
+        "action": false,
+        "readings": 24,
+        "attempts": 24,
+        "run": false,
+        "door": false,
+        "help": false
+      },
+      "contact-portrait": {
+        "walk_m": 3.196,
+        "turn_deg": 19.936,
+        "reset": true,
+        "overview": true,
+        "return_to_walk": true,
+        "action": true,
+        "readings": 25,
+        "attempts": 25,
+        "run": true,
+        "door": true,
+        "help": true
+      },
+      "contact-landscape": {
+        "walk_m": 3.151,
+        "turn_deg": 19.909,
+        "reset": true,
+        "overview": true,
+        "return_to_walk": true,
+        "action": true,
+        "readings": 24,
+        "attempts": 24,
+        "run": true,
+        "door": true,
+        "help": true
+      }
+    },
+    "support": {
+      "stops": 117,
+      "supported": 117,
+      "chords": 59,
+      "chord_hits": 57
+    },
+    "route": {
+      "door_opened": true,
+      "inside": true,
+      "climb_levels_m": 12,
+      "balcony_stops": 31,
+      "balcony_sectors_of_12": 12
+    }
+  },
+  "geometry": {
+    "treads": 60,
+    "max_error_m": 0.01262,
+    "spin": {
+      "seconds": 3.921,
+      "degrees": 141.0302,
+      "deg_s": 35.9679
+    }
+  },
+  "inputs": 220,
+  "clients": {
+    "contact-landscape": {
+      "device": "landscape",
+      "mobile": true,
+      "viewport": "Vec2(844,390)",
+      "version": "80.0.21332"
+    },
+    "contact-portrait": {
+      "device": "portrait",
+      "mobile": true,
+      "viewport": "Vec2(390,844)",
+      "version": "80.0.21332"
+    },
+    "desktop": {
+      "device": "desktop",
+      "mobile": false,
+      "viewport": "Vec2(1280,720)",
+      "version": "80.0.21332"
+    },
+    "landscape": {
+      "device": "landscape",
+      "mobile": true,
+      "viewport": "Vec2(844,390)",
+      "version": "80.0.21332"
+    },
+    "portrait": {
+      "device": "portrait",
+      "mobile": true,
+      "viewport": "Vec2(390,844)",
+      "version": "80.0.21332"
+    }
+  },
+  "id": "sonnet-lighthouse",
+  "host_events": "160f40da6b65eeb240d69ad7fd10279ba674b581dff411a8c536ec75dcd2dd27",
+  "starter_sha256": "085ea065cd6c4ee711c3197c9de6c87e71074192b17aea221c65913c39f70a07",
+  "frames": {
+    "player.jpg": {
+      "session": "desktop",
+      "event": "003-key-o",
+      "sha256": "4a471d86a95f0dba1101648b1b8819e6615b8e2a7a7955de9f08282e26cf39b2",
+      "device": "desktop",
+      "wait_ms": 2500
+    },
+    "walk.jpg": {
+      "session": "desktop",
+      "event": "004-key-r",
+      "sha256": "26b83392cab452a1d41fa07a84acc3e6a4effd413e5658f0240988b2b9649a30",
+      "device": "desktop",
+      "wait_ms": 2500
+    },
+    "portrait.jpg": {
+      "session": "portrait",
+      "event": "002-two-fingers",
+      "sha256": "b0c94d81f335e5ecdce966d9a50ed03f826179659b8372ac812f6c5a2e069604",
+      "device": "portrait",
+      "wait_ms": 2500
+    },
+    "landscape.jpg": {
+      "session": "landscape",
+      "event": "002-two-fingers",
+      "sha256": "1f2aadae3a7b30c8dcf236b2927cba14400d86ab247deb05e27925cdf5726f0a",
+      "device": "landscape",
+      "wait_ms": 2500
+    }
+  },
+  "measurements": {
+    "sonnet-lighthouse-stairs.csv": "6b857510bee76972454549cb7efcb7c4203d33baa401f8cfa8b5dcb464556bf1",
+    "sonnet-lighthouse-inventory.csv": "a268ece2315f363adb68b666d48c50fb28b5ca99436327aa8a22c0975a22aef0",
+    "sonnet-lighthouse-parts.csv": "7b735114b9663598bda140190a6e1847d7d32dd459f10e6eb88b2b800c053111",
+    "cinder-landmarks.csv": "aea52c5791e946435fccfd932c8474673db3dbc36ab34538d230a077e62fdb9d",
+    "cinder-visits.csv": "9225d3ca95c2e6c61cd5d2149906d2731959ad8fdfe6bf0be490b13447a5ef84",
+    "cinder-spin.csv": "200251cd16280cd984c44c3bff4dd6bee8bf72c226db2601b3d5b5b166975c29",
+    "cinder-paths.csv": "e3151643b15b403756a864dcb5bb1c3a14e762440739e2b2a500239c9d7fafcb",
+    "cinder-planks.csv": "13d1c7b8f437cff69665ce2ce932aac1d615589d25a77a7ebb247101c8b63046",
+    "cinder-presses.csv": "cb85c26f6624840d4ff03adc3f10209eb6fdae914bea27d3ca86582870e394fd"
+  },
+  "distance_delta_m": 0.00012
+}

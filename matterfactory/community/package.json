@@ -1,0 +1,11 @@
+{
+  "name": "matterlibrary-community",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "fflate": "0.8.2"
+  },
+  "scripts": {
+    "test": "node --test *.test.mjs"
+  }
+}

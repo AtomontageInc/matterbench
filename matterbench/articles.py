@@ -106,6 +106,12 @@ def pilot_notes(data):
     n = sum(r["status"] == "success" for r in pilot)
     body = f"""<p>We verified every requirement in <strong>{n} of {len(pilot)} model trials</strong>. Some attempts failed an action. Others lacked the evidence to verify one. We used {controls} additional authored controls to check the benchmark itself. The controls are excluded from the model results.</p>
     <p>These are exploratory studies. They reuse some seeds and involve different tasks and tools. Each finding below links to the original evidence. The interactive views and players require JavaScript.</p>"""
+    if scope := data.get("replay_scope"):
+        body += (
+            f"<p>The before-and-after replay covers the {len(scope['replayed_archives'])} pilot "
+            f"archives. The tables also include original measurements for {scope['original_only_trials']} "
+            "later field trials. Those trials have no paired replay in this edition.</p>"
+        )
     for i, record in enumerate(data["studies"], 1):
         run = runs[record["run"]]
         rid = ident(run["id"])

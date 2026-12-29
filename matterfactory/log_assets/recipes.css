@@ -1,0 +1,41 @@
+#guide {width: min(91%, 890px); padding: 48px 0 56px}
+#guide .intro {display: grid; grid-template-columns: minmax(0, 1fr) 218px; gap: 48px; align-items: center}
+#guide .intro p {font-size: 1.13rem; color: #c3cbd3; margin-top: 15px}
+#guide p {line-height: 1.6; margin-top: 12px; color: #c6cdd4; overflow-wrap: anywhere}
+#guide a {color: var(--accent)}
+#guide a:hover {color: var(--ink); text-decoration: underline; text-underline-offset: 3px}
+.jump {display: flex; gap: 10px 24px; flex-wrap: wrap; margin-top: 20px; font-size: .94rem; font-weight: 580}
+.example {border: 1px solid var(--line); background: var(--surface); border-radius: 12px; overflow: hidden}
+.example img {width: 100%; aspect-ratio: 1.55; object-fit: cover}
+.example span {display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 10px 13px; font-weight: 560; font-size: .92rem; color: var(--ink)}
+.example small {font-variant-numeric: tabular-nums; color: var(--muted)}
+#guide section {border-top: 1px solid var(--line); margin-top: 36px; padding-top: 30px}
+#guide h2 {font-size: 1.52rem; letter-spacing: -.03em}
+#guide code, #guide dt {font: .91rem/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ink)}
+#guide details {margin-top: 17px; font-size: .92rem; color: var(--muted); border: 0; padding: 0}
+#guide summary {font-size: .94rem; padding: 5px 0; display: inline-flex; gap: .35em; flex-wrap: wrap; justify-content: start; font-weight: 510; color: #c6cdd4}
+#guide summary:hover {color: var(--accent)}
+#guide summary::after {order: -1; margin-right: .18em; color: var(--accent)}
+.digest {display: block; overflow-wrap: anywhere; user-select: all; margin-block: 8px}
+.snippet {display: flex; align-items: start; gap: 14px; padding: 14px 12px 14px 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); margin-top: 14px}
+.snippet pre {margin: 4px 0; min-width: 0; flex: 1; white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; tab-size: 2}
+#guide pre code {font-size: .86rem; line-height: 1.76}
+.snippet button {color: var(--accent); min-width: 74px; padding: 5px 6px; font-size: .88rem; font-weight: 540; border: 1px solid var(--control); border-radius: 7px}
+.snippet button:hover {border-color: var(--accent)}
+#guide dl {margin-block: 18px; display: grid; gap: 9px; font-size: .96rem}
+#guide dl div {display: grid; grid-template-columns: 175px 1fr; gap: 16px}
+#guide dd {overflow-wrap: anywhere; color: #c6cdd4}
+@media (max-width: 760px) {
+  #guide {padding: 25px 0 38px}
+  #guide .intro {display: block}
+  #guide .intro p {font-size: 1.02rem; margin-top: 9px}
+  .example {display: flex; align-items: center; margin-top: 21px}
+  .example img {width: 95px}
+  .example span {flex-wrap: wrap; flex: 1}
+  #guide dl div {grid-template-columns: 1fr; gap: 1px}
+  #guide dl {gap: 16px}
+  #guide section {margin-top: 23px; padding-top: 23px}
+  .snippet {padding: 12px 13px; gap: 8px; flex-direction: column; align-items: stretch}
+  .snippet button {align-self: end; padding-block: 8px}
+  #guide pre code {font-size: .82rem}
+}

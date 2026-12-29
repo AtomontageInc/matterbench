@@ -3,7 +3,7 @@ from copy import deepcopy
 import pytest
 
 from matterbench.browser import descent_trace
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.plan import plan
 
 

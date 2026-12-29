@@ -7,10 +7,7 @@ import os
 from pathlib import Path
 import subprocess
 import sys
-from playwright.sync_api import sync_playwright
 from . import PKG
-from .browser import BASE, SIZE, variation
-from .world import assets
 
 
 def parse_source(data, language):
@@ -43,6 +40,8 @@ def parse_source(data, language):
 
 def load_stack(controls=None):
     """Keep the original default. Additional layouts are for diagnostic replays."""
+    from .world import assets
+
     files = {k: v for k, v in assets().items() if k.startswith("three.")}
     tag = allowed = ""
     if controls:
@@ -74,6 +73,11 @@ def load_stack(controls=None):
 
 
 def inspect(js, controls=None):
+    if os.getenv("MB_PARSER_ONLY") == "1":
+        raise ValueError("This image only accepts syntax checks")
+    from playwright.sync_api import sync_playwright
+    from .browser import BASE, SIZE, variation
+
     isolated = os.getenv("MB_CONTAINER") == "1" and os.path.exists("/.dockerenv")
     if not isolated and js != (PKG / "guides/control.js").read_bytes():
         raise ValueError("Only the repository control can be tested outside the offline worker")
@@ -146,6 +150,8 @@ if __name__ == "__main__":
     data = sys.stdin.buffer.read(2_000_000)
     if len(sys.argv) == 3 and sys.argv[1] == "--syntax-only":
         print(json.dumps(parse_source(data, sys.argv[2])))
+    elif os.getenv("MB_PARSER_ONLY") == "1":
+        raise SystemExit("This image only accepts syntax checks")
     elif len(sys.argv) == 3 and sys.argv[1] == "--controls":
         print(json.dumps(inspect(data, sys.argv[2])))
     elif len(sys.argv) == 1:

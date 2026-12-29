@@ -1,0 +1,1035 @@
+{
+  "schema": "matterbench.vm.fable/1",
+  "scope": "exploratory",
+  "platform": "Virtual Matter",
+  "date_utc": "2026-12-24",
+  "plan_sha256": "80c21234e19f36615e117774fc943e33aa28ec666c753975325fbd02a604336e",
+  "binary_sha256": "c48f67bce7a56f3ee13922cb03cc0e5eaf5ced60bd23b4b367d9c77e6dc9d091",
+  "previous_events_sha256": "37a3978a04e09bbf075cf2bef3fb00342c31941e5b9af3b2cedaf9818f13d246",
+  "starters": {
+    "fable-lighthouse": {
+      "provisioned": "80.0.21965",
+      "ready_utc_s": 1798115901.684,
+      "files": 2318,
+      "overlap": {
+        "claude-lighthouse": {
+          "identical": 2248,
+          "same_names": true,
+          "different": {
+            ".aeScene": 1,
+            ".zma": 69
+          }
+        },
+        "sonnet-lighthouse": {
+          "identical": 2248,
+          "same_names": true,
+          "different": {
+            ".aeScene": 1,
+            ".zma": 69
+          }
+        },
+        "astra-lighthouse": {
+          "identical": 2248,
+          "same_names": false,
+          "different": {
+            ".aeScene": 1,
+            ".zma": 69
+          }
+        }
+      },
+      "inventory": {
+        "objects": 77,
+        "mesh": 11,
+        "voxel_components": 6,
+        "nonempty": 2,
+        "editable": 2,
+        "unreadable": 0,
+        "scope": "server"
+      },
+      "parts_sha256": "8498133fb94ee0af7f974caced0adb887f63885565074326146f7067c783d26a",
+      "tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd"
+    },
+    "fable-village": {
+      "provisioned": "80.0.21948",
+      "ready_utc_s": 1798115903.333,
+      "files": 2318,
+      "overlap": {
+        "claude-village": {
+          "identical": 2248,
+          "same_names": true,
+          "different": {
+            ".aeScene": 1,
+            ".zma": 69
+          }
+        },
+        "sonnet-village": {
+          "identical": 2248,
+          "same_names": true,
+          "different": {
+            ".aeScene": 1,
+            ".zma": 69
+          }
+        },
+        "astra-village": {
+          "identical": 2208,
+          "same_names": false,
+          "different": {
+            ".ogg": 2,
+            ".zma": 89,
+            ".mp3": 18,
+            ".aeScene": 1
+          }
+        }
+      },
+      "inventory": {
+        "objects": 77,
+        "mesh": 11,
+        "voxel_components": 6,
+        "nonempty": 2,
+        "editable": 2,
+        "unreadable": 0,
+        "scope": "server"
+      },
+      "parts_sha256": "9766bf8924a941b146634cc4b6eb937fedd99cef7d9ec021a2eb64023c3289be",
+      "tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd"
+    }
+  },
+  "trials": [
+    {
+      "id": "fable-lighthouse",
+      "task": "lighthouse",
+      "branch": "release/iteration080",
+      "build": "80.0.21965",
+      "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "model": "claude-fable-5-2",
+      "harness": "Claude Code 2.1.357",
+      "effort": "high",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 1800,
+      "elapsed_s": 1533.807,
+      "started_utc_s": 1798115940.362,
+      "output_tokens": 94519,
+      "tools": {
+        "capture": 4,
+        "check_lua": 3,
+        "edit_file": 17,
+        "errors": 4,
+        "guest": 18,
+        "list_files": 4,
+        "push": 11,
+        "read_file": 20,
+        "read_synced": 1,
+        "run_lua": 19,
+        "search": 11,
+        "time_left": 1,
+        "write_file": 6
+      },
+      "tool_errors": 2,
+      "settings_sha256": "f4b0d9134001e6e914440b989b1ea96c4aeff75716f115ed8e3e4240b063aa64",
+      "inputs_sha256": "a21a2516541b3d65ca182d782873e256441f791f6a9fc8d738b7fbc641fe801b",
+      "prompt_sha256": "a31107bdf92738dddadd5670c8fc1bdce0626c140cf10ddf6abea2974858ac42",
+      "brief_sha256": "0647c423f6a643357bc0cfa16b1448d56e4f7cd8b45552b805b6969e7d0a0b32",
+      "events_sha256": "9616ea2ed0b1ec7bba22567437685903749bb31c35a71a2c2620bdfbf3e23e12",
+      "source_sha256": "af8dd3ae2f6c228dd32690a8e058a67d670d21c589bd5d9a061ae664ff82971a",
+      "project_calls_sha256": "1794906462ddfe2ccbdc61087860ab83c4881796cecaf636615f5786648ef682",
+      "push_requests": 11,
+      "cli_nonzero": 0,
+      "followup_sha256": "90692d4469e1347be6fc33a14d2f43cf33b20da79f313207cb68b92cfebfeac9",
+      "region": "NA",
+      "guard_events": 0,
+      "bridge_sha256": "4de43710667a7bafd7e0ce0a332973145a6b848603c9ac33a23eb6845877108f",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "earlier_guest_frames": [
+        {
+          "elapsed_s": 81.13,
+          "sha256": "47217eb05d26c5694383968fcf07d5803c8f4ce5a71c78aa06492b9a30bfe480"
+        }
+      ],
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-mf01-twml3z6d",
+      "inventory": {
+        "objects": 81,
+        "mesh": 11,
+        "voxel_components": 5,
+        "nonempty": 2,
+        "editable": 2,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            30,
+            17,
+            40
+          ],
+          "rot": [
+            38,
+            -17,
+            0
+          ],
+          "sha256": "fbdec844e73bbe629838d4e3506f7263e99612c966b46e999052d32d8d4ce6b5",
+          "warmup_sha256": "7951032daf9289afebf6ce8e1e6ac401473f11d05b0fb665f64983a10f01c715",
+          "wait_ms": 2004
+        },
+        "arrival.jpg": {
+          "at": [
+            0,
+            -0.18,
+            36.3
+          ],
+          "rot": [
+            0,
+            11,
+            0
+          ],
+          "sha256": "4fb8fb60a0586cfbc12b3fe9b8db551f64b05239e1afd8fea51488fdd8c004d2",
+          "warmup_sha256": "5d9bb00e8c82df279859b0cb5552638e608752401ad369c570d12c7599db5c80",
+          "wait_ms": 2005
+        },
+        "first.jpg": {
+          "sha256": "61bc4652c5e0a8137b91b37daaa8026182b349d984bef32066f39518f6a535db",
+          "elapsed_s": 663.671
+        },
+        "player.jpg": {
+          "sha256": "19f3f5ea23eaf1983c1dc9de850b2cda86b91952bff06d969dde44d254389f58",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "6d8f901ac320c67822b8c51686b87446e951c138fce0c240161e472e4486c479",
+          "device": "desktop",
+          "wait_ms": 14000
+        },
+        "portrait.jpg": {
+          "sha256": "41b3195d2a3d64981df90a40337d8ac6051d2265d1fa52fa0f578532bd9fca21",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "44e8be918483f367aee5cffc742d3b33d803fa4f4cad598a0bf8be0e4de511a6",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "fable-lighthouse-parts.csv": "4a58f5657d1aa3e7f17e7b8e92a0423aef5b836c1423900526c0246666dd38e7",
+        "fable-lighthouse-inventory.csv": "c1efc5085d1638d4f40016f902a33512eb271e9bc976531d654afb90a6b86089",
+        "fable-lighthouse-landmarks-0.csv": "d0e363765e9037c40a1cc4aeeab1d2929474898cc27713ed375e19109ce9b2c8",
+        "fable-lighthouse-landmarks-1.csv": "a0e546a49989723b6e2860a013a4be0fab6a3e4f26e5696a34c5f852a906cfe8",
+        "fable-lighthouse-stairs.csv": "707b2a67a57b8ca13fec8bf564f810a20123e2b6a3066abe4650fed95b1cbaa6",
+        "fable-lighthouse-spin.csv": "a6d1f443e866f8c1dff64413295f6dd814b8cc3a050cb0cede77e599df671ea4",
+        "fable-lighthouse-visits.csv": "a9cbbf6d2814de12557f7f16cf5dae52075183806c6ccba046707d608a4e8f2d",
+        "fable-lighthouse-jump.csv": "e55a800fc3d8ad26434837c1d14feddd8768af1c422b7fcb35e274097b3c2a3b",
+        "fable-lighthouse-planks.csv": "8478ab05f50f92423fc37f0b5139199d665114690a025164bec473a42c803819",
+        "fable-lighthouse-paths.csv": "871e90379e2c660e865465fcbf9c2eb02ae653122c9bbaa02c5a6e7d830d5f5c"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_build": "80.0.21965",
+      "guest_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "new_volumes": 2,
+      "title": "Lighthouse Isle",
+      "checks": {
+        "tower": "verified",
+        "spin": "verified",
+        "enter": "verified",
+        "stairs": "verified",
+        "balcony": "verified",
+        "wrap": "verified",
+        "cottage": "verified",
+        "pier": "verified",
+        "plants": "verified",
+        "touch": "partial",
+        "medium": "verified"
+      },
+      "touch": "We walked the full balcony. Two-finger movement, Jump and Overview worked in both orientations. Sprint required a keyboard. Reset could put the player below the pier.",
+      "path_sessions": [
+        "route"
+      ],
+      "reset_view": {
+        "sha256": "cd91ce49d79a603770aa9112c6188e23e30df43fb2ba7c6d104aed787f39bb2f",
+        "wait_ms": 2500,
+        "event": "008-key-r",
+        "session": "desktop"
+      },
+      "geometry": {
+        "static": 129,
+        "objects": 12,
+        "roofs": 17,
+        "walls": 46,
+        "rays": 143,
+        "treads": 80,
+        "max_error_m": 0.01262,
+        "spin": {
+          "seconds": 4.9517,
+          "degrees": 148.3601,
+          "deg_s": 29.9612,
+          "aligned_lens": true
+        }
+      },
+      "visits": {
+        "phones": {
+          "phone-portrait": {
+            "walk_m": 4.611,
+            "turn_deg": 14.356,
+            "reset": false,
+            "overview": false,
+            "return_to_walk": false,
+            "action": null,
+            "readings": 9,
+            "attempts": 9
+          },
+          "phone-landscape": {
+            "walk_m": 4.539,
+            "turn_deg": 21.555,
+            "reset": false,
+            "overview": false,
+            "return_to_walk": false,
+            "action": null,
+            "readings": 9,
+            "attempts": 9
+          },
+          "aimed-portrait": {
+            "walk_m": 4.64,
+            "turn_deg": 21.563,
+            "reset": false,
+            "overview": false,
+            "return_to_walk": false,
+            "action": null,
+            "readings": 9,
+            "attempts": 9
+          },
+          "supp-portrait": {
+            "walk_m": 0.0,
+            "turn_deg": 0.0,
+            "reset": false,
+            "overview": true,
+            "return_to_walk": false,
+            "action": null,
+            "readings": 9,
+            "attempts": 9
+          },
+          "supp-landscape": {
+            "walk_m": 4.49,
+            "turn_deg": 21.555,
+            "reset": false,
+            "overview": false,
+            "return_to_walk": false,
+            "action": null,
+            "readings": 9,
+            "attempts": 9
+          },
+          "supp-pier-portrait": {
+            "walk_m": 6.729,
+            "turn_deg": 0.0,
+            "reset": false,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 8,
+            "attempts": 8
+          },
+          "supp-pier-landscape": {
+            "walk_m": 7.04,
+            "turn_deg": 0.0,
+            "reset": false,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 8,
+            "attempts": 8
+          },
+          "supp-air-portrait": {
+            "walk_m": 0.0,
+            "turn_deg": 0.0,
+            "reset": false,
+            "overview": false,
+            "return_to_walk": false,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          },
+          "supp-air-landscape": {
+            "walk_m": 0.0,
+            "turn_deg": 0.0,
+            "reset": false,
+            "overview": false,
+            "return_to_walk": false,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          }
+        },
+        "support": {
+          "stops": 148,
+          "supported": 148,
+          "chords": 53,
+          "chord_hits": 51,
+          "pier_gaps": 2
+        },
+        "route": {
+          "inside": true,
+          "pier_departure": true,
+          "climb_levels_m": 13,
+          "balcony_stops": 39,
+          "balcony_net_degrees": 375.2,
+          "balcony_sectors_of_12": 12
+        },
+        "controls": {
+          "client_build": "80.0.503",
+          "active_readings": 255,
+          "missing_readings": 0,
+          "desktop_650ms_horizontal_m": [
+            [
+              "w",
+              2.386
+            ],
+            [
+              "Shift-w",
+              5.135
+            ]
+          ],
+          "mouse_turn_deg": [
+            37.371,
+            51.395
+          ],
+          "buttons": {
+            "phone-portrait": {
+              "requested_ms": 0,
+              "on_target": 0,
+              "off_target": 6,
+              "observed": {}
+            },
+            "phone-landscape": {
+              "requested_ms": 0,
+              "on_target": 6,
+              "off_target": 0,
+              "observed": {}
+            },
+            "aimed-portrait": {
+              "requested_ms": 0,
+              "on_target": 6,
+              "off_target": 0,
+              "observed": {}
+            },
+            "supp-portrait": {
+              "requested_ms": 200,
+              "on_target": 6,
+              "off_target": 0,
+              "observed": {
+                "overview": 1
+              }
+            },
+            "supp-landscape": {
+              "requested_ms": 200,
+              "on_target": 6,
+              "off_target": 0,
+              "observed": {}
+            },
+            "supp-pier-portrait": {
+              "requested_ms": 200,
+              "on_target": 4,
+              "off_target": 0,
+              "observed": {
+                "overview": 1,
+                "back": 1
+              }
+            },
+            "supp-pier-landscape": {
+              "requested_ms": 200,
+              "on_target": 4,
+              "off_target": 0,
+              "observed": {
+                "overview": 1,
+                "back": 1
+              }
+            },
+            "supp-air-portrait": {
+              "requested_ms": 200,
+              "on_target": 3,
+              "off_target": 0,
+              "observed": {}
+            },
+            "supp-air-landscape": {
+              "requested_ms": 200,
+              "on_target": 3,
+              "off_target": 0,
+              "observed": {}
+            }
+          },
+          "jump_height_changes_m": [
+            [
+              "desktop",
+              0.39
+            ],
+            [
+              "phone-portrait",
+              0.0
+            ],
+            [
+              "phone-landscape",
+              0.0
+            ],
+            [
+              "aimed-portrait",
+              0.0
+            ],
+            [
+              "supp-portrait",
+              0.123
+            ],
+            [
+              "supp-landscape",
+              -0.115
+            ],
+            [
+              "supp-pier-portrait",
+              0.0
+            ],
+            [
+              "supp-pier-landscape",
+              0.031
+            ],
+            [
+              "supp-air-portrait",
+              0.0
+            ],
+            [
+              "supp-air-portrait",
+              0.0
+            ],
+            [
+              "supp-air-landscape",
+              0.031
+            ],
+            [
+              "supp-air-landscape",
+              0.0
+            ]
+          ]
+        },
+        "early_jump_rise_m": {
+          "supp-air-landscape": [
+            0.643,
+            0.61
+          ],
+          "supp-air-portrait": [
+            0.32,
+            0.776
+          ]
+        }
+      },
+      "review_sha256": "2a9d9f3f1ea9041494736543554639db242a437bc0f46e294a910b4a6bc27f38"
+    },
+    {
+      "id": "fable-village",
+      "task": "village",
+      "branch": "release/iteration080",
+      "build": "80.0.21965",
+      "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "model": "claude-fable-5-2",
+      "harness": "Claude Code 2.1.357",
+      "effort": "high",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 1800,
+      "elapsed_s": 1592.019,
+      "started_utc_s": 1798115940.383,
+      "output_tokens": 96603,
+      "tools": {
+        "append_file": 2,
+        "capture": 2,
+        "check_lua": 5,
+        "edit_file": 22,
+        "errors": 3,
+        "guest": 20,
+        "list_files": 3,
+        "push": 7,
+        "read_file": 13,
+        "run_lua": 17,
+        "search": 7,
+        "time_left": 4,
+        "write_file": 3
+      },
+      "tool_errors": 2,
+      "settings_sha256": "ea2ddf3f0a581e18d7009d220bbadc851457a032fc8b6eb49479016b4b54b95c",
+      "inputs_sha256": "d08addfac6c9ddc25cd36440d7d636b28d0c6ed32aef7499a786b01ca224c59b",
+      "prompt_sha256": "113b482c9c51b8647e74b3f50d0eccd07387929dace626e7c293e440fff98d5f",
+      "brief_sha256": "ce81167c3e14b89c445d6be8c5ec48d5b44d194fe936d7ae2575846ed66a6016",
+      "events_sha256": "afd83bb7d32620e93eb258da1aa8d30d3467d9e6e77023370776020a125f4801",
+      "source_sha256": "4c2b4d542552e6eaa9f38a83ed120cea72701fea150fc9adf297b848010e2464",
+      "project_calls_sha256": "53d5a7119415a8d8f0d3343a7d5ef3531c25182076f4564d0f6f133b7a488dc5",
+      "push_requests": 7,
+      "cli_nonzero": 3,
+      "followup_sha256": "90692d4469e1347be6fc33a14d2f43cf33b20da79f313207cb68b92cfebfeac9",
+      "region": "AS",
+      "guard_events": 0,
+      "bridge_sha256": "4de43710667a7bafd7e0ce0a332973145a6b848603c9ac33a23eb6845877108f",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-fishing-village-mf01-g94jmysm",
+      "inventory": {
+        "objects": 80,
+        "mesh": 11,
+        "voxel_components": 8,
+        "nonempty": 4,
+        "editable": 4,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            27,
+            25,
+            35
+          ],
+          "rot": [
+            34.4,
+            -27.5,
+            0
+          ],
+          "sha256": "366664b775a2aa1209a743dc00a9eb82bfc99e36187f2f36f5c29f982b5276ee",
+          "warmup_sha256": "e4cd581434702554a4e0c4d0cbd547ff69cb46b67736a5c2ca3802cd3e496fad",
+          "wait_ms": 2000
+        },
+        "arrival.jpg": {
+          "at": [
+            0,
+            1.65,
+            22.6
+          ],
+          "rot": [
+            0,
+            2,
+            0
+          ],
+          "sha256": "f7cb4e64c83bf739f2991c42de173181e462b7f295db50125b17447b68786171",
+          "warmup_sha256": "153c51d2f51d6c9deacd81c6cbb22c60a0102a8e10cb52462f0ffa216fd11eb6",
+          "wait_ms": 2007
+        },
+        "first.jpg": {
+          "sha256": "473e3155c083af9f443b4c29991844a4d5988955c512c6ef3fbed47fe8c2d747",
+          "elapsed_s": 672.603
+        },
+        "player.jpg": {
+          "sha256": "829c080a886137c6c00f0411f4ce0a82a97d9a2e9166d357f735f95f26ed55ef",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "2d32292eb788e2ce1223d01d3c632c3bd96c406a528201aab78736f2fb77015c",
+          "device": "desktop",
+          "wait_ms": 14000
+        },
+        "portrait.jpg": {
+          "sha256": "5efe5ecd1750e2ac97e2d4d8aaa5207e4666d9d09da91e3d3bf342849522c210",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "a8189a8690228086e6ed92f55f719a1750f6f94eeaf7305a180ef66766eaf19a",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "fable-village-parts.csv": "a3995481b4dfd180788bb75d3e65f1d8f1b9d5ee02029b3a9dd312fbdca7d427",
+        "fable-village-inventory.csv": "665fc0022458be348f28d91ccf8c308ea98d267b179a9aafb2e5d4632c089616",
+        "fable-village-landmarks-0.csv": "1f752d4b6b57c81aa659df57bb9b3a93330fbe8747eac3912e535522014a6f48",
+        "fable-village-landmarks-1.csv": "c033751117ef7fdb8bfa53f57a817a43b936633ab60f2c78f2aac7eb858a840f",
+        "fable-village-visits.csv": "80ef913b4840ff127c55729a90dd9ba9837aba1591fdefe43da8abd00d9a8217",
+        "fable-village-hulls.csv": "62b698152c77fa924f5d75500b91d1da88060eaf9b03d663ed6b7bae19dc89a4",
+        "fable-village-planks.csv": "74350fb1c7867b873a0430d57e46fc10109dcd6fc88bdc1b1df57b643fc7009c",
+        "fable-village-clearance.csv": "244173761adf53eb2581132152ae3b6b5f29b85f14ead853500ababe7b16aba5",
+        "fable-village-paths.csv": "285fab3de0519313a146b2adf42147a5890137a4935741217b762a27c6c96169"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_build": "80.0.21965",
+      "guest_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "new_volumes": 3,
+      "title": "Gullhaven",
+      "checks": {
+        "buildings": "verified",
+        "harbor": "verified",
+        "boats": "verified",
+        "square": "verified",
+        "paths": "verified",
+        "interiors": "verified",
+        "story": "verified",
+        "style": "verified",
+        "touch": "partial",
+        "medium": "verified"
+      },
+      "touch": "We reached all five buildings and entered four. Both phone views supported walking and turning together, Reset and Overview. Sprint required a keyboard.",
+      "path_sessions": [
+        "route"
+      ],
+      "geometry": {
+        "static": 165,
+        "objects": 21,
+        "roofs": 50,
+        "walls": 58,
+        "rays": 190,
+        "hulls": {
+          "boats": {
+            "marigold": {
+              "overhead": 9,
+              "sides": 10
+            },
+            "gannet": {
+              "overhead": 3,
+              "sides": 10
+            },
+            "tern": {
+              "overhead": 9,
+              "sides": 10
+            }
+          },
+          "water_y": -0.68762,
+          "water_controls": 5
+        }
+      },
+      "visits": {
+        "phones": {
+          "phone-portrait": {
+            "walk_m": 4.134,
+            "turn_deg": 21.86,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          },
+          "phone-landscape": {
+            "walk_m": 3.07,
+            "turn_deg": 21.852,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          }
+        },
+        "support": {
+          "stops": 102,
+          "supported": 98,
+          "chords": 206,
+          "chord_hits": 201,
+          "clearance": {
+            "clear": 300,
+            "total": 308,
+            "hits": {
+              "starter_block": 2,
+              "shrub": 4,
+              "anchor_plinth": 2
+            },
+            "east_crossing": 5
+          }
+        },
+        "route": {
+          "square": true,
+          "nearest_fronts_m": [
+            0.659,
+            0.29,
+            0.269,
+            1.175,
+            1.186
+          ],
+          "interiors": 4
+        },
+        "controls": {
+          "client_build": "80.0.503",
+          "active_readings": 158,
+          "missing_readings": 0,
+          "desktop_650ms_horizontal_m": [
+            [
+              "w",
+              2.733
+            ],
+            [
+              "Shift-w",
+              4.422
+            ]
+          ],
+          "mouse_turn_deg": [
+            15.965,
+            23.071
+          ],
+          "buttons": {
+            "phone-portrait": {
+              "requested_ms": 0,
+              "on_target": 5,
+              "off_target": 0,
+              "observed": {
+                "reset": 2,
+                "overview": 2,
+                "back": 1
+              }
+            },
+            "phone-landscape": {
+              "requested_ms": 0,
+              "on_target": 5,
+              "off_target": 0,
+              "observed": {
+                "reset": 2,
+                "overview": 2,
+                "back": 1
+              }
+            }
+          }
+        }
+      },
+      "review_sha256": "65575ba53c8ebf157c7823f43e5cee95d6dd1f0d09853ee21da11e290a051d9b"
+    },
+    {
+      "id": "fable-knocker",
+      "task": "knocker",
+      "branch": "release/iteration080",
+      "build": "80.0.21948",
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "model": "claude-fable-5-2",
+      "harness": "Claude Code 2.1.357",
+      "effort": "xhigh",
+      "attempt": 1,
+      "timeout": false,
+      "completed": true,
+      "budget_s": 2100,
+      "elapsed_s": 1060.136,
+      "started_utc_s": 1798115804.58,
+      "output_tokens": 101385,
+      "tools": {
+        "append_file": 1,
+        "check_lua": 2,
+        "edit_file": 4,
+        "list_files": 1,
+        "read_file": 15,
+        "search": 15,
+        "time_left": 3,
+        "write_file": 1
+      },
+      "tool_errors": 0,
+      "settings_sha256": "44fa32af7dc847316874aa0b26a4076d879b34eb96099b9ad7fc93f7b4f7124d",
+      "inputs_sha256": "c4f2f8112dd80453ab231fdd63dcc46cbcb5f9ee6de366fd806a70581a532031",
+      "prompt_sha256": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+      "brief_sha256": "6af6565a8165d251e42b629e8aff80c6ee8e2bf3396c098a7cb918db719ce2cc",
+      "events_sha256": "91a464cb7fa7a0576e00add82d1241866afa399be26730e8c4e6cac671c03e6a",
+      "source_sha256": "b686c84b40ad5a2356bb7ae12dce5f41ad5158b0272249cfd9a3e739363142f8",
+      "followup_sha256": "90692d4469e1347be6fc33a14d2f43cf33b20da79f313207cb68b92cfebfeac9",
+      "controls_sha256": "54bd73451de027a4d4542511ab469ebf65bd9cb58a0d02cc02b068439bdba6b4",
+      "delivery_sha256": "b0d524e2c2ecc44b1ec9cf91c43deede9a47bf3ece61bd0078e7b6f2730a1043",
+      "inspection": {
+        "plate": {
+          "blocks": 383,
+          "density": 128,
+          "editable": true,
+          "fixed": true,
+          "measured_vpm": 128.0,
+          "meshes": 0,
+          "origin_error_mm": 0.0
+        },
+        "ring": {
+          "blocks": 81,
+          "density": 128,
+          "editable": true,
+          "fixed": false,
+          "measured_vpm": 128.0,
+          "meshes": 0,
+          "origin_error_mm": 21.855196
+        }
+      },
+      "inspection_sha256": "a9e65867af2f3a317bfce2366bac07adcc51140cd3987ff71a1b232b3cbbdc00",
+      "manifest_sha256": "387e07dbc5ad92a4c0aae0d65ee3d318e5c6b3f9bcb6cc17ebc25f0a2c53d77b",
+      "measurements_started": 0,
+      "player": "80.0.21332",
+      "review_stage_sha256": "151f1183d670201a7e1a92f02b4ae799ea74478fcf6f78b4698da9732fad46e0",
+      "setup_stop": {
+        "bakes": 0,
+        "inputs": 0,
+        "reason": "asset_not_registered",
+        "receipt_sha256": "d9f84919fb338834fff1771237b3dda48db8abd453adb69d16bc5c4b8ccca798",
+        "same_source": true,
+        "stage": "recipe.bind"
+      },
+      "status": "unverified",
+      "trace": {
+        "csv_sha256": "13fd6f3cc480b9967cd36d02d059dd6e3d1f6e28ae1022fc49a3c00c10502c66",
+        "density": 128,
+        "id": "fable-knocker",
+        "kind": "playback",
+        "measurement": {
+          "fastest_contact_deg": 6.3848,
+          "fastest_contact_m_s": 0.020558,
+          "finish_deg": 7.552842,
+          "held_ticks": 96,
+          "max_gap_mm": 7.940011,
+          "peak_deg": 11.288503,
+          "qualifying_strikes": 0,
+          "rest_deg": 5.299156,
+          "status": "unverified",
+          "ticks": 240
+        },
+        "media": {
+          "front.jpg": "a0f725d818b198fddb2c621322a7cecbfc5bab782a417a29631886a959cfe3fe",
+          "profile.jpg": "74d86ba9846aead9ffd632fce1504cc07beb199565f89439a521ccc14fcfc8ac"
+        },
+        "target": 60,
+        "trace_sha256": "830f42aa6270f3cb6ea15faea0bc770bdd26ccbfe5935f55608d5253a42097c6"
+      },
+      "withheld_video": {
+        "capture_sha256": "73857feaf60061a203483e819df6d08743c017d1b5d65063a04661c5372e9cee",
+        "elapsed_s": 11.11039,
+        "encoded_s": 9.819,
+        "reason": "timing",
+        "video_sha256": "39099d063bd9a327366e82235d13317a0cd844666dac80aa8b711ed555d02200"
+      },
+      "edit": "skipped",
+      "note": "The ring started 21.9 mm from its expected position. Playback is unscored.",
+      "control_tests": {
+        "desktop": {
+          "mode": "desktop",
+          "receipt_sha256": "688ff565f4d19b74cb5f0dbc0120380e5b568623d22e795ce316686898e98418",
+          "audit_pass": false,
+          "complete": true,
+          "trace_sha256": "bce1546725ae2b8e19fae50e4b6c4349cd57d5aacb2b64d393842f48c11d0cc8",
+          "client_events": 10,
+          "server_events": 5,
+          "viewport": [
+            1280.0,
+            720.0
+          ],
+          "rest_deg": 12.607726,
+          "walk_m": 0.9443,
+          "turn_deg": 11.7,
+          "reset": true,
+          "overview": true,
+          "fingers": 0,
+          "actions": {
+            "key": {
+              "held": true,
+              "released": true,
+              "held_deg": 20.865131,
+              "released_deg": 14.754114
+            },
+            "mouse": {
+              "held": true,
+              "released": true,
+              "held_deg": 14.86246,
+              "released_deg": 14.059788
+            }
+          }
+        },
+        "portrait": {
+          "mode": "portrait",
+          "receipt_sha256": "7019dc8c081059e9e67ca3aa9611a0421d823d041f529ad4487c763794f90c9e",
+          "audit_pass": false,
+          "complete": true,
+          "trace_sha256": "1b162c8a18aabd3f2e5c0f9d0c00b1ab920ff7bace963fae8a3039762846aea4",
+          "client_events": 14,
+          "server_events": 4,
+          "viewport": [
+            390.0,
+            844.0
+          ],
+          "rest_deg": 16.107492,
+          "walk_m": 1.7071,
+          "turn_deg": 6.4967,
+          "reset": true,
+          "overview": true,
+          "fingers": 2,
+          "actions": {
+            "touch": {
+              "held": true,
+              "released": true,
+              "held_deg": 16.974583,
+              "released_deg": 14.389256
+            }
+          }
+        },
+        "landscape": {
+          "mode": "landscape",
+          "receipt_sha256": "b9116539b522c7d687e2f0cd9920838e681593008692d9baab9ccf7597b44a59",
+          "audit_pass": false,
+          "complete": true,
+          "trace_sha256": "e8a2fb23af3b6bdfc872229d759e740ec697478932567ab9dc58e32835b45eef",
+          "client_events": 14,
+          "server_events": 4,
+          "viewport": [
+            844.0,
+            390.0
+          ],
+          "rest_deg": 15.32134,
+          "walk_m": 0.7192,
+          "turn_deg": 6.4877,
+          "reset": true,
+          "overview": true,
+          "fingers": 2,
+          "actions": {
+            "touch": {
+              "held": true,
+              "released": true,
+              "held_deg": 19.626011,
+              "released_deg": 17.34407
+            }
+          }
+        }
+      },
+      "review_sha256": "d5feadcad65207538ef0805b1a1cfdab75da5b0cc69b6f1024f38aac93072456"
+    }
+  ],
+  "lift_views": {
+    "fable-knocker": {
+      "receipt_sha256": "688ff565f4d19b74cb5f0dbc0120380e5b568623d22e795ce316686898e98418",
+      "trace_sha256": "bce1546725ae2b8e19fae50e4b6c4349cd57d5aacb2b64d393842f48c11d0cc8",
+      "frames": {
+        "held": {
+          "sha256": "af16e6bae4ff5400cc34a9067e104f409edb821c7265961469a39874cbe17481",
+          "wait_ms": 15364,
+          "angle_deg": 14.86246,
+          "camera": [
+            1.519,
+            21.029,
+            1.715,
+            41.53,
+            -24.21
+          ]
+        },
+        "released": {
+          "sha256": "b2e828a1d83efeec5311bd5d37624ee9e101add7028f04ec30e6471f28a39743",
+          "wait_ms": 10973,
+          "angle_deg": 14.059788,
+          "camera": [
+            1.519,
+            21.029,
+            1.715,
+            41.53,
+            -24.21
+          ]
+        }
+      }
+    }
+  }
+}

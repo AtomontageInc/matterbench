@@ -5,13 +5,15 @@ from pathlib import Path
 import pytest
 from playwright.sync_api import Page, sync_playwright
 from matterbench.browser import inspect
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import read
 from matterbench.fixtures import generate
 from matterbench.plan import allocate, plan
 from matterbench.publish import build_site, report
 from matterbench.reviews import blind, ingest, analyse
 from matterbench.runner import execute
+
+pytestmark = pytest.mark.archived_renderer
 
 
 @pytest.mark.parametrize(

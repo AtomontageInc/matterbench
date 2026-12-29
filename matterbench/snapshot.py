@@ -44,6 +44,7 @@ BUILD = (
 )
 PUBLIC_SOURCE = (
     *BUILD,
+    "Dockerfile.syntax",
     "phase2",
     "website",
     "scripts",
@@ -115,7 +116,7 @@ Study revision `{revision}`. Runner package SHA-256 `{sha}`.
 This download contains the exact sampling package, task definitions, build inputs, model specifications,
 study protocol and commands at the named revision. These instructions were added during packaging.
 The study runner is for generating new trials. For the evidence, regrading tools and current documentation,
-use the [release source](https://bench.virtualmatter.ai/repository.zip) in a separate directory.
+use a separate [MatterBench checkout](https://github.com/AtomontageInc/matterbench).
 Previously recorded trials retain their original environment and commit IDs. Sampling in a ZIP extraction
 does not supply Git metadata. Generated outputs can vary across machines.
 

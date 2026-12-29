@@ -3,7 +3,7 @@ import json
 import pytest
 from matterbench import runner
 from matterbench.bundles import portable, verify
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import read, write
 from matterbench.grading import summary, grade, wilson, aggregate
 from matterbench.plan import allocate, plan

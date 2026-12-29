@@ -1,0 +1,2968 @@
+{
+ "schema": "matterbench.cutaway/2",
+ "dates": {
+  "first_round": "2026-12-24",
+  "contest": "2026-12-25"
+ },
+ "plan_sha256": "c147ceeb78a39ec6a60c93edaf1aed0ee72f63e0cf5c645be098ccfd71d4bfdb",
+ "amendment_sha256": "af2c8b62f447f725a9ac6bd9ef9ff8b93843548def8cf227fab305f4d30e7435",
+ "prompts": {
+  "beehive": "27cefea6d9865024c5452c6273ca9d2be778f23b1bcdd3cbe700ca31684f544c",
+  "compressor": "6ea29c358435fa7917ba5c81eb156f8ffebb9ca645e08b8da5331fcbb67ab1e7",
+  "piano": "9dbc962d7b2a6d9168808c022f90260aec71aa38ca1ada00a7a5d683935db8b7",
+  "safe": "4c061d0fd5c818d68f6774d9114b832a7ffabe6429184546100f4d7de501af81",
+  "stove": "d71c7be5e35fc6c9950e696ad6cf8fe0686f59ef923683aa2cc0bf44b8561c84",
+  "vending": "3b3c64fc8a6c8b9b349ae5b9d928fb04ff376394a21423116234f2403aeeb125"
+ },
+ "models": {
+  "astra": "gpt-6.3-astra",
+  "fable": "claude-fable-5-2",
+  "opus": "claude-opus-5-6",
+  "sonnet": "claude-sonnet-5-6",
+  "haiku": "claude-haiku-5-5"
+ },
+ "judges": [
+  "claude-opus-5-5",
+  "gpt-6.2-astra"
+ ],
+ "first_round_judge": "claude-fable-5-2",
+ "answers": [
+  {
+   "model": "opus",
+   "prop": "safe",
+   "status": "built",
+   "operations": 1269,
+   "cuts": 10,
+   "no_material": 0,
+   "thin": 22,
+   "size_m": [
+    0.906,
+    1.438,
+    1.5
+   ],
+   "asked_m": [
+    0.9,
+    0.8,
+    1.5
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.2004,
+   "inside_materials": [
+    "paint",
+    "steel",
+    "fabric",
+    "wood",
+    "bronze",
+    "leather",
+    "nickel",
+    "copper"
+   ],
+   "voxels": 1347882,
+   "elapsed_s": 193.9,
+   "harness": "Claude Code",
+   "prompt_sha256": "4c061d0fd5c818d68f6774d9114b832a7ffabe6429184546100f4d7de501af81",
+   "source_sha256": "8b807338615b1bcf050aa5004358a604628e426b030f510717fbac567fb66cad",
+   "engine": {
+    "operations": 1269,
+    "rejected": 0
+   },
+   "frame": "b4db8175d7598280e636ec3763e77a1018aee30ab365d95c8a401c71651a054f",
+   "drawing": "4f1eb0578366b1404ffccefb57b93a521612c6ed88813c858d912f06d161b101"
+  },
+  {
+   "model": "sonnet",
+   "prop": "safe",
+   "status": "built",
+   "operations": 971,
+   "cuts": 13,
+   "no_material": 0,
+   "thin": 16,
+   "size_m": [
+    0.906,
+    1.484,
+    1.5
+   ],
+   "asked_m": [
+    0.9,
+    0.8,
+    1.5
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.2085,
+   "inside_materials": [
+    "paint",
+    "wood",
+    "fabric",
+    "steel",
+    "leather",
+    "bronze",
+    "chromium",
+    "gold",
+    "nickel",
+    "copper"
+   ],
+   "voxels": 1472987,
+   "elapsed_s": 91.1,
+   "harness": "Claude Code",
+   "prompt_sha256": "4c061d0fd5c818d68f6774d9114b832a7ffabe6429184546100f4d7de501af81",
+   "source_sha256": "837d5ea5fafc24120dcf6591e1427f62abe325d73b561869857ff197e7828786",
+   "engine": {
+    "operations": 967,
+    "rejected": 4
+   },
+   "frame": "7b7c33bf57bb3588fd6293452cf99ef66f6193ece6c17e5d12ae596162891e28",
+   "drawing": "a35c594607a9e2b7a9bf5b1db582f11763456de52bd328171c1b32575fa65dad"
+  },
+  {
+   "model": "haiku",
+   "prop": "safe",
+   "status": "built",
+   "operations": 64,
+   "cuts": 1,
+   "no_material": 0,
+   "thin": 0,
+   "size_m": [
+    0.906,
+    1.469,
+    1.5
+   ],
+   "asked_m": [
+    0.9,
+    0.8,
+    1.5
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.2829,
+   "inside_materials": [
+    "paint",
+    "steel",
+    "fabric",
+    "leather",
+    "bronze"
+   ],
+   "voxels": 1277638,
+   "elapsed_s": 125.3,
+   "harness": "Claude Code",
+   "prompt_sha256": "4c061d0fd5c818d68f6774d9114b832a7ffabe6429184546100f4d7de501af81",
+   "source_sha256": "cee0ab04a05db493d49e5098e50db889c05817e24b7280155e7c1d2d6c8d5641",
+   "engine": {
+    "operations": 64,
+    "rejected": 0
+   },
+   "frame": "b9eef6888f759c3df727506d6936520376740d3862db375ecc16b0a4fcfa3043",
+   "drawing": "6f56935d56cb8c1a5a057f2afc13a50d549f47aee587bb40bc0b655cd433ce61"
+  },
+  {
+   "model": "opus",
+   "prop": "stove",
+   "status": "built",
+   "operations": 1314,
+   "cuts": 47,
+   "no_material": 0,
+   "thin": 6,
+   "size_m": [
+    0.594,
+    0.586,
+    1.102
+   ],
+   "asked_m": [
+    0.6,
+    0.6,
+    1.1
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.1075,
+   "inside_materials": [
+    "steel",
+    "brick",
+    "mortar",
+    "glow",
+    "ceramic",
+    "copper",
+    "wood",
+    "bronze"
+   ],
+   "voxels": 99399,
+   "elapsed_s": 162.5,
+   "harness": "Claude Code",
+   "prompt_sha256": "d71c7be5e35fc6c9950e696ad6cf8fe0686f59ef923683aa2cc0bf44b8561c84",
+   "source_sha256": "aa3e70e50c69a1fa8709833b1cafd55cc44c88d964c01ddb695c54b9943b79f3",
+   "engine": {
+    "operations": 1314,
+    "rejected": 1
+   },
+   "frame": "79a68edc569e68d95fe3eeea8df5b73ea86c96ad657488a6c31552b44d6b0f2b",
+   "drawing": "4185ab9baca8867d74737c32496a30dbd89aaa51444391d08421a0e04a81aa52"
+  },
+  {
+   "model": "sonnet",
+   "prop": "stove",
+   "status": "built",
+   "operations": 744,
+   "cuts": 19,
+   "no_material": 0,
+   "thin": 1,
+   "size_m": [
+    0.531,
+    0.656,
+    1.102
+   ],
+   "asked_m": [
+    0.6,
+    0.6,
+    1.1
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.1687,
+   "inside_materials": [
+    "steel",
+    "brick",
+    "wood",
+    "copper",
+    "concrete",
+    "glow",
+    "bronze"
+   ],
+   "voxels": 138407,
+   "elapsed_s": 67.9,
+   "harness": "Claude Code",
+   "prompt_sha256": "d71c7be5e35fc6c9950e696ad6cf8fe0686f59ef923683aa2cc0bf44b8561c84",
+   "source_sha256": "2ceb8ba848aea6852bab284ada210e839d36601776d6963eff70d050a6eb83c5",
+   "engine": {
+    "operations": 739,
+    "rejected": 5
+   },
+   "frame": "f511a26b9daee122f85abd14d3796bd8308d8ef9d7ed15dd5c4e09b61e4c361e",
+   "drawing": "ba9148743ffceebc96febef182a2bba50e384fa8298fd7b540916bc992e9d3cf"
+  },
+  {
+   "model": "haiku",
+   "prop": "stove",
+   "status": "built",
+   "operations": 116,
+   "cuts": 17,
+   "no_material": 0,
+   "thin": 2,
+   "size_m": [
+    0.578,
+    0.672,
+    1.102
+   ],
+   "asked_m": [
+    0.6,
+    0.6,
+    1.1
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.1081,
+   "inside_materials": [
+    "brick",
+    "steel",
+    "glow",
+    "stone",
+    "mortar"
+   ],
+   "voxels": 149191,
+   "elapsed_s": 158.0,
+   "harness": "Claude Code",
+   "prompt_sha256": "d71c7be5e35fc6c9950e696ad6cf8fe0686f59ef923683aa2cc0bf44b8561c84",
+   "source_sha256": "a688cf4455fc1efa9221e4b2f7e48ac0280c48f67d1683a96bc6403cc046d106",
+   "engine": {
+    "operations": 116,
+    "rejected": 0
+   },
+   "frame": "a86a2184585ddeb3b1275eeb1496dbeccf4c30431e4a2cffe3eec9242fca6527",
+   "drawing": "44ced669488feacf03e4b54c50b17a6f1b5c248ab07b41aab6b1c54d0a9a85ed"
+  },
+  {
+   "model": "opus",
+   "prop": "vending",
+   "status": "built",
+   "operations": 1303,
+   "cuts": 30,
+   "no_material": 0,
+   "thin": 15,
+   "size_m": [
+    0.906,
+    0.594,
+    1.797
+   ],
+   "asked_m": [
+    0.9,
+    0.6,
+    1.8
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.4952,
+   "inside_materials": [
+    "steel",
+    "paint",
+    "plastic",
+    "wood",
+    "bronze",
+    "chromium",
+    "nickel",
+    "ceramic",
+    "copper"
+   ],
+   "voxels": 673496,
+   "elapsed_s": 154.5,
+   "harness": "Claude Code",
+   "prompt_sha256": "3b3c64fc8a6c8b9b349ae5b9d928fb04ff376394a21423116234f2403aeeb125",
+   "source_sha256": "f2c06b876460ed7ca1a55943af00479003f5c7b50daa5aa154ac5bba42e0258d",
+   "engine": {
+    "operations": 1303,
+    "rejected": 0
+   },
+   "frame": "f7331094ebc19ed33c3415a0e43268ef230477a2da6a2994c92fd16d5d6f3000",
+   "drawing": "3f78bcba6f97c0a2df54eee0d7b3ad7a7a3d0c6d563d3e6a4383443df5dd3e6a"
+  },
+  {
+   "model": "sonnet",
+   "prop": "vending",
+   "status": "built",
+   "operations": 1609,
+   "cuts": 95,
+   "no_material": 0,
+   "thin": 40,
+   "size_m": [
+    0.891,
+    0.609,
+    1.797
+   ],
+   "asked_m": [
+    0.9,
+    0.6,
+    1.8
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.5188,
+   "inside_materials": [
+    "paint",
+    "steel",
+    "chromium",
+    "aluminium",
+    "bronze",
+    "fabric",
+    "nickel",
+    "gold",
+    "copper",
+    "ceramic"
+   ],
+   "voxels": 480275,
+   "elapsed_s": 73.6,
+   "harness": "Claude Code",
+   "prompt_sha256": "3b3c64fc8a6c8b9b349ae5b9d928fb04ff376394a21423116234f2403aeeb125",
+   "source_sha256": "df1b7f013d984368e53ee96eef4756af818b25e32c3c24e2f81c9a79f08af628",
+   "engine": {
+    "operations": 1609,
+    "rejected": 0
+   },
+   "frame": "429abdd8bd5ff314346c29bcd17297dcb3b2a064c06f03af8e67e9a861ab6738",
+   "drawing": "2f03059f740c7370d67028b72e54c4adf2b0aa5cd8ee3f4f62ccb52a23030bde"
+  },
+  {
+   "model": "haiku",
+   "prop": "vending",
+   "status": "built",
+   "operations": 269,
+   "cuts": 8,
+   "no_material": 0,
+   "thin": 4,
+   "size_m": [
+    0.906,
+    0.664,
+    1.797
+   ],
+   "asked_m": [
+    0.9,
+    0.6,
+    1.8
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.6965,
+   "inside_materials": [
+    "paint",
+    "steel",
+    "ceramic",
+    "chromium",
+    "bronze"
+   ],
+   "voxels": 476135,
+   "elapsed_s": 119.5,
+   "harness": "Claude Code",
+   "prompt_sha256": "3b3c64fc8a6c8b9b349ae5b9d928fb04ff376394a21423116234f2403aeeb125",
+   "source_sha256": "091a08c11e1a85b32ca83bafa5edc420357e33474599bea275b36d43e004c911",
+   "engine": {
+    "operations": 269,
+    "rejected": 0
+   },
+   "frame": "b1e2b1fbb3ad140bffa4eb3bd3e7f5291b6fb4cac1966377c93fa1643a805e83",
+   "drawing": "42ddd290ae99a1a786a2e22febaf7b32a72c053b0881952574c21523d757074b"
+  },
+  {
+   "model": "opus",
+   "prop": "compressor",
+   "status": "built",
+   "operations": 1064,
+   "cuts": 262,
+   "no_material": 0,
+   "thin": 6,
+   "size_m": [
+    2.406,
+    1.312,
+    1.703
+   ],
+   "asked_m": [
+    2.4,
+    1.3,
+    1.7
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.052,
+   "inside_materials": [
+    "steel",
+    "paint",
+    "concrete",
+    "bronze",
+    "copper",
+    "fabric"
+   ],
+   "voxels": 404993,
+   "elapsed_s": 256.8,
+   "harness": "Claude Code",
+   "prompt_sha256": "6ea29c358435fa7917ba5c81eb156f8ffebb9ca645e08b8da5331fcbb67ab1e7",
+   "source_sha256": "5b8164b77db45d4c4be7af9a3bb656551103b512a8777adad84616296c812ef9",
+   "engine": {
+    "operations": 1064,
+    "rejected": 1
+   },
+   "frame": "0fe2c0e68f3f4d1e5e09f1d594fe96e73fd7841d1ae8fbab89bbea4e3bf4edd5",
+   "drawing": "2929351b674133e101ad5c1e209aaf07148ccc339cd8c988ef4c73932fd67aa6"
+  },
+  {
+   "model": "sonnet",
+   "prop": "compressor",
+   "status": "built",
+   "operations": 1188,
+   "cuts": 52,
+   "no_material": 0,
+   "thin": 8,
+   "size_m": [
+    2.406,
+    1.312,
+    1.688
+   ],
+   "asked_m": [
+    2.4,
+    1.3,
+    1.7
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.0555,
+   "inside_materials": [
+    "paint",
+    "steel",
+    "concrete",
+    "aluminium",
+    "bronze",
+    "chromium",
+    "copper",
+    "fabric",
+    "ceramic"
+   ],
+   "voxels": 377293,
+   "elapsed_s": 94.4,
+   "harness": "Claude Code",
+   "prompt_sha256": "6ea29c358435fa7917ba5c81eb156f8ffebb9ca645e08b8da5331fcbb67ab1e7",
+   "source_sha256": "ce69cce79daafa8af9592a6d671f90eefe7c0050e1619c078dde62aaa128c451",
+   "engine": {
+    "operations": 1188,
+    "rejected": 0
+   },
+   "frame": "0ab9f39d02b097d2832d5c9d583fe3f971ce821dfcbde0c52dddd4a1835a3e0d",
+   "drawing": "ed5c616ec7147ec0c3772672da62eb96a69df3b027acd17ec27409d583da741e"
+  },
+  {
+   "model": "haiku",
+   "prop": "compressor",
+   "status": "built",
+   "operations": 190,
+   "cuts": 3,
+   "no_material": 0,
+   "thin": 0,
+   "size_m": [
+    2.406,
+    1.312,
+    1.312
+   ],
+   "asked_m": [
+    2.4,
+    1.3,
+    1.7
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.0419,
+   "inside_materials": [
+    "paint",
+    "steel",
+    "concrete",
+    "aluminium",
+    "bronze"
+   ],
+   "voxels": 203341,
+   "elapsed_s": 152.0,
+   "harness": "Claude Code",
+   "prompt_sha256": "6ea29c358435fa7917ba5c81eb156f8ffebb9ca645e08b8da5331fcbb67ab1e7",
+   "source_sha256": "82a511083db0c1f638dbdbc85c1c7e095515b926dbaea7f9945d6a38091f7fe3",
+   "engine": {
+    "operations": 190,
+    "rejected": 1
+   },
+   "frame": "149dfaaae2bce830b5dd1fadc4f43279c8473d5bef6a1cdcdfbf805e9a5b8c9d",
+   "drawing": "d2be4dd02a1f8079f531af423bff1a9e522301fd67ac63d12e66cd2dbcbb2d5f"
+  },
+  {
+   "model": "opus",
+   "prop": "piano",
+   "status": "built",
+   "operations": 1263,
+   "cuts": 1,
+   "no_material": 0,
+   "thin": 7,
+   "size_m": [
+    1.5,
+    0.703,
+    1.297
+   ],
+   "asked_m": [
+    1.5,
+    0.7,
+    1.3
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.4349,
+   "inside_materials": [
+    "wood",
+    "steel",
+    "paint",
+    "fabric",
+    "copper",
+    "plastic",
+    "bronze"
+   ],
+   "voxels": 697358,
+   "elapsed_s": 153.1,
+   "harness": "Claude Code",
+   "prompt_sha256": "9dbc962d7b2a6d9168808c022f90260aec71aa38ca1ada00a7a5d683935db8b7",
+   "source_sha256": "3ee063c7e099a52e550a0336b22b78e3cf52b61220581b8ef7ddcf00686b30be",
+   "engine": {
+    "operations": 1263,
+    "rejected": 4
+   },
+   "frame": "6f5bb1d4629bcf8e9288d2aadffdf03704d77a2e7edb7ea33ad88f5d7060b30e",
+   "drawing": "24032980e5dde08dc8a84c074816e0c45cbb2199551176f2db18a12cee325c38"
+  },
+  {
+   "model": "sonnet",
+   "prop": "piano",
+   "status": "built",
+   "operations": 1513,
+   "cuts": 3,
+   "no_material": 0,
+   "thin": 40,
+   "size_m": [
+    1.5,
+    0.703,
+    1.297
+   ],
+   "asked_m": [
+    1.5,
+    0.7,
+    1.3
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.3479,
+   "inside_materials": [
+    "wood",
+    "steel",
+    "bronze",
+    "copper",
+    "fabric",
+    "plastic"
+   ],
+   "voxels": 650388,
+   "elapsed_s": 80.5,
+   "harness": "Claude Code",
+   "prompt_sha256": "9dbc962d7b2a6d9168808c022f90260aec71aa38ca1ada00a7a5d683935db8b7",
+   "source_sha256": "6f8aaa64d379eb91a521b53739e3691d22ab8c6e2f33e3dd43252a0ca0018117",
+   "engine": {
+    "operations": 1513,
+    "rejected": 4
+   },
+   "frame": "bb9f3fbefccf95efd883a1c6c95a8ea227e334b09a25bf755f8b6bd01fbc9d46",
+   "drawing": "37810aae4c09ff2acbb9bb36c33dab92c7177a4e522b0787d53e57451f9f2dd6"
+  },
+  {
+   "model": "haiku",
+   "prop": "piano",
+   "status": "built",
+   "operations": 625,
+   "cuts": 2,
+   "no_material": 0,
+   "thin": 40,
+   "size_m": [
+    1.5,
+    0.836,
+    1.406
+   ],
+   "asked_m": [
+    1.5,
+    0.7,
+    1.3
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.4198,
+   "inside_materials": [
+    "wood",
+    "bronze",
+    "plastic",
+    "fabric",
+    "steel"
+   ],
+   "voxels": 1199163,
+   "elapsed_s": 20.1,
+   "harness": "Claude Code",
+   "prompt_sha256": "9dbc962d7b2a6d9168808c022f90260aec71aa38ca1ada00a7a5d683935db8b7",
+   "source_sha256": "1aba3b583995f83a1c6b4f681a9a1c95fe6a6a331cfdb438884bfa4622418e94",
+   "engine": {
+    "operations": 625,
+    "rejected": 88
+   },
+   "frame": "54490330aaefe576b53ce06c11e84d26afe09ad966badbf31e354d502c93ab25",
+   "drawing": "1c768d934379d015ece2fc005bada717173389e89a2c62b072ab336333baf5b0"
+  },
+  {
+   "model": "opus",
+   "prop": "beehive",
+   "status": "built",
+   "operations": 569,
+   "cuts": 4,
+   "no_material": 0,
+   "thin": 0,
+   "size_m": [
+    0.594,
+    0.594,
+    1.0
+   ],
+   "asked_m": [
+    0.6,
+    0.6,
+    1.0
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.2163,
+   "inside_materials": [
+    "wood",
+    "plastic",
+    "steel",
+    "paint",
+    "fabric"
+   ],
+   "voxels": 208843,
+   "elapsed_s": 137.5,
+   "harness": "Claude Code",
+   "prompt_sha256": "27cefea6d9865024c5452c6273ca9d2be778f23b1bcdd3cbe700ca31684f544c",
+   "source_sha256": "96c2a9a7bb29aec35227fce028846cf6657cd9549d93916bb45c0072f5333da1",
+   "engine": {
+    "operations": 569,
+    "rejected": 0
+   },
+   "frame": "f3ff76b22dfc6542446d4d585b86e938be56cfaf7eeb2eb72a7b3593e8d5da88",
+   "drawing": "464433dc843aad70e0939fb2f80d928212a0dc0f2cea17dfb610549acefc14ac"
+  },
+  {
+   "model": "sonnet",
+   "prop": "beehive",
+   "status": "built",
+   "operations": 2126,
+   "cuts": 13,
+   "no_material": 0,
+   "thin": 40,
+   "size_m": [
+    0.609,
+    0.594,
+    1.0
+   ],
+   "asked_m": [
+    0.6,
+    0.6,
+    1.0
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.1876,
+   "inside_materials": [
+    "wood",
+    "plastic",
+    "paint",
+    "steel",
+    "fabric",
+    "ceramic"
+   ],
+   "voxels": 205239,
+   "elapsed_s": 59.7,
+   "harness": "Claude Code",
+   "prompt_sha256": "27cefea6d9865024c5452c6273ca9d2be778f23b1bcdd3cbe700ca31684f544c",
+   "source_sha256": "1e84217de55b6a00504aa4cedca849d7eb02d35092a00370f21c074a71162521",
+   "engine": {
+    "operations": 2114,
+    "rejected": 12
+   },
+   "frame": "9b069c189e9e9c091fd34433f382501ed52f044facd1ab96f09853be8f60f4d5",
+   "drawing": "393229b8bb889a5fe70132b4f4171819328a8222f12bc95f41259cd899004a55"
+  },
+  {
+   "model": "haiku",
+   "prop": "beehive",
+   "status": "failed",
+   "error": "runtime: [string \"build.lua\"]:168: add: unknown mat \"wax\"",
+   "elapsed_s": 16.0,
+   "harness": "Claude Code",
+   "prompt_sha256": "27cefea6d9865024c5452c6273ca9d2be778f23b1bcdd3cbe700ca31684f544c",
+   "source_sha256": "096d25727011912446a3ef3256e1886368ad0acaafcf6be023801214b00dc767"
+  },
+  {
+   "model": "astra",
+   "prop": "safe",
+   "status": "built",
+   "operations": 1455,
+   "cuts": 9,
+   "no_material": 0,
+   "thin": 22,
+   "size_m": [
+    0.93,
+    1.461,
+    1.5
+   ],
+   "asked_m": [
+    0.9,
+    0.8,
+    1.5
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.162,
+   "inside_materials": [
+    "paint",
+    "steel",
+    "fabric",
+    "bronze",
+    "leather",
+    "nickel",
+    "wood",
+    "rubber",
+    "copper",
+    "concrete"
+   ],
+   "voxels": 1813936,
+   "elapsed_s": 217.0,
+   "harness": "Codex CLI 0.178.0",
+   "prompt_sha256": "4c061d0fd5c818d68f6774d9114b832a7ffabe6429184546100f4d7de501af81",
+   "source_sha256": "fd59222be9660f4085b970d87aeed0dad2bd1df0dadada688f964e58b2abdeb4",
+   "engine": {
+    "operations": 1455,
+    "rejected": 1
+   },
+   "frame": "8c05bbee1828748f28f36579a9948b08f6ea9c2ff35994cdf6c14bd88d281157",
+   "drawing": "4036d57f214499425a8d30f1bf68e8d14c26c5b7d11cc3224f92047768d292a7"
+  },
+  {
+   "model": "fable",
+   "prop": "safe",
+   "status": "built",
+   "operations": 543,
+   "cuts": 0,
+   "no_material": 0,
+   "thin": 0,
+   "size_m": [
+    0.906,
+    1.539,
+    1.5
+   ],
+   "asked_m": [
+    0.9,
+    0.8,
+    1.5
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.1796,
+   "inside_materials": [
+    "steel",
+    "wood",
+    "fabric",
+    "paint",
+    "leather",
+    "bronze",
+    "chromium",
+    "gold",
+    "nickel",
+    "copper"
+   ],
+   "voxels": 1484588,
+   "elapsed_s": 221.7,
+   "harness": "Claude Code",
+   "prompt_sha256": "4c061d0fd5c818d68f6774d9114b832a7ffabe6429184546100f4d7de501af81",
+   "source_sha256": "3acfa01784f9b1b30c3e58a537bbc17bcf7d332e4cafc1b039e70e205efbe8a1",
+   "engine": {
+    "operations": 543,
+    "rejected": 0
+   },
+   "frame": "e94aab5ffb0d01d22003feda9933e41dc807620e86580179d015f0b3d5f65183",
+   "drawing": "86beb0b048b9757078f426a069a10ef5e8623f686ce373c416a4780f43f30806"
+  },
+  {
+   "model": "astra",
+   "prop": "stove",
+   "status": "built",
+   "operations": 1818,
+   "cuts": 62,
+   "no_material": 0,
+   "thin": 40,
+   "size_m": [
+    0.602,
+    0.625,
+    1.102
+   ],
+   "asked_m": [
+    0.6,
+    0.6,
+    1.1
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.1193,
+   "inside_materials": [
+    "paint",
+    "steel",
+    "brick",
+    "copper",
+    "stone",
+    "glow",
+    "mortar",
+    "bronze",
+    "sand",
+    "wood"
+   ],
+   "voxels": 155993,
+   "elapsed_s": 164.4,
+   "harness": "Codex CLI 0.178.0",
+   "prompt_sha256": "d71c7be5e35fc6c9950e696ad6cf8fe0686f59ef923683aa2cc0bf44b8561c84",
+   "source_sha256": "1872a70e607a81db7cea0a40b117244e27971b83c5270b1b040f3a324d1fcef1",
+   "engine": {
+    "operations": 1744,
+    "rejected": 78
+   },
+   "frame": "33ac0855a423014f03e2a768f45b3d3e54d628eb587ec4ed252b4a39eca27fb0",
+   "drawing": "848aebf0f042a853fcaffccfbb07011fb2ac896370a80f656ba4bcf6f90b708f"
+  },
+  {
+   "model": "fable",
+   "prop": "stove",
+   "status": "built",
+   "operations": 991,
+   "cuts": 24,
+   "no_material": 0,
+   "thin": 40,
+   "size_m": [
+    0.578,
+    0.664,
+    1.102
+   ],
+   "asked_m": [
+    0.6,
+    0.6,
+    1.1
+   ],
+   "size_ok": false,
+   "enclosed_share": 0.1065,
+   "inside_materials": [
+    "steel",
+    "brick",
+    "glow",
+    "stone",
+    "copper",
+    "mortar"
+   ],
+   "voxels": 112405,
+   "elapsed_s": 189.8,
+   "harness": "Claude Code",
+   "prompt_sha256": "d71c7be5e35fc6c9950e696ad6cf8fe0686f59ef923683aa2cc0bf44b8561c84",
+   "source_sha256": "57ead1d795b8222615cf638ec40865786cb43e4f4ad082adc1b238268c0a60cd",
+   "engine": {
+    "operations": 638,
+    "rejected": 354
+   },
+   "frame": "2742257d09dad6524d75c0710cc2681c7604bbc15f3068b92fb2e2dd20868e75",
+   "drawing": "e3ca774ff079b1147ad65e109b5798f36c2087a8a482b396a3134f3301009ab6"
+  },
+  {
+   "model": "astra",
+   "prop": "vending",
+   "status": "built",
+   "operations": 1673,
+   "cuts": 1,
+   "no_material": 0,
+   "thin": 40,
+   "size_m": [
+    0.906,
+    0.602,
+    1.797
+   ],
+   "asked_m": [
+    0.9,
+    0.6,
+    1.8
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.2962,
+   "inside_materials": [
+    "steel",
+    "paint",
+    "plastic",
+    "nickel",
+    "aluminium",
+    "bronze",
+    "ceramic",
+    "copper",
+    "rubber"
+   ],
+   "voxels": 1132634,
+   "elapsed_s": 158.3,
+   "harness": "Codex CLI 0.178.0",
+   "prompt_sha256": "3b3c64fc8a6c8b9b349ae5b9d928fb04ff376394a21423116234f2403aeeb125",
+   "source_sha256": "c59727d23036558dd43be3150332a378a56acb1a60953cd1ab06bee4b43eb03e",
+   "engine": {
+    "operations": 1673,
+    "rejected": 0
+   },
+   "frame": "f80b068dcea435e2f220971f2275165aeee8f2dd8b78229c3f809d9aab75f6d8",
+   "drawing": "96555fd4904da75464c48768ec374df4c775cb1a5eaa9faac6fab764e0172d60"
+  },
+  {
+   "model": "fable",
+   "prop": "vending",
+   "status": "built",
+   "operations": 892,
+   "cuts": 14,
+   "no_material": 0,
+   "thin": 40,
+   "size_m": [
+    0.906,
+    0.594,
+    1.797
+   ],
+   "asked_m": [
+    0.9,
+    0.6,
+    1.8
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.5659,
+   "inside_materials": [
+    "steel",
+    "paint",
+    "ceramic",
+    "fabric",
+    "nickel",
+    "bronze",
+    "aluminium"
+   ],
+   "voxels": 702203,
+   "elapsed_s": 222.4,
+   "harness": "Claude Code",
+   "prompt_sha256": "3b3c64fc8a6c8b9b349ae5b9d928fb04ff376394a21423116234f2403aeeb125",
+   "source_sha256": "f29dabbb07ea637f7123bf2fac04ccd593371a8bd29c2fd3dbcdd24071ae2ebe",
+   "engine": {
+    "operations": 892,
+    "rejected": 0
+   },
+   "frame": "4c78857971ba97a83482a40b1504a765ec471960091d456677f779395a410f2f",
+   "drawing": "9de0b5dc5d36939a0f8a1841e9fe8dc76599e1b29df40dad6e92fa817128d6de"
+  },
+  {
+   "model": "astra",
+   "prop": "compressor",
+   "status": "built",
+   "operations": 2070,
+   "cuts": 57,
+   "no_material": 0,
+   "thin": 13,
+   "size_m": [
+    2.406,
+    1.312,
+    1.703
+   ],
+   "asked_m": [
+    2.4,
+    1.3,
+    1.7
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.0715,
+   "inside_materials": [
+    "paint",
+    "steel",
+    "bronze",
+    "nickel",
+    "chromium",
+    "fabric",
+    "rubber",
+    "copper",
+    "ceramic"
+   ],
+   "voxels": 383673,
+   "elapsed_s": 190.7,
+   "harness": "Codex CLI 0.178.0",
+   "prompt_sha256": "6ea29c358435fa7917ba5c81eb156f8ffebb9ca645e08b8da5331fcbb67ab1e7",
+   "source_sha256": "45d20733b12d16a3c099a466b3694787baacdfc119c0d67870f4de47b5c6e17e",
+   "engine": {
+    "operations": 2070,
+    "rejected": 0
+   },
+   "frame": "681400771fa3a8b19a4699470568888953918a2eba4dd99bc2b08a5d52039a39",
+   "drawing": "5db5fa091af893127d09cdc64b230af64d51bc4a1cd6d12263aeb4eab7cc8881"
+  },
+  {
+   "model": "fable",
+   "prop": "compressor",
+   "status": "built",
+   "operations": 457,
+   "cuts": 37,
+   "no_material": 0,
+   "thin": 2,
+   "size_m": [
+    2.422,
+    1.312,
+    1.688
+   ],
+   "asked_m": [
+    2.4,
+    1.3,
+    1.7
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.0367,
+   "inside_materials": [
+    "steel",
+    "paint",
+    "bronze",
+    "copper",
+    "chromium"
+   ],
+   "voxels": 374535,
+   "elapsed_s": 209.3,
+   "harness": "Claude Code",
+   "prompt_sha256": "6ea29c358435fa7917ba5c81eb156f8ffebb9ca645e08b8da5331fcbb67ab1e7",
+   "source_sha256": "efc8000ac68df6616eaf9ef9364294cb443c5c65423b1410947a514523352cfe",
+   "engine": {
+    "operations": 457,
+    "rejected": 0
+   },
+   "frame": "db3a761698fe4448ed4b6cbb511e4566a93fdc58013e52ea81cd2ec73883dc03",
+   "drawing": "0a8c2d8dd36a0336d9f99535087591d8782b34dd27e6b820b47d0b2301d1d246"
+  },
+  {
+   "model": "astra",
+   "prop": "piano",
+   "status": "built",
+   "operations": 2396,
+   "cuts": 0,
+   "no_material": 0,
+   "thin": 1,
+   "size_m": [
+    1.5,
+    0.703,
+    1.297
+   ],
+   "asked_m": [
+    1.5,
+    0.7,
+    1.3
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.3025,
+   "inside_materials": [
+    "wood",
+    "steel",
+    "fabric",
+    "bronze",
+    "copper",
+    "plastic",
+    "nickel",
+    "leather"
+   ],
+   "voxels": 1043018,
+   "elapsed_s": 211.5,
+   "harness": "Codex CLI 0.178.0",
+   "prompt_sha256": "9dbc962d7b2a6d9168808c022f90260aec71aa38ca1ada00a7a5d683935db8b7",
+   "source_sha256": "1f49c0b708c06472db923884179347c98df7ae56a2d271b1d70674a7edf7cf71",
+   "engine": {
+    "operations": 2396,
+    "rejected": 2
+   },
+   "frame": "1125133359318c0243cc4e1691856acb776d180718c80eb69257246f31b04ac0",
+   "drawing": "ae68827d90a2afa230f4fd92a88e6ceb88ad583f3d8b9af848f01413db2fb989"
+  },
+  {
+   "model": "fable",
+   "prop": "piano",
+   "status": "built",
+   "operations": 1046,
+   "cuts": 3,
+   "no_material": 0,
+   "thin": 3,
+   "size_m": [
+    1.5,
+    0.703,
+    1.297
+   ],
+   "asked_m": [
+    1.5,
+    0.7,
+    1.3
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.3942,
+   "inside_materials": [
+    "wood",
+    "steel",
+    "copper",
+    "fabric",
+    "bronze",
+    "nickel",
+    "plastic"
+   ],
+   "voxels": 726711,
+   "elapsed_s": 351.2,
+   "harness": "Claude Code",
+   "prompt_sha256": "9dbc962d7b2a6d9168808c022f90260aec71aa38ca1ada00a7a5d683935db8b7",
+   "source_sha256": "7995fd598c950ca35660bb6aed4b4ae5f469291c78b0e0512b0c969a3a465105",
+   "engine": {
+    "operations": 1046,
+    "rejected": 0
+   },
+   "frame": "62af2d6200dc373e752b38d22c988237b7af7da3a88b68a4a13e08e07e26a5c1",
+   "drawing": "37299e82f315741ac50c33d7fde8a1808728c094af75157d6f08359a18781dd1"
+  },
+  {
+   "model": "astra",
+   "prop": "beehive",
+   "status": "built",
+   "operations": 2639,
+   "cuts": 29,
+   "no_material": 0,
+   "thin": 0,
+   "size_m": [
+    0.594,
+    0.602,
+    1.0
+   ],
+   "asked_m": [
+    0.6,
+    0.6,
+    1.0
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.1917,
+   "inside_materials": [
+    "wood",
+    "plastic",
+    "paint",
+    "steel",
+    "aluminium",
+    "fabric"
+   ],
+   "voxels": 282546,
+   "elapsed_s": 125.8,
+   "harness": "Codex CLI 0.178.0",
+   "prompt_sha256": "27cefea6d9865024c5452c6273ca9d2be778f23b1bcdd3cbe700ca31684f544c",
+   "source_sha256": "405c3eb5f1717980883f83204b264b2929298a7ab5abd727c18dab15b2d41136",
+   "engine": {
+    "operations": 2639,
+    "rejected": 0
+   },
+   "frame": "986594d243d4718eb63230df8195d5ddcbf1a2d99a4b1335b870a316bf8e0953",
+   "drawing": "4936bebec65d0d439a9a2032da115f88069b0b669a72f097a839fc503e5f3b8c"
+  },
+  {
+   "model": "fable",
+   "prop": "beehive",
+   "status": "built",
+   "operations": 741,
+   "cuts": 11,
+   "no_material": 0,
+   "thin": 16,
+   "size_m": [
+    0.594,
+    0.586,
+    1.0
+   ],
+   "asked_m": [
+    0.6,
+    0.6,
+    1.0
+   ],
+   "size_ok": true,
+   "enclosed_share": 0.2085,
+   "inside_materials": [
+    "wood",
+    "plastic",
+    "ceramic",
+    "paint",
+    "steel",
+    "fabric"
+   ],
+   "voxels": 248393,
+   "elapsed_s": 151.6,
+   "harness": "Claude Code",
+   "prompt_sha256": "27cefea6d9865024c5452c6273ca9d2be778f23b1bcdd3cbe700ca31684f544c",
+   "source_sha256": "2855bd050e2b6f04dbec7fdd30f0edad0a4a8e79d96ab9c1a1bc6acf2ac85480",
+   "engine": {
+    "operations": 741,
+    "rejected": 0
+   },
+   "frame": "f3ad895e0b4fe7cde023d2a9e29eaad77a695bf2eda24851acba0b20758e55cf",
+   "drawing": "6a4e4c884e2c58f54b63a587a5778d0c471753190f766f5e8a7c48034f883d07"
+  }
+ ],
+ "panel": [
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Clearer metal roof, hand-holds, hardware, prominent wooden landing board with bees; reads more like a real hive.",
+   "why_inside": "Clear honey super vs brood box with brood oval, visible frames, excluder, inner cover, roof void."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Taller braced stand gives truer 1.0 m proportions; roof, boxes, landing board and bees all well placed.",
+   "why_inside": "Clear golden honey upper box versus darker brood below, visible hex comb, excluder and roof space."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Proper tall braced stand, visible entrance slot above landing board; X's stand is stubby despite nicer metal roof.",
+   "why_inside": "Realistic oval brood pattern below, honey frames above, excluder and roof space all clearly present."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Proper raised stand, clean white boxes, correct landing board and bee scale; Y's legs stubby, bees oversized.",
+   "why_inside": "Y shows real comb cell texture, inner cover, excluder, honey over brood; X frames are flat blocks."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Closer tall, narrow proportions, clean painted boxes, proper roof section; Y's corner studs and heavy roof distract.",
+   "why_inside": "Upper box clearly full of honey, lower shows brood, excluder and roof space clear; Y's boxes look alike."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Prominent landing board, handholds, better stand height; X's stand is squat and board understated.",
+   "why_inside": "Cell-textured comb, brood vs capped honey, crown board; X's excluder clearer but comb plainer."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Light grey roof looks like metal; X's roof looks like slate and its boxes have a stray brown band.",
+   "why_inside": "Golden honey above, darker brood below; clear comb cells, excluder and crown board under the roof."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Seamed metal roof, raised hand-holds, gable vent and good stand proportions read more convincingly as a beehive.",
+   "why_inside": "Clear capped honey in the upper box and a brood patch below, with an excluder and empty roof space."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Clearly reads as two stacked painted boxes with handholds, neat landing board, stand and pitched roof.",
+   "why_inside": "Honey upper box and brood lower box look different; excluder, roof space and inner cover all present."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Taller braced stand and proportions closer to 0.6x0.6x1.0; clean white boxes, roof and landing board.",
+   "why_inside": "Clearer hex comb, capped honey above brood, distinct metal excluder, and obvious empty space under roof."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Taller braced stand, clearly protruding landing board, hand-holds and nail details read as painted wooden hive.",
+   "why_inside": "Distinct grey queen excluder, clear honey-over-brood contrast, empty roof void all clearly legible."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "beehive",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Two clearly separate stacked boxes with lips and handholds; roof, landing board, bees and stand all well placed.",
+   "why_inside": "Honey upper box clearly differs from the brood box below; visible excluder and crown board; Y's frames look alike."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Clean horizontal jacketed cylinder in line with crosshead and crank; X's cylinder end is cluttered and pump-like.",
+   "why_inside": "Y shows crank, con-rod, crosshead, piston rod, piston, valves, jacket; X lacks a clear con-rod, valves, jacket."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Clear crosshead guide, bolted cylinder with valves and gauge, pedestals, flywheel; parts read in correct sequence.",
+   "why_inside": "Shows hollow, double-walled cylinder, piston, rod to crank; X's cut lacks visible crank and jacket."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Clear flywheel–crosshead–cylinder layout, good proportions, detailed valves and fittings on a fitting concrete plinth.",
+   "why_inside": "Y shows the water jacket, ringed piston, rod and crosshead; X lacks the jacket and valve detail."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Cleaner proportions; round jacketed cylinder, unified frame, sensible flywheel size; Y cluttered and disjointed.",
+   "why_inside": "X shows a connected crank, rod, crosshead, piston rod, piston and valves; Y lacks the linkage."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Correct wide proportions, coherent frame, flywheel, jacketed cylinder, gauge and filter; Y's oversized flywheel dominates.",
+   "why_inside": "Shows piston, rod, crosshead in guides, connecting rod, crank and valves; Y mostly solid, no crosshead."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Clear flywheel-crank-crosshead-cylinder order; jacketed cylinder with valves and gauge reads as a compressor.",
+   "why_inside": "Full connected chain: crank, conrod, crosshead, piston rod, piston in a hollow cylinder; Y lacks linkage, has a floating part."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Clear compressor layout: bolted cylinder, valve covers, gauge, crosshead guide, crank pedestal, flywheel; good material colours.",
+   "why_inside": "Cut shows hollow cylinder, piston, rod, crosshead in guide, top valves, and a double-walled jacket."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Balanced proportions; X's flywheel overwhelms a small squat engine. Y's frame, crosshead guide and cylinder read clearly.",
+   "why_inside": "Y shows crank, rod, crosshead in guides, piston, valves and jacket wall; X lacks clear crosshead and jacket."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Massive flanged cylinder, gauge, crosshead guide frame; reads as an industrial compressor, X looks thinner and model-like.",
+   "why_inside": "Clear water jacket, ringed piston, rod to crosshead guides; X lacks visible jacket and crosshead despite Y's floating valve."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Long horizontal frame, cylinder with bolted valve chests, big flywheel; proportions and layout read convincingly.",
+   "why_inside": "Shows hollow bore, piston, rod, crosshead and a visible water jacket; Y lacks the jacket."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Long jacketed horizontal cylinder, frame, crank and flywheel laid out like a real compressor; X's cylinder looks stubby.",
+   "why_inside": "Complete connected piston-rod-crosshead-crank train inside a hollow bore; X has floating valve parts and an unclear linkage."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "compressor",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Intake filter, discharge piping, flanged cylinder and bearing pedestal read clearly as compressor; X looks steam-engine-like.",
+   "why_inside": "X shows hollow bore, visible water jacket, piston and crosshead guides; Y lacks a clear jacket and valves."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Detailed panelled case, proper sconce brackets, believable keyboard; Y is a plain box with odd keys.",
+   "why_inside": "Full-width strings, frame, hammers, soundboard, several pedal rods; Y's lower section is mostly empty plate."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Correct black-key grouping, three pedals with brass plate, better candle brackets and richer case detailing.",
+   "why_inside": "Clear iron frame, bass/treble strings, hammer rail, soundboard, and visible vertical pedal trapwork rods."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Cleaner proportions, brackets properly mounted on upper panels, crisp keyboard; X's brackets and pedals look bulky.",
+   "why_inside": "X shows clear iron frame, strings, hammers, soundboard and full vertical pedal trapwork; Y's linkage is minimal."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Richer, believable upright: swing-arm candle brackets, panelled case, pedal lyre; X is a plainer box.",
+   "why_inside": "Denser full string field, iron frame, action, and clear trapwork rods down to the pedals; X's lower half is sparse."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Panelled case, recessed sconces and nameboard read as a period upright; X is correct but plain.",
+   "why_inside": "Strings span the full height with a dense hammer action; X's lower half is mostly bare plate."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Panelled case, fine keyboard, music stand, lit candles; X's chunky keys and flat panels look toy-like.",
+   "why_inside": "Fuller mechanism: dampers and hammers, full-height strings, soundboard ribs and back posts, three pedal rods."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Three pedals in a proper block, swing-arm candle brackets, richer case detail; X's pedals and brackets are plainer.",
+   "why_inside": "Full-height iron frame, crossing bass strings, hammer action, soundboard and pedal rods; X's lower half is muddled."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Richer period case, candle brackets well placed on panels, detailed keyboard and legs; Y's front is a plain slab.",
+   "why_inside": "Clear grey iron frame, tuning pins, hammer/damper action, crossing strings, soundboard and pedal rods all arranged plausibly."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Lit candles, sheet music, three pedals, finer keyboard and feet make Y read as a real upright.",
+   "why_inside": "X shows a dense, ordered action, cross-strung strings, iron frame and clear pedal trapwork linkage."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Real swing-arm candle sconces, ivory keys, brass pedal-box mount; X's candles sit oddly inside panels.",
+   "why_inside": "Clear iron frame, copper bass strings, full action, visible pedal rods; X has a strange floating slab."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Realistic key scale, music desk, panelled case, well-placed candle brackets; Y's keys are oversized and panels plain.",
+   "why_inside": "Full strings, hammers, ribbed soundboard, bracing and pedal rods; Y's lower half is mostly bare iron plate."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "piano",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Fine, correctly sized keys, three pedals, music desk; Y's oversized black keys look crude.",
+   "why_inside": "Iron frame, soundboard, braces, strings, hammers and pedal rods all clear; Y's lower half is cluttered."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Period detail: plinth, nameplate, dial, spoked handle, protruding bolts; Y is a plain box with inconsistent door.",
+   "why_inside": "Clearly thick walls, door bolt bars, shelves, ledger, labeled bags, coins; Y's cut walls and door less convincing."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "X has the richer, period-correct door: dial, spoked handle, brass trim, barrel hinges and visible bolts.",
+   "why_inside": "Y shows truly thick filled walls, clear coin stacks, bags, ledger, shelves and door bolts."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Richer 1930s detail: plinth with feet, moulding, brass dial and handle, bolt row, nameplate.",
+   "why_inside": "Thick filled walls; ledger, bags, notes and a clear coin stack all present; X lacks clear coins."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Feet, plinth, brass dial, handle, nameplate and exposed bolts read as authentic 1930s safe; X is plain box.",
+   "why_inside": "Thick walls visible in both cuts, bolt work in door section, ledger, labelled bags, coin tray."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Feet, PAY OFFICE lettering, visible bolt heads and door detail feel more period-correct than X's plain box.",
+   "why_inside": "Cutaways show thick riveted filled walls and door bolt bar, plus bags, ledger, coins, shelves."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Plinth, rivets, lettering, brass dial and spoked handle give Y a more convincing 1930s safe look.",
+   "why_inside": "Y's cut shows thick wall sections, door bolts and every listed item clearly; X's front cut barely shows walls."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Thicker door with protruding bolts, proper dial, handle and brass hinges reads more convincingly as a heavy safe.",
+   "why_inside": "Clearly thick solid walls, plus distinct coin stacks, ledger, bags and shelves; Y's walls look thin."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Plinth feet, PAY OFFICE lettering, bolted thick door; Y is plainer with a thin-looking door.",
+   "why_inside": "Clear thick steel walls, sectioned door bolts, full contents; Y's front cut barely reads as cut."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Readable PAY OFFICE legend, cast feet, strong hinges and period door hardware; Y's lettering is unreadable.",
+   "why_inside": "Cutaways show clearly thick filled steel walls plus door bolts, shelves, bags, ledger, coins; Y's walls look thin."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Thick bolted door, period dial and handle, heavy hinges and feet read as a 1930s safe.",
+   "why_inside": "Thick filled walls and real door bolt mechanism; X's door bolts float, though X's coins are clearer."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "X has plinth, moulded cap, lettering, rivets and better brass hardware; Y is a plainer box.",
+   "why_inside": "X has fuller contents, clear coins and ledger, filled wall section and door bolts; Y's front cut is less consistent."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "safe",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Legible PAY OFFICE lettering, period feet, bolted door edge; X lettering garbled.",
+   "why_inside": "Clearly thick riveted solid walls and linked door bolt work; all brief contents present."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Classic pot-belly proportions, proper flue, clearly ajar lit door; X's kettle is oversized despite better iron material.",
+   "why_inside": "Y shows brick lining, grate with coals, ash pan, and a truly hollow flue; X's flue is solid."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Black ribbed cast iron, sturdy legs, short flue; Y's grey looks wrong though its open door reads better.",
+   "why_inside": "Y has real glowing coal and a hollow flue linked to the firebox; X's flue is a solid rod."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Black cast-iron look, detailed door ajar with glow, ash drawer, handles, legs, kettle and flue well placed.",
+   "why_inside": "Clear grate with black coal, grey ash in pan, and a hollow flue connected to the firebox."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "True pot-belly shape, door clearly ajar with fire, kettle fits; Y's kettle oversized, door barely open.",
+   "why_inside": "X shows every brief item including hollow flue; Y's flue looks solid despite better coal and ash."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Fire door open with visible glow, ash drawer pulled out, flue damper; brief details read clearly.",
+   "why_inside": "Real coal lumps glowing on grate, brick lining, ash pan, hollow flue, kettle even holds water."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "True pot-belly bulge, splayed legs, visibly ajar lit door, well-scaled kettle; Y is barrel-like with oversized kettle.",
+   "why_inside": "Y shows actual coal bed with embers on grate plus lining, ash pan, hollow flue; X lacks coal."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Black cast-iron look, nickel trim, short flue; X looks like grey painted steel with a tall flue.",
+   "why_inside": "X shows brick lining, coal on grate, ash, hollow flue, water in kettle; Y's flue is solid."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Ajar door clearly shows fire, ash pan visible, kettle prominent; Y's fire barely reads through the door.",
+   "why_inside": "X shows coal on the grate, ash in the pan, and a hollow flue; Y lacks coal and ash."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Door clearly ajar with visible fire, ash drawer out, kettle and flue placed well; legs slightly overwide.",
+   "why_inside": "Convincing curved brick lining, grate, strong coal fire, ash pan with ash, hollow flue; Y's lining looks wooden."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Black cast-iron finish, short flue, door glowing ajar, convincing pot-belly proportions and trim.",
+   "why_inside": "Clear brick lining, grate, black coal, grey ash; Y's flue cuts to a solid rod."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Classic bulbous pot-belly silhouette, splayed cast legs, door ajar with glow; X looks barrel-like with oversized kettle.",
+   "why_inside": "X shows firebrick, grate, distinct black coal with flames, ash pan, hollow flue; Y lacks visible coal."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "stove",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "True pot-belly shape on splayed legs; door visibly ajar showing fire; ash drawer clear. X is a squat barrel.",
+   "why_inside": "Curved, mortared brick lining, glowing coal bed, clear grate and ash pan, hollow flue, water in kettle."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Window shows chocolate columns; clear coin slots and drawers with deco trim. Y's window is blank.",
+   "why_inside": "X has stacked bar columns, mechanism and full coin box. Y has no chocolate inside."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Clear pull drawers, per-column coin slots, glass window, red enamel, correct 1:2 proportions.",
+   "why_inside": "Full stacked bar columns, top mechanisms, coin box with coins; Y interior is sparse and inconsistent."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Closer 2:1 proportions, all-red enamel, deco details; window, coin slots, drawers well placed.",
+   "why_inside": "Full stacked bar columns, top mechanism, coin box with coins; Y's front cut mostly empty."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Window shows bar columns; per-column coin slots and pull drawers; period Deco trim. X's window is empty.",
+   "why_inside": "Y has full columns of stacked bars, mechanism and coin box; X has no chocolate at all."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Window shows stacked bars; coin slot, numbered drawers, chrome trim, 1930s styling. X's window is empty.",
+   "why_inside": "Y shows columns, coin chute, coin box with coins; X has mechanism and coin box only, no chocolate."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Y shows bar columns through glass, coin slot, labelled drawers, chrome trim and legs; X's window is empty.",
+   "why_inside": "Y has stacked bar columns, a coin chute, a coin box and drawer mechanism; X has no bars or chute."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Coin slots above three pull drawers, window, slim red cabinet; X has buttons instead of drawers.",
+   "why_inside": "Stacked bar columns, pusher parts and a coin box full of coins; X's inside is mostly empty."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Visible stacked bars, coin slot, numbered drawers, deco styling; Y's window is blank and front sparse.",
+   "why_inside": "Y shows drawer linkage, chute, coin box with coins; X is mostly empty with loose crates."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Clear bar columns in window, real pull drawers, coin slot, red enamel with chrome, legs.",
+   "why_inside": "Shows coin chute, coin box full of coins, drawer mechanism and stacked bar columns."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Cohesive red enamel Art Deco body, per-column coin slots, drawers and window placed convincingly.",
+   "why_inside": "Shows bar columns, coin chute, drawer mechanism and coin box; Y lacks clear chute and mechanism."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Glass window shows chocolate columns; coin slot, numbered drawers, chrome trim; Y's window is blank and opaque.",
+   "why_inside": "X has stacked bars, coin chute, coin box and drawer mechanism; Y has no chocolate inside."
+  },
+  {
+   "judge": "claude-opus-5-5",
+   "prop": "vending",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Art Deco red enamel styling, coin plate, numbered pull handles read as authentic 1930s machine",
+   "why_inside": "Shows coin chute into coin box with coins, drawer plungers, and stacked bar columns"
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Stacked white wooden boxes, a ribbed metal roof, and bees on the projecting landing board make the hive recognizable.",
+   "why_inside": "Both cutaways show distinct hanging frames, honey-filled upper comb, a gridded queen excluder, and open roof space."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Recessed handholds define the stacked white boxes, and the bees stand out on the projecting wooden landing board.",
+   "why_inside": "Evenly spaced hanging frames show honey above darker brood comb, with a visible excluder and open roof cavity."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The ribbed metal roof, recessed handholds, and wooden landing board make the stacked white hive immediately recognizable.",
+   "why_inside": "Regular hanging frames, visible comb cells, golden upper honey, a distinct excluder, and open roof space read clearly."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Recessed handholds distinguish the stacked white hive boxes, and the ribbed metal roof and projecting landing board read clearly.",
+   "why_inside": "Both boxes show hanging frames with visible comb cells, golden honey above, an excluder between boxes, and space overhead."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The seamed metal roof, box handholds, and bee-dotted landing board make the painted wooden hive easier to recognize.",
+   "why_inside": "Both cutaways show comb cells, honey above the queen excluder, two tiers of hanging frames, and open roof space."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The ribbed metal roof, recessed handholds, and projecting landing board make the stacked white hive easy to recognize.",
+   "why_inside": "Both boxes show hanging frames with visible comb cells, golden honey above, an excluder between, and open roof space."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The white boxes, ribbed metal roof, projecting wooden landing board and clustered bees make the hive immediately recognizable.",
+   "why_inside": "Both cuts clearly show hanging frames, fine comb cells, amber honey above the excluder and open space beneath the roof."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The ribbed metal roof, prominent handholds, and bee-lined landing board make the stacked white hive easy to recognize.",
+   "why_inside": "Both tiers show textured comb in hanging frames, with golden honey above, a distinct excluder, and open roof space."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Raised roof seams read as metal, and corner joints distinguish the stacked white wooden boxes above the landing board.",
+   "why_inside": "Both frame banks are clear, with golden honey above, darker brood comb below, an intervening excluder and open roof space."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Stacked white boxes, recessed handholds, a wooden landing board, and ribbed metal roofing make the hive immediately recognizable.",
+   "why_inside": "Distinct hanging frames, fine comb cells, golden upper comb, and a visible queen excluder make the interior more believable."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The ribbed metal roof, recessed box handles, and distinct bees on the landing board make the hive immediately recognizable.",
+   "why_inside": "Both boxes show hanging frames with visible comb cells, lighter honey above, and a distinct excluder between them."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "beehive",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Recessed handholds and thin box seams make the painted wooden hive look convincing, and the landing board stands out.",
+   "why_inside": "Both cuts show golden upper comb, darker brood comb below, a distinct queen excluder, and space beneath the roof."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The spoked flywheel, bearing pedestals, bolted cylinder and valve fittings read clearly as a horizontal compressor on concrete.",
+   "why_inside": "The cutaway shows a continuous crank-to-crosshead-to-piston linkage, with distinct cylinder walls and valve passages at the head."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The bolted cylinder, paired valve housings and bearing pedestals give the flywheel assembly convincing proportions on its concrete bed.",
+   "why_inside": "The longitudinal cutaway shows a distinct piston in the bore and a guided crosshead aligned with the crank."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The bolted cylinder, paired valve housings, and supported flywheel read clearly as a compressor on its concrete bed.",
+   "why_inside": "The cutaway distinguishes the water jacket from the bore and shows the piston linkage through to the crank."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The spoked flywheel, bearing pedestals, and bolted horizontal cylinder with valve fittings read clearly on the concrete bed.",
+   "why_inside": "The offset crank, connecting rod, crosshead, and piston form a traceable linkage, with visible jacket space around the bore."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The large spoked flywheel aligns with the crank, and the compact cylinder assembly sits convincingly on a concrete block.",
+   "why_inside": "The cutaway traces the crank through the crosshead and rod to the piston, with distinct jacket and valve spaces."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The large spoked flywheel, horizontal cylinder and exposed crosshead sit convincingly on a bolted concrete bed.",
+   "why_inside": "The cutaway shows how the crank drives the crosshead, rod and piston, with distinct jacket and valve spaces."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The bolted cylinder head, pressure gauge, bearing supports and spoked flywheel form a convincing compressor on its concrete bed.",
+   "why_inside": "The lengthwise cut shows a distinct piston in a hollow bore, aligned with the rod, guided crosshead and crank."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The large spoked flywheel, aligned cylinder and crank supports, and plain concrete bed give X convincing industrial proportions.",
+   "why_inside": "Y shows the offset crank, connecting rod, crosshead and piston in sequence, with distinct valve and jacket cavities."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The horizontal cylinder, exposed linkage, pipework and metal-rimmed flywheel read clearly on the concrete bed.",
+   "why_inside": "The cutaway distinguishes the piston face, hollow bore and blue water jacket, with the rod aligned toward the crank."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The bolted horizontal cylinder, paired valve housings, and pedestal-supported flywheel read clearly above the concrete bed.",
+   "why_inside": "The cutaway shows bore space on both sides of the piston, a guided crosshead, crank, and overhead valve passages."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The open iron frame exposes the horizontal cylinder-to-crank layout, and the spoked flywheel sits naturally beside the concrete bed.",
+   "why_inside": "The cutaway shows a continuous crank-to-crosshead-to-piston linkage, with distinct valve passages and a jacket around the cylinder."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "compressor",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The flanged horizontal cylinder, external piping, and metal-rimmed flywheel read clearly as a compressor on concrete.",
+   "why_inside": "The cutaway more clearly shows the hollow bore, piston, surrounding water jacket, and linkage from crosshead to crank."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The exposed keyboard, paired brass candle brackets, and three pedals sit convincingly on the paneled wooden case.",
+   "why_inside": "The cutaways show bass and treble strings, a braced iron frame, hammer rows, soundboard, and pedal linkage."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The exposed keyboard, curved brass candle brackets, and turned supports read clearly against the dark wooden case.",
+   "why_inside": "The cutaway shows distinct hammer rows, copper bass strings, braced iron frame, soundboard, and traceable pedal linkage."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The finely divided keyboard, open lid, and paired brass candle brackets read clearly against the paneled wood case.",
+   "why_inside": "Individual bass and treble strings are easier to trace, and the hammer action and metal frame are more distinct."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Distinct keys, an open fallboard, and two projecting brass candle brackets make the wooden upright immediately recognizable.",
+   "why_inside": "Copper bass strings and longer gray strings span a braced frame, with distinct hammer and pedal mechanisms."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Distinct white keys, a raised keyboard lid, and paired brass candle brackets give the wooden upright a convincing profile.",
+   "why_inside": "Crossed string banks span the soundboard beneath a distinct row of hammers, with pedal hardware visible below."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The raised keyboard lid, individually defined keys, and paired brass candle brackets read clearly against the paneled wood case.",
+   "why_inside": "Crossing string banks, aligned hammers, a braced wooden soundboard, and three visible pedal linkages make the mechanism more convincing."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The raised keyboard lid, curved brass candle brackets, and centered pedals read clearly against the dark wood case.",
+   "why_inside": "The cutaways show a braced gray frame, distinct bass and treble strings, aligned hammers, and linkage beneath the soundboard."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The individually defined keys, open keyboard lid, paneled wood case, and brass candle brackets read clearly in both views.",
+   "why_inside": "Crossing string banks span the soundboard beneath a detailed row of hammers, with pedal hardware visible below."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The finer keyboard, paneled wood case, and paired brass candle brackets give Y convincing upright-piano proportions and detail.",
+   "why_inside": "Y shows the braced frame against the soundboard, angled strings, hammer row, and three distinct pedal linkages."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The finer key spacing, raised keyboard lid, and brass candle brackets give X a convincing full-size upright appearance.",
+   "why_inside": "Y shows distinct bass and treble strings, iron frame braces, and a layered hammer action above the pedal linkage."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The individually defined keys, raised lid, and paired brass candle brackets make the upright immediately recognizable.",
+   "why_inside": "The cutaways show crossed string banks, frame bracing, a wooden soundboard, hammer rows, and distinct pedal linkages."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "piano",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The fine keyboard, raised lid, and paired brass candle brackets look proportionate to the paneled wooden case.",
+   "why_inside": "The braced frame and planked soundboard sit behind dense string banks, with visible pedal linkages below the hammer action."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The heavy green steel door, prominent combination dial, and brass handle read as a 1930s pay-office safe.",
+   "why_inside": "The cutaways show thick wall fill, substantial locking bolts, and shelves holding marked cash bags, a ledger, and coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The heavy door, substantial hinges, combination dial and three-spoke handle give the green steel safe convincing period proportions.",
+   "why_inside": "Thick wall sections and linked door bolts are clear, and the shelves distinctly show bags, a ledger and stacked coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The heavy green steel door, brass dial, substantial handle and hinges give X a convincing 1930s safe exterior.",
+   "why_inside": "X shows thick wall sections and linked door bolts, with shelves holding marked cash bags, a ledger and coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The substantial green steel door, brass combination dial and three-spoke handle give Y a convincing period-safe silhouette.",
+   "why_inside": "Thick wall sections and linked door bolts are visible alongside shelves holding marked cash bags, a ledger and stacked coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The gold PAY OFFICE lettering, green steel panels, dial and lever handle make the period safe immediately recognizable.",
+   "why_inside": "The cutaways show thick wall sections, linked door bolts, marked cash bags, a ledger and distinct coin stacks."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The riveted green case, barrel hinges, combination dial and brass handle clearly suggest a 1930s pay-office safe.",
+   "why_inside": "The cutaway reveals thick layered walls and a locking bar connecting multiple bolts, alongside shelves, cash bags, ledger and coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The PAY OFFICE lettering, restrained green steel panels, and substantial hinges suit a working 1930s floor safe.",
+   "why_inside": "The cutaways show a filled wall section, projecting door bolts, and shelves with numbered bags, ledgers, and coin stacks."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The tall green steel body, gold PAY OFFICE lettering, and substantial hinges make the period safe immediately recognizable.",
+   "why_inside": "Thick wall sections and visible door boltwork frame shelves holding marked cash bags, a ledger, and stacked coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The low plinth, riveted green panels, substantial hinges and brass three-spoke handle give Y a convincing period floor-safe silhouette.",
+   "why_inside": "X shows thick wall sections and linked door bolts, alongside shelves holding cash bags, a ledger and stacked coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The recessed green steel panels, brass dial, spoke handle and banded hinges read clearly as a 1930s floor safe.",
+   "why_inside": "The cutaways show linked door bolts, thick wall sections and distinct shelves for the coins, ledger and labeled cash bags."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The heavy plinth, riveted green panels, brass trim and substantial hinges give X the stronger 1930s floor-safe silhouette.",
+   "why_inside": "Y shows a bolt linkage along the door and layered walls, with bags, ledger and coins clearly arranged inside."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "safe",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The low plinth, substantial hinges, combination dial and brass handle make X read as a 1930s floor safe.",
+   "why_inside": "Thick wall sections and visible linkage behind the door bolts complement shelves stocked with bags, ledger and coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The dark, ribbed iron belly, glowing door gap, and distinct kettle give X a convincing cast-iron stove silhouette.",
+   "why_inside": "Y shows distinct firebrick courses, glowing coals on the grate, an ash pan below, and a visibly hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The dark iron belly, stout feet, and copper kettle read convincingly, though Y shows the ajar door better.",
+   "why_inside": "Both show firebrick, but Y more clearly shows glowing coal on the grate, ash below, and a hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The black iron belly, heavy feet, and ember-lit door gap give X a convincing cast-iron stove silhouette.",
+   "why_inside": "Y shows burning coal on a distinct grate above the ash pan, with firebrick walls and a clearly hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The black iron belly, brass door fittings, copper-colored kettle and short flue make the stove immediately recognizable.",
+   "why_inside": "Staggered firebricks surround glowing coals on a visible grate, and the side cutaway clearly shows the hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The kettle’s arched handle, rounded iron belly, and firelight through the ajar door read clearly from outside.",
+   "why_inside": "The brick-lined firebox shows black coal burning on the grate, ash in the pan below, and a hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The squat iron belly, compact feet, recognizable kettle, and firelight through the ajar door read clearly.",
+   "why_inside": "Staggered firebricks follow the curved firebox, with glowing coals on the grate above a separate ash pan."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Y’s dark cast iron, stocky feet, and rounded belly read more convincingly, though X shows the ajar door better.",
+   "why_inside": "X shows glowing coal on the grate, ash in the pan below, firebrick lining, and a visibly hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The larger kettle and wider, glowing door gap make the lit pot-belly stove easier to recognize.",
+   "why_inside": "Staggered firebricks clearly line the firebox, with glowing fuel on the grate, ash below, and a visibly hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The rounded iron belly and visibly ajar fire door read clearly, with the kettle forward of the short flue.",
+   "why_inside": "Staggered firebricks surround a glowing coal bed above the ash-filled pan, and the side cutaway shows the hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Y’s dark, ribbed iron belly, raised hotplate, copper kettle and short flue make the stove immediately recognizable.",
+   "why_inside": "X shows burning coal on a distinct grate, firebrick around the firebox, ash in the pan and a hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Compact feet suit the squat iron belly, the kettle reads clearly, and firelight shows through the ajar door.",
+   "why_inside": "Staggered firebricks follow the curved firebox, with glowing coals above the grate, ash below, and a visibly hollow flue."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "stove",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The rounded iron belly, compact feet, and low-set fire door give X the more convincing stove silhouette.",
+   "why_inside": "Staggered firebricks follow the curved firebox, glowing coal sits above the ash pan, and the cut flue shows its bore."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "astra",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Visible chocolate behind glass, five-cent markings and three pull drawers make the red enamel cabinet read as a 1930s vendor.",
+   "why_inside": "Three stocked columns align with the drawers above a coin compartment. Y shows the chute clearly but lacks visible stacks."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "astra",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "The red enamel cabinet, gold trim and three pull drawers beneath the glass convincingly suggest a 1930s chocolate vendor.",
+   "why_inside": "The cutaways show stacked bars, aligned drawer mechanisms and a distinct coin chute leading to a filled coin box."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "astra",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Glossy red enamel, period trim, and distinct pull handles beneath the glass make the 1930s machine immediately recognizable.",
+   "why_inside": "The side cutaway shows stacked bars, drawer linkages, and a curved coin chute leading to a box containing coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "fable",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Visible chocolate behind glass, coin slots above pull drawers, and gold trim on red enamel evoke a 1930s machine.",
+   "why_inside": "Three guided stacks align with the drawer assemblies above a coin-filled box. X’s upper cabinet appears empty."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "fable",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Visible chocolate behind glass, numbered pulls, coin hardware and stepped enamel-red trim make the 1930s machine immediately recognizable.",
+   "why_inside": "Stacked bars sit above aligned drawer mechanisms, and a separate side chute leads to a coin-filled box."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "fable",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "The red enamel cabinet, coin slot, visible chocolate stacks and aligned pull drawers clearly identify a period vending machine.",
+   "why_inside": "The cutaways show stacked bars above the drawer mechanism and a dedicated coin chute leading to the coin box."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "opus",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Three pull drawers align with the glazed display columns, and gold pinstriping gives the red cabinet a convincing 1930s finish.",
+   "why_inside": "Guided bar stacks sit directly above their drawers, with a coin-filled box below. The coin chute is less clear."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "opus",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Visible chocolate behind framed glass, numbered drawer pulls, and a coin panel make the red cabinet read clearly.",
+   "why_inside": "The side cutaway shows stacked bars, while the front cutaway reveals drawer linkages and a coin-filled box."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Four pull drawers align with four visible chocolate stacks, and the silver trim sets off the red enamel.",
+   "why_inside": "The cutaways show a continuous chute leading to a coin-filled box, with drawer linkages beneath the chocolate stacks."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "sonnet",
+   "Y": "astra",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "The red enamel cabinet, gold pinstriping, and pull drawers aligned beneath the glass read as a 1930s chocolate vendor.",
+   "why_inside": "The side cutaway shows stacked bars, drawer linkages, and a coin chute leading to a box containing coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "sonnet",
+   "Y": "fable",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Visible chocolate stacks behind glass, a labeled coin slot, and four pull drawers make the red cabinet immediately recognizable.",
+   "why_inside": "The cutaways show stacked bars, drawer linkages, and a continuous coin chute ending above a box containing coins."
+  },
+  {
+   "judge": "gpt-6.2-astra",
+   "prop": "vending",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "The red enamel cabinet has four visible chocolate stacks, each aligned with a distinct framed pull drawer.",
+   "why_inside": "The cutaways show a continuous coin chute ending above a coin-filled box, with drawer linkages beneath the stacks."
+  }
+ ],
+ "judgements": [
+  {
+   "prop": "beehive",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Cleaner stacked boxes, recessed handholds and tidy entrance; X's bulky bar handles and tan band distract.",
+   "why_inside": "Clear excluder, distinct honey versus comb, truly empty roof void; Y has a stray black object there."
+  },
+  {
+   "prop": "beehive",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Better-scaled bees, trimmed gable roof, handle cleats and box seam; X's bees are oversized.",
+   "why_inside": "Frames fill both boxes with distinct honey above and brood comb below; excluder and roof void present."
+  },
+  {
+   "prop": "compressor",
+   "X": "haiku",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Y reads as horizontal compressor with big spoked flywheel on thick concrete bed; X is tank-dominated with thin slab.",
+   "why_inside": "Y shows hollow jacketed cylinder, piston, rod and crank end; X cutaways show no internal mechanism."
+  },
+  {
+   "prop": "compressor",
+   "X": "haiku",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Y reads as horizontal compressor with thick concrete bed, guide frame, big spoked flywheel; X is tank-dominated.",
+   "why_inside": "Y shows hollow bore, piston, rod, crosshead, water jacket; X cutaways are solid with no internals."
+  },
+  {
+   "prop": "compressor",
+   "X": "opus",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "X reads as a horizontal compressor with big flywheel and concrete bed; Y looks like a tank with handwheel.",
+   "why_inside": "X shows hollow bore, piston, rod and jacket walls; Y's cutaways show solid or empty shells only."
+  },
+  {
+   "prop": "compressor",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Elongated horizontal cylinder, clear intake/discharge piping and machined-rim flywheel read more convincingly as a compressor.",
+   "why_inside": "Shows hollow bore, blue water jacket, ringed piston, rod, crosshead guides and crank; X lacks a visible jacket."
+  },
+  {
+   "prop": "compressor",
+   "X": "sonnet",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "X has proper horizontal cylinder, crosshead frame, large spoked flywheel and thick concrete bed; Y resembles a tank.",
+   "why_inside": "X shows hollow bore, piston, rod, crosshead, crank and blue water jacket; Y reveals essentially no internals."
+  },
+  {
+   "prop": "compressor",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "X",
+   "why_outside": "Intake filter, discharge piping, flanged cylinder and bedplate read more clearly as an air compressor.",
+   "why_inside": "Hollow bore with ringed piston, visible blue water jacket, crosshead guide and crank; Y's frame is solid."
+  },
+  {
+   "prop": "piano",
+   "X": "haiku",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Y has visible keyboard, open lid, legs, candle brackets and pedals; X reads as a dark keyless cabinet.",
+   "why_inside": "Y shows strings, iron frame, hammer action, soundboard and pedal rods; X is sparse, lacking frame and strings."
+  },
+  {
+   "prop": "piano",
+   "X": "haiku",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Y has visible keys, open lid, legs, pedals and candle brackets; X is a featureless dark box.",
+   "why_inside": "Y shows frame, strings, hammer action, ribbed soundboard and pedal rods; X is sparse with no strings or frame."
+  },
+  {
+   "prop": "piano",
+   "X": "opus",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "X has visible keyboard, open lid, candle brackets, legs and pedals; Y is a keyless dark box.",
+   "why_inside": "X shows frame, strings, hammer action, soundboard and pedal rods; Y is sparse with no clear frame or strings."
+  },
+  {
+   "prop": "piano",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Finer keys, three pedals, music desk, panelled case, lit candles; more convincing upright proportions and detail.",
+   "why_inside": "Ribbed soundboard, crossed strings, felted hammer action, clear pedal rods and frame; more complete and legible."
+  },
+  {
+   "prop": "piano",
+   "X": "sonnet",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "X has visible keyboard, open lid, legs, pedals and candle brackets; Y reads as a keyless dark cabinet.",
+   "why_inside": "X shows soundboard, strings, frame, hammer action and pedal rods; Y lacks strings and iron frame."
+  },
+  {
+   "prop": "piano",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Finer keyboard, three pedals, lit candles and music desk; proportions and panelling more convincing than Y.",
+   "why_inside": "Finer strings, felted hammers, ribbed soundboard, plate outline and pedal rods; Y coarser though its iron frame is clearer."
+  },
+  {
+   "prop": "safe",
+   "X": "haiku",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Period detail: dial, spoke handle, strap hinges, gold pinstripes and lettering; X is a plain green box.",
+   "why_inside": "Thick filled walls visible in section, recognisable bags, ledger, coin stacks; X has thin walls, blob bags."
+  },
+  {
+   "prop": "safe",
+   "X": "haiku",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Dial, spoke handle, hinges, pinstriping and plinth read as a period safe; X is a plain box.",
+   "why_inside": "Visible filled wall layer, door bolts, shelves, recognisable bags, ledger and coin stacks; X has thin walls, cruder contents."
+  },
+  {
+   "prop": "safe",
+   "X": "opus",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Period detailing: pinstripes, lettering, dial, spoke handle, hinges, plinth and feet; Y is a plain green box.",
+   "why_inside": "Thick filled walls with lining, door bolts, shelves, labelled bags, ledger, coin stacks; Y thin-walled and sparse."
+  },
+  {
+   "prop": "safe",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Legible PAY OFFICE lettering, castor feet, clear hinges, dial and handle; Y's lettering is garbled.",
+   "why_inside": "Thicker filled walls with liner, thicker door with coherent bolt bar; Y's door thin, bolts floating."
+  },
+  {
+   "prop": "safe",
+   "X": "sonnet",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "X has dial, spoke handle, hinges, plinth, pinstriping and clearly open door; Y is a plain green locker.",
+   "why_inside": "X shows filled wall layers, shelves, drawers, tied bags, ledger, coin stacks, door bolts; Y contents are crude blobs."
+  },
+  {
+   "prop": "safe",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Legible pay-office lettering, caster feet, thick bolted door edge; X's lettering garbled and door looks thin.",
+   "why_inside": "Clearly thick filled walls and visible bolt bar in door; X's walls and door section are thin."
+  },
+  {
+   "prop": "stove",
+   "X": "haiku",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Y has true pot-belly silhouette, splayed legs, copper kettle, integrated ash drawer; X is a plain grey sphere.",
+   "why_inside": "Y shows coursed firebrick, grate with black coal and flames, ash pan below, hollow flue; X's ash pan is external."
+  },
+  {
+   "prop": "stove",
+   "X": "haiku",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Barrel pot-belly form, cabriole legs, integrated ash drawer, copper kettle, collared flue; X is a squat monochrome sphere.",
+   "why_inside": "Firebrick, grate, coal with flame, ash pan with ash below, hollow flue all present; X lacks internal ash chamber."
+  },
+  {
+   "prop": "stove",
+   "X": "opus",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Classic pot-belly shape, splayed legs, copper kettle, damper flue, ajar lit door; Y is a plain grey blob.",
+   "why_inside": "Coursed firebrick, grate, coal, flames, enclosed ash pan with ash, hollow flue; Y's lining flat, ash box detached."
+  },
+  {
+   "prop": "stove",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Pronounced pot-belly shape, door clearly ajar with visible fire, open ash drawer; Y is barrel-like, door barely open.",
+   "why_inside": "Brick-patterned lining, coal on grate, ash-filled pan, hollow flue, water in kettle; Y's lining looks like wooden planks."
+  },
+  {
+   "prop": "stove",
+   "X": "sonnet",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Barrel body, cabriole legs, copper kettle, ajar door and short flue read clearly as a pot-belly stove; Y is blobby.",
+   "why_inside": "X shows firebrick, grate, coal with flames, ash pan with ash, hollow flue; Y lacks internal ash pan and coal."
+  },
+  {
+   "prop": "stove",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Rounder pot-belly, door clearly ajar with visible fire, open ash drawer, flue damper; X's door looks nearly closed.",
+   "why_inside": "Coursed firebrick, glowing coal, ash heap, hollow flue, water in kettle; X's lining resembles wooden staves despite clearer grate."
+  },
+  {
+   "prop": "vending",
+   "X": "haiku",
+   "Y": "opus",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Deco styling, visible bar columns, coin slot, numbered pull drawers and signage; X is a plain cabinet.",
+   "why_inside": "Y shows bar columns, coin chute, coin box with coins and drawer springs; X is mostly empty."
+  },
+  {
+   "prop": "vending",
+   "X": "haiku",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Y shows product columns, coin slot signage, small pull drawers, coin door, period trim; X is a plain cabinet.",
+   "why_inside": "Y has coin chute to coin box with coins, drawer mechanism, stacked bars; X mostly empty, no coin box."
+  },
+  {
+   "prop": "vending",
+   "X": "opus",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Deco styling, visible bar columns behind glass, coin plate, numbered pulls and signage; Y is a plain cabinet.",
+   "why_inside": "X has coin chute, mechanism shelf, coin box and bar columns; Y is mostly empty with two trays."
+  },
+  {
+   "prop": "vending",
+   "X": "opus",
+   "Y": "sonnet",
+   "outside": "Y",
+   "inside": "Y",
+   "why_outside": "Clear pull drawers under each bar column, labelled coin slot and coin door; X's drawers are tiny tabs.",
+   "why_inside": "Continuous coin chute into coin box with visible coins, plus drawer mechanisms and bar stacks; X mostly empty."
+  },
+  {
+   "prop": "vending",
+   "X": "sonnet",
+   "Y": "haiku",
+   "outside": "X",
+   "inside": "X",
+   "why_outside": "Period vending machine look: glass showing bar columns, four pull drawers, coin slot, signage, chrome trim, feet.",
+   "why_inside": "Coin chute into coin box with coins, drawer mechanism and stacked bar columns; Y mostly empty."
+  },
+  {
+   "prop": "vending",
+   "X": "sonnet",
+   "Y": "opus",
+   "outside": "X",
+   "inside": "Y",
+   "why_outside": "Clear pull drawers, glass window with bar columns, coin slot and coin door; Y's drawers are barely legible.",
+   "why_inside": "Metal coin chute behind the coin mechanism feeding a coin box, drawer mechanism, stock; X's chute is implausible."
+  }
+ ]
+}

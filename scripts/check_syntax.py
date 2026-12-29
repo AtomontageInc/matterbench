@@ -7,7 +7,7 @@ import re
 import tempfile
 from pathlib import Path
 
-from matterbench.adapters import IMAGE, isolated_parse
+from matterbench.adapters import IMAGE, SYNTAX_IMAGE, isolated_parse
 from matterbench.budget import Clock
 from matterbench.bundles import open_example
 from matterbench.core import command, digest, read, write
@@ -63,8 +63,9 @@ def verify_rows(rows, reports):
         raise ValueError("Missing practical model trial")
 
 
-def check(archive):
-    image = command(["docker", "image", "inspect", "--format", "{{.Id}}", IMAGE])
+def check(archive, *, parser_only=False):
+    tag = SYNTAX_IMAGE if parser_only else IMAGE
+    image = command(["docker", "image", "inspect", "--format", "{{.Id}}", tag])
     if not image:
         raise ValueError("Build the trusted offline worker image first")
     results = []
@@ -110,7 +111,7 @@ def check(archive):
                     and request["seed"] == config["sample_seed"]
                     and raw == strip_wrapping((evidence / "response.txt").read_text())
                 )
-            parsed = isolated_parse(raw, language, Clock(30))
+            parsed = isolated_parse(raw, language, Clock(30), parser_only=parser_only)
             entry.update(parsed)
             entry["state"] = (
                 "match"
@@ -139,13 +140,16 @@ if __name__ == "__main__":
         help="Check all practical model submissions and compare trials.csv",
     )
     parser.add_argument("--log", type=Path)
+    parser.add_argument(
+        "--parser-only", action="store_true", help="Use the local image built from Dockerfile.syntax"
+    )
     options = parser.parse_args()
     if options.release == bool(options.archive):
         parser.error("Choose --release or supply one or more ZIP paths")
     if options.log and options.log.exists():
         raise SystemExit("Use a new log path")
     archives, rows = release_sources(Path("examples")) if options.release else (options.archive, None)
-    report = [check(path) for path in archives]
+    report = [check(path, parser_only=options.parser_only) for path in archives]
     if rows is not None:
         verify_rows(rows, report)
     if options.log:

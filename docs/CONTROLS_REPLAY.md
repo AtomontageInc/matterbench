@@ -1,5 +1,7 @@
 # Sensitivity to the Three.js starter
 
+> Historical record from the superseded release. Use commit `0206211` for its code and evidence. See [current native comparisons](COMPARISON_RESULTS.md).
+
 This post hoc check follows the [paired source test](SOURCE_PILOT.md) and [documentation follow-up](SOURCE_GUIDE_PILOT.md). It was planned after inspecting JavaScript failures and before the additional browser replays. The original task, source, scores and order remain unchanged.
 
 ## Question

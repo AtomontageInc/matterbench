@@ -17,12 +17,19 @@ dependencies = [
 
 [project.scripts]
 matterbench = "matterbench.cli:main"
+matterfactory = "matterfactory.cli:main"
+matterlibrary = "matterfactory.matterlibrary:main"
 
-[tool.setuptools]
-packages = ["matterbench"]
+[tool.setuptools.packages.find]
+include = ["matterbench", "matterfactory"]
+namespaces = false
 
 [tool.setuptools.package-data]
 matterbench = ["web/*", "viewer/*", "guides/*", "farm/*"]
+matterfactory = ["web/*", "log_assets/*", "lua/*.lua", "lua/legacy/*.txt", "lua/features/*.lua", "checks/*.lua", "briefs/*.md"]
+
+[tool.setuptools.data-files]
+"share/matterfactory/evidence" = ["website/bench/data/*.json"]
 
 [dependency-groups]
 dev = ["pytest==9.2.0", "ruff==0.15.7"]
@@ -32,3 +39,5 @@ line-length = 108
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = ["archived_renderer: requires the assets or runtime of the retired scene viewer"]
+addopts = "-m 'not archived_renderer'"

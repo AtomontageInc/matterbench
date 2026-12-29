@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data: blob:; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Town Works · MatterLibrary</title>
+  <style>@@STYLE@@</style>
+</head>
+<body>
+  <header>
+    <div><span class="brand"><img alt="" width="34" height="34" src="data:image/svg+xml;base64,@@MARK@@">MatterLibrary</span>
+      <span class="sub">Town Works</span>
+      <a class="vm" href="https://virtualmatter.ai/"><img alt="Virtual Matter" width="733" height="204" src="data:image/webp;base64,@@WORDMARK@@"></a>
+    </div>
+  </header>
+  <main>
+    <div class="title">
+      <div><p class="eyebrow" id="type">Town Works</p><h1 id="title">Building editor</h1></div>
+      <div id="metrics"></div>
+    </div>
+    <div class="editor">
+      <article>
+        <div class="stage">
+          <div class="tools">
+            <button type="button" id="reset" title="Reset view and motion" aria-label="Reset view and motion"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.4 7.1M3 4v7h7"/></svg></button>
+            <button type="button" id="out" aria-label="Zoom out">−</button>
+            <button type="button" id="in" aria-label="Zoom in">+</button>
+          </div>
+          <div id="view"></div>
+          <div class="message" role="status" id="status">Preparing the first layout…</div>
+          <div class="motion">
+            <button id="action" disabled>Open</button>
+            <button id="cue" disabled>Bell</button>
+          </div>
+          <span id="pose">Drag to turn</span>
+        </div>
+        <div class="inspect">
+          <label>Part<select id="part"><option value="">All parts</option></select></label>
+          <label>Material<select id="material"><option value="0">All materials</option></select></label>
+          <label class="slice">Section<select id="axis"><option value="z">Front</option><option value="x">Side</option><option value="y">Top</option></select></label>
+          <label class="depth"><span id="mm">Whole</span><input id="depth" type="range" min="0" max="1000" value="1000" aria-label="Section depth"></label>
+          <span id="count" hidden></span>
+        </div>
+      </article>
+      <aside>
+        <div role="group" aria-label="Building type" id="kinds" class="tabs">
+          <button data-group="fort" aria-pressed="true">Forts</button>
+          <button data-group="home" aria-pressed="false">Town buildings</button>
+        </div>
+        <div>
+          <div class="labelrow"><h2>Style</h2><button class="link" id="restore">Use defaults</button></div>
+          <div class="style" role="group" id="styles" aria-label="Style"></div>
+        </div>
+        <div id="dimensions"></div>
+        <div>
+          <div class="labelrow"><h2>Wall finish</h2><span id="hex"></span></div>
+          <div id="colors" role="group" aria-label="Wall finish">
+            <button id="original" title="Original finish" aria-label="Original finish"><svg viewBox="0 0 24 24"><path d="M5 6h9a6 6 0 1 1 0 12H7M9 2 5 6l4 4"/></svg></button>
+            <label id="customLabel" title="Custom colour"><input id="custom" type="color" aria-label="Custom colour"></label>
+          </div>
+        </div>
+        <div class="save">
+          <button class="primary" id="kit" disabled>Save Lua kit <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button>
+          <button id="json" disabled>Save JSON</button>
+        </div>
+        <small id="notice" role="status">Works offline. No model or sign-in required.</small>
+      </aside>
+    </div>
+    <div class="bottom">
+      <p id="description"></p><p id="scale"></p>
+    </div>
+    <details>
+      <summary>Using these recipes in Virtual Matter</summary>
+      <p>Drag to rotate and pinch or scroll to zoom. Open the entrance, then adjust Section to see the stairs, walls and furniture. The preview samples the recipe locally. It does not open a hosted world.</p>
+      <p>Use Save Lua kit for editable voxel construction scripts, input and motion controls, sound effects and installation notes. Use Save JSON to import the design into MatterFactory. The kit still needs to be baked in Studio and placed at the indicated scale.</p>
+      <p>The timber hill fort represents an invented community. The four fort styles are original game designs.</p>
+    </details>
+  </main>
+  <script>const CATALOG=@@SELECTION@@;</script>
+  <script>@@VOLUME@@</script>
+  <script>@@TOWN@@</script>
+</body>
+</html>

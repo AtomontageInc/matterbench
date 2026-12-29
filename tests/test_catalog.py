@@ -2,7 +2,7 @@ from copy import deepcopy
 from pathlib import Path
 
 import pytest
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import catalog, check_task, ident, read, suite, write
 from matterbench.fixtures import generate
 from matterbench.plan import allocate, plan

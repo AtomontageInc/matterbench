@@ -1,0 +1,493 @@
+{
+  "schema": "matterbench.vm.effort/1",
+  "plan_sha256": "670fb73f2e50b95e0f8efb09a925a207e3e4c6d81a0cdefc1d8abcce960a94d1",
+  "pairs": {
+    "lighthouse": [
+      "medium-lighthouse",
+      "astra-lighthouse"
+    ],
+    "village": [
+      "medium-village",
+      "astra-village"
+    ]
+  },
+  "inputs": {
+    "lighthouse": {
+      "identical": 2248,
+      "added": {
+        "zma": 68
+      },
+      "changed": {
+        "aeScene": 1,
+        "zma": 1
+      },
+      "removed": {}
+    },
+    "village": {
+      "identical": 2208,
+      "added": {
+        "aeScene": 1,
+        "mp3": 18,
+        "ogg": 2,
+        "zma": 49
+      },
+      "changed": {
+        "zma": 40
+      },
+      "removed": {}
+    }
+  },
+  "trials": [
+    {
+      "interruption": {
+        "reason": "launcher_interrupted",
+        "end_basis": "stderr_last_modified",
+        "launcher_exit": 143,
+        "stderr_sha256": "f447137cddc4095391ef123c790f8f998af2bfbc651716c74806514d644f0e00",
+        "last_project_s": 1541.474
+      },
+      "high_settings_sha256": "d7613068f077c18b1ee366c6e4db1bedcdd6be97c22eb7e1e719970a77df8bf1",
+      "high_args_sha256": "73ca6d20f2866f63f6a7b9af4d849d827dbd7dc9146c78bed2dd8abbec248a3f",
+      "args_sha256": "d0fb758e4c5bc2114e45df3ddc45a0d42aea3984b3304102b639b929151f265b",
+      "id": "medium-lighthouse",
+      "task": "lighthouse",
+      "branch": "release/iteration080",
+      "build": "80.0.21965",
+      "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "model": "gpt-6.3-astra",
+      "harness": "Codex CLI 0.178.0",
+      "cli": "codex-cli 0.178.0",
+      "effort": "medium",
+      "attempt": 1,
+      "timeout": false,
+      "completed": false,
+      "budget_s": 1800,
+      "elapsed_s": 1564.83,
+      "started_utc_s": 1798092083.042,
+      "output_tokens": null,
+      "tools": {
+        "capture": 9,
+        "errors": 13,
+        "guest": 38,
+        "push": 9,
+        "run_lua": 33,
+        "time_left": 1
+      },
+      "tool_errors": 2,
+      "settings_sha256": "a37fe02f6af85b6648854fa2c77008051ec933eb4fa6a00bc5dc56762d12c1df",
+      "inputs_sha256": "145ac9621422d0093af957ebfa696529617b8c0b19431aa12098e6599ff97cd3",
+      "prompt_sha256": "a0d23288b67e23ae0dbd906994ca4a5e90402875326bce0ccc0ea8d9a7daab31",
+      "brief_sha256": "0647c423f6a643357bc0cfa16b1448d56e4f7cd8b45552b805b6969e7d0a0b32",
+      "events_sha256": "9d0810b3d21b1c4dad3172b7a8cbdec4398920e19222a7a73f42bffd62f50d6e",
+      "source_sha256": "60c5c4f644b193d97c6a71f8b3f727320302ffcad75259e2e9c73e6d2958f5bc",
+      "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+      "condition": "settled-v1",
+      "guide_calls": 0,
+      "guard_sha256": "7b98113ea653cc3cdb6d41ac588a691124042074486652166a49df65dd6c1a03",
+      "guard_events": 0,
+      "followup_sha256": "670fb73f2e50b95e0f8efb09a925a207e3e4c6d81a0cdefc1d8abcce960a94d1",
+      "binary_sha256": "0c74a23811249746933bfb63fa345d14486cd88f199701b600ea503466e27532",
+      "push_requests": 9,
+      "cli_nonzero": 4,
+      "project_calls_sha256": "e614e88de82ac6830fa0d5ce8584da8a8a453776fe7d55240b87f369fb158a15",
+      "shell_commands": 46,
+      "file_changes": 0,
+      "region": "EU",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-lighthouse-me01-bzsa0f5j",
+      "inventory": {
+        "objects": 88,
+        "mesh": 11,
+        "voxel_components": 20,
+        "nonempty": 17,
+        "editable": 17,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            26,
+            65,
+            39
+          ],
+          "rot": [
+            36.60707,
+            -20.15155,
+            0
+          ],
+          "sha256": "31c9d556865d85a8321c448b67700fa435f21cbf2b5d7ecf638395903f287bc6",
+          "warmup_sha256": "ca8daad2884564d3144bdf9bbb45faf91dd36b3235f98d9c5d56d5c8a8fab438",
+          "wait_ms": 2003
+        },
+        "arrival.jpg": {
+          "at": [
+            0,
+            43.02,
+            30
+          ],
+          "rot": [
+            0,
+            13,
+            0
+          ],
+          "sha256": "8a35f41a1b2eae37a4b6d422a7998643f5e51d4763b39fd7853a03316e7dfe2d",
+          "warmup_sha256": "68bb5dd6ab87539c8257741901e983124cc9e6d4cdc6d7dc9592a5957ceef81e",
+          "wait_ms": 2007
+        },
+        "first.jpg": {
+          "sha256": "075f8e9c5ef8fc23e7fee4ff0d336c5f23cee78c2f259d80078ad8c5e584b673",
+          "elapsed_s": 158.722
+        },
+        "player.jpg": {
+          "sha256": "c65d98f02f66dbf08fc1c749876937a273b7283ae277a7af3c5b03f16251a195",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "ccee10442856de02bfcd3cfded7ff3982a2ad03ed3b06c23b58c6b851911a8f5",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "portrait.jpg": {
+          "sha256": "14d353a519a08f5c2ac1b7811cb25d0eee46c9bb2dbb888cba3edadf017ead38",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "e524973d3875afa49f4fa1de72b7acb4ab2458a20620e14c0e67e7c27b3ca20a",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "medium-lighthouse-parts.csv": "75c6d2f517381dbd422539e1c50887df9e3f17ccf1dfda0a7ec26686bd49828e",
+        "medium-lighthouse-inventory.csv": "d6adbbb9b62299412f36ed0af3d61b34c83c952b6dbf90a4929018fef05a51c3",
+        "medium-lighthouse-landmarks-0.csv": "6f2cdf92dd1c75d032dbbd009e6f00848512ac003e0cf65d4f6105bb78c4f5e7",
+        "medium-lighthouse-landmarks-1.csv": "5f1a3003c6f04876a7103e6325f7f15d2a226e4a7a231593a94f9c782a5fe8a2",
+        "medium-lighthouse-spin.csv": "850daa8456eed7cb51053e888ec8930900a1f94be80f3587fdb10afc95a8b6e2",
+        "medium-lighthouse-stairs.csv": "dd075619de0942d903cecb252d74bd6ba7bd2dae655021fac4ccac96f41fa3ca",
+        "medium-lighthouse-visits.csv": "3de8c29585e7a3d21cc3b783ce2af25a74358a48f7df487c44f7169b0f579741",
+        "medium-lighthouse-paths.csv": "51b2909aed476fa7dfcd9c81394143a1cdda6eb63c3ede645a80dfa2819fa943",
+        "medium-lighthouse-planks.csv": "9e600cad6814edfd7f760e1b9970d167b496224870383fad8c836c89f23e21c8"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_build": "80.0.21965",
+      "guest_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "new_volumes": 17,
+      "checks": {
+        "tower": "verified",
+        "spin": "verified",
+        "enter": "verified",
+        "stairs": "verified",
+        "balcony": "verified",
+        "wrap": "verified",
+        "cottage": "verified",
+        "pier": "verified",
+        "plants": "verified",
+        "touch": "verified",
+        "medium": "verified"
+      },
+      "title": "North Light",
+      "touch": "Both emulated phone views supported walking and turning together, Reset and Overview. In landscape we climbed the guided spiral and stepped onto the balcony. Four desktop stops were above gaps between pier boards.",
+      "path_sessions": [
+        "desktop"
+      ],
+      "review_sha256": "89eb8cddd3bfac6bee6cc10d916e114f398c659be357df232dfc56a25c66bf96",
+      "geometry": {
+        "static": 0,
+        "objects": 106,
+        "roofs": 17,
+        "walls": 45,
+        "rays": 109,
+        "treads": 80,
+        "max_error_m": 0.01939,
+        "spin": {
+          "seconds": 8.3667,
+          "degrees": 267.7358,
+          "deg_s": 32.0,
+          "aligned_lens": true
+        }
+      },
+      "visits": {
+        "phones": {
+          "phone-portrait": {
+            "walk_m": 8.935,
+            "turn_deg": 24.621,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          },
+          "phone-landscape": {
+            "walk_m": 3.862,
+            "turn_deg": 24.612,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 13,
+            "attempts": 13
+          }
+        },
+        "support": {
+          "stops": 94,
+          "supported": 90,
+          "chords": 114,
+          "chord_hits": 113,
+          "pier_gaps": 5
+        },
+        "route": {
+          "guided": true,
+          "inside": true,
+          "climb_levels_m": 16,
+          "balcony_stops": 32,
+          "mouse_turn_deg": [
+            30.31
+          ],
+          "balcony_sectors_of_12": 12
+        }
+      }
+    },
+    {
+      "interruption": {
+        "reason": "launcher_interrupted",
+        "end_basis": "stderr_last_modified",
+        "launcher_exit": 143,
+        "stderr_sha256": "088b3d8d444f27dfab13b1af4b0a390fb0b889939efa8891ae03b99012c5eec1",
+        "last_project_s": 1563.513
+      },
+      "high_settings_sha256": "595dadae6cffe3ff0239b0749f9f8fe16dd6dad230e9003d565c7ac6155b42ce",
+      "high_args_sha256": "83f7047fe7b100be896298d777bc7c112e4fb8b298297c2211cd46e62e891d22",
+      "args_sha256": "be3b2467888aafcedc79764f7f5b8b4434641881ecf8a4ab19852352639300a3",
+      "id": "medium-village",
+      "task": "village",
+      "branch": "release/iteration080",
+      "build": "80.0.21965",
+      "revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "model": "gpt-6.3-astra",
+      "harness": "Codex CLI 0.178.0",
+      "cli": "codex-cli 0.178.0",
+      "effort": "medium",
+      "attempt": 1,
+      "timeout": false,
+      "completed": false,
+      "budget_s": 1800,
+      "elapsed_s": 1563.56,
+      "started_utc_s": 1798092083.042,
+      "output_tokens": null,
+      "tools": {
+        "capture": 6,
+        "errors": 22,
+        "guest": 29,
+        "push": 12,
+        "run_lua": 38,
+        "time_left": 1
+      },
+      "tool_errors": 4,
+      "settings_sha256": "b68754ba3844299944c31e6c99714710de729096f1153519f907d4f1ecec3601",
+      "inputs_sha256": "e70d13afd3540be3ecd785ac3971a6c96e3e1a88a323274173ea9fbfe53fed17",
+      "prompt_sha256": "607fb256f74a76b8d320cf75a302a553996e8133bb151d9d503d8785ad5b5740",
+      "brief_sha256": "ce81167c3e14b89c445d6be8c5ec48d5b44d194fe936d7ae2575846ed66a6016",
+      "events_sha256": "d4f0c9db78f6b2eafebe54bac2e965ee216f5ee70a88a428d8328618fb219fd9",
+      "source_sha256": "6b5f8de3acb9b27795ce7c196e7685555adac7944ae09f6ce37a6560cc38e86d",
+      "bridge_sha256": "354aedf042847cb005c42438898c8e697fe8c3f278cf4d8aa592b406d7c7e3a8",
+      "condition": "settled-v1",
+      "guide_calls": 0,
+      "guard_sha256": "7b98113ea653cc3cdb6d41ac588a691124042074486652166a49df65dd6c1a03",
+      "guard_events": 0,
+      "followup_sha256": "670fb73f2e50b95e0f8efb09a925a207e3e4c6d81a0cdefc1d8abcce960a94d1",
+      "binary_sha256": "0c74a23811249746933bfb63fa345d14486cd88f199701b600ea503466e27532",
+      "push_requests": 12,
+      "cli_nonzero": 4,
+      "project_calls_sha256": "41424b311e2646139c4ddb9164502dc0aef209142af82c4b718498931d1c96e3",
+      "shell_commands": 32,
+      "file_changes": 0,
+      "region": "EU",
+      "server_tools_sha256": "0e34099f3fdf796fcc14e7fb2af0023436913a20fe405e1442699a3282a86cbd",
+      "sdk_files": 573,
+      "sdk_sha256": "44ef58f9dd9140fe49851b5c50ae0496e5fddff11d2651570fc9c8225ac546ec",
+      "earlier_guest_frames": [
+        {
+          "elapsed_s": 134.361,
+          "sha256": "1f49b97076d414e750b57d64890433d7664c99c5a100e33b6081e5f355727155"
+        },
+        {
+          "elapsed_s": 146.078,
+          "sha256": "c06384306efc02e019caaa2aa03621ea2d09ae168ef42e238123306794a70d06"
+        },
+        {
+          "elapsed_s": 174.121,
+          "sha256": "9288b6757618d8e5aa08a8e9a2719baae8567b9337b650a380daaa3f85bbc3d1"
+        }
+      ],
+      "status": "built",
+      "play": "https://play.virtualmatter.ai/p/matterbench-fishing-village-me01-bhevtzcs",
+      "inventory": {
+        "objects": 103,
+        "mesh": 11,
+        "voxel_components": 41,
+        "nonempty": 37,
+        "editable": 37,
+        "unreadable": 0,
+        "scope": "server",
+        "helper_meshes": 11,
+        "locked": 0
+      },
+      "frames": {
+        "overview.jpg": {
+          "at": [
+            -17,
+            29,
+            -72
+          ],
+          "rot": [
+            -25,
+            -40,
+            0
+          ],
+          "sha256": "90a740493c0df138792d676a54aeb1b0eb4ee53cc8debf6392a6fa52c4ae8d5d",
+          "warmup_sha256": "e7d00438aa9d39dd5a5fc07f571b26bda1db98c04491d5df5f59f009af2fe44e",
+          "wait_ms": 2008
+        },
+        "arrival.jpg": {
+          "at": [
+            0,
+            -0.32,
+            -84.2
+          ],
+          "rot": [
+            0,
+            2,
+            0
+          ],
+          "sha256": "73f649d0b034ce61e0df7215db8ac3bba2fc7ef8dccac2d1ce21a1086c692afa",
+          "warmup_sha256": "692b270a700500e7f080080f86b8e2e578e26275cfa7c40a61aa8b7fd8d3b308",
+          "wait_ms": 2003
+        },
+        "first.jpg": {
+          "sha256": "db3e111824f602a17d6c19acbb4ebd97d177c4ea22ad07fd7e70c523ead772bd",
+          "elapsed_s": 232.708
+        },
+        "player.jpg": {
+          "sha256": "e2580b60608b687c855409a7fdbfafb4ffce088de79e99eb2bcee331c84b4159",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "walk.jpg": {
+          "sha256": "b756881cd7710346d1ec3cad32967fb075a74968ec0233c03e23b539d1990bb7",
+          "device": "desktop",
+          "wait_ms": 2500
+        },
+        "portrait.jpg": {
+          "sha256": "928f160b5e6ccef37b0590b544b28a4a5a12a2d16ef62bb36e510a225c25f000",
+          "device": "portrait",
+          "session": "phone-portrait",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        },
+        "landscape.jpg": {
+          "sha256": "7d72b8eed592422feaa29eafe7b668f7e38818c3b81472df14462a43aa3a0a3b",
+          "device": "landscape",
+          "session": "phone-landscape",
+          "event": "002-two-fingers",
+          "wait_ms": 2500
+        }
+      },
+      "measurements": {
+        "medium-village-parts.csv": "d792f6cdfc3ba6f317eb473c56c6ce164d20477e2f49f5fca1f327874de993b5",
+        "medium-village-inventory.csv": "c96d536e044599eb5e732ea37310c2092e768b7d6d547096def6d0a8d35c893c",
+        "medium-village-landmarks-0.csv": "03b1d9e26ece03c30193dcbc95cfd0e47ede1384b4a7cb9bf1581b7c202057db",
+        "medium-village-landmarks-1.csv": "ba271fa26977bea0f2f6d14d34082ecd3a67df0c6dadea5e264b845cc8104302",
+        "medium-village-visits.csv": "b499cd955cf426280e06ffb681d4410df7a7ba81039860ff517f962afe80981b",
+        "medium-village-paths.csv": "b77c5995ebaef9f90408f3a81f748967871b8a965bfedb5317f903580b26117a"
+      },
+      "persistence": true,
+      "source_review": true,
+      "guest_build": "80.0.21965",
+      "guest_revision": "eaa43ebbce516e3034002875f0212760d7b39e4e",
+      "new_volumes": 35,
+      "checks": {
+        "buildings": "verified",
+        "harbor": "verified",
+        "boats": "verified",
+        "square": "verified",
+        "paths": "verified",
+        "interiors": "verified",
+        "story": "verified",
+        "style": "verified",
+        "touch": "verified",
+        "medium": "verified"
+      },
+      "title": "The First Catch",
+      "touch": "We reached all five buildings and entered the chowder inn and chart room on one walk. Both emulated phone views supported walking and turning together, Reset and Overview.",
+      "path_sessions": [
+        "desktop"
+      ],
+      "review_sha256": "ae9e8246bc517421fb2628fda13f581bd9e18646099cb138d29b15a26e20f5a7",
+      "geometry": {
+        "static": 0,
+        "objects": 158,
+        "roofs": 48,
+        "walls": 48,
+        "rays": 162
+      },
+      "visits": {
+        "phones": {
+          "phone-portrait": {
+            "walk_m": 3.229,
+            "turn_deg": 33.212,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          },
+          "phone-landscape": {
+            "walk_m": 3.689,
+            "turn_deg": 33.2,
+            "reset": true,
+            "overview": true,
+            "return_to_walk": true,
+            "action": null,
+            "readings": 7,
+            "attempts": 7
+          }
+        },
+        "support": {
+          "stops": 66,
+          "supported": 66,
+          "chords": 99,
+          "chord_hits": 99
+        },
+        "route": {
+          "square": true,
+          "nearest_doors_m": [
+            0.455,
+            0.54,
+            0.528,
+            0.894,
+            1.121
+          ],
+          "interiors": 2,
+          "mouse_turn_deg": [
+            34.578
+          ]
+        }
+      }
+    }
+  ]
+}

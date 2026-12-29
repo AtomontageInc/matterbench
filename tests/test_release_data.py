@@ -14,6 +14,39 @@ FETCH = runpy.run_path("scripts/fetch_examples.py")
 ARCHIVE = "exp-ab1234567890-001.zip"
 
 
+def test_clean_checkout_requires_all_three_checks_and_reports_browser_timeouts():
+    check = runpy.run_path("scripts/cleanroom.py")["check_signal"]
+    checks = [dict(id=k, status="pass") for k in ("walk", "spin", "switch")]
+    grade = dict(status="success", checks=checks, total=3, passed=3)
+    check(grade, "initial run")
+    with pytest.raises(RuntimeError, match="switch missing"):
+        check({**grade, "checks": [checks[0], checks[1], checks[0]]}, "re-evaluation")
+    with pytest.raises(RuntimeError, match="spin fail"):
+        check({**grade, "checks": [checks[0], dict(id="spin", status="fail"), checks[2]]}, "initial run")
+    grade.update(
+        status="infrastructure_error",
+        errors=['private diagnostic · Timeout 12000ms exceeded. waiting for locator("#hud[hidden]")'],
+        checks=[dict(id=k["id"], status="review") for k in checks],
+        passed=0,
+    )
+    with pytest.raises(RuntimeError, match="re-evaluation .*12000 ms waiting for the first frame") as error:
+        check(grade, "re-evaluation")
+    assert "private diagnostic" not in str(error.value)
+
+
+def test_pilot_only_restore_checks_both_inventories():
+    full = FETCH["entries"](Path("examples"))
+    pilots = FETCH["pilot_entries"](full)
+    assert len(pilots) == 15
+    assert "exp-9e403da8046d-001.zip" in pilots
+    assert "exp-3e9af76174be-001.zip" not in pilots
+    chosen = next(iter(pilots))
+    with pytest.raises(ValueError, match="checksum list"):
+        FETCH["pilot_entries"]({**full, chosen: "0" * 64})
+    with pytest.raises(ValueError, match="checksum list"):
+        FETCH["pilot_entries"]({k: v for k, v in full.items() if k != chosen})
+
+
 def test_released_history_standalone(monkeypatch, tmp_path):
     def no_git(*args, **kwargs):
         pytest.fail("Released history must not need Git")
@@ -40,7 +73,7 @@ def test_archive_download_checks_before_writing_and_retains_prior(tmp_path):
     def response(data):
         f = io.BytesIO(data)
         f.status = 200
-        f.geturl = lambda: FETCH["HOST"] + "/downloads/" + ARCHIVE
+        f.geturl = lambda: FETCH["HOST"] + "/" + ARCHIVE
         opener.open.return_value = f
 
     response(data + b"!")
@@ -55,6 +88,10 @@ def test_archive_download_checks_before_writing_and_retains_prior(tmp_path):
         FETCH["fetch"](path, expected, opener)
     assert path.read_bytes() == b"retain this"
     assert opener.open.call_count == 2
+    assert opener.open.call_args.args[0].full_url == (
+        "https://raw.githubusercontent.com/AtomontageInc/matterbench/"
+        "2479b33b9e4f21d3da610613c6dadf63f7789d88/examples/" + ARCHIVE
+    )
     assert opener.open.call_args.args[0].get_header("User-agent").startswith("MatterBench/")
 
 

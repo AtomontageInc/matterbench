@@ -12,6 +12,14 @@ from matterbench.fixtures import generate
 from matterbench.replay import load_world, local_player, message
 
 
+def test_unknown_replay_browser_cannot_start_a_worker(tmp_path):
+    from matterbench.browser import inspect
+
+    with pytest.raises(ValueError, match="Unsupported replay browser"):
+        inspect({}, tmp_path, "signal", 1, client="unexpected")
+    assert not list(tmp_path.iterdir())
+
+
 def event(**fields):
     entry = dict(op="update", pos=[0, 0, 0], items=[True] * 10, unlocked=False, epoch=0)
     entry.update(fields)
@@ -35,7 +43,13 @@ def test_bad_event_shape(bad):
         message(event(**bad), 10)
 
 
-def test_scoped_replay(checkout):
+@pytest.fixture
+def inert_page(monkeypatch):
+    """Test the local HTTP and WebSocket boundaries without including a retired viewer."""
+    monkeypatch.setattr("matterbench.replay.assets", lambda: {"index.html": b'<html lang="en"></html>'})
+
+
+def test_scoped_replay(checkout, inert_page):
     world = generate("signal", 1, None, "fixture")
     with pytest.raises(ValueError, match="cooperative"), local_player(world, shared=True):
         pass
@@ -51,7 +65,7 @@ def test_scoped_replay(checkout):
             conn.close()
             return r.status, body
 
-        assert get(p.path)[0] == 200
+        assert get(p.path) == (200, b'<html lang="en"></html>')
         assert get(p.path + "world.json") == (200, encode(world).encode())
         for path in (
             "/",
@@ -85,7 +99,7 @@ def test_private_replay_rejects_source_changes(checkout):
         load_world(tid)
 
 
-def test_only_two_clients_and_reset_invalidates_old_updates(checkout):
+def test_only_two_clients_and_reset_invalidates_old_updates(checkout, inert_page):
     world = generate("treasure", 1, None, "fixture")
     with local_player(world, shared=True) as (url, stats):
         address = url.replace("http:", "ws:") + "session"

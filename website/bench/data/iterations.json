@@ -1,0 +1,999 @@
+{
+  "iterations": [
+    {
+      "api_sha256": "5e9ca5198c0dba7c54cf91c97b8f34467f0b9319d1e88a7b5a81bbc958703696",
+      "branch": "release/iteration079",
+      "build": "79.0.21824",
+      "declared": [
+        "Box",
+        "Capsule",
+        "Cylinder",
+        "Polyhedron",
+        "Sphere",
+        "Vox:Add",
+        "Vox:Copy",
+        "Vox:Deflate",
+        "Vox:Inflate",
+        "Vox:Paint",
+        "Vox:Remove",
+        "Vox:SmoothNormals",
+        "Vox:Smoothen",
+        "Vox:Subtract",
+        "Vox:flushEdits",
+        "Vox:pendingEdits"
+      ],
+      "functions": [
+        "Box",
+        "Capsule",
+        "Cylinder",
+        "Polyhedron",
+        "Sphere",
+        "Vox:Add",
+        "Vox:Copy",
+        "Vox:Deflate",
+        "Vox:Inflate",
+        "Vox:Paint",
+        "Vox:Remove",
+        "Vox:SharpNormals",
+        "Vox:SmoothNormals",
+        "Vox:Smoothen",
+        "Vox:Subtract",
+        "Vox:flushEdits",
+        "Vox:pendingEdits"
+      ],
+      "observations": [
+        {
+          "depth": [
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            "..............................jjjjjjjjjjjj...............................",
+            "..........................iiiiiiiiiiiiiiiiiiii...........................",
+            ".....................hhhhhhhhhhhhhhhhhhhhhhhhhhhhhh......................",
+            "....................gggggggggggggggggggggggggggggggg.....................",
+            "..................gggggggggggggggggggggggggggggggggggg...................",
+            ".................ffffffffffffffffffffffffffffffffffffff..................",
+            "..............eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee...............",
+            ".............dddddddddddddddddddddddddddddddddddddddddddddd..............",
+            "............dddddddddddddddddddddddddddddddddddddddddddddddd.............",
+            "...........cccccccccccccccccccccccccccccccccccccccccccccccccc............",
+            "..........bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb...........",
+            ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa..........",
+            ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa..........",
+            "........ZZZZZZZZZZZZZZZZZZZZZZZZaaaaaaaaZZZZZZZZZZZZZZZZZZZZZZZZ.........",
+            ".......YYYYYYYYYYYYYYYYYYYYYYaaabbbbbbbbaaaYYYYYYYYYYYYYYYYYYYYYY........",
+            ".......XXXXXXXXXXXXXXXXXXXYZZbbbddddddddbbbZZYXXXXXXXXXXXXXXXXXXX........",
+            "......XXXXXXXXXXXXXXXXXXXXZbbccceeeeeeeecccbbZXXXXXXXXXXXXXXXXXXXX.......",
+            "......WWWWWWWWWWWWWWWWWWXZacceeeffffffffeeeccaZXWWWWWWWWWWWWWWWWWW.......",
+            ".....VVVVVVVVVVVVVVVVVVXYacddfffhhhhhhhhfffddcaYXVVVVVVVVVVVVVVVVVV......",
+            ".....UUUUUUUUUUUUUUUUUWYabdffgggiiiiiiiigggffdbaYWUUUUUUUUUUUUUUUUU......",
+            ".....UUUUUUUUUUUUUUUUUYZbdeggiiijjjjjjjjiiiggedbZYUUUUUUUUUUUUUUUUU......",
+            ".....TTTTTTTTTTTTTTTTWZbceghhjjjlllllllljjjhhgecbZWTTTTTTTTTTTTTTTTT.....",
+            ".....SSSSSSSSSSSSSSSSXacefhjjkkk........kkkjjhfecaXSSSSSSSSSSSSSSSSS.....",
+            ".....RRRRRRRRRRRRRRRTYcdfhikk..............kkihfdcYTRRRRRRRRRRRRRRRR.....",
+            ".....RRRRRRRRRRRRRRRVadfgik..................kigfdaVRRRRRRRRRRRRRRRR.....",
+            ".....QQQQQQQQQQQQQQQWbegij....................jigebWQQQQQQQQQQQQQQQQ.....",
+            ".....PPPPPPPPPPPPPPPXcgh........................hgcXPPPPPPPPPPPPPPPP.....",
+            ".....OOOOOOOOOOOOOOOZeh..........................heZOOOOOOOOOOOOOOOO.....",
+            ".....OOOOOOOOOOOOOOOaf............................faOOOOOOOOOOOOOOOO.....",
+            ".....NNNNNNNNNNNNNNNNg............................gNNNNNNNNNNNNNNNNN.....",
+            ".....MMMMMMMMMMMMMMMM..............................MMMMMMMMMMMMMMMMM.....",
+            ".....LLLLLLLLLLLLLLLLL............................LLLLLLLLLLLLLLLLLN.....",
+            ".....LLLLLLLLLLLLLLLLL............................LLLLLLLLLLLLLLLLLP.....",
+            ".....KKKKKKKKKKKKKKKKKK..........................KKKKKKKKKKKKKKKKKKQ.....",
+            ".....LJJJJJJJJJJJJJJJJJJJ......................JJJJJJJJJJJJJJJJJJJLR.....",
+            ".....MJIIIIIIIIIIIIIIIIIII....................IIIIIIIIIIIIIIIIIIIJMT.....",
+            ".....NKIIIIIIIIIIIIIIIIIIII..................IIIIIIIIIIIIIIIIIIIIKNU.....",
+            ".....PLHHHHHHHHHHHHHHHHHHHHHH..............HHHHHHHHHHHHHHHHHHHHHHLPV.....",
+            ".....QNIGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGINQX.....",
+            ".....ROJHFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFHJORY.....",
+            ".....TPKJFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFJKPT......",
+            ".....URMKHFEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEFHKMRU......",
+            ".....VSNLIGDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDGILNSV......",
+            "......TONJIEDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCDEIJNOT.......",
+            "......VQOLJGECCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCEGJLOQV.......",
+            ".......RPMKHFECBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBCEFHKMPR........",
+            ".......SRNMIHFDCCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCDFHIMNRS........",
+            "........SPNKIGFDDBAA99999999999999999999999999999999AABDDFGIKNPS.........",
+            ".........QOLJIGEEDBB99999999999999999999999999999999BBDEEGIJLOQ..........",
+            ".........RQMLJHGGECCB999888888888888888888888888999BCCEGGHJLMQR..........",
+            "...........OMKJHHFEECAAA997777777777777777777799AAACEEFHHJKMO............",
+            "...........PNMKIIHFFDCCCAA88887777777777778888AACCCDFFHIIKMNP............",
+            "............PNLKKIGGFDDDBBAAAA888888888888AAAABBDDDFGGIKKLNP.............",
+            ".............ONLLJIIGEEEDDBBBB999999999999BBBBDDEEEGIIJLLNO..............",
+            "...............MMLJJHGGGEECCCCBBBBBBBBBBBBCCCCEEGGGHJJLMM................",
+            ".................MKKJHHHFFEEEECCCCCCCCCCCCEEEEFFHHHJKKM..................",
+            "..................MMKIIIHHFFFFDDDDDDDDDDDDFFFFHHIIIKMM...................",
+            "....................LKKKIIGGGGFFFFFFFFFFFFGGGGIIKKKL.....................",
+            "........................JJIIIIGGGGGGGGGGGGIIIIJJ.........................",
+            "..........................JJJJHHHHHHHHHHHHJJJJ...........................",
+            "..............................JJJJJJJJJJJJ...............................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            "........................................................................."
+          ],
+          "inspect": {
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "density": 128.0,
+            "editable": true,
+            "mesh_count": 0,
+            "occupied": true,
+            "origin": [
+              0.0,
+              20.0,
+              0.0
+            ],
+            "pending": 0,
+            "samples": [
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  0.0
+                ],
+                "hit": false
+              },
+              {
+                "from": [
+                  0.1875,
+                  20.5,
+                  0.0
+                ],
+                "hit": [
+                  0.1875,
+                  20.062377929688,
+                  0.0
+                ]
+              },
+              {
+                "from": [
+                  -0.1875,
+                  20.5,
+                  0.0
+                ],
+                "hit": [
+                  -0.1875,
+                  20.062377929688,
+                  0.0
+                ]
+              },
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  0.1875
+                ],
+                "hit": [
+                  0.0,
+                  20.062377929688,
+                  0.1875
+                ]
+              },
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  -0.1875
+                ],
+                "hit": [
+                  0.0,
+                  20.062377929688,
+                  -0.1875
+                ]
+              }
+            ],
+            "size": [
+              0.5,
+              0.125,
+              0.5
+            ]
+          },
+          "ring": [
+            "Add cylinder",
+            "Cut center"
+          ],
+          "tools": {
+            "Box": "constructed",
+            "Capsule": "constructed",
+            "Cylinder": "constructed",
+            "Noise:Fill": "absent",
+            "Noise:Get": "absent",
+            "Noise:Grid": "absent",
+            "Polyhedron": "constructed",
+            "Shape:Arc": "absent",
+            "Shape:Clip": "absent",
+            "Shape:Color": "absent",
+            "Shape:Cut": "absent",
+            "Shape:Displace": "absent",
+            "Shape:Elongate": "absent",
+            "Shape:Extrude": "absent",
+            "Shape:Heightfield": "absent",
+            "Shape:Intersect": "absent",
+            "Shape:Material": "absent",
+            "Shape:Metallicity": "absent",
+            "Shape:Mirror": "absent",
+            "Shape:Move": "absent",
+            "Shape:Revolve": "absent",
+            "Shape:Rotate": "absent",
+            "Shape:Roughness": "absent",
+            "Shape:Round": "absent",
+            "Shape:Scale": "absent",
+            "Shape:Shell": "absent",
+            "Shape:SmoothIntersect": "absent",
+            "Shape:SmoothSubtract": "absent",
+            "Shape:SmoothUnion": "absent",
+            "Shape:Subtract": "absent",
+            "Shape:Taper": "absent",
+            "Shape:Texture": "absent",
+            "Shape:Torus": "absent",
+            "Shape:TriplanarTexture": "absent",
+            "Shape:Twist": "absent",
+            "Shape:Union": "absent",
+            "Sphere": "constructed",
+            "Vox:Add": "function",
+            "Vox:Copy": "function",
+            "Vox:Deflate": "function",
+            "Vox:Inflate": "function",
+            "Vox:Paint": "function",
+            "Vox:Remove": "function",
+            "Vox:SharpNormals": "function",
+            "Vox:SmoothNormals": "function",
+            "Vox:Smoothen": "function",
+            "Vox:Subtract": "function",
+            "Vox:flushEdits": "function",
+            "Vox:pendingEdits": "function"
+          }
+        },
+        {
+          "depth": [
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            "..............................jjjjjjjjjjjj...............................",
+            "..........................iiiiiiiiiiiiiiiiiiii...........................",
+            ".....................hhhhhhhhhhhhhhhhhhhhhhhhhhhhhh......................",
+            "....................gggggggggggggggggggggggggggggggg.....................",
+            "..................gggggggggggggggggggggggggggggggggggg...................",
+            ".................ffffffffffffffffffffffffffffffffffffff..................",
+            "..............eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee...............",
+            ".............dddddddddddddddddddddddddddddddddddddddddddddd..............",
+            "............dddddddddddddddddddddddddddddddddddddddddddddddd.............",
+            "...........cccccccccccccccccccccccccccccccccccccccccccccccccc............",
+            "..........bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb...........",
+            ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa..........",
+            ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa..........",
+            "........ZZZZZZZZZZZZZZZZZZZZZZZZaaaaaaaaZZZZZZZZZZZZZZZZZZZZZZZZ.........",
+            ".......YYYYYYYYYYYYYYYYYYYYYYaaabbbbbbbbaaaYYYYYYYYYYYYYYYYYYYYYY........",
+            ".......XXXXXXXXXXXXXXXXXXXYZZbbbddddddddbbbZZYXXXXXXXXXXXXXXXXXXX........",
+            "......XXXXXXXXXXXXXXXXXXXXZbbccceeeeeeeecccbbZXXXXXXXXXXXXXXXXXXXX.......",
+            "......WWWWWWWWWWWWWWWWWWXZacceeeffffffffeeeccaZXWWWWWWWWWWWWWWWWWW.......",
+            ".....VVVVVVVVVVVVVVVVVVXYacddfffhhhhhhhhfffddcaYXVVVVVVVVVVVVVVVVVV......",
+            ".....UUUUUUUUUUUUUUUUUWYabdffgggiiiiiiiigggffdbaYWUUUUUUUUUUUUUUUUU......",
+            ".....UUUUUUUUUUUUUUUUUYZbdeggiiijjjjjjjjiiiggedbZYUUUUUUUUUUUUUUUUU......",
+            ".....TTTTTTTTTTTTTTTTWZbceghhjjjlllllllljjjhhgecbZWTTTTTTTTTTTTTTTTT.....",
+            ".....SSSSSSSSSSSSSSSSXacefhjjkkk........kkkjjhfecaXSSSSSSSSSSSSSSSSS.....",
+            ".....RRRRRRRRRRRRRRRTYcdfhikk..............kkihfdcYTRRRRRRRRRRRRRRRR.....",
+            ".....RRRRRRRRRRRRRRRVadfgik..................kigfdaVRRRRRRRRRRRRRRRR.....",
+            ".....QQQQQQQQQQQQQQQWbegij....................jigebWQQQQQQQQQQQQQQQQ.....",
+            ".....PPPPPPPPPPPPPPPXcgh........................hgcXPPPPPPPPPPPPPPPP.....",
+            ".....OOOOOOOOOOOOOOOZeh..........................heZOOOOOOOOOOOOOOOO.....",
+            ".....OOOOOOOOOOOOOOOaf............................faOOOOOOOOOOOOOOOO.....",
+            ".....NNNNNNNNNNNNNNNNg............................gNNNNNNNNNNNNNNNNN.....",
+            ".....MMMMMMMMMMMMMMMM..............................MMMMMMMMMMMMMMMMM.....",
+            ".....LLLLLLLLLLLLLLLLL............................LLLLLLLLLLLLLLLLLN.....",
+            ".....LLLLLLLLLLLLLLLLL............................LLLLLLLLLLLLLLLLLP.....",
+            ".....KKKKKKKKKKKKKKKKKK..........................KKKKKKKKKKKKKKKKKKQ.....",
+            ".....LJJJJJJJJJJJJJJJJJJJ......................JJJJJJJJJJJJJJJJJJJLR.....",
+            ".....MJIIIIIIIIIIIIIIIIIII....................IIIIIIIIIIIIIIIIIIIJMT.....",
+            ".....NKIIIIIIIIIIIIIIIIIIII..................IIIIIIIIIIIIIIIIIIIIKNU.....",
+            ".....PLHHHHHHHHHHHHHHHHHHHHHH..............HHHHHHHHHHHHHHHHHHHHHHLPV.....",
+            ".....QNIGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGINQX.....",
+            ".....ROJHFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFHJORY.....",
+            ".....TPKJFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFJKPT......",
+            ".....URMKHFEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEFHKMRU......",
+            ".....VSNLIGDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDGILNSV......",
+            "......TONJIEDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCDEIJNOT.......",
+            "......VQOLJGECCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCEGJLOQV.......",
+            ".......RPMKHFECBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBCEFHKMPR........",
+            ".......SRNMIHFDCCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCDFHIMNRS........",
+            "........SPNKIGFDDBAA99999999999999999999999999999999AABDDFGIKNPS.........",
+            ".........QOLJIGEEDBB99999999999999999999999999999999BBDEEGIJLOQ..........",
+            ".........RQMLJHGGECCB999888888888888888888888888999BCCEGGHJLMQR..........",
+            "...........OMKJHHFEECAAA997777777777777777777799AAACEEFHHJKMO............",
+            "...........PNMKIIHFFDCCCAA88887777777777778888AACCCDFFHIIKMNP............",
+            "............PNLKKIGGFDDDBBAAAA888888888888AAAABBDDDFGGIKKLNP.............",
+            ".............ONLLJIIGEEEDDBBBB999999999999BBBBDDEEEGIIJLLNO..............",
+            "...............MMLJJHGGGEECCCCBBBBBBBBBBBBCCCCEEGGGHJJLMM................",
+            ".................MKKJHHHFFEEEECCCCCCCCCCCCEEEEFFHHHJKKM..................",
+            "..................MMKIIIHHFFFFDDDDDDDDDDDDFFFFHHIIIKMM...................",
+            "....................LKKKIIGGGGFFFFFFFFFFFFGGGGIIKKKL.....................",
+            "........................JJIIIIGGGGGGGGGGGGIIIIJJ.........................",
+            "..........................JJJJHHHHHHHHHHHHJJJJ...........................",
+            "..............................JJJJJJJJJJJJ...............................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            "........................................................................."
+          ],
+          "inspect": {
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "density": 128.0,
+            "editable": true,
+            "mesh_count": 0,
+            "occupied": true,
+            "origin": [
+              0.0,
+              20.0,
+              0.0
+            ],
+            "pending": 0,
+            "samples": [
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  0.0
+                ],
+                "hit": false
+              },
+              {
+                "from": [
+                  0.1875,
+                  20.5,
+                  0.0
+                ],
+                "hit": [
+                  0.1875,
+                  20.062377929688,
+                  0.0
+                ]
+              },
+              {
+                "from": [
+                  -0.1875,
+                  20.5,
+                  0.0
+                ],
+                "hit": [
+                  -0.1875,
+                  20.062377929688,
+                  0.0
+                ]
+              },
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  0.1875
+                ],
+                "hit": [
+                  0.0,
+                  20.062377929688,
+                  0.1875
+                ]
+              },
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  -0.1875
+                ],
+                "hit": [
+                  0.0,
+                  20.062377929688,
+                  -0.1875
+                ]
+              }
+            ],
+            "size": [
+              0.5,
+              0.125,
+              0.5
+            ]
+          },
+          "ring": [
+            "Add cylinder",
+            "Cut center"
+          ],
+          "tools": {
+            "Box": "constructed",
+            "Capsule": "constructed",
+            "Cylinder": "constructed",
+            "Noise:Fill": "absent",
+            "Noise:Get": "absent",
+            "Noise:Grid": "absent",
+            "Polyhedron": "constructed",
+            "Shape:Arc": "absent",
+            "Shape:Clip": "absent",
+            "Shape:Color": "absent",
+            "Shape:Cut": "absent",
+            "Shape:Displace": "absent",
+            "Shape:Elongate": "absent",
+            "Shape:Extrude": "absent",
+            "Shape:Heightfield": "absent",
+            "Shape:Intersect": "absent",
+            "Shape:Material": "absent",
+            "Shape:Metallicity": "absent",
+            "Shape:Mirror": "absent",
+            "Shape:Move": "absent",
+            "Shape:Revolve": "absent",
+            "Shape:Rotate": "absent",
+            "Shape:Roughness": "absent",
+            "Shape:Round": "absent",
+            "Shape:Scale": "absent",
+            "Shape:Shell": "absent",
+            "Shape:SmoothIntersect": "absent",
+            "Shape:SmoothSubtract": "absent",
+            "Shape:SmoothUnion": "absent",
+            "Shape:Subtract": "absent",
+            "Shape:Taper": "absent",
+            "Shape:Texture": "absent",
+            "Shape:Torus": "absent",
+            "Shape:TriplanarTexture": "absent",
+            "Shape:Twist": "absent",
+            "Shape:Union": "absent",
+            "Sphere": "constructed",
+            "Vox:Add": "function",
+            "Vox:Copy": "function",
+            "Vox:Deflate": "function",
+            "Vox:Inflate": "function",
+            "Vox:Paint": "function",
+            "Vox:Remove": "function",
+            "Vox:SharpNormals": "function",
+            "Vox:SmoothNormals": "function",
+            "Vox:Smoothen": "function",
+            "Vox:Subtract": "function",
+            "Vox:flushEdits": "function",
+            "Vox:pendingEdits": "function"
+          }
+        }
+      ],
+      "revision": "eec79663d50788b23f8558b28c30138dbd866c69",
+      "voxel_guide_sha256": "6f2f8213d40d69c6698037b7ae971b270be4df25142650dc868e05c36af943de"
+    },
+    {
+      "api_sha256": "1236f1f6242e55d22106c85af9762f9b1f24e568f3baaccdbdf2ae37b6815f29",
+      "branch": "release/iteration080",
+      "build": "80.0.21948",
+      "declared": [
+        "Box",
+        "Capsule",
+        "Cylinder",
+        "Noise:Fill",
+        "Noise:Get",
+        "Noise:Grid",
+        "Polyhedron",
+        "Shape:Arc",
+        "Shape:Clip",
+        "Shape:Color",
+        "Shape:Cut",
+        "Shape:Displace",
+        "Shape:Elongate",
+        "Shape:Extrude",
+        "Shape:Heightfield",
+        "Shape:Intersect",
+        "Shape:Material",
+        "Shape:Metallicity",
+        "Shape:Mirror",
+        "Shape:Move",
+        "Shape:Revolve",
+        "Shape:Rotate",
+        "Shape:Roughness",
+        "Shape:Round",
+        "Shape:Scale",
+        "Shape:Shell",
+        "Shape:SmoothIntersect",
+        "Shape:SmoothSubtract",
+        "Shape:SmoothUnion",
+        "Shape:Subtract",
+        "Shape:Taper",
+        "Shape:Texture",
+        "Shape:Torus",
+        "Shape:TriplanarTexture",
+        "Shape:Twist",
+        "Shape:Union",
+        "Sphere",
+        "Vox:Add",
+        "Vox:Copy",
+        "Vox:Deflate",
+        "Vox:Inflate",
+        "Vox:Paint",
+        "Vox:Remove",
+        "Vox:SharpNormals",
+        "Vox:SmoothNormals",
+        "Vox:Smoothen",
+        "Vox:Subtract",
+        "Vox:flushEdits",
+        "Vox:pendingEdits"
+      ],
+      "functions": [
+        "Box",
+        "Capsule",
+        "Cylinder",
+        "Noise:Fill",
+        "Noise:Get",
+        "Noise:Grid",
+        "Polyhedron",
+        "Shape:Arc",
+        "Shape:Clip",
+        "Shape:Color",
+        "Shape:Cut",
+        "Shape:Displace",
+        "Shape:Elongate",
+        "Shape:Extrude",
+        "Shape:Heightfield",
+        "Shape:Intersect",
+        "Shape:Material",
+        "Shape:Metallicity",
+        "Shape:Mirror",
+        "Shape:Move",
+        "Shape:Revolve",
+        "Shape:Rotate",
+        "Shape:Roughness",
+        "Shape:Round",
+        "Shape:Scale",
+        "Shape:Shell",
+        "Shape:SmoothIntersect",
+        "Shape:SmoothSubtract",
+        "Shape:SmoothUnion",
+        "Shape:Subtract",
+        "Shape:Taper",
+        "Shape:Texture",
+        "Shape:Torus",
+        "Shape:TriplanarTexture",
+        "Shape:Twist",
+        "Shape:Union",
+        "Sphere",
+        "Vox:Add",
+        "Vox:Copy",
+        "Vox:Deflate",
+        "Vox:Inflate",
+        "Vox:Paint",
+        "Vox:Remove",
+        "Vox:SharpNormals",
+        "Vox:SmoothNormals",
+        "Vox:Smoothen",
+        "Vox:Subtract",
+        "Vox:flushEdits",
+        "Vox:pendingEdits"
+      ],
+      "observations": [
+        {
+          "depth": [
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            "............................kkkkjiiiiiijkkkk.............................",
+            "........................iiiihhhhgggggggghhhhiiii.........................",
+            "......................hgggggffffffffffffffffgggggh.......................",
+            "....................jffeeeeeeeeeeeeeeeeeeeeeeeeeeffj.....................",
+            "..................hgfddddddddddddddddddddddddddddddfgh...................",
+            "................ffeeddddddddddddddddddddddddddddddddeeff.................",
+            "...............edddccccccccccccddddddddddccccccccccccddde................",
+            ".............geccbbbbbbbbbbbccccccccccccccccbbbbbbbbbbbcceg..............",
+            "............edccaaaaaaaabbccccccccccccccccccccbbaaaaaaaaccde.............",
+            "............cbbaaaaaaaaabbbbccccccccccccccccbbbbaaaaaaaaabbc.............",
+            "..........fbaaZZZZZZZZaaaabbcccddddddddddcccbbaaaaZZZZZZZZaabf...........",
+            "..........cZZYYYYYYYYZZabbbbcccddddddddddcccbbbbaZZYYYYYYYYZZc...........",
+            ".........baZXXXXXXXYZZZaabbbccdddeeeeeedddccbbbaaZZZYXXXXXXXZab..........",
+            "........cZYYXXXXXXXYYZZZabccccdeeeeeeeeeedccccbaZZZYYXXXXXXXYYZc.........",
+            ".......cYXXWWWWWWWXXYYZaabccdeeffffffffffeedccbaaZYYXXWWWWWWWXXYc........",
+            ".......aYWWVVVVVVWWXYYZaaccddfffhhhhhhhhfffddccaaZYYXWWVVVVVVWWYa........",
+            ".......YXWUUUUUUVWWXYYZabcdffggiikkkkkkiiggffdcbaZYYXWWVUUUUUUWXY........",
+            "......ZWVVUUUUUUVVWWXZZbbdegiij..........jiigedbbZZXWWVVUUUUUUVVWZ.......",
+            "......XVUUTTTTTTUUVXXYZbcegh................hgecbZYXXVUUTTTTTTUUVX.......",
+            ".....XWVTSSSSSSTTVVWXZace......................ecaZXWVVTTSSSSSSTVWX......",
+            ".....WVUTRRRRRRTTUVVXZcd........................dcZXVVUTTRRRRRRTUVW......",
+            ".....WTSSRRRRRRSSTUWXad..........................daXWUTSSRRRRRRSSTW......",
+            ".....USRRQQQQQQRRSUVYb............................bYVUSRRQQQQQQRRSUX.....",
+            ".....TSQQPPPPPPQQSTVY..............................YVTSQQPPPPPPQQSTV.....",
+            ".....SRQQOOOOOOQQRSVZ..............................ZVSRQQOOOOOOQQRSV.....",
+            ".....RQPPOOOOOOPPQRU................................URQPPOOOOOOPPQRU.....",
+            ".....RPPOONNNNNOOPRT................................TRPOONNNNNOOPPRT.....",
+            ".....RPPNNMMMMMMNPQR................................RQPNMMMMMMNNPPRS.....",
+            ".....QPONNLLLLLLNNOP................................PONNLLLLLLNNOPQS.....",
+            ".....QONMMLLLLLLLMNO................................ONMLLLLLLLMMNOQS.....",
+            ".....POMMLLKKKKKKLLMP..............................PMLLKKKKKKLLMMOPS.....",
+            ".....POMMKKJJJJJJJKKNO............................ONKKJJJJJJJKKMMOPS.....",
+            ".....PNMLKKKIIIIIIIKLM............................MLKIIIIIIIKKKLMNPT.....",
+            ".....PNMKKJJIIIIIIIIJKK..........................KKJIIIIIIIIJJKKMNP......",
+            ".....QNMLJJIIHHHHHHHHIIJ........................JIIHHHHHHHHIIJJLMNQ......",
+            ".....QOLLJJIHHGGGGGGGGGHJL....................LJHGGGGGGGGGHHIJJLLOQ......",
+            "......OMKJJIHHHGFFFFFFFFHHJJ................JJHHFFFFFFFFGHHHIJJKMO.......",
+            "......PMKKIHHGGGFFFFFFFFFFGGHHH..........HHHGGFFFFFFFFFFGGGHHIKKMP.......",
+            ".......NKKIIHGFFFFEEEEEEEEEEFFFFFFFFFFFFFFFFEEEEEEEEEEFFFFGHIIKKN........",
+            ".......NLKIIHGGFEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDEEEFGGHIIKLN........",
+            "........NKJIGGFFEEEEDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCDEEEEFFGGIJKN.........",
+            "........OLJIHGFEEEDDDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCDDDEEEFGHIJLO.........",
+            ".........MKJHGFFEEDDCCCCCBBBBBBBBBBBBBBBBBBBBBBCCCCCDDEEFFGHJKM..........",
+            "..........MJIHFFEEDDDCCBBBBBAAAAAAAAAAAAAAAABBBBBCCDDDEEFFHIJM...........",
+            "...........KIHGFFEDDDCCBBBBBBBBBAAAAAAAABBBBBBBBBCCDDDEFFGHIK............",
+            "............JIGGFEEDDCBBBBBBAAAAAAAAAAAAAAAABBBBBBCDDEEFGGIJ.............",
+            "............MJHHGEEEDCCCBBBAAAAAA999999AAAAAABBBCCCDEEEGHHJM.............",
+            "..............JHHFFEDCCCCBBAAAAAAAAAAAAAAAAAABBCCCCDEFFHHJ...............",
+            "...............KIHFFDDDCCCBBAAAAAAAAAAAAAAAABBCCCDDDFFHIK................",
+            "................LIGGFEDDDCBBBBBBBAAAAAABBBBBBBCDDDEFGGIL.................",
+            "..................JIGEEEDDDCBBBBBBBBBBBBBBBBCDDDEEEGIJ...................",
+            "....................HHGGEEDCCCCCCBBBBBBCCCCCCDEEGGHH.....................",
+            "......................KHFFEEEECCCCCCCCCCCCEEEEFFHK.......................",
+            ".........................IHHFFDDDDDDDDDDDDFFHHI..........................",
+            ".............................GGGGFFFFFFGGGG..............................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            "........................................................................."
+          ],
+          "inspect": {
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "density": 128.0,
+            "editable": true,
+            "mesh_count": 0,
+            "occupied": true,
+            "origin": [
+              0.0,
+              20.0,
+              0.0
+            ],
+            "pending": 0,
+            "samples": [
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  0.0
+                ],
+                "hit": false
+              },
+              {
+                "from": [
+                  0.1875,
+                  20.5,
+                  0.0
+                ],
+                "hit": [
+                  0.1875,
+                  20.062377929688,
+                  0.0
+                ]
+              },
+              {
+                "from": [
+                  -0.1875,
+                  20.5,
+                  0.0
+                ],
+                "hit": [
+                  -0.1875,
+                  20.062377929688,
+                  0.0
+                ]
+              },
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  0.1875
+                ],
+                "hit": [
+                  0.0,
+                  20.062377929688,
+                  0.1875
+                ]
+              },
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  -0.1875
+                ],
+                "hit": [
+                  0.0,
+                  20.062377929688,
+                  -0.1875
+                ]
+              }
+            ],
+            "size": [
+              0.5,
+              0.125,
+              0.5
+            ]
+          },
+          "ring": [
+            "Add torus"
+          ],
+          "tools": {
+            "Box": "constructed",
+            "Capsule": "constructed",
+            "Cylinder": "constructed",
+            "Noise:Fill": "function",
+            "Noise:Get": "function",
+            "Noise:Grid": "function",
+            "Polyhedron": "constructed",
+            "Shape:Arc": "function",
+            "Shape:Clip": "function",
+            "Shape:Color": "function",
+            "Shape:Cut": "function",
+            "Shape:Displace": "function",
+            "Shape:Elongate": "function",
+            "Shape:Extrude": "function",
+            "Shape:Heightfield": "function",
+            "Shape:Intersect": "function",
+            "Shape:Material": "function",
+            "Shape:Metallicity": "function",
+            "Shape:Mirror": "function",
+            "Shape:Move": "function",
+            "Shape:Revolve": "function",
+            "Shape:Rotate": "function",
+            "Shape:Roughness": "function",
+            "Shape:Round": "function",
+            "Shape:Scale": "function",
+            "Shape:Shell": "function",
+            "Shape:SmoothIntersect": "function",
+            "Shape:SmoothSubtract": "function",
+            "Shape:SmoothUnion": "function",
+            "Shape:Subtract": "function",
+            "Shape:Taper": "function",
+            "Shape:Texture": "function",
+            "Shape:Torus": "function",
+            "Shape:TriplanarTexture": "function",
+            "Shape:Twist": "function",
+            "Shape:Union": "function",
+            "Sphere": "constructed",
+            "Vox:Add": "function",
+            "Vox:Copy": "function",
+            "Vox:Deflate": "function",
+            "Vox:Inflate": "function",
+            "Vox:Paint": "function",
+            "Vox:Remove": "function",
+            "Vox:SharpNormals": "function",
+            "Vox:SmoothNormals": "function",
+            "Vox:Smoothen": "function",
+            "Vox:Subtract": "function",
+            "Vox:flushEdits": "function",
+            "Vox:pendingEdits": "function"
+          }
+        },
+        {
+          "depth": [
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            "............................kkkkjiiiiiijkkkk.............................",
+            "........................iiiihhhhgggggggghhhhiiii.........................",
+            "......................hgggggffffffffffffffffgggggh.......................",
+            "....................jffeeeeeeeeeeeeeeeeeeeeeeeeeeffj.....................",
+            "..................hgfddddddddddddddddddddddddddddddfgh...................",
+            "................ffeeddddddddddddddddddddddddddddddddeeff.................",
+            "...............edddccccccccccccddddddddddccccccccccccddde................",
+            ".............geccbbbbbbbbbbbccccccccccccccccbbbbbbbbbbbcceg..............",
+            "............edccaaaaaaaabbccccccccccccccccccccbbaaaaaaaaccde.............",
+            "............cbbaaaaaaaaabbbbccccccccccccccccbbbbaaaaaaaaabbc.............",
+            "..........fbaaZZZZZZZZaaaabbcccddddddddddcccbbaaaaZZZZZZZZaabf...........",
+            "..........cZZYYYYYYYYZZabbbbcccddddddddddcccbbbbaZZYYYYYYYYZZc...........",
+            ".........baZXXXXXXXYZZZaabbbccdddeeeeeedddccbbbaaZZZYXXXXXXXZab..........",
+            "........cZYYXXXXXXXYYZZZabccccdeeeeeeeeeedccccbaZZZYYXXXXXXXYYZc.........",
+            ".......cYXXWWWWWWWXXYYZaabccdeeffffffffffeedccbaaZYYXXWWWWWWWXXYc........",
+            ".......aYWWVVVVVVWWXYYZaaccddfffhhhhhhhhfffddccaaZYYXWWVVVVVVWWYa........",
+            ".......YXWUUUUUUVWWXYYZabcdffggiikkkkkkiiggffdcbaZYYXWWVUUUUUUWXY........",
+            "......ZWVVUUUUUUVVWWXZZbbdegiij..........jiigedbbZZXWWVVUUUUUUVVWZ.......",
+            "......XVUUTTTTTTUUVXXYZbcegh................hgecbZYXXVUUTTTTTTUUVX.......",
+            ".....XWVTSSSSSSTTVVWXZace......................ecaZXWVVTTSSSSSSTVWX......",
+            ".....WVUTRRRRRRTTUVVXZcd........................dcZXVVUTTRRRRRRTUVW......",
+            ".....WTSSRRRRRRSSTUWXad..........................daXWUTSSRRRRRRSSTW......",
+            ".....USRRQQQQQQRRSUVYb............................bYVUSRRQQQQQQRRSUX.....",
+            ".....TSQQPPPPPPQQSTVY..............................YVTSQQPPPPPPQQSTV.....",
+            ".....SRQQOOOOOOQQRSVZ..............................ZVSRQQOOOOOOQQRSV.....",
+            ".....RQPPOOOOOOPPQRU................................URQPPOOOOOOPPQRU.....",
+            ".....RPPOONNNNNOOPRT................................TRPOONNNNNOOPPRT.....",
+            ".....RPPNNMMMMMMNPQR................................RQPNMMMMMMNNPPRS.....",
+            ".....QPONNLLLLLLNNOP................................PONNLLLLLLNNOPQS.....",
+            ".....QONMMLLLLLLLMNO................................ONMLLLLLLLMMNOQS.....",
+            ".....POMMLLKKKKKKLLMP..............................PMLLKKKKKKLLMMOPS.....",
+            ".....POMMKKJJJJJJJKKNO............................ONKKJJJJJJJKKMMOPS.....",
+            ".....PNMLKKKIIIIIIIKLM............................MLKIIIIIIIKKKLMNPT.....",
+            ".....PNMKKJJIIIIIIIIJKK..........................KKJIIIIIIIIJJKKMNP......",
+            ".....QNMLJJIIHHHHHHHHIIJ........................JIIHHHHHHHHIIJJLMNQ......",
+            ".....QOLLJJIHHGGGGGGGGGHJL....................LJHGGGGGGGGGHHIJJLLOQ......",
+            "......OMKJJIHHHGFFFFFFFFHHJJ................JJHHFFFFFFFFGHHHIJJKMO.......",
+            "......PMKKIHHGGGFFFFFFFFFFGGHHH..........HHHGGFFFFFFFFFFGGGHHIKKMP.......",
+            ".......NKKIIHGFFFFEEEEEEEEEEFFFFFFFFFFFFFFFFEEEEEEEEEEFFFFGHIIKKN........",
+            ".......NLKIIHGGFEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDEEEFGGHIIKLN........",
+            "........NKJIGGFFEEEEDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCDEEEEFFGGIJKN.........",
+            "........OLJIHGFEEEDDDCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCDDDEEEFGHIJLO.........",
+            ".........MKJHGFFEEDDCCCCCBBBBBBBBBBBBBBBBBBBBBBCCCCCDDEEFFGHJKM..........",
+            "..........MJIHFFEEDDDCCBBBBBAAAAAAAAAAAAAAAABBBBBCCDDDEEFFHIJM...........",
+            "...........KIHGFFEDDDCCBBBBBBBBBAAAAAAAABBBBBBBBBCCDDDEFFGHIK............",
+            "............JIGGFEEDDCBBBBBBAAAAAAAAAAAAAAAABBBBBBCDDEEFGGIJ.............",
+            "............MJHHGEEEDCCCBBBAAAAAA999999AAAAAABBBCCCDEEEGHHJM.............",
+            "..............JHHFFEDCCCCBBAAAAAAAAAAAAAAAAAABBCCCCDEFFHHJ...............",
+            "...............KIHFFDDDCCCBBAAAAAAAAAAAAAAAABBCCCDDDFFHIK................",
+            "................LIGGFEDDDCBBBBBBBAAAAAABBBBBBBCDDDEFGGIL.................",
+            "..................JIGEEEDDDCBBBBBBBBBBBBBBBBCDDDEEEGIJ...................",
+            "....................HHGGEEDCCCCCCBBBBBBCCCCCCDEEGGHH.....................",
+            "......................KHFFEEEECCCCCCCCCCCCEEEEFFHK.......................",
+            ".........................IHHFFDDDDDDDDDDDDFFHHI..........................",
+            ".............................GGGGFFFFFFGGGG..............................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            ".........................................................................",
+            "........................................................................."
+          ],
+          "inspect": {
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "density": 128.0,
+            "editable": true,
+            "mesh_count": 0,
+            "occupied": true,
+            "origin": [
+              0.0,
+              20.0,
+              0.0
+            ],
+            "pending": 0,
+            "samples": [
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  0.0
+                ],
+                "hit": false
+              },
+              {
+                "from": [
+                  0.1875,
+                  20.5,
+                  0.0
+                ],
+                "hit": [
+                  0.1875,
+                  20.062377929688,
+                  0.0
+                ]
+              },
+              {
+                "from": [
+                  -0.1875,
+                  20.5,
+                  0.0
+                ],
+                "hit": [
+                  -0.1875,
+                  20.062377929688,
+                  0.0
+                ]
+              },
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  0.1875
+                ],
+                "hit": [
+                  0.0,
+                  20.062377929688,
+                  0.1875
+                ]
+              },
+              {
+                "from": [
+                  0.0,
+                  20.5,
+                  -0.1875
+                ],
+                "hit": [
+                  0.0,
+                  20.062377929688,
+                  -0.1875
+                ]
+              }
+            ],
+            "size": [
+              0.5,
+              0.125,
+              0.5
+            ]
+          },
+          "ring": [
+            "Add torus"
+          ],
+          "tools": {
+            "Box": "constructed",
+            "Capsule": "constructed",
+            "Cylinder": "constructed",
+            "Noise:Fill": "function",
+            "Noise:Get": "function",
+            "Noise:Grid": "function",
+            "Polyhedron": "constructed",
+            "Shape:Arc": "function",
+            "Shape:Clip": "function",
+            "Shape:Color": "function",
+            "Shape:Cut": "function",
+            "Shape:Displace": "function",
+            "Shape:Elongate": "function",
+            "Shape:Extrude": "function",
+            "Shape:Heightfield": "function",
+            "Shape:Intersect": "function",
+            "Shape:Material": "function",
+            "Shape:Metallicity": "function",
+            "Shape:Mirror": "function",
+            "Shape:Move": "function",
+            "Shape:Revolve": "function",
+            "Shape:Rotate": "function",
+            "Shape:Roughness": "function",
+            "Shape:Round": "function",
+            "Shape:Scale": "function",
+            "Shape:Shell": "function",
+            "Shape:SmoothIntersect": "function",
+            "Shape:SmoothSubtract": "function",
+            "Shape:SmoothUnion": "function",
+            "Shape:Subtract": "function",
+            "Shape:Taper": "function",
+            "Shape:Texture": "function",
+            "Shape:Torus": "function",
+            "Shape:TriplanarTexture": "function",
+            "Shape:Twist": "function",
+            "Shape:Union": "function",
+            "Sphere": "constructed",
+            "Vox:Add": "function",
+            "Vox:Copy": "function",
+            "Vox:Deflate": "function",
+            "Vox:Inflate": "function",
+            "Vox:Paint": "function",
+            "Vox:Remove": "function",
+            "Vox:SharpNormals": "function",
+            "Vox:SmoothNormals": "function",
+            "Vox:Smoothen": "function",
+            "Vox:Subtract": "function",
+            "Vox:flushEdits": "function",
+            "Vox:pendingEdits": "function"
+          }
+        }
+      ],
+      "revision": "28152af6e6bce0e082d5e4677657c099ee5bba4a",
+      "voxel_guide_sha256": "51385771f5cc0dee4a857e9d84aba39eeaf131ba9040b7884dfc493f5956faac"
+    }
+  ],
+  "platform": "Virtual Matter",
+  "probe_sha256": {
+    "depth": "24fa70d0f9f34c5cfc08ae4ca224e9ef5d9d0425a7c82c022a53737eedcf2595",
+    "inspect": "cfc352a3a3a1f30d77df170684b2c33e36b4a6315020e786a90888d7cc2fb8df",
+    "ring": "44ba3ee941f48bd43c700161848e1d4e9adc1229e26aff2393db475f39dc1d52",
+    "tools": "d94d82d044f96ea7244008fb3a9fc8b161c1c15ba4385c3c72f06764cf6adbdb"
+  },
+  "schema": "matterbench.vm.iterations/2"
+}

@@ -1,13 +1,35 @@
-"""Fresh checkout with a disposable HOME and cold caches. No provider or editor account."""
+"""Fresh checkout of the native Virtual Matter reports. No inference or hosted editors."""
 
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import tempfile
 import time
 from pathlib import Path
+
+
+def check_signal(grade, stage):
+    """Interpret archived Signal Rock decisions without launching that track."""
+    expected = {"walk": "pass", "spin": "pass", "switch": "pass"}
+    checks = {row["id"]: row["status"] for row in grade["checks"]}
+    if (
+        grade["status"] == "success"
+        and grade["passed"] == grade["total"] == len(grade["checks"]) == 3
+        and checks == expected
+    ):
+        return
+    # An error can include local paths or captured output. Report only known signals.
+    errors = str(grade.get("errors", []))
+    timeout = re.search(r"Timeout ([0-9]+)ms exceeded", errors)
+    detail = ""
+    if timeout:
+        action = "waiting for the first frame" if "#hud[hidden]" in errors else "in the browser"
+        detail = f" · timed out after {timeout[1]} ms {action}"
+    states = ", ".join(f"{key} {checks.get(key, 'missing')}" for key in expected)
+    raise RuntimeError(f"Signal Rock {stage} · {grade['status']} · {states}{detail}")
 
 
 def run(reuse_browser, reuse_packages=False, release=False):
@@ -18,16 +40,15 @@ def run(reuse_browser, reuse_packages=False, release=False):
     with tempfile.TemporaryDirectory(prefix="mb-clean-") as work:
         base = Path(work)
         floor = (145_000_000 if reuse_packages else 850_000_000) + (0 if reuse_browser else 850_000_000)
-        zip_size = sum(f.stat().st_size for f in (repo / "examples").glob("exp-*.zip"))
-        floor += zip_size * (6 if release else 2)
+        floor += 700_000_000  # Git objects and the checked-out evidence.
         if shutil.disk_usage(base).free < floor:
             raise SystemExit("Insufficient temporary disk space. See REPRODUCIBILITY.md for cache options.")
         home = base / "home"
         home.mkdir()
         dest = base / "checkout"
-        programs = {k: shutil.which(k) for k in ("node", "npm", "git", "uv")}
+        programs = {k: shutil.which(k) for k in ("git", "uv")}
         if not all(programs.values()):
-            raise SystemExit("Install Node, npm, Git and uv first")
+            raise SystemExit("Install Git and uv first")
         # A parent directory may also contain credentials helpers, local editor tools or agents.
         tools = base / "tools"
         tools.mkdir()
@@ -43,9 +64,6 @@ def run(reuse_browser, reuse_packages=False, release=False):
             "GIT_CONFIG_NOSYSTEM": "1",
             "GIT_CONFIG_GLOBAL": os.devnull,
             "PYTHONNOUSERSITE": "1",
-            "NPM_CONFIG_USERCONFIG": os.devnull,
-            "NPM_CONFIG_GLOBALCONFIG": str(home / "no-global-npmrc"),
-            "NPM_CONFIG_CACHE": str(home / "npm-cache"),
             "LANG": "en_US.UTF-8",
             "TMPDIR": work,
             "PLAYWRIGHT_BROWSERS_PATH": str(home / "browser"),
@@ -54,10 +72,6 @@ def run(reuse_browser, reuse_packages=False, release=False):
             env.update(
                 UV_CACHE_DIR=subprocess.check_output(["uv", "cache", "dir"], text=True).strip(),
                 UV_OFFLINE="1",
-                NPM_CONFIG_CACHE=subprocess.check_output(
-                    ["npm", "config", "get", "cache"], text=True
-                ).strip(),
-                NPM_CONFIG_OFFLINE="true",
             )
         if reuse_browser:
             from playwright.sync_api import sync_playwright
@@ -85,7 +99,6 @@ def run(reuse_browser, reuse_packages=False, release=False):
         rev = command("git", "rev-parse", "HEAD")
         assert not (dest / "runs").exists()
         assert not any((dest / k).exists() for k in (".codex", ".agents", "private", ".env", "ballots"))
-        command("npm", "ci", "--ignore-scripts", "--no-fund", "--no-audit")
         command("uv", "sync", "--frozen", "--no-dev", "--python", "3.12")
         env["PATH"] = str(dest / ".venv/bin") + os.pathsep + env["PATH"]
         if not reuse_browser:
@@ -97,71 +110,55 @@ def run(reuse_browser, reuse_packages=False, release=False):
         assert not any(shutil.which(x, path=env["PATH"]) for x in ("gh", "llama-completion", "codex"))
         assert not command("git", "status", "--porcelain")
         command("matterbench", "validate")
+        command("matterbench", "comparisons", "--media")
+        command("matterbench", "hinge", "--media")
+        command("matterbench", "model-trials", "--media")
+        inventory = json.loads(command("matterbench", "iterations"))
+        assert len(inventory["added"]) == 32 and len(inventory["shared"]) == 17
+        for number in ("79", "80"):
+            spec = json.loads(
+                command("matterbench", "run", "--task", "signal", "--iteration", number, "--dry-run")
+            )
+            assert len(spec["jobs"]) == 1
+            job = spec["jobs"][0]
+            assert job["environment"] == "virtualmatter" and job["iteration"] == int(number)
+        command("python", "-I", "scripts/record_virtual_matter.py")
+        command("python", "-I", "website/preview.py", "--check")
+        command("matterbench", "site", "--out", "site")
+        site = json.loads((dest / "site/release.json").read_bytes())
+        assert site["platform"] == "Virtual Matter" and site["iterations"] == [79, 80]
+        assert not (dest / "site/play").exists() and not (dest / "runs").exists()
         additional = []
         if release:
-            command("python", "scripts/fetch_examples.py", "--check")
-            command("python", "scripts/example_report.py")
-            assert not command("git", "status", "--porcelain")
-            command("matterbench", "site", "--examples", "--out", "site-examples")
-            command("python", "scripts/check_site.py", "site-examples")
-            command("python", "scripts/check_play.py", "site-examples")
-            catalog = json.loads((dest / "site-examples/catalog.json").read_text())
-            assert len(catalog["sampling_snapshots"]) == 4
-            additional = [
-                f"{len(catalog['runs'])} released trials",
-                "all archive hashes and recorded tables",
-                "four sampling packages",
-                "published controls played on loopback",
-            ]
-        command("matterbench", "run", "--suite", "smoke")
-        first = next((dest / "runs").glob("*/*/result.json"))
-        result = json.loads(first.read_text())
-        assert result["status"] == "success" and result["grade"]["passed"] == 3
-        assert (first.parent / "screenshots/overview.png").stat().st_size > 10000
-        assert "success" in command("matterbench", "evaluate", result["id"])
-        command("matterbench", "report", result["experiment"])
-        assert "Signal Rock" in (first.parent / "report.html").read_text()
-        spec = json.loads((dest / "tasks/signal.json").read_text())
-        spec.update(id="extra", title="Reproduction control", number="101")
-        (dest / "tasks/extra.json").write_text(json.dumps(spec))
-        command("matterbench", "validate")
-        assert "extra" in command("matterbench", "list", "tasks")
-        command("matterbench", "run", "--task", "extra")
-        command("matterbench", "site")
-        command("python", "scripts/check_site.py", "site")
-        folder = command("matterbench", "export", result["experiment"])
-        assert "verified" in command("matterbench", "verify", folder)
-        assert (dest / (folder + ".zip")).is_file()
-        assert "verified" in command("matterbench", "verify", folder + ".zip")
-        assert "1 re-evaluated · 0 changed" in command("matterbench", "audit", folder + ".zip")
+            command("python", "-I", "scripts/verify_site_release.py", "--folder", "site")
+            command("python", "-I", "scripts/check_comparisons.py", "--all-pages")
+            additional.extend(
+                [
+                    "full release inventory, portable checks, range requests and retired routes",
+                    "all routes at desktop and mobile widths, navigation and playback",
+                ]
+            )
+        assert not command("git", "status", "--porcelain")
         return dict(
             commit=rev,
             system=doc["system"],
             arch=doc["architecture"],
             browser=doc["chromium"],
             python=doc["python"],
-            node=doc["node"],
+            release=site["release"],
             browser_cache_reused=reuse_browser,
             package_caches_reused=reuse_packages,
             elapsed_s=round(time.monotonic() - start, 1),
-            trial=result["id"],
             runner_sha256=doc["runner_sha256"],
             verified=[
-                "clone",
-                "offline installs from package caches" if reuse_packages else "cold package installs",
-                "no model keys",
-                "no editor CLI, coding agent, GitHub CLI, inference binary or Docker",
+                "clean checkout",
+                "isolated home and tool paths",
+                "native evidence, original media and hinge records",
+                "iteration tool comparison and two pinned dry runs",
+                "offline website export",
                 *additional,
-                "browser",
-                "smoke 3/3",
-                "re-evaluation",
-                "report",
-                "added task",
-                "gallery playback",
-                "submission ZIP integrity",
-                "independent archive audit",
             ],
-            excluded=["live VM editor", "paid providers", "external submission", "public deployment"],
+            excluded=["live editor", "model calls", "external submissions", "public deployment"],
         )
 
 
@@ -169,7 +166,11 @@ if __name__ == "__main__":
     args = argparse.ArgumentParser()
     args.add_argument("--reuse-browser", action="store_true")
     args.add_argument("--reuse-package-cache", action="store_true")
-    args.add_argument("--release", action="store_true", help="Also rebuild and play the reviewed examples")
+    args.add_argument(
+        "--release",
+        action="store_true",
+        help="Verify the native release, player recordings and responsive comparison pages",
+    )
     args.add_argument("--log", type=Path)
     options = args.parse_args()
     evidence = json.dumps(

@@ -1,4 +1,4 @@
-"""Preview the current MatterBench research site with Python 3.11 or newer.
+"""Preview the current MatterBench comparisons with Python 3.11 or newer.
 
 Run python3 -I website/preview.py from a trusted checkout. This only binds
 to localhost. The server never exposes a directory or runs downloaded code.
@@ -107,6 +107,7 @@ def photo(path, sha, offline):
 
 
 def build():
+    """Historical Phase 2 renderer retained for the registered replay tests."""
     code = runpy.run_path(str(HERE / "pages.py"))
     pages = {}
     for name, payload in code["render"]():
@@ -135,7 +136,12 @@ def build():
 
 
 def export(directory, pages):
-    """Emit the public site layer into an empty folder. Archives remain separate."""
+    """Write one complete release into a new directory."""
+    if (
+        "_headers" in pages
+        and not {"data/worlds.json", "data/iterations.json", "data/study.json"} <= pages.keys()
+    ):
+        raise ValueError("Incomplete Virtual Matter release")
     directory.mkdir(exist_ok=False, parents=True)
     for name, value in pages.items():
         dest = directory / filename(name)
@@ -143,7 +149,14 @@ def export(directory, pages):
         dest.write_bytes(value)
 
 
+def build_current():
+    return runpy.run_path(str(HERE / "bench" / "build.py"))["build"]()
+
+
 def handler(pages, evidence, offline):
+    current = "_headers" in pages
+    csp = re.search(r"Content-Security-Policy: (.+)", pages["_headers"].decode())[1] if current else CSP
+
     class Handler(BaseHTTPRequestHandler):
         def do_HEAD(self):
             self.do_GET()
@@ -165,8 +178,11 @@ def handler(pages, evidence, offline):
             except ValueError:
                 self.send_error(404)
                 return
-            if name in pages:
+            status = 200
+            if name in pages and name != "_headers":
                 data = pages[name]
+            elif current:
+                status, name, data = 404, "404.html", pages["404.html"]
             elif name in evidence:
                 try:
                     data = photo(name, evidence[name], offline)
@@ -187,17 +203,44 @@ def handler(pages, evidence, offline):
             else:
                 self.send_error(404)
                 return
-            self.send_response(200)
+            extra = {}
+            if status == 200 and name.endswith(".mp4"):
+                extra["Accept-Ranges"] = "bytes"
+                if request := self.headers.get("Range"):
+                    match = re.fullmatch(r"bytes=(\d{0,16})-(\d{0,16})", request)
+                    size = len(data)
+                    start, end = size, size - 1
+                    if match:
+                        first, last = match.groups()
+                        if first:
+                            start = int(first)
+                            if last:
+                                end = min(int(last), end)
+                        elif last:
+                            start = max(0, size - int(last))
+                    if start > end:
+                        status, data = 416, b""
+                        extra["Content-Range"] = f"bytes */{size}"
+                    else:
+                        status, data = 206, data[start : end + 1]
+                        extra["Content-Range"] = f"bytes {start}-{end}/{size}"
+            self.send_response(status)
+            for key, value in extra.items():
+                self.send_header(key, value)
             mime = mimetypes.guess_type(name)[0] or "application/octet-stream"
             self.send_header("Content-Type", mime + ("; charset=utf-8" if mime.startswith("text/") else ""))
             self.send_header("Content-Length", str(len(data)))
-            self.send_header("Content-Security-Policy", CSP)
+            self.send_header("Content-Security-Policy", csp)
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Referrer-Policy", "no-referrer")
-            self.end_headers()
-            if self.command == "GET":
-                self.wfile.write(data)
+            try:
+                self.end_headers()
+                if self.command == "GET":
+                    self.wfile.write(data)
+            except (BrokenPipeError, ConnectionResetError):
+                # Navigation can cancel an image or a range request mid-transfer.
+                self.close_connection = True
 
     return Handler
 
@@ -215,12 +258,19 @@ def main():
     )
     parser.add_argument("--port", default=8765, type=int)
     parser.add_argument(
+        "--phase2", action="store_true", help="Render the historical research pages locally"
+    )
+    parser.add_argument(
         "--offline",
         action="store_true",
-        help="Only use the included images and do not redirect to production",
+        help="Use only included files (always enabled for the comparison site)",
     )
     args = parser.parse_args()
-    pages, evidence = build()
+    if args.phase2:
+        pages, evidence = build()
+    else:
+        pages, evidence = build_current(), {}
+    args.offline = True
     print(f"Built {sum(key.endswith('.html') for key in pages)} pages from the public records.")
     if args.check:
         return

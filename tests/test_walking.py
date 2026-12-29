@@ -52,10 +52,15 @@ def test_archived_village_bounds_and_paths():
     assert all(t.get("other_wall_commands", 0) == 0 for t in trials)
 
 
-def test_release_guard(tmp_path):
+def test_release_guard():
     logs = read("docs/village-walking.json")
     with pytest.raises(ValueError, match="original archive"):
         validate_report(logs, {}, {})
+
+
+@pytest.mark.archived_renderer
+def test_release_requires_matching_viewer_assets():
+    logs = read("docs/village-walking.json")
     index = {logs["archive"].removesuffix(".zip"): logs["archive_sha256"]}
     with pytest.raises(ValueError, match="Unexpected walking case"):
         validate_report(logs, {}, index)

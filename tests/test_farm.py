@@ -2,7 +2,7 @@ import runpy
 
 import pytest
 
-from matterbench.cli import parser
+from matterbench.cli import historical_parser as parser
 from matterbench.core import archive_catalog, catalog, digest, read, suite
 from matterbench.offline import pinned
 from matterbench.plan import plan

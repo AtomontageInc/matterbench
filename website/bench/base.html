@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>$title · MatterBench</title>
+  <meta name="description" content="$description">
+  <meta name="theme-color" content="#101215">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://bench.virtualmatter.ai$permalink">
+  <meta property="og:url" content="https://bench.virtualmatter.ai$permalink">
+  <meta property="og:site_name" content="MatterBench">
+  <meta property="og:title" content="$title · MatterBench">
+  <meta property="og:description" content="$description">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://bench.virtualmatter.ai$preview">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/bench.css?v=$css_version">
+  <link rel="stylesheet" href="/site-header.css?v=$header_version">
+  <script defer src="/compare.js?v=$js_version"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to results</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="/"><img src="/mark.svg" width="36" height="36" alt="">MatterBench</a>
+      <nav aria-labelledby="compare-label"><span class="compare-label" id="compare-label">Compare:</span>$menu</nav>
+      <div class="links">
+        <a class="method-link" href="/method/" aria-label="Method" title="Method" $method_active>$book<span>Method</span></a>
+        <a class="data-link" href="/matterbench-data.zip" download aria-label="Download data" title="Download the measurements and offline checker">$download<span>Data</span></a>
+        <a class="peer" href="https://library.virtualmatter.ai/" aria-label="MatterLibrary" title="MatterLibrary"><img src="/library-mark.svg" width="22" height="22" alt=""><span><span class="family">Matter</span>Library</span></a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">$body</main>
+  <footer>
+    <div class="wrap foot">
+      <div>$mark <span>Atomontage develops Virtual Matter and sponsors MatterBench.</span></div>
+      <div><a href="/controls/">Control tests</a><a href="/method/">Method</a><a href="$dataset">JSON</a></div>
+    </div>
+  </footer>
+  <dialog id="detail" aria-labelledby="dialog-title">
+    <div class="dialog-body">
+      <div class="dialog-head"><h2 id="dialog-title"></h2><button class="square" type="button" aria-label="Close" data-close>$close</button></div>
+      <div id="detail-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -2,17 +2,27 @@
 
 This file is for a contributor or coding agent starting from a fresh clone. Everything needed for the default run is in this repository or in public package registries. No Atomontage account, private SDK, assistant extension, cloud key, editor connection or GPU is required.
 
+## Current benchmark scope
+
+Active comparisons use Virtual Matter only. The platform axis is the Virtual Matter release branch and pinned engine revision. Keep desktop and phone input checks separate from the platform comparison. All physical features, including moving parts, must be native editable voxels. Require source and runtime inspection. Preserve failed attempts. The original multi-environment studies below are historical records. Keep them out of new runs and the public export.
+
+Use `matterbench model-trials --media` to check [the model study](website/bench/data/models.json) offline. Keep the original iteration 79 worlds separate from the newer hosted iteration 80 trials. Record exact model, harness, build, instructions and all attempted outcomes. An exploratory result with multiple changes cannot establish a model-only effect.
+
+## Virtual Matter asset identity
+
+Always identify Virtual Matter assets by their UIDs, including Lua, voxel models, prefabs, sounds, images and other dependencies. Use the UID supplied by the engine or the asset's metadata. Paths and filenames may locate bytes on disk only. Never use a path, name, extension, content hash or maker account to match assets or as a fallback for a missing UID. Equal bytes with different UIDs are distinct assets. For the same UID with conflicting revisions, surface the conflict before replacing anything. Report missing UIDs explicitly. Test imports with renamed assets and with a different UID occupying the old location.
+
 ## Editing the live site
 
-For a wording change, follow [website/README.md](website/README.md). Start with [website/copy/home.toml](website/copy/home.toml). Use `python3 -I website/preview.py` for a local preview and `python3 -I website/preview.py --check` to verify the pages without network access. The live pages and paired results are on `research/phase-2-protocol`. Target that branch for those PRs. Keep editorial changes out of the frozen research files. No deployment access is required.
+For a wording change, follow [website/README.md](website/README.md). Start with [website/bench/copy.toml](website/bench/copy.toml) for the live comparisons. The historical preview uses [website/copy/home.toml](website/copy/home.toml) and the `--phase2` flag. Use `python3 -I website/preview.py` for a local preview and `python3 -I website/preview.py --check` to verify the pages without network access. The original Phase 2 pages and paired results are on `research/phase-2-protocol`. Target that branch for those PRs. Keep editorial changes out of the frozen research files. No deployment access is required.
 
 ## What we are trying to learn
 
 Can a coding agent create a playable 3D world from a short brief? How much does the answer depend on the environment, starter kit, documentation, model or workflow? Can the agent add a requested behavior without breaking earlier ones?
 
-Atomontage develops Virtual Matter and sponsors this work. A result unfavorable to the sponsor is useful. Make disagreements reproducible. The [public gallery](https://bench.virtualmatter.ai/) includes failures, authored controls and model trials. A test of one brief and toolkit tells us about those conditions. The [Lighthouse calibration](https://bench.virtualmatter.ai/phase2/calibration/) ran in a real hosted editor and WebGL browser. Its two outcomes are outside the scored sample. The original, smaller-model archive used offline Virtual Matter source diagnostics.
+Atomontage develops Virtual Matter and sponsors this work. A result unfavorable to the sponsor is useful. Make disagreements reproducible. The [public gallery](https://bench.virtualmatter.ai/) includes failures, authored controls and model trials. A test of one brief and toolkit tells us about those conditions. The [Lighthouse calibration](phase2/calibration/audit.csv) ran in a real hosted editor and WebGL browser. Its two outcomes are outside the scored sample. The original, smaller-model archive used offline Virtual Matter source diagnostics.
 
-## Start with the Phase 2 comparison
+## Check the archived Phase 2 comparison
 
 From the repository root, run `python3 -I phase2/verify.py` with Python 3.12. This reads the frozen hashes and independently recalculates the numerical Lighthouse checks. No account is necessary. [Phase 2](phase2/README.md) maps the files to the comparison. Read the [registered protocol](phase2/registration-voxel/PROTOCOL.md) and [launcher instructions](phase2/registration-voxel/RUNNING.md) before proposing a run.
 
@@ -24,24 +34,22 @@ From the repository root, run `python3 -I phase2/verify.py` with Python 3.12. Th
 
 ## First ten minutes
 
-Work on a branch in your fork. Run commands from the repository root on Linux or macOS with Git, Node.js 22, npm, uv and Python 3.12. On Linux, install the Playwright system libraries on your own machine if needed. The first install needs internet access to public registries and the Chromium download.
+Work on a branch in your fork. Run the following from the repository root with Git, uv and Python 3.12. The initial package and Playwright install needs public registries.
 
 ```sh
 git status --short
-npm ci --ignore-scripts
 uv sync --frozen --python 3.12
 source .venv/bin/activate
 python -m playwright install --only-shell chromium
 matterbench doctor
 matterbench validate
-matterbench list tasks
-matterbench run --suite smoke
-matterbench site
+matterbench comparisons --media
+matterbench iterations
+matterbench hinge --media
+python -IB website/preview.py --check
 ```
 
-Open `site/index.html` and play Signal Rock. The authored positive control should pass walking, rotating the light and toggling it, for **3/3**. Compare `matterbench run --task signal --model fixture-static`, which should pass walking only. The runner can exit normally after recording a failure. Check the trial status, criteria and evidence. A working smoke run establishes that the harness works on this machine.
-
-A reproducible first contribution is to rerun a published control and report agreement or disagreement with evidence. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) before sharing anything.
+The [world record](docs/COMPARISON_RESULTS.md) explains the guide and harness comparisons. The [iteration probes](scripts/iteration_tools/) measure tool access and native geometry independently. An editor or screenshot alone cannot certify construction. Review [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) before sharing.
 
 ## Taking Virtual Matter screenshots
 
@@ -57,9 +65,12 @@ Every new creative prompt must explicitly require mobile play, including follow-
 
 Use [registration 03](phase2/registration-voxel/PROTOCOL.md) for all new Phase 2 runs. On every request include the [construction instructions](phase2/registration-voxel/medium.py) for the assigned environment. Virtual Matter must use native editable voxels for the physical world, including moving parts. Three.js must use editable scene geometry. Examine generated code and the real build. In Virtual Matter adapt [inspection.lua](phase2/registration-voxel/inspection.lua) to sample actual walls and roofs above the ground. Separate native terrain and starter content from each generated landmark. Mesh totals and screenshots alone cannot establish compliance. Preserve a failed build and report construction, controls and play separately.
 
-[Registration 02](phase2/registration-mobile/PROTOCOL.md) retained four paired E02 requests with touch support and unrestricted geometry. The older keyboard [registration](phase2/registration/PROTOCOL.md) and [four saved town requests](https://bench.virtualmatter.ai/phase2/results/e01/) support historical audits. For an archived gallery, run `matterbench site --examples` and `python scripts/check_touch.py site` to check touch on the distributed viewer without using provider credentials. The local controlled track supplies a viewer and reports its original functional probes. Those probes alone do not establish phone support.
+[Registration 02](phase2/registration-mobile/PROTOCOL.md) retained four paired E02 requests with touch support and unrestricted geometry. The older keyboard [registration](phase2/registration/PROTOCOL.md) and [four saved town requests](phase2/results/e01/) support historical audits. For an archived gallery, run `matterbench site --examples` and `python scripts/check_touch.py site` to check touch on the distributed viewer without using provider credentials. The local controlled track supplies a viewer and reports its original functional probes. Those probes alone do not establish phone support.
 
 ## Find the relevant code
+
+The active site uses [native.py](website/bench/native.py), [render.py](website/bench/render.py), [build.py](website/bench/build.py), [virtual_matter.py](matterbench/virtual_matter.py) and [hinge.py](matterbench/hinge.py). The table includes historical components needed for earlier observations.
+
 
 | Change | Entry points |
 |---|---|
@@ -79,11 +90,11 @@ File names without a directory in each row share the preceding directory. See [A
 ## Plan, evaluate and inspect
 
 1. Decide whether you are testing a model, tool, environment, task or grader. Write down the hypothesis, paired seeds, budgets, exclusions and primary measure before inspecting new submissions. Keep exploratory follow-ups in separate cohorts.
-2. Print the plan. `compare` defaults to both environments, so name your target. These commands exercise an authored negative control and a scripted repair without inference.
+2. Print the plan. Choose one pinned iteration per test. Neither command starts an editor.
 
 ```sh
-matterbench compare --task signal --environment threejs --model fixture-static --workflows direct,repair --seed 19 --dry-run
-matterbench compare --task signal --environment threejs --model fixture-static --workflows direct,repair --seed 19
+matterbench run --task signal --iteration 79 --dry-run
+matterbench run --task signal --iteration 80 --dry-run
 ```
 
 3. Copy the experiment and trial IDs from the output. Inspect `runs/<experiment>/manifest.json`, then `runs/<experiment>/<trial>/result.json`, `steps/` and `evaluation/`. Use `matterbench evaluate "$trial"` to re-evaluate and `matterbench report "$experiment"` to regenerate the private report. Keep the saved original. Follow [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for interrupted jobs, browser playback or model setup.
@@ -96,9 +107,9 @@ matterbench audit examples/exp-9e403da8046d-001.zip
 matterbench audit examples/exp-680a295754e2-001.zip --run exp-680a295754e2-001-t0004 --step 6 --transitions
 ```
 
-The reviewed Git checkout carries the archives. For a smaller source ZIP use `python scripts/fetch_examples.py` first. The four `runners/*-runner.zip` files preserve the original sampling code. Use `python scripts/prepare_replication.py field --out exports/field-runner` or substitute `farm`, `axes` or `family`. This verifies the package and uses the current patched Python pins. Record `replication-inputs.json` with your results. Follow the prepared copy’s README and compare its printed plan to the public plan. Some historical commit IDs predate the public snapshot.
+The reviewed Git checkout carries all 29 archives. The command `python scripts/fetch_examples.py --pilots` can restore the 15 public pilots. The four `runners/*-runner.zip` files preserve the original sampling code. Use `python scripts/prepare_replication.py field --out exports/field-runner` or substitute `farm`, `axes` or `family`. This verifies the package and uses the current patched Python pins. Record `replication-inputs.json` with your results. Follow the prepared copy’s README and compare its printed plan to the public plan. Some historical commit IDs predate the public snapshot.
 
-## Add an environment or coding agent
+## Review a historical environment adapter or add a coding agent
 
 - Trace a simple run through `cli.parser`, `plan.plan`, `runner.inputs`, `runner.assess` and `adapters.web`. Register a stable environment ID in `adapters.ENVS`, the supported choices, planner and dispatch. Check all affected branches with `git grep -n threejs -- matterbench tests`. An unknown environment must fail closed. Keep platform setup in a versioned guide so the task prompt stays equivalent.
 - Define the input files, output contract, starting assets, SDK version, allowed tools, resource limits, state isolation and reliable cleanup. Return explicit build, runtime, connection and render evidence, errors and independently observed behavior. Preserve unavailable evidence. Test success, missing dependency, blocked credentials, malformed output, timeout and cleanup using local fakes.
@@ -136,11 +147,13 @@ Use the reproducibility issue form with the exact command, commit, trial IDs, en
 For a code change include a failing example, a focused fix, tests and a short explanation of any scoring or compatibility effect. Run the following in a clean tree with the virtual environment active.
 
 ```sh
-ruff check matterbench scripts tests
-ruff format --check matterbench scripts tests
+ruff check matterbench scripts tests website/bench website/preview.py
+ruff format --check matterbench scripts tests website/bench website/preview.py
 matterbench validate
 pytest -q
 git diff --check
 ```
 
-For browser or publication changes also rebuild `matterbench site --examples --out site-examples` and run `python scripts/check_site.py site-examples` and `python scripts/check_play.py site-examples`. After committing, `python scripts/cleanroom.py --release` tests that commit with a fresh home and caches. Keep your PR focused, include actual test outcomes and identify what you could not verify. A human maintainer reviews changes before merge.
+This keeps the archived data checks. Tests marked `archived_renderer` require the retired scene viewer or its assets and stay out of current verification. To check the Lua probes in isolation, build the existing parser image with `docker build --file Dockerfile.syntax --tag matterbench-syntax:0.1.0 .` and run `python -I scripts/check_worker.py`. The parser has no editor or model connection.
+
+For current website changes export to a fresh directory with `matterbench site --out site`, then use `python -IB scripts/verify_site_release.py --folder site` and `python -IB scripts/check_comparisons.py --all-pages`. After committing, `python scripts/cleanroom.py --release` tests that commit with a fresh home and caches. Keep your PR focused, include actual test outcomes and identify what you could not verify. A human maintainer reviews changes before merge.
